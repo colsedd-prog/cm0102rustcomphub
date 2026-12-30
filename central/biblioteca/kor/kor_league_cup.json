@@ -1,0 +1,279 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "kor_league_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Korean League Cup",
+  "nation": "kor",
+  "roles": []
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 42,
+  "discipline_name": "korea",
+  "importance": 12,
+  "stages": 2,
+  "entry_year": "EntryYear::Start(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "word_ab": 131,
+  "points_extra_time": 2,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 10,
+  "prize_fund": 100000
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "goal_difference",
+    "goals_for"
+   ],
+   "qualify": 2,
+   "match_category": 4,
+   "bits": 8,
+   "label_base": 1056,
+   "match_rules": 130,
+   "progress_codes": {
+    "current": {
+     "2": 1
+    }
+   },
+   "rounds": [
+    {
+     "date": "25/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "28/03",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "31/03",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "04/04",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "07/04",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "11/04",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "14/04",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "18/04",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "21/04",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "28/04",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    }
+   ],
+   "count": 2,
+   "size": 5,
+   "stage": [
+    -1,
+    0
+   ]
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "29/04",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "05/05",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      643,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "06/05",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "09/05",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      4
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "sides": [
+    "table:1",
+    "stage:0:2",
+    "table:2",
+    "stage:0:1"
+   ],
+   "first_round": "draw",
+   "stage": 1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "kor_league",
+   "order": "worst",
+   "note": "the groups take one each in turn"
+  }
+ ],
+ "deal": [
+  {
+   "pots": 2
+  }
+ ],
+ "exe": {
+  "vtable": "0x96ce84",
+  "id": "0x9cf9fc",
+  "key": "KEY_CLUB_COMP_KOREAN_LEAGUE_CUP",
+  "constructor": "0x66bf00",
+  "routines": {
+   "constructor": "0x66bf00",
+   "select_teams": "0x66cf20",
+   "create_group_a_table": "0x66c770",
+   "advance_stage": "0x66cad0",
+   "start_new_season": "0x66c900",
+   "set_up_rules": "0x66c870",
+   "load_extra_data": "0x66d1e0",
+   "~KorLeagueCup": "0x66c160",
+   "scalar_deleting_destructor": "0x66c140",
+   "create_schedule": "0x66c240",
+   "update_staff_records_for_status": "0x66d090",
+   "create_group_b_stage": "0x66cb60",
+   "create_knockout_stage": "0x66cd50",
+   "points_for_result": "0x66d770",
+   "set_predicted_positions": "0x66d3a0",
+   "set_club_progress": "0x66d650",
+   "build_fate_news_text": "0x66c650"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "layout": {
+   "semi_finals": [
+    [
+     "A:1",
+     "B:2"
+    ],
+    [
+     "A:2",
+     "B:1"
+    ]
+   ]
+  }
+ },
+ "status": [
+  "presets: option pack UpdateGoldenGoals (the 0x80 tie rule taken out of the round table)"
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "spa_lower",
+ "label": "Tercera División",
+ "source": "2010/11",
+ "engine": "data",
+ "about": {
+  "pt": "Trezentos e sessenta clubes em dezoito grupos, um para cada região, jogam em casa e fora dentro do grupo. Os dezoito campeões se enfrentam em dois jogos, e os nove vencedores sobem para a Segunda B. Quem perde tem outra chance, no mata-mata dos segundos, terceiros e quartos colocados, em três fases, que dá mais nove vagas. De cada grupo caem três para as ligas regionais, um a mais para cada clube da região que vem da Segunda B e um a menos para cada um que sobe.",
+  "en": "Three hundred and sixty clubs in eighteen groups, one for each region, play home and away inside the group. The eighteen champions meet in ties of two legs, and the nine winners go up to the Segunda B. The losers have another chance, in the knockout of the clubs from second to fourth, of three rounds, which gives nine more places. Three of each group go down to the regional leagues, one more for each club of the region that comes down from the Segunda B and one fewer for each that goes up.",
+  "model": "parallel_divisions",
+  "regulation": "RFEF, Tercera División 2010/11",
+  "not_as_real": [
+   {
+    "pt": "As rodadas foram distribuídas dentro das datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread within the real start and end dates; the day of each one is not the one in the official calendar."
+   },
+   {
+    "pt": "Quem cai vai para as ligas regionais, que o jogo não disputa: de lá sobem outros tantos clubes, sorteados entre os de maior reputação.",
+    "en": "The relegated clubs go to the regional leagues, which the game does not play: the same number of clubs come up from there, drawn from among those of highest reputation."
+   },
+   {
+    "pt": "Os dezoito grupos são faixas do mapa, do sul para o norte, com vinte clubes cada uma; na realidade eram as regiões da Espanha, com 19 a 21 clubes.",
+    "en": "The eighteen groups are bands of the map, from south to north, with twenty clubs each; in reality they were the regions of Spain, with 19 to 21 clubs."
+   },
+   {
+    "pt": "Os mata-matas vão de 22/05 a 12/06; os reais acabaram em 26/06, porque a temporada do jogo vira em 20/06.",
+    "en": "The knockouts run from 22/05 to 12/06; the real ones ended on 26/06, because the game's season rolls over on 20/06."
+   },
+   {
+    "pt": "O jogo guarda um campeão só, o primeiro do Grupo 1; na realidade cada grupo tinha o seu.",
+    "en": "The game keeps a single champion, the winner of Group 1; in reality each group had its own."
+   }
+  ]
+ },
+ "identity": {"db": "Spanish Lower Division", "db_aliases": ["Tercera División", "Spanish Tercera División"], "nation": "spa", "tier": 4, "roles": []},
+ "new_competition": {"name": "Spanish Third Division", "short_name": "Third Division", "abbreviation": "D3"},
+ "class": {"type": "league"},
+ "constructor": {"discipline": 26, "importance": 20, "stages": 21, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 3},
+  "keeps_size": true,
+  "league_above": "spa_second_b",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 66,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {"clubs": 20, "clubs_per": "group", "division": "spa_lower", "order": "latitude", "label": 1000, "prize_share": null, "tv": 0},
+ "dates": {"start": "28/08", "end": "15/05"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "breaks": [{"from": "21/12", "to": "01/01"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "28/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 20, "label": 1001},
+  {"type": "league", "stage": 1, "phase": 0, "size": 20, "label": 1002},
+  {"type": "league", "stage": 2, "phase": 0, "size": 20, "label": 1003},
+  {"type": "league", "stage": 3, "phase": 0, "size": 20, "label": 1004},
+  {"type": "league", "stage": 4, "phase": 0, "size": 20, "label": 1005},
+  {"type": "league", "stage": 5, "phase": 0, "size": 20, "label": 1006},
+  {"type": "league", "stage": 6, "phase": 0, "size": 20, "label": 1007},
+  {"type": "league", "stage": 7, "phase": 0, "size": 20, "label": 1008},
+  {"type": "league", "stage": 8, "phase": 0, "size": 20, "label": 1009},
+  {"type": "league", "stage": 9, "phase": 0, "size": 20, "label": 1010},
+  {"type": "league", "stage": 10, "phase": 0, "size": 20, "label": 1011},
+  {"type": "league", "stage": 11, "phase": 0, "size": 20, "label": 1012},
+  {"type": "league", "stage": 12, "phase": 0, "size": 20, "label": 1013},
+  {"type": "league", "stage": 13, "phase": 0, "size": 20, "label": 1014},
+  {"type": "league", "stage": 14, "phase": 0, "size": 20, "label": 1015},
+  {"type": "league", "stage": 15, "phase": 0, "size": 20, "label": 1016},
+  {"type": "league", "stage": 16, "phase": 0, "size": 20, "label": 1017},
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 17,
+   "phase": 1,
+   "label": 280,
+   "decides": "promotion",
+   "sides": [
+    "table:playoff_up:1", "stage:0:playoff_up:1", "stage:1:playoff_up:1", "stage:2:playoff_up:1", "stage:3:playoff_up:1", "stage:4:playoff_up:1",
+    "stage:5:playoff_up:1", "stage:6:playoff_up:1", "stage:7:playoff_up:1", "stage:8:playoff_up:1", "stage:9:playoff_up:1", "stage:10:playoff_up:1",
+    "stage:11:playoff_up:1", "stage:12:playoff_up:1", "stage:13:playoff_up:1", "stage:14:playoff_up:1", "stage:15:playoff_up:1", "stage:16:playoff_up:1"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "name": 240,
+     "draw": {"date": "17/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 5,
+     "teams": [18, 9, 18, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 18,
+   "phase": 1,
+   "label": 290,
+   "labels": {"stage": {"pt": "Play-off 2, 2ºs x 4ºs", "en": "Play-off 2, 2nd v 4th"}},
+   "decides": "final",
+   "pots": [
+    [
+     "table:playoff_up:4", "stage:0:playoff_up:4", "stage:1:playoff_up:4", "stage:2:playoff_up:4", "stage:3:playoff_up:4", "stage:4:playoff_up:4",
+     "stage:5:playoff_up:4", "stage:6:playoff_up:4", "stage:7:playoff_up:4", "stage:8:playoff_up:4", "stage:9:playoff_up:4", "stage:10:playoff_up:4",
+     "stage:11:playoff_up:4", "stage:12:playoff_up:4", "stage:13:playoff_up:4", "stage:14:playoff_up:4", "stage:15:playoff_up:4", "stage:16:playoff_up:4"
+    ],
+    [
+     "table:playoff_up:2", "stage:0:playoff_up:2", "stage:1:playoff_up:2", "stage:2:playoff_up:2", "stage:3:playoff_up:2", "stage:4:playoff_up:2",
+     "stage:5:playoff_up:2", "stage:6:playoff_up:2", "stage:7:playoff_up:2", "stage:8:playoff_up:2", "stage:9:playoff_up:2", "stage:10:playoff_up:2",
+     "stage:11:playoff_up:2", "stage:12:playoff_up:2", "stage:13:playoff_up:2", "stage:14:playoff_up:2", "stage:15:playoff_up:2", "stage:16:playoff_up:2"
+    ]
+   ],
+   "apart": ["group"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "name": 10,
+     "draw": {"date": "17/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [8, 512, 3],
+     "match_category": 5,
+     "teams": [36, 18, 36, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 19,
+   "phase": 1,
+   "label": 290,
+   "labels": {"stage": {"pt": "Play-off 2, 3ºs colocados", "en": "Play-off 2, third-placed clubs"}},
+   "decides": "final",
+   "pots": [
+    [
+     "table:playoff_up:3", "stage:0:playoff_up:3", "stage:1:playoff_up:3", "stage:2:playoff_up:3", "stage:3:playoff_up:3", "stage:4:playoff_up:3",
+     "stage:5:playoff_up:3", "stage:6:playoff_up:3", "stage:7:playoff_up:3", "stage:8:playoff_up:3", "stage:9:playoff_up:3", "stage:10:playoff_up:3",
+     "stage:11:playoff_up:3", "stage:12:playoff_up:3", "stage:13:playoff_up:3", "stage:14:playoff_up:3", "stage:15:playoff_up:3", "stage:16:playoff_up:3"
+    ]
+   ],
+   "rounds": [
+    {
+     "name": 10,
+     "draw": {"date": "17/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 512, 3],
+     "match_category": 5,
+     "teams": [18, 9, 18, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 20,
+   "phase": 2,
+   "label": 1112,
+   "decides": "promotion",
+   "sides": [
+    "stage:18:1", "stage:18:2", "stage:18:3", "stage:18:4", "stage:18:5", "stage:18:6", "stage:18:7", "stage:18:8", "stage:18:9", "stage:18:10", "stage:18:11",
+    "stage:18:12", "stage:18:13", "stage:18:14", "stage:18:15", "stage:18:16", "stage:18:17", "stage:18:18", "stage:19:1", "stage:19:2", "stage:19:3",
+    "stage:19:4", "stage:19:5", "stage:19:6", "stage:19:7", "stage:19:8", "stage:19:9", "stage:17:10", "stage:17:11", "stage:17:12", "stage:17:13",
+    "stage:17:14", "stage:17:15", "stage:17:16", "stage:17:17", "stage:17:18"
+   ],
+   "seeds": "places",
+   "first_round": "draw",
+   "rounds": [
+    {
+     "name": 20,
+     "draw": {"date": "30/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "01/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [8, 0, 3],
+     "match_category": 5,
+     "teams": [36, 18, 36, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "name": 170,
+     "draw": {"date": "06/06", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [8, 0, 3],
+     "match_category": 5,
+     "teams": [18, 9, 0, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": [],
+ "presets": []
+}

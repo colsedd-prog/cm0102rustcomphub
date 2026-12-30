@@ -1,0 +1,216 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bul_first",
+ "engine": "data",
+ "identity": {"db": "Bulgarian First League", "db_aliases": ["Bulgarian First Professional League"], "nation": "bul"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Catorze clubes (reduzido de dezesseis) jogam ida e volta, 26 rodadas. O 13º disputa um play-off de acesso/rebaixamento com a Segunda Liga e o último cai.",
+  "en": "Fourteen clubs (cut from sixteen) play home and away, 26 rounds. The 13th plays a promotion/relegation play-off with the Second League and the last goes down.",
+  "model": "round_robin_playoffs",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   }
+  ]
+ },
+ "new_competition": {"name": "Bulgarian First League", "short_name": "Bulgarian First League", "abbreviation": "BFL", "reputation": 9},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 1, "relegated": 1},
+  "league_above": null,
+  "league_below": "bul_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "bul_first",
+  "clubs": 14,
+  "prize_share": 10000,
+  "prize_mode": 1,
+  "tv": 20000,
+  "lines": [
+   {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+   {
+    "places": {"cup": "uefa_champions_league"},
+    "name": {"pt": "Liga dos Campeões", "en": "Champions League"},
+    "mark": {"pt": "LC", "en": "CL"},
+    "color": "blue"
+   },
+   {"places": {"cup": "uefa_cup"}, "name": {"pt": "Liga Europa", "en": "Europa League"}, "mark": {"pt": "LE", "en": "EL"}, "color": "orange"},
+   {"places": {"cup": "uefa_conference_league"}, "name": {"pt": "Liga Conferência", "en": "Conference League"}, "mark": "CO", "color": "green"},
+   {
+    "places": "playoff_down",
+    "name": {"pt": "Play-off da permanência", "en": "Relegation play-off"},
+    "mark": {"pt": "PP", "en": "RP"},
+    "color": "yellow",
+    "from": "bottom"
+   },
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "17/07", "end": "29/05"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "20/12", "to": "20/02"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2,
+  "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "18/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "25/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "08/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "15/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "22/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "29/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 0}]},
+   {
+    "date": "19/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 0}]},
+   {
+    "date": "24/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "31/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 0}]},
+   {
+    "date": "21/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "05/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 0}]},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}]},
+   {
+    "date": "27/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "06/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "13/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 0}]},
+   {
+    "date": "10/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "17/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 0}]},
+   {
+    "date": "01/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {
+    "date": "15/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "evening", "matches": 0}]
+   },
+   {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {"ladder": ["bul_first", "bul_second", "bul_third", {"db": "A Lower Division"}], "feeder": {"picks": 12, "b_teams": "never"}}
+}

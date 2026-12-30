@@ -1,0 +1,112 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "rsa_cup",
+ "engine": "data",
+ "identity": {"db": "South African Superbowl", "db_aliases": ["South African Cup"], "nation": "rsa"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Depois de uma fase preliminar (16 clubes da Série B e 2 amadores), 32 clubes jogam mata-mata em jogo único a partir das 32 avos: os 16 da Premiership, 8 vencedores da Série B e 8 clubes da SAFA Second Division. Sem jogos de volta: empate vai à prorrogação e pênaltis. Começa em 04/01/2027; final em 01/05/2027.",
+  "en": "After a preliminary round (16 Championship clubs and 2 amateur clubs), 32 clubs play single-leg ties from the round of 32: the 16 Premiership clubs, 8 Championship winners and 8 SAFA Second Division clubs. No replays: a draw goes to extra time and penalties. Starts 4 January 2027; final 1 May 2027.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "South African Cup", "short_name": "South African Cup", "abbreviation": "SAC", "reputation": 8},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 41, "prize_fund": 80000},
+ "dates": {"start": "04/01", "end": "01/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "31/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [18, 9, 18, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "21/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "27/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 23, 18],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "17/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/03", "year": 1, "weekday": "thu"},
+     "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/04", "year": 1, "weekday": "sun"},
+     "match": {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "rsa_first", "round": 2, "class": 3},
+  {"from": {"nation": "rsa", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 7, "round": 2, "class": 1},
+  {"from": "rsa_second", "round": 1, "class": 2},
+  {"from": {"nation": "rsa", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 2, "round": 1, "class": 1}
+ ]
+}

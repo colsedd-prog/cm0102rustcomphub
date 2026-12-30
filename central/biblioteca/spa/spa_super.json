@@ -1,0 +1,120 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "spa_super",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Spanish Super Cup",
+  "nation": "spa",
+  "roles": [
+   "nation.super_cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 26,
+  "discipline_name": "spain_league",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "20/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      512,
+      1
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "spa_cup",
+   "winner": true
+  },
+  {
+   "from": "spa_first",
+   "winner": true
+  },
+  {
+   "if_same_club": {
+    "from": "spa_cup",
+    "runner_up": true,
+    "in_front": true
+   }
+  }
+ ],
+ "exe": {
+  "vtable": "0x96fd38",
+  "id": "0x9cf744",
+  "key": "KEY_CLUB_COMP_SPANISH_SUPER_CUP",
+  "constructor": "0x8586b0",
+  "routines": {
+   "select_teams": "0x858aa0",
+   "create_round_table": "0x858960",
+   "start_new_season": "0x858cd0",
+   "constructor": "0x8586b0",
+   "~SpaSuper": "0x858890",
+   "scalar_deleting_destructor": "0x858870",
+   "set_up_rounds": "0x858e70"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "the cup winner at home in the first leg"
+ },
+ "status": [
+  "presets: option pack Supercopa de España fixture reschedule (the Spanish Super Cup in January)"
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fin_prm",
+ "label": "Veikkausliiga",
+ "about": {
+  "pt": "Doze clubes jogam em casa e fora, 22 rodadas, de abril ao fim de agosto. Depois a tabela se divide, e cada um leva os pontos que tem. Os seis primeiros disputam o título em mais dez rodadas, em casa e fora. Os seis últimos se enfrentam só mais uma vez, em cinco rodadas, para não cair. O último cai para a Ykkösliiga, e o 11º joga ida e volta contra o segundo dela.",
+  "en": "Twelve clubs play home and away, 22 rounds, from April to the end of August. Then the table splits, and each one keeps the points it has. The first six play for the title in ten more rounds, home and away. The last six meet only once more, in five rounds, to stay up. The last one goes down to the Ykkösliiga, and the 11th plays its runner-up over two legs.",
+  "model": "split_table",
+  "regulation": "Veikkausliiga 2026",
+  "not_as_real": [
+   {
+    "pt": "Não se achou o dia em que a tabela se divide: aqui os turnos acabam no fim de agosto e os dois grupos começam em 12 de setembro, depois da final da copa.",
+    "en": "The day the table splits was not found: here the rounds of matches end at the end of August and the two groups start on 12 September, after the cup final."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates."
+   },
+   {
+    "pt": "O banco de nove não foi confirmado num regulamento: é o das ligas vizinhas.",
+    "en": "The bench of nine was not confirmed in a regulation: it is that of the neighbouring leagues."
+   },
+   {
+    "pt": "Os prêmios são os do jogo original: não se achou quanto a divisão paga hoje.",
+    "en": "Prize money is that of the original game: how much the division pays today was not found."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {
+  "db": "Finnish Premier Division",
+  "db_aliases": ["Veikkausliiga", "Finnish Veikkausliiga", "Jalkapalloliiga"],
+  "nation": "fin",
+  "roles": ["nation.top_league"],
+  "tier": 1
+ },
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 10, "importance": 20, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "head_to_head_away_goals"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "fin_first",
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "fin_prm",
+  "clubs": 12,
+  "prize_share": 35000,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [{"places": 6, "name": {"pt": "Grupo do título", "en": "Championship group"}, "color": "blue"}]
+ },
+ "dates": {"start": "03/04", "end": "01/11"},
+ "generator": {
+  "weekdays": ["sat"],
+  "midweek": ["wed"],
+  "slot": "afternoon",
+  "breaks": [{"from": "01/06", "to": "10/06"}, {"from": "21/09", "to": "06/10"}, {"from": "19/06", "to": "21/06"}],
+  "min_rest_days": 2,
+  "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "04/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {
+    "date": "11/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+   {
+    "date": "25/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+   {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+   {
+    "date": "23/05",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+   {
+    "date": "27/06",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+   {
+    "date": "11/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {
+    "date": "18/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {
+    "date": "25/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+   {
+    "date": "08/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {
+    "date": "15/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {
+    "date": "22/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "label": 1099,
+   "legs": 2,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "11/09", "end": "01/11"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed"],
+    "slot": "afternoon",
+    "breaks": [{"from": "01/06", "to": "10/06"}, {"from": "21/09", "to": "06/10"}],
+    "min_rest_days": 2,
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   "rounds": [
+    {
+     "date": "12/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+    },
+    {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+    {
+     "date": "17/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+    },
+    {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+    {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+    {
+     "places": {"cup": "uefa_champions_league"},
+     "name": {"pt": "Liga dos Campeões", "en": "Champions League"},
+     "mark": {"pt": "LC", "en": "CL"},
+     "color": "blue"
+    },
+    {"places": {"cup": "uefa_cup"}, "name": {"pt": "Liga Europa", "en": "Europa League"}, "mark": {"pt": "LE", "en": "EL"}, "color": "orange"},
+    {"places": {"cup": "uefa_conference_league"}, "name": {"pt": "Liga Conferência", "en": "Conference League"}, "mark": "CO", "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "label": 1100,
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 1, "relegated": 1},
+   "dates": {"start": "11/09", "end": "18/10"},
+   "generator": {
+    "weekdays": ["sat"],
+    "midweek": ["wed"],
+    "slot": "afternoon",
+    "breaks": [{"from": "01/06", "to": "10/06"}, {"from": "21/09", "to": "06/10"}],
+    "min_rest_days": 2,
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+   },
+   "rounds": [
+    {
+     "date": "12/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+    },
+    {
+     "date": "19/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "fri", "slot": "evening", "matches": 0}, {"weekday": "sun", "slot": "afternoon", "matches": 0}]
+    },
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 0}]},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {
+     "places": "playoff_down",
+     "name": {"pt": "Play-off da permanência", "en": "Relegation play-off"},
+     "mark": {"pt": "PP", "en": "RP"},
+     "color": "yellow",
+     "from": "bottom"
+    },
+    {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "tie_matches": {"between": ["title", "champions_league", "uefa_cup", "playoff_down", "relegation"], "level": "all"},
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": [],
+ "turnover": {
+  "at_start": [
+   {"from": [{"db": "Finnish First Division North"}, {"db": "Finnish First Division South"}], "to": "fin_first", "section": null},
+   {
+    "from": [
+     {"db": "Finnish Second Division South"},
+     {"db": "Finnish Second Division West"},
+     {"db": "Finnish Second Division East"},
+     {"db": "Finnish Second Division North"}
+    ],
+    "to": "fin_third",
+    "section": "from"
+   }
+  ],
+  "ladder": ["fin_prm", "fin_first", "fin_second", "fin_third", {"db": "Finnish Lower Division", "db_aliases": ["A Lower Division"]}],
+  "feeder": {"picks": 18, "b_teams": "below_first_team", "to": null},
+  "regroup": [
+   {
+    "of": "fin_third",
+    "divisions": [{"db": "Finnish Second Division South"}, {"db": "Finnish Second Division West"}, {"db": "Finnish Second Division North"}],
+    "by": "latitude"
+   }
+  ]
+ },
+ "modes_params": null
+}

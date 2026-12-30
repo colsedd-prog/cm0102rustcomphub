@@ -1,0 +1,139 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "den_third",
+ "label": "3. division",
+ "about": {
+  "pt": "A quarta divisão existe desde 2021 e fecha a escada nacional. Doze clubes jogam em casa e fora, 22 rodadas; depois os seis primeiros vão ao grupo do acesso e os seis últimos ao do rebaixamento, com mais dez rodadas e todos os pontos mantidos. Os dois primeiros sobem para a 2. division. Os três últimos caem para a Danmarksserien, que é regional. Não há play-off.",
+  "en": "The fourth division has existed since 2021 and closes the national ladder. Twelve clubs play home and away, 22 rounds; then the first six go to the promotion group and the last six to the relegation group, with ten more rounds and all the points kept. The first two go up to the 2. division. The last three go down to the Danmarksserien, which is regional. There are no play-offs.",
+  "model": "split_table",
+  "regulation": "3. division 2026/27",
+  "not_as_real": [
+   {
+    "pt": "A Danmarksserien não é jogada: os três clubes que sobem dela são sorteados entre os nove de maior reputação.",
+    "en": "The Danmarksserien is not played: the three clubs that are promoted from it are drawn from the nine with the highest reputation."
+   },
+   {
+    "pt": "Uma fonte diz que caem três clubes, outra diz quatro: aqui caem três.",
+    "en": "One source says three clubs are relegated, another says four: here three are relegated."
+   },
+   {
+    "pt": "Só as rodadas até novembro têm data oficial: o recomeço no fim de fevereiro e a última rodada em 5 de junho seguem a 2. division.",
+    "en": "Only the rounds up to November have an official date: the restart at the end of February and the last round on 5 June follow the 2. division."
+   },
+   {"pt": "O banco de nove é o da Superliga; o da divisão não foi achado.", "en": "The bench of nine is the Superliga's; the division's was not found."},
+   {
+    "pt": "O prêmio é uma estimativa: metade do que o jogo original paga na 2. division.",
+    "en": "The prize money is an estimate: half of what the original game pays in the 2. division."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "engine": "data",
+ "identity": {"db": "Danish Third Division", "db_aliases": ["Danish 3rd Division"], "nation": "den", "roles": [], "tier": 4},
+ "new_competition": {"name": "Danish Third Division", "short_name": "Third Division", "abbreviation": "D3", "reputation": 3},
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "game", "discipline": 8, "importance": 20, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "den_second",
+  "league_below": null,
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "den_third", "clubs": 12, "prize_share": 2500, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "01/08", "end": "05/06"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"], "slot": "afternoon", "breaks": [{"from": "15/11", "to": "26/02"}], "min_rest_days": 1},
+ "calendar": {
+  "rounds": [
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "label": 1080,
+   "legs": 2,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "10/04", "end": "05/06"},
+   "generator": {"weekdays": ["sat"], "midweek": ["wed"], "slot": "afternoon", "breaks": [], "min_rest_days": 1},
+   "rounds": [
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "05/06", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "label": 1100,
+   "legs": 2,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+   "dates": {"start": "10/04", "end": "05/06"},
+   "generator": {"weekdays": ["sat"], "midweek": ["wed"], "slot": "afternoon", "breaks": [], "min_rest_days": 1},
+   "rounds": [
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "05/06", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

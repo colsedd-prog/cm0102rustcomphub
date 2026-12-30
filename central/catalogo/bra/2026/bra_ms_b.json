@@ -1,0 +1,68 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ms_b",
+ "label": "Campeonato Sul-Mato-Grossense Série B",
+ "about": {
+  "pt": "Segundo e último nível de Mato Grosso do Sul. Em 2026 foram oito clubes, que jogaram uma vez entre si, em sete rodadas, sem mata-mata. O primeiro é o campeão, e os dois primeiros sobem. Ninguém cai.",
+  "en": "The second and last level in Mato Grosso do Sul. In 2026 there were eight clubs, which met once, in seven rounds, with no knockout. The first is the champion, and the first two go up. Nobody goes down.",
+  "model": "round_robin",
+  "regulation": {
+   "pt": "Campeonato Sul-Mato-Grossense Série B 2026 (FFMS), pela A Crítica (01/04/2026) e pela tabela de resultados",
+   "en": "Campeonato Sul-Mato-Grossense Série B 2026 (FFMS), by A Crítica (01/04/2026) and the table of results"
+  },
+  "not_as_real": [
+   {"pt": "Os critérios de desempate são os de 2025.", "en": "The tie-breakers are those of 2025."},
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.", "en": "The championship pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Mato Grosso do Sul Série B",
+  "db_aliases": ["Campeonato Sul-Mato-Grossense Série B", "Sul-Mato-Grossense Série B", "Brazilian Campeonato Sul-Mato-Grossense Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Mato Grosso do Sul Série B", "short_name": "Mato Grosso Sul Série B", "abbreviation": "MS2", "reputation": 4},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_ms_sulmatogrossense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 10, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_ms_sulmatogrossense",
+  "league_below": null
+ },
+ "table": {"division": "bra_ms_b", "clubs": 8, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "20/06", "end": "02/08"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mini_league",
+ "source": "3.9.68",
+ "identity": {
+  "db": null,
+  "nation": "friendly",
+  "roles": [
+   "friendly.mini_league"
+  ]
+ },
+ "class": {
+  "type": "friendly_league",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 255,
+  "discipline_name": "none",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": null
+ },
+ "rules": {
+  "bench": 9,
+  "subs": 9,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [],
+ "entrants": [
+  {
+   "from": "organiser"
+  }
+ ],
+ "exe": {
+  "vtable": "0x96d94c",
+  "id": null,
+  "key": null,
+  "constructor": "0x766800",
+  "routines": {
+   "save_extra_data": "0x766d90",
+   "load_extra_data": "0x766cf0",
+   "constructor": "0x766800",
+   "~MiniLeague": "0x7668f0",
+   "scalar_deleting_destructor": "0x7667e0",
+   "create_schedule": "0x766970",
+   "alloc_table": "0x766bf0",
+   "set_up_rules": "0x766db0"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "one leg; points and 4 tiebreaks from the organiser; category 1; no promotion"
+ },
+ "status": "complete"
+}

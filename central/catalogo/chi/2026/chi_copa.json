@@ -1,0 +1,129 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "chi_copa",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Chilean Cup", "db_aliases": ["Copa Chile"], "nation": "chi", "roles": ["nation.main_cup"]},
+ "new_competition": {"name": "Chilean Cup", "short_name": "Copa Chile", "abbreviation": "CCH", "reputation": 9},
+ "about": {
+  "pt": "Os 32 clubes das duas divisões jogam em oito grupos de quatro, quatro no norte e quatro no sul do país, com dois clubes de cada divisão em cada um. Os grupos são em turno e returno, em junho e julho, e passam os dois primeiros. O mata-mata segue uma chave fixa, em que norte e sul só se encontram na final. Oitavas, quartas e semifinais são em ida e volta, e a final é um jogo só, em campo neutro. Todo empate se decide nos pênaltis.",
+  "en": "The 32 clubs of the two divisions play in eight groups of four, four in the north and four in the south of the country, with two clubs of each division in each. The groups are home and away, in June and July, and the first two go on. The knockout follows a fixed bracket, where north and south only meet in the final. The round of 16, the quarter-finals and the semi-finals have two legs, and the final is one match on a neutral ground. Every tie that ends level goes to penalties.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "Bases da Copa Chile 2026 (ANFP).", "en": "Regulations of the Copa Chile 2026 (ANFP)."},
+  "not_as_real": [
+   {
+    "pt": "As duas primeiras rodadas dos grupos, jogadas no começo do ano só entre clubes da Primera B, ficam em junho com as outras.",
+    "en": "The first two rounds of the groups, played early in the year only between Primera B clubs, are moved to June with the others."
+   },
+   {
+    "pt": "O jogo do campeão com o 3º da liga por uma vaga na Libertadores não é jogado.",
+    "en": "The match between the champion and the league's 3rd place for a place in the Libertadores is not played."
+   },
+   {
+    "pt": "O ranking da Copa Chile, que diz quem decide em casa das quartas em diante e vem antes do sorteio nos desempates, não existe no jogo.",
+    "en": "The Copa Chile ranking, which says who has home advantage from the quarter-finals on and comes before the draw in the tie-breakers, does not exist in the game."
+   },
+   {
+    "pt": "A sede da final muda a cada ano: aqui é sempre a de 2026, em Rancagua.",
+    "en": "The venue of the final changes every year: here it is always that of 2026, in Rancagua."
+   },
+   {"pt": "Não achei os prêmios: o fundo é o do exemplo do Chile de 2002.", "en": "I did not find the prize money: the fund is that of the Chile 2002 example."}
+  ]
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 8},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 32},
+ "dates": {"start": "20/06", "end": "13/12"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 6],
+   "count": 8,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["goal_difference", "wins", "goals_for", "away_goals", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1055,
+   "rounds": [
+    {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "05/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "15/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "tree": true,
+   "sides": [
+    "stage:1:2", "table:1", "stage:2:2", "stage:0:1", "table:2", "stage:1:1", "stage:0:2", "stage:2:1", "stage:5:2", "stage:3:1", "stage:6:2", "stage:4:1",
+    "stage:3:2", "stage:5:1", "stage:4:2", "stage:6:1"
+   ],
+   "first_round": "set_up",
+   "prize_fund": 200000,
+   "rounds": [
+    {
+     "draw": {"date": "21/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "23/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 4, 1],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "30/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 516, 1],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 516, 1],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 8],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "venue": {"stadium": "El Teniente", "aliases": ["Estadio El Teniente"], "town": "Rancagua", "capacity": 12476},
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "chi_primera", "order": "latitude", "count": 8},
+  {"from": "chi_primera_b", "order": "latitude", "count": 8},
+  {"from": "chi_primera", "in_front": true},
+  {"from": "chi_primera_b", "in_front": true}
+ ],
+ "deal": [{"shuffle_each": 8}, {"pots": 4}]
+}

@@ -1,0 +1,420 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_pern",
+ "label": "Campeonato Pernambucano",
+ "about": {
+  "pt": "É o segundo turno do Pernambucano, o que dá o título. Em 2026 são oito clubes, que se enfrentam uma vez, em sete rodadas. O 1º e o 2º vão direto à semifinal; do 3º ao 6º há uma fase antes. Dali até a final tudo é em ida e volta, com pênaltis na igualdade, e o 8º recomeça no primeiro turno. De 2027 em diante são dez clubes, em nove rodadas: os que ficaram do ano anterior e os que vêm do primeiro turno, jogado de outubro a novembro. A semifinal passa a ser um jogo só, na casa do 1º e do 2º, e o 9º e o 10º recomeçam no primeiro turno.",
+  "en": "This is the second half of the Pernambucano, the one that gives the title. In 2026 there are eight clubs, which meet once, in seven rounds. The 1st and the 2nd go straight to the semi-finals; the 3rd to the 6th play a round before. From there to the final everything has two legs, with penalties when level, and the 8th begins again in the first half. From 2027 on there are ten clubs, in nine rounds: those that stayed from the year before and those that come from the first half, played from October to November. The semi-finals become single matches, at the ground of the 1st and the 2nd, and the 9th and the 10th begin again in the first half.",
+  "model": "group_against_group",
+  "regulation": {
+   "pt": "REC Pernambucano Série A1 2026 (FPF-PE); para 2027, o conselho técnico de novembro e a tabela de 11/12/2026, nas datas de 2026",
+   "en": "Specific regulations of the 2026 Pernambucano Série A1 (FPF-PE); for 2027, the technical council of November and the fixture list of 11/12/2026, on the 2026 dates"
+  },
+  "not_as_real": [
+   {
+    "pt": "Na realidade é um campeonato só, de outubro a março; aqui cada turno é uma competição, porque a temporada do jogo vira em janeiro.",
+    "en": "In reality it is a single championship, from October to March; here each half is a separate competition, because the game's season rolls over in January."
+   },
+   {
+    "pt": "De 2027 em diante a regra pede ao menos dez jogadores de até 20 anos entre os relacionados, que lá são 23 e aqui 20: ficou como no máximo dez mais velhos.",
+    "en": "From 2027 on the rule asks for at least ten players aged up to 20 among those named, which is 23 there and 20 here: it became at most ten older ones."
+   },
+   {
+    "pt": "O jogo só aceita um limite de relacionados: com o da idade, de 2027 em diante, o de estrangeiros não vale aqui.",
+    "en": "The game only accepts one limit on named players: with the age one, from 2027 on, the foreign-player limit does not apply here."
+   },
+   {
+    "pt": "Os cartões zerados depois da primeira fase são da regra de 2026: o regulamento de 2027 ainda não foi publicado.",
+    "en": "The cards reset after the first stage are from the 2026 rule: the 2027 regulations have not been published yet."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12.", "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12."},
+   {
+    "pt": "O dinheiro é o do jogo original, de 2001: o prêmio de hoje não foi achado.",
+    "en": "The money is that of the original game, from 2001: today's prize money was not found."
+   },
+   {
+    "pt": "Em 2026 os amarelos da segunda fase também são zerados antes das semifinais, porque o 1º e o 2º só entram nelas; na regra, só os da primeira.",
+    "en": "In 2026 the bookings of the second stage are also wiped before the semi-finals, because the 1st and the 2nd only come in there; in the regulations, only those of the first."
+   },
+   {
+    "pt": "O 3º e o 4º, e o 5º e o 6º, saem da ordem dos confrontos; no regulamento, de quem fez mais pontos na primeira fase.",
+    "en": "3rd and 4th, and 5th and 6th, go by the order of the ties; in the regulations, by who won more points in the first stage."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Pernambuco State Championship",
+  "db_aliases": ["Campeonato Pernambucano", "Campeonato Pernambucano Série A1", "Brazilian Campeonato Pernambucano"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": "state_reserve_division", "format": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 6, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": null,
+  "league_below": "bra_pe_primeiro_turno"
+ },
+ "table": {"division": "bra_reg_pern", "clubs": 8, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "09/01", "end": "08/03"},
+ "generator": {
+  "weekdays": ["sun", "sat"],
+  "midweek": ["wed"],
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "09/01",
+    "year": 0,
+    "weekday": "fri",
+    "slot": "evening",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "18/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "25/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:6", "table:3", "table:5", "table:4"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "02/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:2", "table:1", "stage:0:1", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "09/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 11],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:1:1", "stage:1:2"],
+   "decides": "title",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "26/02", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 175000, 100000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_pern", "bra_pe_primeiro_turno", {"db": "Brazilian Pernambuco Lower Division"}], "same_year": true},
+ "records": {"qualified": [0, 130, 50]},
+ "modes_params": {"progress_codes": null},
+ "variants": [
+  {
+   "from": 2027,
+   "squad": {"age_rule": {"age": 20, "by": "year", "over": 10}},
+   "dates": {"start": "03/01", "end": "08/03"},
+   "table": {"clubs": 10},
+   "rules": {"promotion": {"direct": 6, "playoff_up": 0, "playoff_down": 0, "relegated": 2}},
+   "calendar": {
+    "rounds": [
+     {
+      "date": "04/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "07/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "11/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "18/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "25/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "01/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "08/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     }
+    ]
+   },
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "09/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 120,
+       "bits": [0, 0, 5],
+       "match_category": 8,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 11],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "1": {
+     "sides": ["table:1", "stage:0:2", "table:2", "stage:0:1"],
+     "wipe_bookings": false,
+     "rounds": [
+      {
+       "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "25/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 130,
+       "bits": [0, 1, 0],
+       "match_category": 8,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2028,
+   "calendar": {
+    "rounds": [
+     {"date": "07/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "11/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "18/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "25/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "01/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "08/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     }
+    ]
+   }
+  },
+  {
+   "from": 2027,
+   "until": 2027,
+   "dates": {"start": "03/01", "end": "13/03"},
+   "calendar": {
+    "rounds": [
+     {
+      "date": "03/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "06/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "10/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "13/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "17/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "20/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "24/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "31/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "14/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     }
+    ]
+   },
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "15/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "17/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 120,
+       "bits": [0, 0, 5],
+       "match_category": 8,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 4],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "22/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "28/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 130,
+       "bits": [0, 1, 0],
+       "match_category": 8,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "2": {
+     "rounds": [
+      {
+       "draw": {"date": "02/03", "year": 0, "weekday": "tue"},
+       "match": {"date": "07/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 150,
+       "bits": [8, 0, 5],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 6],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

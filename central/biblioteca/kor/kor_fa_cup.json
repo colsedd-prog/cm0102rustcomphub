@@ -1,0 +1,460 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "kor_fa_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Korean FA Cup",
+  "nation": "kor",
+  "roles": [
+   "nation.main_cup"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 42,
+  "discipline_name": "korea",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Start(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 32,
+  "prize_fund": 200000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "21/10",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "30/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      32,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      3
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "31/10",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "03/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 40,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      8
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "04/11",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "07/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      131,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "08/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "17/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      131,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "18/11",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "25/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": "kor",
+    "outside_divisions": true
+   },
+   "read": 100,
+   "count": 22,
+   "order": "reputation",
+   "shuffle_best": true
+  },
+  {
+   "from": "kor_league"
+  }
+ ],
+ "exe": {
+  "vtable": "0x96cd30",
+  "id": "0x9cfa04",
+  "key": "KEY_CLUB_COMP_KOREAN_FA_CUP",
+  "constructor": "0x66a460",
+  "routines": {
+   "constructor": "0x66a460",
+   "create_round_table": "0x66a720",
+   "collect_entrants": "0x66aaf0",
+   "start_new_season": "0x66acc0",
+   "~KorFaCup": "0x66a650",
+   "scalar_deleting_destructor": "0x66a630"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "china_for_korea",
+   "label": "option china_for_korea (the Korean competitions become the Chinese ones)",
+   "patch": {
+    "stages": [
+     {
+      "rounds": [
+       {
+        "draw": {
+         "date": "22/04",
+         "year": 0,
+         "weekday": "mon"
+        },
+        "match": {
+         "date": "01/05",
+         "year": 0,
+         "weekday": "wed",
+         "slot": "evening"
+        },
+        "home": 0,
+        "name": 40,
+        "bits": [
+         0,
+         131,
+         0
+        ],
+        "match_category": 4,
+        "teams": [
+         32,
+         16,
+         32,
+         0
+        ],
+        "pairing": [
+         0,
+         1,
+         3
+        ],
+        "prizes": [
+         0,
+         -1,
+         0
+        ]
+       },
+       {
+        "draw": {
+         "date": "02/05",
+         "year": 0,
+         "weekday": "thu"
+        },
+        "match": {
+         "date": "29/05",
+         "year": 0,
+         "weekday": "wed",
+         "slot": "evening"
+        },
+        "home": 0,
+        "name": 50,
+        "bits": [
+         0,
+         131,
+         0
+        ],
+        "match_category": 4,
+        "teams": [
+         16,
+         8,
+         0,
+         0
+        ],
+        "pairing": [
+         0,
+         1,
+         8
+        ],
+        "prizes": [
+         0,
+         -1,
+         0
+        ]
+       },
+       {
+        "draw": {
+         "date": "30/05",
+         "year": 0,
+         "weekday": "thu"
+        },
+        "match": {
+         "date": "24/07",
+         "year": 0,
+         "weekday": "wed",
+         "slot": "evening"
+        },
+        "home": 0,
+        "name": 120,
+        "bits": [
+         0,
+         131,
+         3
+        ],
+        "match_category": 6,
+        "teams": [
+         8,
+         4,
+         0,
+         0
+        ],
+        "pairing": [
+         0,
+         1,
+         0
+        ],
+        "prizes": [
+         0,
+         -1,
+         0
+        ]
+       },
+       {
+        "draw": {
+         "date": "25/07",
+         "year": 0,
+         "weekday": "thu"
+        },
+        "match": {
+         "date": "21/08",
+         "year": 0,
+         "weekday": "wed",
+         "slot": "evening"
+        },
+        "home": 0,
+        "name": 130,
+        "bits": [
+         0,
+         131,
+         3
+        ],
+        "match_category": 6,
+        "teams": [
+         4,
+         2,
+         0,
+         0
+        ],
+        "pairing": [
+         0,
+         1,
+         0
+        ],
+        "prizes": [
+         0,
+         -1,
+         0
+        ]
+       },
+       {
+        "draw": {
+         "date": "22/08",
+         "year": 0,
+         "weekday": "thu"
+        },
+        "match": {
+         "date": "01/11",
+         "year": 0,
+         "weekday": "fri",
+         "slot": "evening"
+        },
+        "home": 0,
+        "name": 150,
+        "bits": [
+         0,
+         0,
+         131
+        ],
+        "match_category": 6,
+        "teams": [
+         2,
+         1,
+         0,
+         0
+        ],
+        "pairing": [
+         0,
+         2,
+         28
+        ],
+        "prizes": [
+         0,
+         -1,
+         0
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "source": "CHINESE_FA_CUP_ROUNDS"
+  }
+ ],
+ "status": [
+  "presets: option pack UpdateGoldenGoals (the 0x80 tie rule taken out of the round table)"
+ ]
+}

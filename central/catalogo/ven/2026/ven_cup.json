@@ -1,0 +1,139 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ven_cup",
+ "engine": "data",
+ "about": {
+  "pt": "Entram os clubes das duas divisões, sem as filiais. Os oito primeiros das 13 rodadas do Apertura esperam nas oitavas; os outros vinte jogam cinco grupos regionais de quatro, em turno e returno. Passam os cinco líderes e os três melhores segundos. Das oitavas à final é jogo único, e o empate vai aos pênaltis. Os oito do Apertura jogam em casa nas oitavas e nas quartas. O campeão vai à Supercopa; não há vaga nas copas do continente.",
+  "en": "The clubs of both divisions come in, without the second teams. The first eight of the 13 rounds of the Apertura wait in the round of 16; the other twenty play five regional groups of four, home and away. The five winners go on with the three best seconds. From the round of 16 to the final it is one match, and a draw goes to penalties. The eight of the Apertura are at home in the round of 16 and in the quarter-finals. The winner goes to the Supercopa; there is no place in the cups of the continent.",
+  "model": "cup_with_groups",
+  "regulation": "Copa Venezuela 2026",
+  "not_as_real": [
+   {
+    "pt": "Em ano normal o mata-mata é em ida e volta: em 2026 foi em jogo único, por causa dos terremotos, e assim está aqui.",
+    "en": "In a normal year the knockout is over two legs: in 2026 it was a single match, because of the earthquakes, and that is how it is here."
+   },
+   {
+    "pt": "O mando das semifinais e da final sai da chave: a regra não foi achada.",
+    "en": "Home advantage in the semi-finals and the final comes from the bracket: the rule was not found."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "O dinheiro é estimado pelo de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {"db": "Copa Venezuela", "db_aliases": ["Venezuelan Cup"], "nation": "ven", "roles": ["nation.main_cup"]},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {"match_category": 4, "club_type": 1, "bench": "nation", "subs": "nation"},
+ "table": {"clubs": 28, "prize_fund": 0},
+ "dates": {"setup": "10/06", "start": "24/06", "end": "01/12"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 3],
+   "count": 5,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "tiebreaks_three": ["head_to_head", "goal_difference", "goals_for"],
+   "qualify": 1,
+   "best_runners_up": 3,
+   "match_category": 4,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "18/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 1,
+   "label": 0,
+   "sides": [
+    "entrant:21", "entrant:22", "entrant:23", "entrant:24", "entrant:25", "entrant:26", "entrant:27", "entrant:28", "table:1", "stage:0:1", "stage:1:1",
+    "stage:2:1", "stage:3:1", "best:2:1", "best:2:2", "best:2:3"
+   ],
+   "first_round": "set_up",
+   "seeds": [2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1],
+   "prize_fund": 80000,
+   "rounds": [
+    {
+     "draw": {"date": "16/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 1025, 0],
+     "match_category": 6,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/10", "year": 0, "weekday": "wed"},
+     "match": {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 513, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "20/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "01/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": "ven_liga_futve",
+   "places": [
+    "ven_liga_futve:stage:0:9", "ven_liga_futve:stage:0:10", "ven_liga_futve:stage:0:11", "ven_liga_futve:stage:0:12", "ven_liga_futve:stage:0:13",
+    "ven_liga_futve:stage:0:14"
+   ]
+  },
+  {"from": "ven_futve_2", "exclude": "b_teams", "order": "last_season", "fill_to": 20},
+  {
+   "from": "ven_liga_futve",
+   "places": [
+    "ven_liga_futve:stage:0:1", "ven_liga_futve:stage:0:2", "ven_liga_futve:stage:0:3", "ven_liga_futve:stage:0:4", "ven_liga_futve:stage:0:5",
+    "ven_liga_futve:stage:0:6", "ven_liga_futve:stage:0:7", "ven_liga_futve:stage:0:8"
+   ]
+  }
+ ],
+ "deal": [{"entries": [1, 20], "sort": "longitude"}],
+ "new_competition": {"name": "Copa Venezuela", "short_name": "Copa Venezuela", "abbreviation": "CVE", "reputation": 8}
+}

@@ -1,0 +1,223 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_mg_segunda",
+ "label": "Campeonato Mineiro Segunda Divisão",
+ "about": {
+  "pt": "Terceiro e último nível de Minas Gerais. Doze clubes em dois grupos de seis jogam uma vez dentro do grupo, em cinco rodadas. Os três primeiros de cada grupo formam um hexagonal, também em cinco rodadas, com os pontos zerados. O primeiro do hexagonal é o campeão, e os dois primeiros sobem para o Módulo II. Ninguém cai.",
+  "en": "The third and last level in Minas Gerais. Twelve clubs in two groups of six meet once inside the group, in five rounds. The first three of each group make a group of six, five rounds more, with the points back to zero. The first of that group is the champion, and the first two go up to the Módulo II. Nobody goes down.",
+  "model": "groups_then_groups",
+  "regulation": {
+   "pt": "REC Campeonato Mineiro Segunda Divisão 2026 (FMF), arts. 5 a 14",
+   "en": "REC of the 2026 Campeonato Mineiro Segunda Divisão (FMF), arts. 5 to 14"
+  },
+  "not_as_real": [
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {
+    "pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.",
+    "en": "The championship pays no prize money here: I did not find any figure."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Minas Gerais Segunda Divisão",
+  "db_aliases": ["Campeonato Mineiro Segunda Divisão", "Mineiro Segunda Divisão", "Brazilian Campeonato Mineiro Segunda Divisão"],
+  "nation": "bra",
+  "roles": [
+   "nation.state_league"
+  ]
+ },
+ "new_competition": {
+  "name": "Brazilian Minas Gerais Segunda Divisão",
+  "short_name": "Minas Segunda",
+  "abbreviation": "MG3",
+  "reputation": 4
+ },
+ "class": {
+  "type": "league"
+ },
+ "optional": true,
+ "needs": [
+  "bra_mg_modulo_ii"
+ ],
+ "constructor": {
+  "year": "start_plus4_weeks",
+  "discipline": "regional",
+  "importance": 10,
+  "stages": 2,
+  "ground_capacity": null,
+  "ground_seated": null
+ },
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": [
+   "wins",
+   "goal_difference",
+   "goals_for",
+   "head_to_head",
+   "fewest_reds",
+   "fewest_yellows",
+   "lots"
+  ],
+  "promotion": {
+   "direct": 0,
+   "playoff_up": 3,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "league_above": "bra_mg_modulo_ii",
+  "league_below": null
+ },
+ "table": {
+  "division": "bra_mg_segunda",
+  "clubs": 6,
+  "order": "drawn",
+  "label": 1055,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "dates": {
+  "start": "18/09",
+  "end": "21/11"
+ },
+ "generator": {
+  "weekdays": [
+   "sat"
+  ],
+  "midweek": [
+   "wed"
+  ]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "19/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "10/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "label": 1056,
+   "size": 6,
+   "places": {
+    "direct": 0,
+    "playoff_up": 3,
+    "playoff_down": 0,
+    "relegated": 0
+   }
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1099,
+   "decides": "places",
+   "sides": [
+    "table:1",
+    "table:2",
+    "table:3",
+    "stage:0:1",
+    "stage:0:2",
+    "stage:0:3"
+   ],
+   "legs": 1,
+   "places": {
+    "direct": 2,
+    "playoff_up": 0,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "rounds": [
+    {
+     "date": "24/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "31/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "07/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "14/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "21/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    }
+   ],
+   "wipe_bookings": true
+  }
+ ]
+}

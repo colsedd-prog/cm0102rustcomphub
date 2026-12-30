@@ -1,0 +1,95 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "gnb_second",
+ "engine": "data",
+ "identity": {"db": "Bissau-Guinean Second Division", "nation": "gnb"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Vinte e quatro clubes em três séries regionais de oito; os três campeões jogam um turno único e os dois primeiros sobem.",
+  "en": "Twenty-four clubs in three regional series of eight; the three series winners play a single round robin and the top two go up.",
+  "model": "groups_then_groups",
+  "regulation": "2025/26",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As regras são as da temporada 2025/26.", "en": "The rules are those of the 2025/26 season."},
+   {"pt": "Quantos clubes caem não foi achado: aqui cai um de cada grupo.", "en": "How many clubs go down was not found: here one from each group goes down."},
+   {"pt": "As datas não foram achadas: aqui vão de 30/01 a 02/08.", "en": "The dates were not found: here they run from 30 January to 2 August."},
+   {
+    "pt": "Os grupos são sorteados a cada temporada: não se achou como são montados.",
+    "en": "The groups are drawn every season: how they are made up was not found."
+   },
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Bissau-Guinean Second Division", "short_name": "Second Division", "abbreviation": "BSD", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": "gnb_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "gnb_second", "clubs": 8, "clubs_per": "group", "label": 1000, "order": "drawn", "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "30/01", "end": "02/08"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 8, "label": 1001, "legs": 2, "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}},
+  {"type": "league", "stage": 1, "phase": 0, "size": 8, "label": 1002, "legs": 2, "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}},
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 1080,
+   "sides": ["table:1", "stage:0:1", "stage:1:1"],
+   "legs": 1,
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "03/07", "end": "02/08"},
+   "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+   "decides": "promotion",
+   "rounds": [
+    {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  }
+ ],
+ "entrants": []
+}

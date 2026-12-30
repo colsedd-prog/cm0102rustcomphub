@@ -1,0 +1,143 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_cup",
+ "label": "Copa da Itália",
+ "engine": "data",
+ "source": "2026/27",
+ "about": {
+  "pt": "A Copa da Itália tem 44 clubes: os vinte da Série A, os vinte da Série B e quatro da Série C. Oito jogam uma eliminatória em agosto, os quatro da Série C contra os que acabam de subir para a B; o resto da Série B e doze da Série A entram na rodada seguinte. Os oito cabeças de chave, o último campeão e os melhores do campeonato anterior, só entram nas oitavas de final. Até as quartas é um jogo só, na casa do clube de melhor posição, e o empate vai direto aos pênaltis. As semifinais são em ida e volta e a final é um jogo só, no Estádio Olímpico de Roma, com prorrogação. Os cartões amarelos das três primeiras rodadas são apagados antes das oitavas.",
+  "en": "The Coppa Italia has 44 clubs: the twenty of the Serie A, the twenty of the Serie B and four of the Serie C. Eight play a preliminary round in August, the four of the Serie C against the ones just promoted to the B; the rest of the Serie B and twelve of the Serie A enter in the next one. The eight seeds, the last winner and the best of the last championship, enter only in the round of 16. Until the quarter-finals it is one match, at the ground of the better ranked club, and a draw goes straight to penalties. The semi-finals have two legs and the final is one match, at the Stadio Olimpico in Rome, with extra time. The yellow cards of the first three rounds are wiped before the round of 16.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "Regulamento 2024-2027, edição de 2026/27", "en": "2024-2027 regulation, 2026/27 edition"},
+  "prize_real": {
+   "pt": "2025/26, em euros: oitavas 400 mil, quartas 800 mil, semifinais 1,5 milhão, vice 1,9 milhão e campeão 4,4 milhões",
+   "en": "2025/26, in euros: round of 16 400,000, quarter-finals 800,000, semi-finals 1.5 million, runner-up 1.9 million and champion 4.4 million"
+  },
+  "not_as_real": [
+   {
+    "pt": "A chave não é fixa: cada rodada é sorteada, com os clubes mais fortes separados. No regulamento a chave toda sai do ranking antes do começo.",
+    "en": "The bracket is not fixed: each round is drawn, with the stronger clubs kept apart. In the regulation the whole bracket comes from the ranking before the start."
+   },
+   {
+    "pt": "Dentro de um mesmo grupo de força (por exemplo, do 5º ao 8º cabeça de chave) o mando é sorteado. No regulamento cada clube tem o seu número.",
+    "en": "Within the same strength group (for example, 5th to 8th seed) the home side is drawn. In the regulation each club has its own number."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; na Itália são mais.",
+    "en": "The bench has 9 substitutes, the maximum the game accepts; in Italy there are more."
+   }
+  ]
+ },
+ "identity": {"db": "Italian Cup", "nation": "ita", "roles": ["nation.main_cup"], "db_aliases": ["Italian T.I.M. Cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"year": "game", "discipline": 18, "importance": 12, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 44, "prize_fund": 800000},
+ "dates": {"start": "08/08", "end": "19/05"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "evening", "midweek_slot": "evening", "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "06/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/08", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 230,
+     "bits": [8, 1025, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/08", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 1025, 0],
+     "match_category": 4,
+     "teams": [32, 16, 28, 8],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/08", "year": 0, "weekday": "tue"},
+     "match": {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 1025, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 1025, 0],
+     "match_category": 4,
+     "teams": [16, 8, 8, 36],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "wipe_bookings": true
+    },
+    {
+     "draw": {"date": "04/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 1025, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/02", "year": 1, "weekday": "fri"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 1024, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 49],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "19/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "Stadio Olimpico di Roma", "aliases": ["Olimpico (Rome)", "Stadio Olimpico", "Olimpico"]}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ita_cup", "winner": true, "round": 4, "class": 9},
+  {"from": "ita_ser_a", "came_from": "ita_ser_a", "order": "position", "fill_to": 2, "round": 4, "class": 8},
+  {"from": "ita_ser_a", "came_from": "ita_ser_a", "order": "position", "fill_to": 4, "round": 4, "class": 7},
+  {"from": "ita_ser_a", "came_from": "ita_ser_a", "order": "position", "fill_to": 8, "round": 4, "class": 6},
+  {"from": "ita_ser_c1a", "came_from": "ita_ser_c1a", "positions": [2], "exclude": "b_teams", "class": 1},
+  {"from": "ita_c_cup", "winner": true, "came_from": "ita_ser_c1a", "positions": "2..15", "exclude": "b_teams", "class": 1},
+  {"from": "ita_ser_c1a", "came_from": "ita_ser_c1a", "order": "position", "exclude": "b_teams", "fill_to": 12, "class": 1},
+  {"from": "ita_ser_b", "exclude": "b_teams", "came_from": "ita_ser_c1a", "count": 4, "class": 2},
+  {"from": "ita_ser_b", "exclude": "b_teams", "order": "worst", "fill_to": 16, "class": 2},
+  {"from": "ita_ser_a", "round": 2, "fill_to": 28, "class": 5},
+  {"from": "ita_ser_b", "exclude": "b_teams", "came_from": "ita_ser_a", "round": 2, "class": 4},
+  {"from": "ita_ser_b", "exclude": "b_teams", "order": "position", "round": 2, "fill_to": 32, "class": 4},
+  {"from": "ita_ser_b", "exclude": "b_teams", "round": 2, "fill_to": 44, "class": 3}
+ ],
+ "variants": []
+}

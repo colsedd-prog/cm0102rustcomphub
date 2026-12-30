@@ -1,0 +1,143 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "isl_first",
+ "engine": "data",
+ "identity": {"db": "Icelandic Premier League", "nation": "isl"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Doze clubes jogam ida e volta (22 rodadas) e a tabela se divide: os seis primeiros e os seis últimos jogam mais uma vez entre si (5 rodadas), com todos os pontos; 162 jogos no total. Os dois últimos caem.",
+  "en": "Twelve clubs play home and away (22 rounds), then split: the top six and the bottom six play once more among themselves (5 rounds), keeping all points; 162 matches in all. The last two go down.",
+  "model": "split_table",
+  "regulation": "2026",
+  "not_as_real": []
+ },
+ "new_competition": {"name": "Icelandic Premier League", "short_name": "Icelandic Premier League", "abbreviation": "IPL", "reputation": 7},
+ "constructor": {"year": "game", "discipline": "league", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "isl_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "isl_first",
+  "clubs": 12,
+  "prize_share": 3000,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [{"places": 6, "name": {"pt": "Grupo do título", "en": "Championship group"}, "color": "blue"}]
+ },
+ "dates": {"start": "10/04", "end": "24/10"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1099,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "11/09", "end": "24/10"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   },
+   "rounds": [
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+    {
+     "places": {"cup": "uefa_champions_league"},
+     "name": {"pt": "Liga dos Campeões", "en": "Champions League"},
+     "mark": {"pt": "LC", "en": "CL"},
+     "color": "blue"
+    },
+    {"places": {"cup": "uefa_cup"}, "name": {"pt": "Liga Europa", "en": "Europa League"}, "mark": {"pt": "LE", "en": "EL"}, "color": "orange"},
+    {"places": {"cup": "uefa_conference_league"}, "name": {"pt": "Liga Conferência", "en": "Conference League"}, "mark": "CO", "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1100,
+   "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "dates": {"start": "11/09", "end": "24/10"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   },
+   "rounds": [
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [{"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["isl_first", "isl_second", "isl_third", {"db": "A Lower Division"}], "feeder": {"picks": 6, "b_teams": "never"}}
+}

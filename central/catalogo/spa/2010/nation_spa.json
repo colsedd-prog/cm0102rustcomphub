@@ -1,0 +1,186 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "spa",
+ "label": "Espanha",
+ "source": "2010/11",
+ "about": {
+  "pt": "As regras da Espanha na temporada 2010/11: a La Liga, a Segunda, a Segunda B em quatro grupos e a Tercera em dezoito, mais a Copa do Rei e a Supercopa. Contrata-se de 1º de julho a 31 de agosto e durante o mês de janeiro, e os empréstimos seguem as mesmas janelas. Um clube da La Liga pode ter até três jogadores de fora da União Europeia, e um da Segunda, dois; não contam os de países da África, do Caribe e do Pacífico com acordo com ela. O jogador basco não conta como estrangeiro, e o Athletic Bilbao só contrata bascos. Quem fica dez anos no mesmo clube ganha a nacionalidade espanhola; para hispano-americanos, brasileiros, portugueses, andorranos, filipinos e equato-guineenses bastam dois anos.",
+  "en": "The rules of Spain in the 2010/11 season: La Liga, the Segunda, the Segunda B in four groups and the Tercera in eighteen, with the Copa del Rey and the Supercopa. Players are signed from 1 July to 31 August and through January, and loans follow the same windows. A club of La Liga may have up to three players from outside the European Union, and one of the Segunda, two; those from the countries of Africa, the Caribbean and the Pacific with an agreement with it do not count. A Basque player does not count as a foreigner, and Athletic Bilbao only sign Basques. A player who stays ten years at the same club becomes a Spanish citizen; for those from Spanish America, Brazil, Portugal, Andorra, the Philippines and Equatorial Guinea two years are enough.",
+  "regulation": {"pt": "RFEF e LFP, temporada 2010/11", "en": "RFEF and LFP, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "Só o Athletic Bilbao anuncia que não contrata quem não é basco; os outros clubes da lista são os pequenos clubes bascos em que o jogo original põe a mesma regra.",
+    "en": "Only Athletic Bilbao announces that it does not sign anyone who is not Basque; the other clubs on the list are the small Basque clubs where the original game applies the same rule."
+   },
+   {
+    "pt": "A suspensão por amarelos é a do jogo original: a cada cinco na liga, a cada dois na Copa.",
+    "en": "Suspension for yellow cards is that of the original game: every five in the league, every two in the Cup."
+   },
+   {
+    "pt": "A temporada acaba em 12 de junho, duas semanas antes da real, porque a do jogo vira no dia 20.",
+    "en": "The season ends on 12 June, two weeks before the real one, because the game's season rolls over on the 20th."
+   }
+  ]
+ },
+ "identity": {"db": "Spain", "db_aliases": ["España"], "continent": "europe"},
+ "roles": {"top_league": "spa_first", "main_cup": "spa_cup", "league_cup": null, "super_cup": "spa_super"},
+ "competitions": [
+  {"id": "spa_first"},
+  {"id": "spa_second"},
+  {"id": "spa_second_b", "extra_division": true},
+  {"id": "spa_lower", "extra_division": true},
+  {"id": "spa_cup"},
+  {"id": "spa_super"}
+ ],
+ "season": {
+  "start": "25/07",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "12/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "25/07",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "12/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "31/08", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}
+  ],
+  "loans": {"mode": "spain", "window_only": true, "same_division_after_league_matches": 5},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "b_teams": {
+  "pairs": "database",
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": false,
+  "first_team_without_league_takes_the_place": true
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad_by_division": {"spa_first": 3, "spa_second": 2, "default": 0},
+  "foreigners_named": null,
+  "non_eu_named": {"spa_first": 3, "spa_second": 2, "spa_cup": 3, "default": 3},
+  "not_foreign": ["Pays Basque"],
+  "clubs_sign_only": [
+   {
+    "clubs": [
+     "Athletic Club de Bilbao",
+     "Athletic Club de Bilbao B",
+     "Amurrio C.F.",
+     "C.D. Aurrerá Vitoria",
+     "Barakaldo C.F.",
+     "S.D. Beasaín",
+     "Bermeo Club",
+     "Gernika Club",
+     "S.D. Lemona",
+     "Elgoibar C.D.",
+     {"name": "Hernani C.D.", "aliases": ["C.D. Hernani"]},
+     "Zalla U.C.",
+     "Cultural Durango",
+     "S.D. Amorebieta",
+     "Arenas Getxo Bilbao",
+     "Aurrerá Ondarroa C.D.",
+     "Baskonia C.D.",
+     {"name": "U.D. San Pedro", "aliases": ["San Pedro U.D."]},
+     "Santurtzi C.D.",
+     "Sestao River Club",
+     "Tolosa C.F."
+    ],
+    "nations": ["Pays Basque"],
+    "applies_to": "everyone"
+   }
+  ],
+  "naturalisation": {
+   "years": 10,
+   "by_origin": [
+    {"nations": ["hispanic_america", "Andorra", "Brazil", {"db": "The Philippines", "aliases": ["Philippines"]}, "Equatorial Guinea", "Portugal"], "years": 2}
+   ]
+  },
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": true,
+  "b_team_joint_squad": 48,
+  "reserve_squads": false,
+  "second_national_sides": false,
+  "not_counted": {"non_eu": ["cotonou"]}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "spain_league",
+   "rule_set": 26,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 26, "cup": 27, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "spain_cup",
+   "rule_set": 27,
+   "scale": 10,
+   "slot": "cup",
+   "rules": {"league": 26, "cup": 27, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 2, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "variants": [],
+ "presets": [],
+ "national_team_dates": [
+  {"from": "03/09", "to": "07/09"},
+  {"from": "08/10", "to": "12/10"},
+  {"from": "16/11", "to": "18/11"},
+  {"from": "08/02", "to": "10/02"},
+  {"from": "25/03", "to": "29/03"}
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_super",
+ "label": "Supercopa da Itália",
+ "engine": "data",
+ "source": "2010/11",
+ "about": {
+  "pt": "Um jogo só, em agosto, uma semana antes do campeonato, em San Siro, Milão, entre o campeão italiano e o vencedor da Copa da Itália. Quando o mesmo clube ganhou os dois, entra o vice da Copa. O empate leva à prorrogação e aos pênaltis. Em 2010 a Inter tinha ganhado os dois títulos e venceu a Roma por 3 a 1.",
+  "en": "One match, in August, a week before the championship, at San Siro, Milan, between the champion of Italy and the winner of the Coppa Italia. When one club won both, the runner-up of the cup plays. A draw leads to extra time and penalties. In 2010 Inter had won both titles and beat Roma 3-1.",
+  "model": "super_cup",
+  "regulation": {"pt": "Edição de 2010 (21/08/2010)", "en": "2010 edition (21/08/2010)"},
+  "not_as_real": [
+   {
+    "pt": "Todas as edições são em San Siro, como a de 2010: na realidade o estádio mudava de um ano para o outro.",
+    "en": "All editions are at San Siro, like the 2010 one: in reality the stadium changed from one year to the next."
+   }
+  ]
+ },
+ "identity": {"db": "Italian Super Cup", "nation": "ita", "roles": ["nation.super_cup"]},
+ "optional": true,
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"year": "game", "discipline": 17, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "21/08", "end": "21/08"},
+ "generator": {"weekdays": ["sat"], "midweek": [], "slot": "evening", "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/08", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Stadio Giuseppe Meazza", "aliases": ["Giuseppe Meazza", "San Siro"]}
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "ita_ser_a", "winner": true}, {"from": "ita_cup", "winner": true}, {"if_same_club": {"from": "ita_cup", "runner_up": true}}],
+ "notes": null,
+ "variants": []
+}

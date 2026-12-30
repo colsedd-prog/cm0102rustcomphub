@@ -1,0 +1,213 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_copa_do_nordeste",
+ "label": "Copa do Nordeste",
+ "about": {
+  "pt": "Vinte clubes dos nove estados do Nordeste, de março a junho: dois de cada estado e mais um da Bahia e um do Ceará, pelo campeonato estadual do ano anterior. São quatro grupos de cinco, mas ninguém joga contra os do próprio grupo: o A enfrenta o B e o C enfrenta o D, em cinco rodadas. Passam dois de cada grupo. As quartas são em jogo único na casa do líder; as semifinais e a final, em ida e volta. Quem disputa a Libertadores ou a Sul-Americana não entra. O campeão começa na 3ª fase da Copa do Brasil seguinte.",
+  "en": "Twenty clubs of the nine states of the Northeast, from March to June: two of each state and one more from Bahia and from Ceará, by the state championship of the year before. There are four groups of five, but nobody meets the ones of his own group: A plays B and C plays D, in five rounds. Two of each group go through. The quarter-finals are single matches at the group winner; the semi-finals and the final are over two legs. Clubs in the Libertadores or the Sudamericana stay out. The winner begins in the 3rd round of the next Copa do Brasil.",
+  "model": "group_against_group",
+  "regulation": {"pt": "Regulamento Específico da CBF para 2026, artigos 2 e 10 a 21.", "en": "CBF Specific Regulations for 2026, articles 2 and 10 to 21."},
+  "not_as_real": [
+   {
+    "pt": "O par de grupos de cada estado (A e B, ou C e D) é sorteado na realidade; aqui é sempre o do sorteio de 2026, e só se sorteia qual clube do estado fica em qual dos dois.",
+    "en": "In reality the pair of groups for each state (A and B, or C and D) is drawn; here it is always the one from the 2026 draw, and only which of the state's clubs goes in which of the two is drawn."
+   },
+   {
+    "pt": "Os prêmios do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prize money in the file is an estimate on the game's scale (2001): the real amounts were not found."
+   },
+   {
+    "pt": "O tamanho do banco e o número de substituições são os da Série A: o regulamento desta não os diz.",
+    "en": "The size of the bench and the number of substitutions are those of the Série A: this competition's regulations do not state them."
+   },
+   {
+    "pt": "As datas de 2027 são as do calendário da CBF; a fase de cada data segue a fórmula de 2026, que a imprensa diz mantida: o regulamento de 2027 ainda não saiu.",
+    "en": "The 2027 dates are those of the CBF calendar; which stage falls on which date follows the 2026 formula, which the press says is kept: the 2027 regulations are not out yet."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa do Nordeste", "db_aliases": ["Northeast Cup", "Lampions League", "Brazilian Campeonato Nordeste"], "nation": "bra", "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 15, "stages": 5},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 20, "prize_fund": 0, "show": {"groups": "one"}},
+ "dates": {"setup": "15/03", "start": "25/03", "end": "06/06"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 20,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 0,
+   "bits": 40,
+   "opponents": {"groups": 4, "against": "next_group"},
+   "rounds": [
+    {"date": "25/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "29/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "08/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "15/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 1, 2, 3],
+   "count": 4,
+   "display_only": 1,
+   "label_base": 1055,
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 40
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 1,
+   "label": 0,
+   "sides": ["group:1:1", "group:3:2", "group:4:1", "group:2:2", "group:2:1", "group:4:2", "group:3:1", "group:1:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "03/05", "year": 0, "weekday": "sun"},
+     "match": {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:4:1", "stage:4:2", "stage:4:3", "stage:4:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "17/05", "year": 0, "weekday": "sun"},
+     "match": {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:5:1", "stage:5:2"],
+   "seeds": "campaign",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "29/05", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 150000, 75000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_reg_bahia", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_ce_cearense", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_al_alagoano", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_reg_pern", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_pb_paraibano", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_rn_potiguar", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_se_sergipano", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_ma_maranhense", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_pi_piauiense", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_reg_bahia", "by": "reserve_division", "order": "position", "count": 1, "exclude": "european"},
+  {"from": "bra_ce_cearense", "by": "reserve_division", "order": "position", "count": 1, "exclude": "european"}
+ ],
+ "deal": [{"shuffle_each": 2}, {"pots": 4}],
+ "new_competition": {"name": "Copa do Nordeste", "short_name": "Copa do Nordeste", "abbreviation": "CNE", "reputation": 10},
+ "variants": [
+  {
+   "from": 2027,
+   "until": 2027,
+   "dates": {"end": "13/06"},
+   "stages": {
+    "0": {
+     "rounds": [
+      {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+      {"date": "28/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+      {"date": "07/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+      {"date": "14/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+      {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+     ]
+    },
+    "2": {
+     "rounds": [
+      {
+       "draw": {"date": "02/05", "year": 0, "weekday": "sun"},
+       "match": {"date": "05/05", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 120,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "3": {
+     "rounds": [
+      {
+       "draw": {"date": "16/05", "year": 0, "weekday": "sun"},
+       "match": {"date": "19/05", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 130,
+       "bits": [8, 0, 5],
+       "match_category": 6,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "4": {
+     "rounds": [
+      {
+       "draw": {"date": "04/06", "year": 0, "weekday": "fri"},
+       "match": {"date": "09/06", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 150,
+       "bits": [8, 0, 5],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 4],
+       "prizes": [0, 150000, 75000]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

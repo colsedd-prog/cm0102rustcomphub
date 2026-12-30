@@ -1,0 +1,148 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_cup",
+ "label": "Taça de Portugal",
+ "source": "2010/11",
+ "engine": "data",
+ "about": {
+  "pt": "Cento e setenta e dois clubes em oito fases. Quase tudo é em jogo único, com prorrogação e pênaltis no empate; só as semifinais são em dois jogos, e nelas vale o gol fora de casa. Os clubes da Segunda e da Terceira Divisão jogam a primeira fase, os da Liga de Honra entram na segunda e os da Primeira Liga na terceira. A final é no Estádio Nacional, em maio. O vencedor ganha uma vaga na Europa e joga a Supertaça.",
+  "en": "A hundred and seventy-two clubs in eight rounds. Almost every tie is a single match, with extra time and penalties if it is level; only the semi-finals have two legs, where away goals count. The clubs of the Segunda and the Terceira Divisão play the first round, those of the Liga de Honra come in at the second and those of the Primeira Liga at the third. The final is at the National Stadium, in May. The winner earns a place in Europe and plays the Supertaça.",
+  "model": "cup_mixed",
+  "regulation": "FPF, Taça de Portugal 2010/11",
+  "not_as_real": [
+   {
+    "pt": "Quem joga em casa sai no sorteio em todas as fases; não se achou regra sobre isso para 2010/11.",
+    "en": "The home side is decided in the draw at every stage; no rule on this was found for 2010/11."
+   }
+  ]
+ },
+ "identity": {"db": "Portuguese Cup", "db_aliases": ["Taça de Portugal", "Portuguese Taça de Portugal"], "nation": "por", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup"},
+ "constructor": {"discipline": 23, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 172, "prize_fund": 800000},
+ "dates": {"setup": "22/06"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 10,
+     "draw": {"date": "16/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [120, 60, 120, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 20,
+     "draw": {"date": "09/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "19/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [96, 48, 36, 120],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 30,
+     "draw": {"date": "23/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "17/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 16, 156],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 40,
+     "draw": {"date": "22/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 50,
+     "draw": {"date": "26/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 120,
+     "draw": {"date": "17/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "26/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 130,
+     "draw": {"date": "28/01", "year": 1, "weekday": "fri"},
+     "match": {"date": "02/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 77],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 150,
+     "draw": {"date": "26/04", "year": 1, "weekday": "tue"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "por_prm", "round": 3},
+  {"from": "por_second", "exclude": "b_teams", "round": 2},
+  {
+   "from": [
+    "por_second_b",
+    {"db": "Portuguese Second Division B South"},
+    {"db": "Portuguese Second Division B Central"},
+    {"db": "Portuguese Second Division B North"}
+   ],
+   "exclude": "b_teams",
+   "round": 1
+  },
+  {"from": "por_campeonato", "exclude": "b_teams", "round": 1},
+  {
+   "from": {"nation": "por", "divisions": [{"db": "A Lower Division"}, "none"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 172,
+   "round": 1
+  }
+ ],
+ "variants": [],
+ "presets": []
+}

@@ -1,0 +1,81 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "rsa_league_cup_2",
+ "engine": "data",
+ "identity": {"db": "South African League Cup", "db_aliases": ["South African Knockout Cup"], "nation": "rsa"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Os 16 clubes da Premiership em mata-mata de jogo único, de 24/10 a 12/12/2026 (Orlando Pirates 3 x 1 Kaizer Chiefs na final). Fundada em 1982 sob outros nomes.",
+  "en": "All 16 Premiership clubs in a single-leg knockout, 24 October to 12 December 2026. Founded in 1982 as an earlier cup under other names.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": []
+ },
+ "new_competition": {"name": "South African Knockout Cup", "short_name": "African Knockout Cup", "abbreviation": "SAK", "reputation": 6},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 16, "prize_fund": 50000},
+ "dates": {"start": "24/10", "end": "12/12"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "18/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "19/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "06/12", "year": 0, "weekday": "sun"},
+     "match": {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "rsa_first", "class": 2}]
+}

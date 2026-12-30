@@ -1,0 +1,130 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nor_cup",
+ "label": "NM (Cupen)",
+ "about": {
+  "pt": "A Copa da Noruega tem 128 clubes e sete fases, sempre em jogo único. Desde 2025 ela atravessa o ano: começa em agosto, para no inverno e acaba no fim de maio. Todos entram na primeira fase, que é regional. Nas duas primeiras, os clubes das divisões de cima jogam fora, contra um clube de baixo; depois o sorteio é livre. O empate leva à prorrogação e aos pênaltis. A final é no Ullevaal, em Oslo, e o vencedor vai à Liga Europa.",
+  "en": "The Norwegian Cup has 128 clubs and seven rounds, always in one match. Since 2025 it has run across the year: it starts in August, stops in the winter and ends at the end of May. Everyone enters at the first round, which is regional. In the first two, the clubs of the upper divisions play away, against a club of the lower ones; after that the draw is open. A drawn match goes to extra time and penalties. The final is at Ullevaal, in Oslo, and the winner goes to the Europa League.",
+  "model": "cup_single",
+  "regulation": "NM 2026/27",
+  "not_as_real": [
+   {
+    "pt": "As vagas das eliminatórias regionais: aqui entram os 38 clubes mais bem colocados da 3. divisjon na última temporada e trinta sorteados entre os de baixo, como foi em 2026.",
+    "en": "The places from the regional qualifying rounds: here the 38 best-placed clubs of the 3. divisjon last season enter, and thirty drawn from the lower ones, as in 2026."
+   },
+   {
+    "pt": "A regra do mando não foi lida: sai dos confrontos de 2026, em que o clube da divisão mais baixa foi o mandante até a segunda fase.",
+    "en": "The home-side rule was not read: it comes from the 2026 ties, in which the club from the lower division was the home side up to the second stage."
+   },
+   {
+    "pt": "Na primeira fase os confrontos são regionais, e não se achou como a federação os faz: aqui o mapa é dividido em dezesseis regiões de quatro jogos.",
+    "en": "In the first stage the ties are regional, and how the federation makes them was not found: here the map is divided into sixteen regions of four matches."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "engine": "data",
+ "identity": {"db": "Norwegian Cup", "db_aliases": ["Norwegian Football Cup", "NM Cupen"], "nation": "nor", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "game", "discipline": 22, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 128, "prize_fund": 800000},
+ "dates": {"setup": "05/06", "start": "22/08", "end": "29/05"},
+ "generator": {"weekdays": ["wed"], "midweek": ["sat", "sun"], "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "11/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [128, 64, 128, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 4, "longitude": 4}
+    },
+    {
+     "draw": {"date": "24/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [64, 32, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "21/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "22/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "12/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/05", "year": 1, "weekday": "thu"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "nor_prm", "class": 3},
+  {"from": "nor_first", "class": 2},
+  {"from": "nor_second", "exclude": "b_teams", "class": 1},
+  {"from": "nor_third", "exclude": "b_teams", "order": "last_season", "fill_to": 98},
+  {"from": {"nation": "nor", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "fill_to": 128}
+ ],
+ "variants": []
+}

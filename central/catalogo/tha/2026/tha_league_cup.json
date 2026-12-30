@@ -1,0 +1,130 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tha_league_cup",
+ "engine": "data",
+ "identity": {"db": "Thai League Cup", "nation": "tha"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Setenta e oito clubes, jogos únicos, com os três níveis entrando de baixo para cima.",
+  "en": "Seventy-eight clubs, single matches, the three levels entering from the bottom up.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [{"pt": "O último dia não foi achado: aqui é 13/02.", "en": "The last day was not found: here it is 13 February."}]
+ },
+ "new_competition": {"name": "Thai League Cup", "short_name": "Thai League Cup", "abbreviation": "TLC", "reputation": 4},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 78, "prize_fund": 15000},
+ "dates": {"start": "05/09", "end": "13/02"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "30/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [24, 12, 24, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "10/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [36, 18, 24, 24],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "22/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 14, 48],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "19/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 16, 62],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "31/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "20/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/02", "year": 1, "weekday": "sun"},
+     "match": {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "tha_first", "round": 4, "class": 4},
+  {"from": "tha_second", "order": "last_season", "count": 14, "round": 3, "class": 3},
+  {"from": "tha_third", "order": "last_season", "count": 24, "round": 2, "class": 2},
+  {"from": "tha_third", "order": "last_season", "count": 24, "round": 1, "class": 2}
+ ]
+}

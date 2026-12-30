@@ -1,0 +1,123 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_df_b",
+ "label": "Campeonato Brasiliense Série B",
+ "about": {
+  "pt": "Segundo e último nível do Distrito Federal. Em 2026 foram sete clubes, que jogaram uma vez entre si, em sete rodadas, com uma folga cada um. Cada clube só relaciona cinco jogadores acima de 23 anos por jogo. Os quatro primeiros vão às semifinais, em ida e volta, e na igualdade passa quem tem a melhor campanha. A final é um jogo só, com pênaltis no empate. Os dois finalistas sobem, e ninguém cai.",
+  "en": "The second and last level in the Federal District. In 2026 there were seven clubs, which met once, in seven rounds, each resting in one of them. A club may name only five players over 23 for a match. The first four go to the semi-finals, over two legs, and when level the club with the better record goes through. The final is one match, with penalties if it is drawn. Both finalists go up, and nobody goes down.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento Específico do Candangão Série B 2026 (FFDF), arts. 9 a 18",
+   "en": "Specific regulations of the 2026 Candangão Série B (FFDF), arts. 9 to 18"
+  },
+  "not_as_real": [
+   {
+    "pt": "A final é em campo neutro, e não achei qual; aqui é na casa de quem tem a melhor campanha.",
+    "en": "The final is on neutral ground, and I did not find which; here it is at the home of the side with the better record."
+   },
+   {
+    "pt": "O jogo só aplica um limite por jogo: vale o da idade, e o de estrangeiros não.",
+    "en": "The game only applies one limit per match: the age one applies, and the foreign-player one does not."
+   },
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.", "en": "The championship pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Brasília Série B",
+  "db_aliases": ["Campeonato Brasiliense Série B", "Candangão Série B", "Campeonato Brasiliense Segunda Divisão", "Brazilian Campeonato Brasiliense Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Brasília Série B", "short_name": "Brasília Série B", "abbreviation": "DF2", "reputation": 4},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_df_brasiliense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 10, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_df_brasiliense",
+  "league_below": null
+ },
+ "squad": {"age_rule": {"age": 23, "by": "year", "over": 5}},
+ "table": {"division": "bra_df_b", "clubs": 7, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "29/08", "end": "31/10"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "seeds": [4, 1, 3, 2],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "11/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "26/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

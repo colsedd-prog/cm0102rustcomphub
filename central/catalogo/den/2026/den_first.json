@@ -1,0 +1,137 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "den_first",
+ "label": "1. division",
+ "about": {
+  "pt": "A segunda divisão tem o mesmo desenho da Superliga e joga nos mesmos domingos. Doze clubes jogam em casa e fora, 22 rodadas; depois os seis primeiros vão ao grupo do acesso e os seis últimos ao do rebaixamento, com mais dez rodadas e todos os pontos mantidos. Os dois primeiros sobem para a Superliga e os dois últimos caem para a 2. division. Não há play-off.",
+  "en": "The second division has the same shape as the Superliga and plays on the same Sundays. Twelve clubs play home and away, 22 rounds; then the first six go to the promotion group and the last six to the relegation group, with ten more rounds and all the points kept. The first two go up to the Superliga and the last two go down to the 2. division. There are no play-offs.",
+  "model": "split_table",
+  "regulation": "1. division 2026/27",
+  "not_as_real": [
+   {
+    "pt": "Só as rodadas até dezembro têm data oficial: as da primavera vão do recomeço, em 21 de fevereiro, à última, em 30 de maio.",
+    "en": "Only the rounds up to December have an official date: the spring ones run from the restart, on 21 February, to the last one, on 30 May."
+   },
+   {"pt": "O banco de nove é o da Superliga; o da divisão não foi achado.", "en": "The bench of nine is the Superliga's; the division's was not found."},
+   {
+    "pt": "Os prêmios e a TV são os do jogo original: não se achou quanto a divisão paga hoje.",
+    "en": "The prizes and TV money are those of the original game: it was not found how much the division pays today."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "engine": "data",
+ "identity": {"db": "Danish First Division", "db_aliases": ["Danish 1st Division"], "nation": "den", "roles": [], "tier": 2},
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "game", "discipline": 8, "importance": 20, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "den_prm",
+  "league_below": "den_second",
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "den_first", "clubs": 12, "prize_share": 10000, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "26/07", "end": "30/05"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "slot": "afternoon",
+  "breaks": [{"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}, {"from": "22/03", "to": "30/03"}, {"from": "07/12", "to": "18/02"}],
+  "min_rest_days": 2,
+  "tv": []
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "label": 1080,
+   "legs": 2,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "04/04", "end": "30/05"},
+   "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "afternoon", "breaks": [], "min_rest_days": 2, "tv": []},
+   "rounds": [
+    {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "label": 1100,
+   "legs": 2,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "dates": {"start": "04/04", "end": "30/05"},
+   "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "afternoon", "breaks": [], "min_rest_days": 2, "tv": []},
+   "rounds": [
+    {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

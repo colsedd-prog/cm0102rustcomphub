@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "can",
+ "playable": true,
+ "like": "arg",
+ "identity": {"db": "Canada", "continent": "north_america"},
+ "about": {
+  "pt": "Temporada de abril a novembro. Uma divisão, de 8 clubes. Também estão aqui: Campeonato Canadense (Copa).",
+  "en": "The season goes from April to November. One division, of 8 clubs. Also here: Canadian Championship.",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "As janelas de transferências são as usuais da confederação: as do país não foram procuradas.",
+    "en": "The transfer windows are the usual ones of the confederation: those of the country were not looked up."
+   },
+   {
+    "pt": "Os cartões são como na Argentina do jogo original, o país mais parecido na temporada.",
+    "en": "Cards are as in Argentina in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {"pt": "O limite de estrangeiros não foi achado: aqui não há nenhum.", "en": "The limit on foreign players was not found: here there is none."},
+   {
+    "pt": "Ligas Regionais Premier (League1 Canada) (liga) não está aqui: falta a divisão de cima.",
+    "en": "Regional Premier Leagues (League1 Canada) (league) is not here: the division above is missing."
+   }
+  ]
+ },
+ "roles": {"top_league": "can_first", "main_cup": "can_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "can_first"}, {"id": "can_cup"}],
+ "season": {"start": "01/04", "start_weekday": null, "end": "24/11", "end_weekday": null, "end_day": "10/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "15/01", "open_moves_to": null, "close": "31/03", "close_moves_to": null},
+   {"open": "01/07", "open_moves_to": null, "close": "31/07", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ }
+}

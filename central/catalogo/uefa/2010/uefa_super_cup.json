@@ -1,0 +1,64 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_super_cup",
+ "label": "UEFA Super Cup",
+ "source": "2010/11",
+ "about": {
+  "pt": "Um jogo só, no estádio Luís II, em Mônaco, na última sexta-feira de agosto. O campeão da última Liga dos Campeões enfrenta o da última Liga Europa. No empate há 30 minutos de prorrogação e depois os pênaltis.",
+  "en": "A single match at the Stade Louis II, in Monaco, on the last Friday of August. The winner of the last Champions League meets the winner of the last Europa League. If it ends level there are 30 minutes of extra time, and then penalties.",
+  "model": "super_cup",
+  "regulation": {"pt": "UEFA, regulamento da Supercopa de 2010", "en": "UEFA, regulations of the 2010 Super Cup"},
+  "prize_real": {
+   "pt": "Em euros, 2009: 2,5 milhões ao campeão e 2 milhões ao vice",
+   "en": "In euros, 2009: 2.5 million to the champion and 2 million to the runner-up"
+  },
+  "not_as_real": [
+   {
+    "pt": "Quando o Monaco é um dos dois, o jogo vai para outro campo neutro.",
+    "en": "When Monaco is one of the two, the match goes to another neutral ground."
+   },
+   {
+    "pt": "Sem um campeão da Liga Europa no histórico da base, entra o vice da Liga dos Campeões.",
+    "en": "Without a Europa League winner in the database's history, the Champions League runner-up enters."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "European Super Cup", "nation": null, "confederation": "uefa", "roles": [], "db_aliases": ["UEFA Super Cup"]},
+ "new_competition": {"name": "UEFA Super Cup", "short_name": "UEFA Super Cup", "gender": "f"},
+ "class": {"type": "super_cup", "modes": {"entrants": "champions_of"}},
+ "optional": true,
+ "constructor": {"discipline": 1, "importance": 20, "stages": 0},
+ "rules": {"club_type": 2, "bench": 7, "subs": 3},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "27/08", "end": "27/08"},
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "final",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 150,
+     "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+     "match": {"date": "27/08", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 32768,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 625000, 500000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "uefa_champions_league", "winner": true},
+  {"from": "uefa_cup", "winner": true},
+  {"from": "uefa_champions_league", "runner_up": true, "fill_to": 2}
+ ],
+ "variants": [],
+ "presets": []
+}

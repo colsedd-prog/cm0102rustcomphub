@@ -1,0 +1,91 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "par_intermedia",
+ "engine": "data",
+ "about": {
+  "pt": "A segunda divisão: dezesseis clubes em turno e returno, 30 rodadas, de abril a outubro. O primeiro é o campeão, e sobem ele e o vice. Caem os três piores pela média de pontos por jogo de até três anos na divisão. Os da região de Assunção vão para a Primera B, os do interior, para a Primera B Nacional.",
+  "en": "The second level: sixteen clubs home and away, 30 rounds, from April to October. The first is the champion and goes up with the runner-up. The three worst go down by their average of points per match over up to three years in the division. The ones of the Asunción area go to the Primera B, the ones of the interior to the Primera B Nacional.",
+  "model": "round_robin",
+  "regulation": "División Intermedia 2026 (APF)",
+  "not_as_real": [
+   {
+    "pt": "As duas divisões de baixo não são jogadas: quem cai troca de lugar com clubes de menor nível, pela reputação, sem olhar a região.",
+    "en": "The two lower divisions are not played: whoever is relegated swaps places with lower-level clubs, by reputation, ignoring the region."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "O dinheiro é estimado pelo de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Paraguayan División Intermedia",
+  "db_aliases": ["Paraguayan Second Division", "División Intermedia"],
+  "nation": "par",
+  "roles": [],
+  "tier": 2
+ },
+ "class": {"type": "league", "modes": {"relegation": "average_3_seasons"}},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20, "stages": 0},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": "par_primera",
+  "league_below": {"db": "Paraguayan Primera División B", "db_aliases": ["Paraguayan Third Division", "Paraguayan Lower Division", "A Lower Division"]},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "par_intermedia", "clubs": 16, "prize_share": 8000, "tv": 20000, "prize_mode": 1},
+ "dates": {"start": "04/04", "end": "26/10"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "08/06", "to": "26/06"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "new_competition": {"name": "Paraguayan División Intermedia", "short_name": "Paraguayan Intermedia", "abbreviation": "PDI", "reputation": 6}
+}

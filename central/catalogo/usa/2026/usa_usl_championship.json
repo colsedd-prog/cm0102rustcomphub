@@ -1,0 +1,179 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "usa_usl_championship",
+ "label": "USL Championship",
+ "engine": "data",
+ "source": "2026",
+ "about": {
+  "pt": "A segunda liga dos Estados Unidos tem 25 clubes em duas conferências, treze no Leste e doze no Oeste, que jogam em ida e volta dentro da sua. Os oito primeiros de cada lado vão a um mata-mata de quatro rodadas em jogo único, com chave fixa, na casa do time de melhor campanha: 1º contra 8º, 4º contra 5º, 3º contra 6º e 2º contra 7º. Os vencedores das duas conferências fazem a final em novembro. Ninguém sobe nem cai antes de 2028.",
+  "en": "The second league of the United States has 25 clubs in two conferences, thirteen in the East and twelve in the West, that play home and away inside their own. The first eight of each side go to play-offs of four rounds of one match, with a fixed bracket, at the ground of the club with the better record: 1st against 8th, 4th against 5th, 3rd against 6th and 2nd against 7th. The winners of the two conferences meet in the final in November. Nobody goes up or down before 2028.",
+  "model": "conferences",
+  "regulation": {"pt": "2026 (USL, estrutura da temporada)", "en": "2026 (USL, season structure)"},
+  "not_as_real": [
+   {"pt": "A USL anunciou acesso e queda a partir de 2028; isso não está aqui: ninguém troca de divisão em ano nenhum.", "en": "The USL announced promotion and relegation from 2028 on; that is not here: nobody changes division in any year."},
+   {
+    "pt": "Os clubes do Leste jogam 24 vezes e os do Oeste 22, só dentro da conferência. No regulamento são 30 jogos para todos, com cinco ou seis contra clubes da outra.",
+    "en": "The Eastern clubs play 24 times and the Western ones 22, only within the conference. In the regulations it is 30 matches for all, with five or six against clubs from the other conference."
+   },
+   {
+    "pt": "As duas conferências são feitas pelo mapa: os doze clubes mais a oeste e os treze mais a leste. Em 2026 um clube do Kentucky jogou a do Oeste.",
+    "en": "The two conferences are made by the map: the twelve westernmost clubs and the thirteen easternmost. In 2026 a Kentucky club played in the West."
+   },
+   {
+    "pt": "O número de reservas e de substituições não foi achado: aqui são 9 e 5, os da MLS.",
+    "en": "The number of substitutes and substitutions was not found: here it is 9 and 5, the MLS ones."
+   }
+  ]
+ },
+ "identity": {"db": "American A-League", "db_aliases": ["American USL Championship", "USL Championship"], "nation": "usa", "tier": 2, "roles": []},
+ "new_competition": {"name": "American USL Championship", "short_name": "USL Championship", "abbreviation": "USL", "reputation": 6},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "start(0)", "discipline": 30, "importance": 10, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 8, "playoff_down": 0, "relegated": 0},
+  "league_above": "usa_mls",
+  "league_below": "usa_usl_league_one",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 72,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "usa_usl_championship", "clubs": 12, "clubs_per": "group", "label": 1044, "order": "longitude", "prize_share": null, "tv": 0},
+ "dates": {"start": "07/03", "end": "24/10"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"], "min_rest_days": 2, "slot": "evening", "midweek_slot": "evening"},
+ "calendar": {
+  "rounds": [
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "21/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "size": 13,
+   "label": 1043,
+   "rounds": [
+    {"date": "07/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "14/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "21/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "04/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "11/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "18/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "02/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "09/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "23/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "30/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "20/06", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "27/06", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "18/07", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "25/07", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "01/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "08/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "15/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "22/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "29/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "05/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "03/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "label": 160,
+   "phase": 1,
+   "decides": "title",
+   "tree": true,
+   "seeds": "campaign",
+   "sides": [
+    "stage:0:1", "stage:0:8", "stage:0:4", "stage:0:5", "stage:0:3", "stage:0:6", "stage:0:2", "stage:0:7", "table:1", "table:8", "table:4", "table:5",
+    "table:3", "table:6", "table:2", "table:7"
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "25/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "31/10", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "08/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "14/11", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "15/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

@@ -1,0 +1,933 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_concacaf",
+ "source": "3.9.68",
+ "identity": {
+  "db": "World Cup CONCACAF Qualifying Section",
+  "nation": null,
+  "confederation": "concacaf",
+  "roles": [
+   "world_cup_family"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "format": "format_by_exempt"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 189,
+  "discipline": 0,
+  "importance": 10,
+  "stages": 7,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "club_type": 4,
+  "bench": 7,
+  "subs": 3
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 4
+  },
+  "setup": "create_world_cup_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "caribbean",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "10/02",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "04/03",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": null,
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "19/03",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "02/04",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": [
+      12,
+      6,
+      null,
+      null
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "17/04",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "07/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": [
+      6,
+      3,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "from": 2000,
+     "until": 2000,
+     "rounds": [
+      {
+       "draw": {
+        "date": "10/02",
+        "year": 0,
+        "weekday": "fri"
+       },
+       "match": {
+        "date": "04/03",
+        "year": 0,
+        "weekday": "sat",
+        "slot": "afternoon"
+       },
+       "home": 0,
+       "name": 10,
+       "bits": [
+        0,
+        512,
+        3
+       ],
+       "match_category": 10,
+       "teams": null,
+       "pairing": [
+        0,
+        2,
+        14
+       ],
+       "prizes": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "19/03",
+        "year": 0,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "02/04",
+        "year": 0,
+        "weekday": "sat",
+        "slot": "afternoon"
+       },
+       "home": 0,
+       "name": 20,
+       "bits": [
+        0,
+        512,
+        3
+       ],
+       "match_category": 10,
+       "teams": [
+        12,
+        6,
+        null,
+        null
+       ],
+       "pairing": [
+        0,
+        2,
+        14
+       ],
+       "prizes": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "17/04",
+        "year": 0,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "07/05",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon"
+       },
+       "home": 0,
+       "name": 30,
+       "bits": [
+        0,
+        512,
+        3
+       ],
+       "match_category": 10,
+       "teams": [
+        6,
+        3,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        14
+       ],
+       "prizes": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "name": "central_american",
+   "stage": [
+    0,
+    1
+   ],
+   "count": 2,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "05/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "19/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "02/04",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "16/04",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "19/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "type": "playoff",
+   "name": "playoff",
+   "stage": 2,
+   "rounds": [
+    {
+     "draw": {
+      "date": "20/05",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "03/06",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 370,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": [
+      6,
+      3,
+      6,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "name": "semi_final_groups",
+   "stage": [
+    3,
+    5
+   ],
+   "count": 3,
+   "size": 4,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "12/07",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "26/07",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "16/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "02/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "11/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "15/11",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "name": "hexagonal",
+   "stage": 6,
+   "places": "3 minus the exempt",
+   "rounds": [
+    {
+     "tv": [],
+     "date": "02/03",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "16/03",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "23/03",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "20/04",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "29/06",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "09/09",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "01/10",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "02/11",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "09/11",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "16/11",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continent": "CONCACAF",
+   "pool": "25 Caribbean + 10 Central and North American",
+   "minus": [
+    "World Cup hosts",
+    "last World Cup winner"
+   ],
+   "source": "motor/comp/worldcup/wc_concacaf_cup.rs 0x9149f0"
+  }
+ ],
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 4,
+    "first": 2000
+   }
+  },
+  "dates": {
+   "setup": "01/12"
+  },
+  "rules": {
+   "points_win": 3,
+   "points_draw": 1,
+   "legs": 2,
+   "match_category": 10,
+   "bits": 40,
+   "tiebreaks": [
+    "goal_difference",
+    "goals_for",
+    "head_to_head",
+    "away_goals"
+   ],
+   "promotion": {
+    "direct": 1,
+    "playoff_up": 1,
+    "playoff_down": 0,
+    "relegated": 0
+   }
+  },
+  "entrants": [
+   {
+    "from": {
+     "confederation": "concacaf"
+    },
+    "order": "reputation",
+    "exclude": [
+     {
+      "hosts": {
+       "of": "fifa_world_cup",
+       "years": 2
+      }
+     },
+     {
+      "from": "fifa_world_cup",
+      "winner": true
+     }
+    ]
+   }
+  ],
+  "deal": [
+   {
+    "shuffle_each": 9
+   },
+   {
+    "pots": 9
+   }
+  ],
+  "stages": [
+   {
+    "type": "groups",
+    "name": "groups",
+    "stage": [
+     -1,
+     7
+    ],
+    "count": 9,
+    "size": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3
+    ],
+    "legs": 2,
+    "qualify": 1,
+    "best_against": 3,
+    "label_base": 1001,
+    "rounds": [
+     {
+      "tv": [],
+      "date": "05/03",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "19/03",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "02/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "16/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "19/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "type": "groups",
+    "name": "semi_final_groups",
+    "stage": [
+     8,
+     10
+    ],
+    "count": 3,
+    "size": 4,
+    "legs": 2,
+    "label_base": 1001,
+    "places": {
+     "direct": 2
+    },
+    "sides": [
+     [
+      "table:1",
+      "stage:2:1",
+      "stage:5:1",
+      "best:2:1"
+     ],
+     [
+      "stage:0:1",
+      "stage:3:1",
+      "stage:6:1",
+      "best:2:2"
+     ],
+     [
+      "stage:1:1",
+      "stage:4:1",
+      "stage:7:1",
+      "best:2:3"
+     ]
+    ],
+    "rounds": [
+     {
+      "tv": [],
+      "date": "12/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "26/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "16/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "02/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "11/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "15/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "type": "groups",
+    "name": "hexagonal",
+    "stage": 11,
+    "count": 1,
+    "size": 6,
+    "legs": 2,
+    "bits": 36,
+    "label_base": 1001,
+    "places": {
+     "direct": 3
+    },
+    "sides": [
+     "stage:8:1",
+     "stage:9:1",
+     "stage:10:1",
+     "stage:8:2",
+     "stage:9:2",
+     "stage:10:2"
+    ],
+    "rounds": [
+     {
+      "tv": [],
+      "date": "02/03",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "16/03",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "23/03",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "20/04",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "29/06",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "09/09",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "01/10",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "02/11",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "09/11",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "16/11",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     }
+    ],
+    "variants": [
+     {
+      "when": "one_exempt",
+      "places": {
+       "direct": 2
+      }
+     },
+     {
+      "when": "two_or_more_exempt",
+      "places": {
+       "direct": 1
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf770",
+  "key": "KEY_CLUB_COMP_WORLD_CUP_CONCACAF_QUALIFYING_SECTION",
+  "class": "WcConcacafCup",
+  "constructor": "0x9149f0",
+  "source_file": "motor/comp/worldcup/wc_concacaf_cup.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "start_new_season": "0x915ff0",
+   "WcConcacafCup": "0x9149f0",
+   "rank_teams": "0x917db0",
+   "build_team_table": "0x915d40",
+   "select_entrants": "0x916250",
+   "create_central_american_groups": "0x916cd0",
+   "update_for_date": "0x915e40",
+   "advance_stage": "0x917060",
+   "create_play_off_stage": "0x917110",
+   "set_club_progress": "0x918040",
+   "skip_season_reset": "0x915fe0",
+   "build_fate_news_text": "0x9159b0",
+   "update_staff_records_for_status": "0x915710",
+   "create_semi_final_groups": "0x917320",
+   "create_final_group": "0x917830",
+   "load_extra_data": "0x917aa0",
+   "save_extra_data": "0x917cd0",
+   "~WcConcacafCup": "0x914cc0",
+   "scalar_deleting_destructor": "0x914ca0",
+   "write_progress_text": "0x916af0",
+   "create_round_table": "0x914de0"
+  },
+  "sources": [
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs",
+   "motor/comp/worldcup/wc_concacaf_cup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "wc_concacaf_cup_entrants",
+   "label": "saturn_v8",
+   "rule": "entrants",
+   "patch": null
+  }
+ ],
+ "status": [
+  "variants: the fixed 2000 list (WC_CONCACAF_2000_ENTRANTS)",
+  "presets: the patch values of wc_concacaf_cup_entrants"
+ ]
+}

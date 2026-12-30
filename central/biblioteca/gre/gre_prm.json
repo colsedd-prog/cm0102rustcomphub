@@ -1,0 +1,338 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "gre_prm",
+ "source": "3.9.68",
+ "identity": {
+  "db": "greek premier division",
+  "nation": "gre",
+  "roles": [
+   "nation.top_league"
+  ],
+  "db_aliases": [
+   "Greek National A Division"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "class": "GrePrm",
+  "modes": {
+   "turnover": "pyramid_chain",
+   "tiebreak": "playoff_match"
+  }
+ },
+ "constructor": {
+  "year": "game",
+  "discipline": 32,
+  "importance": 20,
+  "stages": 0,
+  "ground_capacity": null,
+  "ground_seated": null
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 67,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "games_per_club": null,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "promotion": {
+   "direct": 0,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 2
+  },
+  "league_above": null,
+  "league_below": "gre_second"
+ },
+ "table": {
+  "division": "gre_prm",
+  "clubs": 14,
+  "prize_share": 100000,
+  "tv": 500000,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "17/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "24/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "01/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "05/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "10/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "01/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/05",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "rounds": [
+    {
+     "date": "13/05",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "20/05",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "27/05",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    }
+   ],
+   "label": 1100,
+   "stage": 0,
+   "made": false
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "pairs": false,
+  "ladder": [
+   "gre_prm",
+   "gre_second",
+   {
+    "db": "greek lower division"
+   }
+  ],
+  "feeder": {
+   "picks": 3
+  }
+ },
+ "exe": {
+  "id": "0x9cf86c",
+  "key": "KEY_CLUB_COMP_GREEK_PREMIER_DIVISION",
+  "constructor": "0x5ea410",
+  "size": "0xee",
+  "table": "0x5ead60",
+  "calendar": "0x5ea6d0",
+  "turnover": "0x5eaf50",
+  "rules": "0x5eae90",
+  "routines": {
+   "GrePrm::GrePrm": "0x5ea410",
+   "GrePrm::scalar_deleting_destructor": "0x5ea620",
+   "GrePrm::~GrePrm": "0x5ea640",
+   "GrePrm::create_schedule": "0x5ea6d0",
+   "GrePrm::create_table": "0x5ead60",
+   "GrePrm::set_up_rules": "0x5eae90",
+   "GrePrm::start_new_season": "0x5eaf50",
+   "::gre_prm_swap_second_and_third_division_clubs": "0x5eb120"
+  },
+  "vtable": "0x96b568",
+  "source": "0x9cdae4"
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "pack:YEARS Greek Subs Increase",
+   "affects": "bench_pack",
+   "patch": null
+  },
+  {
+   "name": "pack:S1 Greek National A + B restructure",
+   "affects": "clubs",
+   "patch": null
+  }
+ ],
+ "status": [
+  "presets: the values of \"pack:S1 Greek National A + B restructure\" (clubs)",
+  "presets: the values of \"pack:YEARS Greek Subs Increase\" (bench_pack)"
+ ]
+}

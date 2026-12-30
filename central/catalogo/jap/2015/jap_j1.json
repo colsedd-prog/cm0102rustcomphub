@@ -1,0 +1,226 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_j1",
+ "about": {
+  "pt": "Dezoito clubes jogam dois turnos de 17 rodadas, cada um com a sua tabela, de março a novembro. A soma dos dois dá a tabela do ano, e os três últimos dela caem. No fim, os campeões dos turnos e os três primeiros do ano disputam o título em poucos dias. O primeiro do ano espera na final, que é em ida e volta. Nos outros jogos, únicos, o empate vai à prorrogação e aos pênaltis. Em 2016 o empate passou a classificar o mais bem colocado no ano, e em 2017 a liga voltou à tabela única.",
+  "en": "Eighteen clubs play two stages of 17 rounds, each with its own table, from March to November. The sum of the two is the table of the year, and its last three go down. At the end the winners of the stages and the first three of the year play for the title in a few days. The first of the year waits in the final, which has two legs. In the other matches, single ones, a draw goes to extra time and penalties. In 2016 a draw came to be enough for the better placed in the year, and in 2017 the league went back to a single table.",
+  "model": "two_tournaments_final",
+  "regulation": "2015",
+  "not_as_real": [
+   {
+    "pt": "A fase final tem sempre três clubes: os campeões dos turnos e os melhores do ano. Na regra, o campeão de turno que não está entre os três primeiros do ano entra além deles, com uma rodada a mais, que em 2015 e em 2016 não foi preciso jogar; aqui ele toma o lugar do terceiro.",
+    "en": "The final stage always has three clubs: the champions of the half-seasons and the best of the year. In the rule, a half-season champion who is not among the top three of the year enters in addition to them, with an extra round, which did not need to be played in 2015 and 2016; here he takes the place of the third."
+   },
+   {
+    "pt": "Os prêmios do arquivo são os do jogo original; os de verdade não foram encontrados.",
+    "en": "The prize money in the file is that of the original game; the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Japanese J-League 1",
+  "db_aliases": ["Japanese League 1", "Japanese J1 League", "J1 League"],
+  "nation": "jap",
+  "tier": 1,
+  "roles": ["nation.top_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "game", "discipline": "own", "importance": 15, "stages": 3},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "single",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {
+    "matches": {"by_offence": [{"from": -1, "value": 1}, {"from": 10, "value": 2}, {"from": 11, "value": 3}, {"from": 12, "value": 4}]},
+    "offence_ban": null
+   },
+   "reason_of_both": "red",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {
+  "points_extra_time": null,
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": null,
+  "league_below": "jap_j2",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "jap_j1",
+  "clubs": 18,
+  "prize_share": 100000,
+  "tv": 3000000,
+  "prize_mode": 1,
+  "lines": [{"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}]
+ },
+ "dates": {"start": "07/03", "end": "22/11"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"], "breaks": [{"from": "28/06", "to": "10/07"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "rounds_from_main": [1, 17],
+   "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "importance": 0,
+   "bits": 2,
+   "label": 1074,
+   "winner": {"qualifies": "playoff_up"}
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "rounds_from_main": [18, 34],
+   "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "importance": 0,
+   "bits": 2,
+   "label": 1075,
+   "winner": {"qualifies": "playoff_up"},
+   "wipe_bookings": true
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 1131,
+   "fill_to": 3,
+   "sides": ["table:playoff_up:2", "table:playoff_up:3", "table:playoff_up:1"],
+   "seeds": [2, 3, 1],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "title",
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "24/11", "year": 0, "weekday": "tue"},
+     "match": {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 512, 3],
+     "match_category": 5,
+     "teams": [2, 1, 1, 2],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0],
+     "wipe_bookings": true
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "ladder": [
+   "jap_j1",
+   "jap_j2",
+   {"db": "J3 League", "db_aliases": ["Japanese J3 League", "Japanese J-League 3", "Japanese Football League", "Japan Football League", "Japanese Non-League"]}
+  ],
+  "feeder": {"picks": 4, "count": 1, "b_teams": "never"}
+ },
+ "modes_params": null,
+ "variants": [
+  {
+   "from": 2016,
+   "until": 2016,
+   "stages": {
+    "2": {
+     "rounds": [
+      {
+       "draw": {"date": "21/11", "year": 0, "weekday": "mon"},
+       "match": {"date": "23/11", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 130,
+       "bits": [0, 2048, 0],
+       "match_category": 5,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      },
+      {
+       "draw": {"date": "24/11", "year": 0, "weekday": "thu"},
+       "match": {"date": "29/11", "year": 0, "weekday": "tue", "slot": "evening"},
+       "home": 0,
+       "name": 150,
+       "bits": [0, 512, 2048],
+       "match_category": 5,
+       "teams": [2, 1, 1, 2],
+       "pairing": [0, 2, 4],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  },
+  {"from": 2017, "constructor": {"discipline": 19}, "rules": {"bits": 3}, "stages": {"0": {"made": false}, "1": {"made": false}, "2": {"made": false}}}
+ ],
+ "presets": []
+}

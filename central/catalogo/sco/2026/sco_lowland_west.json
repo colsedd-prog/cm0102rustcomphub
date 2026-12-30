@@ -1,0 +1,107 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_lowland_west",
+ "label": "Scottish Lowland League West",
+ "about": {
+  "pt": "Dezessete times do oeste e do sul se enfrentam em turno e returno, em 34 rodadas, com um de folga em cada uma. Um deles é o Celtic B, convidado, que não sobe. O campeão joga com o da Lowland League East; quem passar enfrenta o da Highland League e depois o último da League Two. O 17º cai.",
+  "en": "Seventeen teams of the west and the south meet home and away, over 34 rounds, one of them resting in each. One is Celtic B, a guest that cannot go up. The champion plays the one of the Lowland League East; the winner meets the one of the Highland League and then the last of League Two. The 17th goes down.",
+  "model": "round_robin_playoffs",
+  "regulation": {"pt": "Lowland Football League, temporada 2026/27", "en": "Lowland Football League, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "Com três ligas no quinto nível desde 2026/27, não se sabe como os campeões da Lowland East e da West chegam à decisão: aqui eles se enfrentam, e o vencedor joga com o campeão da Highland.",
+    "en": "With three leagues at the fifth level since 2026/27, it is not known how the champions of the Lowland East and West reach the decider: here they play each other, and the winner plays the Highland champion."
+   },
+   {
+    "pt": "Os jogos do campeão contra os das outras duas ligas estão no arquivo da Highland League.",
+    "en": "The matches of the champion against those of the other two leagues are in the Highland League file."
+   },
+   {
+    "pt": "A cada temporada as três ligas são refeitas pelo mapa, para quem cai ou sobe jogar na sua região. No real cada clube escolhe, e os outros não mudam.",
+    "en": "Each season the three leagues are redrawn from the map, so that relegated or promoted clubs play in their own region. In reality each club chooses, and the others do not change."
+   },
+   {
+    "pt": "O banco e as substituições desta liga não foram confirmados: são os da SPFL.",
+    "en": "The bench and substitutions of this league were not confirmed: they are those of the SPFL."
+   },
+   {
+    "pt": "O começo e o fim da temporada são os reais; os dias das outras rodadas saíram do gerador.",
+    "en": "The start and end of the season are the real ones; the days of the other rounds came from the generator."
+   },
+   {"pt": "A regra exata da queda não foi achada: cai um clube por temporada.", "en": "The exact relegation rule was not found: one club goes down per season."},
+   {
+    "pt": "O Celtic B joga aqui se a base o tiver nesta divisão, e pode cair, o que no real não acontece.",
+    "en": "Celtic B play here if the database has them in this division, and they can be relegated, which does not happen in reality."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Scottish Lowland League West", "db_aliases": ["Lowland League West"], "nation": "sco", "tier": 5, "roles": []},
+ "new_competition": {"name": "Scottish Lowland League West", "short_name": "Lowland League West", "abbreviation": "LLW", "reputation": 1},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"discipline": 24, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": "sco_third",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"clubs": 17, "division": "sco_lowland_west", "prize_share": null, "tv": 0, "prize_mode": 2, "b_teams": "barred", "zones": [0, 1, 0, 1]},
+ "dates": {"start": "25/07", "end": "17/04"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed", "tue"], "slot": "afternoon"},
+ "calendar": {
+  "rounds": [
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "variants": []
+}

@@ -1,0 +1,269 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "swe",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Sweden",
+  "key": "KEY_NATION_SWEDEN",
+  "key_text": "SWEDEN",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "swe_prm",
+  "main_cup": "swe_cup",
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "swe_prm"
+  },
+  {
+   "id": "swe_first"
+  },
+  {
+   "id": "swe_second",
+   "extra_division": true
+  },
+  {
+   "id": "swe_cup"
+  }
+ ],
+ "competition_count": {
+  "mode": "extra_division",
+  "without": 3,
+  "with": 4,
+  "guard": "count_is_larger"
+ },
+ "season": {
+  "start": "06/04",
+  "start_weekday": "sun",
+  "start_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end": "26/10",
+  "end_weekday": "sun",
+  "end_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end_day": "27/12",
+  "season_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "06/04",
+   "start_next_year": true,
+   "start_weekday": "sun",
+   "end": "26/10",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "27/12"
+  }
+ },
+ "transfers": {
+  "rules_id": 23,
+  "windows": [],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 30,
+  "foreigners_named": null,
+  "non_eu_named": 3,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": true,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": 5,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 5,
+  "subs_used": 3,
+  "subs_source": "swe_prm"
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "sweden_league",
+   "rule_set": 28,
+   "scale": 12,
+   "slot": "league",
+   "rules": {
+    "league": 28,
+    "cup": 29,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96eeb4",
+    "constructor": "0x7e3650",
+    "source": "ruling_body/rb_sweden_league.rs"
+   }
+  },
+  {
+   "id": "cup",
+   "name": "sweden_cup",
+   "rule_set": 29,
+   "scale": 12,
+   "slot": "cup",
+   "rules": {
+    "league": 28,
+    "cup": 29,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": {
+      "by_bookings": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ee94",
+    "constructor": "0x7e32d0",
+    "source": "ruling_body/rb_sweden_cup.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true
+ },
+ "key_row": 31,
+ "exe": {
+  "key": "0x9cf4a8",
+  "create": "0x8379f0",
+  "create_fn": "create_swedish_comps",
+  "create_spec": "SWEDISH_COMPS",
+  "setup_row": "0x377d",
+  "transfer_rules": "0x893d80",
+  "transfer_rules_slot": 23
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "loans": {
+      "mode": "window_only",
+      "refusal": 9
+     },
+     "windows": [
+      {
+       "open": "08/01",
+       "open_moves_to": null,
+       "close": "31/03",
+       "close_moves_to": null
+      },
+      {
+       "open": "22/07",
+       "open_moves_to": null,
+       "close": "18/08",
+       "close_moves_to": null
+      }
+     ]
+    },
+    "squad": {
+     "non_eu_named": 2
+    }
+   },
+   "note": "the nation gets Northern Ireland's (Denmark) or Norway's (Sweden) rules class and its windows"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "25/01",
+     "end": "24/12"
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

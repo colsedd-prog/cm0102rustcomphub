@@ -1,0 +1,148 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "usa_usl_league_one",
+ "label": "USL League One",
+ "engine": "data",
+ "source": "2026",
+ "about": {
+  "pt": "A terceira liga dos Estados Unidos tem 17 clubes numa tabela só, em turno e returno: 32 jogos para cada um, em 34 rodadas, porque um clube folga em cada uma. O primeiro desempate é o número de vitórias. Os oito primeiros vão a um mata-mata em jogo único, com chave fixa e na casa do mais bem colocado: 1º contra 8º, 4º contra 5º, 3º contra 6º e 2º contra 7º. A final é em novembro. Ninguém sobe nem cai antes de 2028.",
+  "en": "The third league of the United States has 17 clubs in one table, home and away: 32 matches for each, in 34 rounds, because one club rests in every round. The first tie-break is the number of wins. The first eight go to play-offs of one match, with a fixed bracket and at the ground of the better placed: 1st against 8th, 4th against 5th, 3rd against 6th and 2nd against 7th. The final is in November. Nobody goes up or down before 2028.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "2026 (USL, estrutura da temporada)", "en": "2026 (USL, season structure)"},
+  "not_as_real": [
+   {"pt": "A USL anunciou acesso e queda a partir de 2028; isso não está aqui: ninguém troca de divisão em ano nenhum.", "en": "The USL announced promotion and relegation from 2028 on; that is not here: nobody changes division in any year."},
+   {
+    "pt": "Falta o quarto desempate do regulamento, os pontos contra os quatro primeiros da tabela: depois dos gols vêm os cartões e o sorteio.",
+    "en": "The regulations' fourth tie-breaker is missing, points against the top four of the table: after goals come cards and the draw."
+   },
+   {
+    "pt": "Os dias das rodadas são sábados de março a outubro e quatro quartas-feiras: a tabela de verdade não foi conferida jogo a jogo.",
+    "en": "The round days are Saturdays from March to October and four Wednesdays: the real fixture list was not checked match by match."
+   },
+   {
+    "pt": "O número de reservas e de substituições não foi achado: aqui são 9 e 5, os da MLS.",
+    "en": "The number of substitutes and substitutions was not found: here it is 9 and 5, the MLS ones."
+   }
+  ]
+ },
+ "identity": {
+  "db": "American D3-Pro League",
+  "db_aliases": ["American USL League One", "USL League One", "American USISL"],
+  "nation": "usa",
+  "tier": 3,
+  "roles": []
+ },
+ "new_competition": {"name": "American USL League One", "short_name": "USL League One", "abbreviation": "UL1", "reputation": 5},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "start(0)", "discipline": 30, "importance": 10, "stages": 1, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_cards", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 8, "playoff_down": 0, "relegated": 0},
+  "league_above": "usa_usl_championship",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 72,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "usa_usl_league_one", "clubs": 17, "prize_share": null, "tv": 0},
+ "dates": {"start": "07/03", "end": "24/10"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"], "min_rest_days": 2, "slot": "evening", "midweek_slot": "evening"},
+ "calendar": {
+  "rounds": [
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "21/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "10/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "08/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "30/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "label": 160,
+   "phase": 1,
+   "decides": "title",
+   "tree": true,
+   "seeds": "places",
+   "sides": ["table:1", "table:8", "table:4", "table:5", "table:3", "table:6", "table:2", "table:7"],
+   "rounds": [
+    {
+     "draw": {"date": "25/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "31/10", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "08/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "14/11", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

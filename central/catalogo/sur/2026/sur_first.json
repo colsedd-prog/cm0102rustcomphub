@@ -1,0 +1,138 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sur_first",
+ "engine": "data",
+ "identity": {"db": "Surinamese First Division", "nation": "sur"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dez clubes, ida e volta. Cai o último.",
+  "en": "Ten clubs, home and away. The last one goes down.",
+  "model": "table_and_finals",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Quantos clubes vão ao mata-mata não foi achado: aqui são 4.", "en": "How many clubs go to the knockout was not found: here there are 4."},
+   {
+    "pt": "Quantos clubes trocam com a divisão de baixo não foi achado: aqui é um.",
+    "en": "How many clubs swap with the division below was not found: here it is one."
+   },
+   {"pt": "O último dia não foi achado: aqui é 29/05.", "en": "The last day was not found: here it is 29/05."},
+   {
+    "pt": "Quantas vezes os clubes se enfrentam não foi achado em todas as fases: aqui vai o mais comum.",
+    "en": "How many times the clubs play each other was not found for every stage: here the most common is used."
+   }
+  ]
+ },
+ "new_competition": {"name": "Surinamese First Division", "short_name": "Surinamese First Division", "abbreviation": "SFD", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": null,
+  "league_below": "sur_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "sur_first",
+  "clubs": 10,
+  "prize_share": 1000,
+  "prize_mode": 1,
+  "tv": 0,
+  "zones": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "lines": [
+   {"places": 4, "name": {"pt": "Mata-mata do título", "en": "Title play-offs"}, "mark": {"pt": "M", "en": "PO"}, "color": "blue"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "08/09", "end": "29/05"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 160,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "seeds": [4, 1, 3, 2],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "17/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 3, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "18/05", "end": "29/05"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   }
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["sur_first", "sur_second", {"db": "A Lower Division"}], "feeder": {"picks": 4, "b_teams": "never"}}
+}

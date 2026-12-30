@@ -1,0 +1,98 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "kos_cup",
+ "engine": "data",
+ "identity": {"db": "Kosovan Cup", "nation": "kos"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Jogos únicos até as quartas, semifinais em dois jogos, depois a final. O campeão vai à Liga Conferência.",
+  "en": "Single legs to the quarter-finals, two-legged semi-finals, then the final. The winner goes to the Conference League.",
+  "model": "cup_mixed",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Quantos jogos tem cada confronto não foi achado: aqui, jogo único.", "en": "How many matches each tie has was not found: here, a single match."},
+   {"pt": "As datas não foram achadas: aqui vão de 08/09 a 29/05.", "en": "The dates were not found: here they run from 08/09 to 29/05."}
+  ]
+ },
+ "new_competition": {"name": "Kosovan Cup", "short_name": "Kosovan Cup", "abbreviation": "KC", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 32, "prize_fund": 15000},
+ "dates": {"start": "08/09", "end": "29/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "16/12", "to": "31/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "17/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "kos_first", "class": 4}, {"from": "kos_second", "class": 3}, {"from": "kos_third", "order": "last_season", "count": 4, "class": 2}]
+}

@@ -1,0 +1,62 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "mex",
+ "playable": true,
+ "like": "arg",
+ "identity": {"db": "Mexico", "continent": "north_america"},
+ "about": {
+  "pt": "Temporada de julho a maio. Três divisões, de 18, 16 e 18 clubes. Também estão aqui: Campeão dos Campeões.",
+  "en": "The season goes from July to May. Three divisions, of 18, 16 and 18 clubs. Also here: Campeon de Campeones.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "A janela de inverno, de 1º de janeiro a 9 de fevereiro, é a de 2026/27; a de verão é a usual da confederação: a do país não foi procurada.",
+    "en": "The winter window, from 1 January to 9 February, is that of 2026/27; the summer one is the usual one of the confederation: that of the country was not looked up."
+   },
+   {
+    "pt": "Os cartões são como na Argentina do jogo original, o país mais parecido na temporada.",
+    "en": "Cards are as in Argentina in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {
+    "pt": "As divisões pedem 52 clubes: numa base com menos clubes do país, as de baixo jogam com os que sobram, ou descansam.",
+    "en": "The divisions need 52 clubs: in a database with fewer clubs from the country, the lower ones play with those left over, or rest."
+   },
+   {
+    "pt": "O limite de estrangeiros é o de 2025/26, nove no elenco e sete por jogo: o texto de 2026/27 não foi lido. Na regra os sete são os que estão em campo; aqui contam também os do banco.",
+    "en": "The limit on foreign players is that of 2025/26, nine in the squad and seven per match: the 2026/27 text was not read. In the rule the seven are those on the pitch; here those on the bench count too."
+   }
+  ]
+ },
+ "roles": {"top_league": "mex_first", "main_cup": null, "league_cup": null, "super_cup": "mex_super"},
+ "competitions": [{"id": "mex_first"}, {"id": "mex_second"}, {"id": "mex_third"}, {"id": "mex_super"}],
+ "season": {"start": "13/07", "start_weekday": null, "end": "02/06", "end_weekday": null, "end_day": "20/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "07/09", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "09/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": 9,
+  "non_eu_squad": null,
+  "foreigners_named": 7,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ }
+}

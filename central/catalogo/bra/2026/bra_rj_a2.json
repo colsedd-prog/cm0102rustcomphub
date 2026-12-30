@@ -1,0 +1,145 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_rj_a2",
+ "label": "Campeonato Carioca Série A2",
+ "about": {
+  "pt": "Segundo nível do Rio de Janeiro. Doze clubes jogam uma vez entre si, em 11 rodadas, que valem a Taça Santos Dumont. Os quatro primeiros vão às semifinais, em ida e volta, e na igualdade passam o 1º e o 2º. A final também é em ida e volta, com pênaltis. Só o campeão sobe. Joga também quem caiu da Série A em março, e os dois últimos caem para a Série B1 e a jogam ainda no mesmo ano.",
+  "en": "The second level in Rio de Janeiro. Twelve clubs meet once, in 11 rounds, for the Taça Santos Dumont. The first four go to the semi-finals, over two legs, and when level the 1st and the 2nd go through. The final has two legs too, with penalties. Only the champion goes up. The club relegated from Série A in March plays it too, and the last two go down to Série B1 and play it in the same year.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Estadual Série A2 2026 (FERJ), arts. 1 a 11",
+   "en": "Regulations of the 2026 Campeonato Estadual Série A2 (FERJ), arts. 1 to 11"
+  },
+  "not_as_real": [
+   {
+    "pt": "O 1º e o 2º, e na final o melhor da primeira fase, escolhem em qual jogo recebem; aqui o segundo jogo é na casa deles.",
+    "en": "The 1st and 2nd, and in the final the best club of the first stage, choose which match they host; here the second match is at their home."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o jogo paga na primeira divisão do estado.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the game pays in the state's top division."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Rio de Janeiro Série A2",
+  "db_aliases": ["Campeonato Carioca Série A2", "Carioca Série A2", "Campeonato Carioca da Série A2"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Rio de Janeiro Série A2", "short_name": "Rio Série A2", "abbreviation": "RJ2", "reputation": 6},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_reg_rio"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 12, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+  "tiebreaks_three": ["wins", "goal_difference", "goals_for", "fewest_cards", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_reg_rio",
+  "league_below": "bra_rj_b1"
+ },
+ "table": {"division": "bra_rj_a2", "clubs": 12, "label": "Taça Santos Dumont", "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "29/04", "end": "01/08"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "29/04", "year": 0, "weekday": "wed", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "seeds": [4, 1, 3, 2],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 50000, 20000]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "from": 2027,
+   "dates": {"start": "29/04", "end": "15/08"},
+   "rules": {"tiebreaks_three": null},
+   "calendar": {
+    "rounds": [
+     {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "03/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+    ]
+   }
+  }
+ ]
+}

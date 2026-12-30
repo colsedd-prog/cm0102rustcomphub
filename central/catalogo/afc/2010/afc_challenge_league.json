@@ -1,0 +1,122 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_challenge_league",
+ "about": {
+  "pt": "É a terceira copa da Ásia, para os campeões de 11 países menores. Eles formam três grupos, dois de quatro e um de três, em turno único e numa semana só de maio. Passam os três primeiros e o melhor segundo. A semifinal e a final são em jogo único num país só, em setembro: em 2010, em Mianmar. Não dá vaga nas outras copas.",
+  "en": "It is the third cup of Asia, for the champions of 11 smaller countries. They make three groups, two of four and one of three, which play each other once in a single week of May. The three winners and the best second go through. The semi-finals and the final are single matches in one country, in September: in 2010, in Myanmar. It gives no place in the other cups.",
+  "model": "cup_with_groups",
+  "regulation": "2010",
+  "not_as_real": [
+   {
+    "pt": "As sedes dos grupos são Bangladesh, Mianmar e Tajiquistão, na casa do clube de cada um; em 2010 o grupo do Tajiquistão também foi em Yangon.",
+    "en": "The group venues are Bangladesh, Myanmar and Tajikistan, at the home ground of each country's club; in 2010 the Tajikistan group was also played in Yangon."
+   },
+   {
+    "pt": "Na comparação dos segundos não se contavam os jogos contra o quarto do grupo; aqui contam.",
+    "en": "When comparing the second-placed teams, matches against the fourth-placed team of the group were not counted; here they count."
+   },
+   {
+    "pt": "Os três grupos foram em dias diferentes, de 9 a 16 de maio; aqui jogam nos mesmos dias. A fase final é sempre em Mianmar.",
+    "en": "The three groups were played on different days, from 9 to 16 May; here they play on the same days. The final stage is always in Myanmar."
+   },
+   {
+    "pt": "Os desempates dos grupos não foram encontrados: são os das outras copas da AFC.",
+    "en": "The group tie-breakers were not found: they are those of the other AFC cups."
+   },
+   {
+    "pt": "O clube de cada país é o de maior reputação, e não o campeão da liga.",
+    "en": "Each country's club is the one with the highest reputation, not the league champion."
+   },
+   {
+    "pt": "Os prêmios de 2010 não foram encontrados: são os de 2024/25, na proporção do fundo do jogo original.",
+    "en": "The 2010 prize money was not found: it is that of 2024/25, in proportion to the fund of the original game."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "AFC President's Cup", "nation": null, "confederation": "afc", "tier": 3, "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 41, "importance": 10, "stages": 3},
+ "rules": {"club_type": 2, "bench": 7, "subs": 3, "match_category": 8},
+ "table": {"clubs": 11, "prize_fund": 0},
+ "mark": true,
+ "hosts": {"editions": [{"year": null, "bids": [["Myanmar"]], "status": "fixed", "decision": null}]},
+ "dates": {"setup": "12/01", "start": "12/05", "end": "26/09"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 1],
+   "count": 3,
+   "size": [4, 4, 3],
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 1,
+   "match_category": 8,
+   "bits": 40,
+   "best_runners_up": 1,
+   "label_base": 1056,
+   "prize_on_entry": 8000,
+   "rounds": [
+    {"date": "12/05", "year": 0, "weekday": "wed", "slot": "evening", "value": "host", "tv": []},
+    {"date": "14/05", "year": 0, "weekday": "fri", "slot": "evening", "value": "host", "tv": []},
+    {"date": "16/05", "year": 0, "weekday": "sun", "slot": "evening", "value": "host", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "pots": [["table:1", "stage:0:1", "stage:1:1", "best:2:1"]],
+   "apart": ["group"],
+   "rounds": [
+    {
+     "draw": {"date": "01/09", "year": 0, "weekday": "wed"},
+     "match": {"date": "24/09", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 8,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [10000, 0, 0],
+     "venue": {"stadium": "Thuwunna Stadium", "aliases": ["Thuwunna", "Thuwunna Youth Training Center Stadium"], "town": "Yangon", "capacity": 50000}
+    },
+    {
+     "draw": {"date": "25/09", "year": 0, "weekday": "sat"},
+     "match": {"date": "26/09", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 82500, 41000],
+     "venue": {"stadium": "Thuwunna Stadium", "aliases": ["Thuwunna", "Thuwunna Youth Training Center Stadium"], "town": "Yangon", "capacity": 50000}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "Bangladesh"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Tajikistan"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Myanmar"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Kyrgyzstan"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Pakistan"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Turkmenistan"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Nepal"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Cambodia"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Bhutan"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Chinese Taipei"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Sri Lanka"}, "order": "reputation", "count": 1},
+  {"from": {"nation": ["Mongolia", "Afghanistan", "Laos", "Guam", "Macau", "Kyrgyzstan", "Myanmar", "Bangladesh"]}, "order": "reputation", "fill_to": 11}
+ ],
+ "deal": [{"shuffle_each": 3}, {"pots": 3}],
+ "variants": [],
+ "new_competition": {"name": "AFC President's Cup", "short_name": "President's Cup", "gender": "f", "abbreviation": "APC", "reputation": 5}
+}

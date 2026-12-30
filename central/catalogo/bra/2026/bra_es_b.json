@@ -1,0 +1,127 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_es_b",
+ "label": "Campeonato Capixaba Série B",
+ "about": {
+  "pt": "Segundo e último nível do Espírito Santo. São duas chaves regionais de cinco clubes, em turno e returno, com uma folga por rodada. Os dois primeiros de cada chave vão às semifinais, em ida e volta, o 1º de uma contra o 2º da outra. A final é um jogo só, na casa de quem tem a melhor campanha. A igualdade vai aos pênaltis. Os dois finalistas sobem, e ninguém cai.",
+  "en": "The second and last level in Espírito Santo. There are two regional groups of five clubs, home and away, with one club resting in each round. The first two of each group go to the semi-finals, over two legs, the 1st of one against the 2nd of the other. The final is one match at the ground of the club with the better record. A level tie goes to penalties. Both finalists go up, and nobody goes down.",
+  "model": "groups_and_finals",
+  "regulation": {"pt": "Regulamento do Capixabão Série B 2026 (FES), arts. 4 a 43", "en": "Regulamento do Capixabão Série B 2026 (FES), arts. 4 to 43"},
+  "prize_real": {
+   "pt": "Série B de 2026: R$ 45.000 ao campeão e R$ 30.000 ao vice.",
+   "en": "Série B 2026: R$ 45,000 to the champion and R$ 30,000 to the runner-up."
+  },
+  "not_as_real": [
+   {
+    "pt": "A final pode ser em dois jogos, conforme os finalistas; em 2026 foi um só.",
+    "en": "The final may be over two legs, depending on the finalists; in 2026 it was a single match."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Espírito Santo Série B",
+  "db_aliases": ["Campeonato Capixaba Série B", "Capixaba Série B", "Capixabão Série B", "Brazilian Campeonato Capixaba Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Espírito Santo Série B", "short_name": "Espírito Santo Série B", "abbreviation": "ES2", "reputation": 4},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_es_capixaba"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 10, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_es_capixaba",
+  "league_below": null
+ },
+ "table": {
+  "division": "bra_es_b",
+  "clubs": 5,
+  "order": "latitude",
+  "label": 1055,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "dates": {"start": "11/07", "end": "19/09"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 5, "places": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:0:2", "table:1", "table:2", "stage:0:1"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "31/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "14/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 6000, 4000]
+    }
+   ]
+  }
+ ]
+}

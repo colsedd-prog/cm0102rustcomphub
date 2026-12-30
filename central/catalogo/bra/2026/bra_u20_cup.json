@@ -1,0 +1,153 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_u20_cup",
+ "label": "Copa do Brasil Sub-20",
+ "about": {
+  "pt": "A copa do país para os times sub-20, de setembro a dezembro, com 64 deles em 2026. As duas primeiras fases são em jogo único; oitavas, quartas e semifinais são em ida e volta, e a final é um jogo só, na casa de quem tem a melhor campanha. O empate vai aos pênaltis. As vagas vêm dos campeonatos estaduais da categoria.",
+  "en": "The cup of the country for under-20 teams, from September to December, with 64 of them in 2026. The first two rounds are single matches; the round of 16, quarter-finals and semi-finals are over two legs, and the final is one match, at the team with the best record. A draw goes to penalties. The places come from the state championships of the category.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "Edição de 2026.", "en": "2026 edition."},
+  "not_as_real": [
+   {
+    "pt": "Joga quem tem time de base: os do banco de dados e os que a Copinha cria quando a carreira começa. Fica na opção \"Sub-20\", ao lado do Brasil na escolha das ligas.",
+    "en": "Played by clubs that have a youth team: those in the database and those that the Copinha creates when the career starts. It is under the \"Sub-20\" option, next to Brazil in the league selection."
+   },
+   {
+    "pt": "Entram os times dos 64 clubes mais conhecidos: os estaduais da categoria não são jogados.",
+    "en": "The teams of the 64 best-known clubs take part: the category's state championships are not played."
+   },
+   {
+    "pt": "Os cruzamentos de 2026 não foram encontrados: valem os de 2025, por proximidade até as oitavas e do melhor contra o pior das quartas em diante. O tamanho das regiões é nosso.",
+    "en": "The 2026 pairings were not found: those of 2025 apply, by proximity up to the round of 16 and best against worst from the quarter-finals on. The size of the regions is our own."
+   },
+   {"pt": "O campeão joga a Supercopa Sub-20, que não está aqui.", "en": "The champion plays the Supercopa Sub-20, which is not here."},
+   {
+    "pt": "O tamanho do banco e o número de substituições não foram encontrados: ficam os do profissional.",
+    "en": "The size of the bench and the number of substitutions were not found: those of the senior competition are kept."
+   }
+  ]
+ },
+ "engine": "data",
+ "teams": "youth",
+ "identity": {"db": "Brazilian Under 20 Cup", "db_aliases": ["Copa do Brasil Sub-20"], "nation": "bra", "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 5, "stages": 3},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "squad": {"age_rule": {"age": 20, "by": "year", "over": 0}},
+ "table": {"clubs": 64, "prize_fund": 0},
+ "dates": {"setup": "25/08", "start": "09/09", "end": "02/12"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "31/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 4, "longitude": 2}
+    },
+    {
+     "draw": {"date": "11/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "23/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 4, "longitude": 2}
+    },
+    {
+     "draw": {"date": "25/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 4}
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6", "table:7", "table:8"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "15/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "29/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "13/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": {"nation": "bra"}, "order": "reputation"}],
+ "new_competition": {"name": "Brazilian Under 20 Cup", "short_name": {"pt": "Copa Sub-20", "en": "Under 20 Cup"}, "abbreviation": "CU2", "reputation": 4}
+}

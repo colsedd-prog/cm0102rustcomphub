@@ -1,0 +1,193 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hol_cup",
+ "label": "KNVB Beker",
+ "engine": "data",
+ "about": {
+  "pt": "Noventa e três clubes em oito fases de jogo único, com prorrogação e pênaltis. As duas primeiras são só de amadores. Os 36 clubes das duas divisões entram na 3ª fase, a de 64 clubes. O sorteio é livre e decide quem joga em casa. A final foi em Roterdã, em maio, entre a última e a penúltima rodada da liga. O campeão ia à Liga Europa.",
+  "en": "Ninety-three clubs in eight rounds of one match, with extra time and penalties. The first two are of amateurs alone. The 36 clubs of the two divisions enter in the third round, the one of 64 clubs. The draw is open and says who plays at home. The final was in Rotterdam, in May, between the last two rounds of the league. The winner went to the Europa League.",
+  "model": "cup_single",
+  "regulation": "KNVB, 2010/11",
+  "not_as_real": [
+   {
+    "pt": "Os amadores vêm das divisões deles; aqui são sorteados entre os de maior reputação da base.",
+    "en": "The amateurs come from their own divisions; here they are drawn from the ones with the highest reputation in the database."
+   },
+   {
+    "pt": "Da 3ª fase às quartas de final cada uma leva três dias, e as semifinais, dois; aqui aquelas são numa terça e numa quarta-feira, e as semifinais, num dia só.",
+    "en": "From the 3rd stage to the quarter-finals each takes three days, and the semi-finals two; here the former are on a Tuesday and a Wednesday, and the semi-finals in a single day."
+   },
+   {
+    "pt": "Se o amador recebia o profissional não foi achado: aqui o mando é do sorteio.",
+    "en": "Whether the amateur side hosted the professional one was not found: here home advantage is drawn."
+   },
+   {"pt": "Sete no banco e três substituições: não conferido.", "en": "Seven on the bench and three substitutions: not checked."}
+  ]
+ },
+ "identity": {"db": "Dutch Amstel Cup", "db_aliases": ["Dutch Cup", "Dutch KNVB Cup", "Dutch KNVB Beker"], "nation": "hol", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {"regroup": null}},
+ "constructor": {"discipline": 15, "importance": 12, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 93, "prize_fund": 800000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "31/07", "year": 0, "weekday": "sat"},
+     "match": {"date": "18/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 200,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "19/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 210,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [54, 27, 52, 4],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "sat"},
+     "match": {"date": "22/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 259, 0],
+     "match_category": 4,
+     "teams": [64, 32, 37, 56],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 5, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 6, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 7, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "25/09", "year": 0, "weekday": "sat"},
+     "match": {"date": "10/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 259, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 5, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 6, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 7, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "13/11", "year": 0, "weekday": "sat"},
+     "match": {"date": "22/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 259, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "29/12", "year": 0, "weekday": "wed"},
+     "match": {"date": "26/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "29/01", "year": 1, "weekday": "sat"},
+     "match": {"date": "02/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "De Kuip", "aliases": ["Stadion Feijenoord", "Feijenoord Stadion", "Feyenoord Stadium"], "town": "Rotterdam", "capacity": 51117}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["hol_prm", "hol_first"], "exclude": "b_teams", "round": 3, "class": 0},
+  {
+   "from": {"nation": "hol", "outside_divisions": true},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 37,
+   "round": 3,
+   "class": 1
+  },
+  {
+   "from": {"nation": "hol", "outside_divisions": true},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 89,
+   "round": 2,
+   "class": 1
+  },
+  {
+   "from": {"nation": "hol", "outside_divisions": true},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 93,
+   "round": 1,
+   "class": 1
+  }
+ ],
+ "variants": [],
+ "presets": []
+}

@@ -1,0 +1,107 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "idn_second",
+ "engine": "data",
+ "identity": {"db": "Indonesian Second Division", "db_aliases": ["Indonesian Championship"], "nation": "idn"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Vinte clubes em dois grupos regionais de dez, ida e volta, de 11/09/2026 a 09/05/2027. As duas repescagens são em jogo único em campo neutro. Sobem 3. Caem 2.",
+  "en": "Twenty clubs in two regional groups of ten, home and away, 11/09/2026 to 09/05/2027. Both play-offs are single matches at a neutral venue. 3 go up. 2 go down.",
+  "model": "parallel_divisions",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {
+    "pt": "As vagas que não se dividem entre os grupos são de quem vence um mata-mata: a regra não foi achada.",
+    "en": "The places that are not split among the groups go to the winner of a knockout: the rule was not found."
+   },
+   {
+    "pt": "Os grupos são sorteados a cada temporada: não se achou como são montados.",
+    "en": "The groups are drawn every season: how they are made up was not found."
+   },
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Indonesian Second Division", "short_name": "Second Division", "abbreviation": "ISD", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 1},
+  "league_above": "idn_first",
+  "league_below": "idn_third",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "idn_second", "clubs": 10, "clubs_per": "group", "label": 1000, "order": "drawn", "prize_share": 250, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "11/09", "end": "09/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 10, "label": 1001, "legs": 2, "places": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 1}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["stage:0:2", "table:2"],
+   "seeds": [2, 1],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "13/05", "year": 1, "weekday": "thu"},
+     "match": {"date": "19/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 170,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "13/05", "end": "19/05"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

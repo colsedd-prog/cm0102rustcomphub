@@ -1,0 +1,184 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_sp_segunda",
+ "label": "Campeonato Paulista Segunda Divisão",
+ "about": {
+  "pt": "Quinto e último nível de São Paulo, para jogadores de até 23 anos. São 24 clubes em quatro grupos regionais de seis, em turno e returno, e os quatro primeiros de cada um seguem. Das oitavas à final tudo é em ida e volta, com o segundo jogo na casa de quem tem a melhor campanha e pênaltis na igualdade. Em cada fase o melhor pega o pior, o segundo melhor o segundo pior, e assim por diante. Os dois finalistas sobem para a Série A4, e ninguém cai.",
+  "en": "The fifth and last level in São Paulo, for players up to 23 years old. There are 24 clubs in four regional groups of six, home and away, and the first four of each go on. From the round of 16 to the final everything has two legs, the second at the ground of the club with the better record, with penalties when level. In each round the best meets the worst, the second best the second worst, and so on. Both finalists go up to Série A4, and nobody goes down.",
+  "model": "groups_and_finals",
+  "regulation": "Campeonato Paulista Segunda Divisão 2026 (FPF)",
+  "not_as_real": [
+   {
+    "pt": "Não li o regulamento: que o melhor pega o pior em cada fase eu deduzi dos jogos de 2026.",
+    "en": "I did not read the regulations: that the best plays the worst in each stage I deduced from the 2026 matches."
+   },
+   {
+    "pt": "Que os amarelos são zerados depois da primeira fase vem da regra das outras divisões do estado.",
+    "en": "That yellow cards are reset after the first stage comes from the rule of the state's other divisions."
+   },
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o jogo paga na primeira divisão do estado.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the game pays in the state's top division."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian São Paulo Segunda Divisão",
+  "db_aliases": ["Campeonato Paulista Segunda Divisão", "Paulista Segunda Divisão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian São Paulo Segunda Divisão", "short_name": "São Paulo Segunda", "abbreviation": "SP5", "reputation": 5},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_sp_a4"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 10, "stages": 7, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_sp_a4",
+  "league_below": null
+ },
+ "squad": {"age_rule": {"age": 23, "by": "year", "over": 0}},
+ "table": {
+  "division": "bra_sp_segunda",
+  "clubs": 6,
+  "order": "longitude",
+  "label": 1055,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "dates": {"start": "17/04", "end": "16/08"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 6, "places": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0}},
+  {"type": "league", "stage": 1, "phase": 0, "label": 1057, "size": 6, "places": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0}},
+  {"type": "league", "stage": 2, "phase": 0, "label": 1058, "size": 6, "places": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0}},
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 0,
+   "sides": [
+    "best:1-4:16", "best:1-4:1", "best:1-4:15", "best:1-4:2", "best:1-4:14", "best:1-4:3", "best:1-4:13", "best:1-4:4", "best:1-4:12", "best:1-4:5",
+    "best:1-4:11", "best:1-4:6", "best:1-4:10", "best:1-4:7", "best:1-4:9", "best:1-4:8"
+   ],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "21/06", "year": 0, "weekday": "sun"},
+     "match": {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:3:1", "stage:3:2", "stage:3:3", "stage:3:4", "stage:3:5", "stage:3:6", "stage:3:7", "stage:3:8"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "06/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 3,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:4:1", "stage:4:2", "stage:4:3", "stage:4:4"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 4,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:5:1", "stage:5:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "03/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 8000, 3000]
+    }
+   ]
+  }
+ ]
+}

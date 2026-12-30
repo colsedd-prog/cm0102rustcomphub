@@ -1,0 +1,115 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_al_b",
+ "label": "Campeonato Alagoano Série B",
+ "about": {
+  "pt": "Segunda divisão de Alagoas, de abril a maio, para times de até 23 anos, com no máximo cinco jogadores mais velhos em cada jogo. Seis clubes se enfrentam uma vez, em cinco rodadas, e os quatro primeiros vão às semifinais. Semifinais e final são em ida e volta, com pênaltis na igualdade. Só o campeão sobe, e ninguém cai.",
+  "en": "The second level in Alagoas, from April to May, for teams of players up to 23, with at most five older ones in each match. Six clubs meet once, in five rounds, and the first four go to the semi-finals. Semi-finals and final have two legs, with penalties when level. Only the champion goes up, and nobody goes down.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "Regulamento do Alagoano Série B 2026 (FAF), arts. 3 a 18", "en": "Regulamento do Alagoano Série B 2026 (FAF), arts. 3 to 18"},
+  "not_as_real": [
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {
+    "pt": "O jogo só aceita um limite de relacionados: com o da idade, o de estrangeiros não vale aqui.",
+    "en": "The game only accepts one limit on named players: with the age one, the foreign-player limit does not apply here."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12.", "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12."},
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Alagoas Série B",
+  "db_aliases": ["Campeonato Alagoano Série B", "Campeonato Alagoano Segunda Divisão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_al_alagoano"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_al_alagoano",
+  "league_below": null
+ },
+ "squad": {"age_rule": {"age": 23, "by": "year", "over": 5}},
+ "table": {"division": "bra_al_b", "clubs": 6, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "04/04", "end": "30/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "03/05", "year": 0, "weekday": "sun"},
+     "match": {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "17/05", "year": 0, "weekday": "sun"},
+     "match": {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 10000, 5000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Alagoas Série B", "short_name": "Alagoas Série B", "abbreviation": "AL2", "reputation": 3}
+}

@@ -1,0 +1,266 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "nir",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Northern Ireland",
+  "key": "KEY_NATION_NORTHERN_IRELAND",
+  "key_text": "NORTHERN_IRELAND",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "nir_prm",
+  "main_cup": "nir_cup",
+  "league_cup": null,
+  "super_cup": "nir_charity"
+ },
+ "competitions": [
+  {
+   "id": "nir_prm"
+  },
+  {
+   "id": "nir_first"
+  },
+  {
+   "id": "nir_cup"
+  },
+  {
+   "id": "nir_lge_cup"
+  },
+  {
+   "id": "nir_charity"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 5
+ },
+ "season": {
+  "start": "12/08",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "05/05",
+  "end_weekday": "sat",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "12/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "08/05",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 16,
+  "windows": [
+   {
+    "open": "06/05",
+    "open_moves_to": "sun",
+    "close": "20/03",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "month_plus_3_clamped",
+  "free_transfer": true,
+  "work_permit": "db_region_uk_and_ireland",
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 30,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "listed",
+   "competitions": [
+    "nir_cup",
+    "nir_lge_cup",
+    {
+     "db": "Northern Irish Gold Cup"
+    }
+   ],
+   "code": 1
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": [
+   "eng",
+   "sco",
+   "wel",
+   "nir",
+   "ire"
+  ],
+  "naturalisation": {
+   "years": 5,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 3,
+  "subs_used": 3,
+  "subs_source": "nir_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "northern_ireland",
+   "rule_set": 36,
+   "scale": 5,
+   "slot": "league",
+   "rules": {
+    "league": 36,
+    "cup": 255,
+    "continental": 1
+   },
+   "mode": "points",
+   "params": {
+    "booking_points": 4,
+    "when": "highest_crossed",
+    "bans": [
+     {
+      "at": 20,
+      "matches": 1
+     },
+     {
+      "at": 32,
+      "matches": 2
+     },
+     {
+      "at": 42,
+      "matches": 4
+     },
+     {
+      "at": 51,
+      "matches": 6,
+      "take_off": "all"
+     }
+    ],
+    "then": null,
+    "amount": "at_ban",
+    "starts": {
+     "from_today": "mon"
+    },
+    "red": {
+     "matches": 1,
+     "offence_ban": null,
+     "points": {
+      "by_bookings": [
+       0,
+       12,
+       0
+      ]
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear_points",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ed14",
+    "constructor": "0x7e0af0",
+    "source": "ruling_body/rb_northern_ireland.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": true,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true
+ },
+ "key_row": 23,
+ "exe": {
+  "key": "0x9cf3e4",
+  "create": "0x835c90",
+  "create_fn": "create_northern_irish_comps",
+  "create_spec": "NORTHERN_IRISH_COMPS",
+  "setup_row": "0x3546",
+  "transfer_rules": "0x7936d0",
+  "transfer_rules_slot": 16
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "01/02",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "24/06",
+     "end": "05/06"
+    }
+   }
+  },
+  {
+   "name": "ni_to_austria",
+   "label": "N. Ireland to Austria",
+   "patch": {
+    "identity": {
+     "db": "Austria"
+    }
+   },
+   "note": "the Northern Irish Premier, First and Cup are built on the Austrian rows; League Cup and Charity Shield not built"
+  }
+ ],
+ "status": "complete"
+}

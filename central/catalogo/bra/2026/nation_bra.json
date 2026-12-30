@@ -1,0 +1,379 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "bra",
+ "about": {
+  "pt": "O Brasil joga de janeiro a dezembro. O ano abre com a Supercopa e os campeonatos dos 27 estados, que valem vagas na Série D, nas copas regionais e na Copa do Brasil do ano seguinte. As quatro séries do Campeonato Brasileiro e a Copa do Brasil enchem o resto do ano: sobem e caem quatro entre as Séries A, B e C, e a Série D é formada de novo todo ano. Um clube relaciona até nove estrangeiros por jogo (oito em 2027, e um a menos por ano até cinco em 2030; no Goiano são cinco, na Série A2 do Rio, sete, e no Cearense não há limite) e tem quantos quiser no elenco. A cada três cartões amarelos o jogador fica fora de um jogo. O mercado abre de 5 de janeiro a 3 de março e de 20 de julho a 11 de setembro.",
+  "en": "Brazil plays from January to December. The year opens with the Supercopa and the championships of the 27 states, which give places in the next Série D, regional cups and Copa do Brasil. The four divisions of the national championship and the Copa do Brasil fill the rest of the year: four clubs go up and down between Séries A, B and C, and Série D is made up again every year. A club names up to nine foreigners for a match (eight in 2027, and one less each year down to five in 2030; five in the Goiano, seven in Rio's Série A2, and no limit in the Cearense) and has as many as it likes in the squad. Every three yellow cards keep a player out of one match. The market is open from 5 January to 3 March and from 20 July to 11 September.",
+  "regulation": {
+   "pt": "CBF, temporada de 2026; estrangeiros de 2027 a 2030 pela decisão dos clubes de setembro de 2026.",
+   "en": "CBF, 2026 season; foreigners from 2027 to 2030 per the clubs' decision of September 2026."
+  },
+  "not_as_real": [
+   {
+    "pt": "Os cartões do campeonato e da copa de um mesmo estado se somam; na realidade cada competição conta os seus.",
+    "en": "Cards in the championship and the cup of the same state are added together; in reality each competition counts its own."
+   },
+   {
+    "pt": "A temporada do jogo vira em 3 de janeiro: só a Copinha, montada em dezembro, começa antes disso.",
+    "en": "The game's season rolls over on 3 January: only the Copinha, set up in December, starts before that."
+   },
+   {
+    "pt": "O limite de jogos na Série A para quem troca de clube no meio do ano não existe: quem já jogou uma competição não a joga por outro clube, como no jogo original.",
+    "en": "The limit on Série A matches for a player who changes club mid-year does not exist: someone who has already played a competition does not play it for another club, as in the original game."
+   },
+   {
+    "pt": "De 2027 em diante a lista de inscritos se divide entre o elenco principal e os sub-23; o jogo não tem essa divisão.",
+    "en": "From 2027 on, the list of registered players is split between the main squad and the under-23s; the game has no such split."
+   },
+   {
+    "pt": "As competições sub-20 ficam na opção \"Sub-20\", ao lado do Brasil na escolha das ligas. A Copinha cria os times de base que a base não tem, e a Copa do Brasil Sub-20 joga com eles; os dois Brasileiros Sub-20 ainda pedem uma base com os times nas divisões deles.",
+    "en": "The under-20 competitions are under the \"Sub-20\" option, next to Brazil in the league selection. The Copinha creates the youth teams that the database lacks, and the Copa do Brasil Sub-20 is played with them; the two Brazilian Under-20 championships still need a database with the teams in their divisions."
+   }
+  ]
+ },
+ "identity": {"db": "Brazil", "key": "KEY_NATION_BRAZIL", "key_text": "BRAZIL", "continent": "south_america"},
+ "roles": {"top_league": "bra_nat_first", "main_cup": "bra_cup", "league_cup": null, "super_cup": "bra_champ_cup"},
+ "competitions": [
+  {"id": "bra_nat_first"},
+  {"id": "bra_nat_second"},
+  {"id": "bra_nat_third"},
+  {"id": "bra_reg_bahia"},
+  {"id": "bra_reg_central"},
+  {"id": "bra_reg_gaucho"},
+  {"id": "bra_reg_goias"},
+  {"id": "bra_reg_minas_gerais"},
+  {"id": "bra_reg_north"},
+  {"id": "bra_reg_northeast"},
+  {"id": "bra_reg_parana"},
+  {"id": "bra_reg_pern"},
+  {"id": "bra_reg_rio"},
+  {"id": "bra_reg_santa"},
+  {"id": "bra_reg_sp"},
+  {"id": "bra_cup"},
+  {"id": "bra_champ_cup"},
+  {"id": "bra_nat_fourth"},
+  {"id": "bra_copa_do_nordeste"},
+  {"id": "bra_copa_norte"},
+  {"id": "bra_copa_centro_oeste"},
+  {"id": "bra_copa_verde"},
+  {"id": "bra_copa_sul_sudeste"},
+  {"id": "bra_copinha", "extra_division": true},
+  {"id": "bra_u20_league", "extra_division": true},
+  {"id": "bra_u20_league_b", "extra_division": true},
+  {"id": "bra_u20_cup", "extra_division": true},
+  {"id": "bra_ac_acreano"},
+  {"id": "bra_ac_b"},
+  {"id": "bra_al_alagoano"},
+  {"id": "bra_al_b"},
+  {"id": "bra_al_copa_alagoas"},
+  {"id": "bra_am_amazonense"},
+  {"id": "bra_am_b"},
+  {"id": "bra_ap_amapaense"},
+  {"id": "bra_ap_b"},
+  {"id": "bra_ba_b"},
+  {"id": "bra_ce_b"},
+  {"id": "bra_ce_c"},
+  {"id": "bra_ce_cearense"},
+  {"id": "bra_ce_taca_fares_lopes"},
+  {"id": "bra_df_b"},
+  {"id": "bra_df_brasiliense"},
+  {"id": "bra_es_b"},
+  {"id": "bra_es_capixaba"},
+  {"id": "bra_es_copa_espirito_santo"},
+  {"id": "bra_go_acesso"},
+  {"id": "bra_go_terceira"},
+  {"id": "bra_ma_b"},
+  {"id": "bra_ma_maranhense"},
+  {"id": "bra_mg_modulo_ii"},
+  {"id": "bra_mg_segunda"},
+  {"id": "bra_mg_trofeu_inconfidencia"},
+  {"id": "bra_ms_b"},
+  {"id": "bra_ms_copa_ms"},
+  {"id": "bra_ms_sulmatogrossense"},
+  {"id": "bra_mt_copa_fmf"},
+  {"id": "bra_mt_matogrossense"},
+  {"id": "bra_mt_segunda"},
+  {"id": "bra_pa_a2"},
+  {"id": "bra_pa_a3"},
+  {"id": "bra_pa_copa_grao_para"},
+  {"id": "bra_pa_paraense"},
+  {"id": "bra_pb_copa_paraiba"},
+  {"id": "bra_pb_paraibano"},
+  {"id": "bra_pb_segunda"},
+  {"id": "bra_pb_terceira"},
+  {"id": "bra_pe_primeiro_turno"},
+  {"id": "bra_pi_b"},
+  {"id": "bra_pi_piauiense"},
+  {"id": "bra_pr_copa_parana"},
+  {"id": "bra_pr_segunda"},
+  {"id": "bra_pr_terceira"},
+  {"id": "bra_rj_a2"},
+  {"id": "bra_rj_b1"},
+  {"id": "bra_rj_b2"},
+  {"id": "bra_rj_c"},
+  {"id": "bra_rj_copa_rio"},
+  {"id": "bra_rn_potiguar"},
+  {"id": "bra_rn_segunda"},
+  {"id": "bra_ro_b"},
+  {"id": "bra_ro_rondoniense"},
+  {"id": "bra_rr_roraimense"},
+  {"id": "bra_rs_a2"},
+  {"id": "bra_rs_b"},
+  {"id": "bra_rs_copa_fgf"},
+  {"id": "bra_sc_b"},
+  {"id": "bra_sc_c"},
+  {"id": "bra_sc_copa_santa_catarina"},
+  {"id": "bra_se_a2"},
+  {"id": "bra_se_copa_governo"},
+  {"id": "bra_se_sergipano"},
+  {"id": "bra_sp_a2"},
+  {"id": "bra_sp_a3"},
+  {"id": "bra_sp_a4"},
+  {"id": "bra_sp_copa_paulista"},
+  {"id": "bra_sp_segunda"},
+  {"id": "bra_to_segunda"},
+  {"id": "bra_to_tocantinense"}
+ ],
+ "lower_divisions_name": {"pt": "Sub-20", "en": "Under 20"},
+ "menu": [
+  {"comp": "bra_nat_first", "label": "Série A"},
+  {"comp": "bra_nat_second", "label": "Série B"},
+  {"comp": "bra_nat_third", "label": "Série C"},
+  {"comp": "bra_nat_fourth", "label": "Série D"},
+  "-",
+  {"comp": "bra_cup", "label": "Copa do Brasil"},
+  {"comp": "bra_champ_cup", "label": "Supercopa do Brasil"},
+  {
+   "menu": {"pt": "Copas regionais", "en": "Regional cups"},
+   "items": ["bra_copa_do_nordeste", "bra_copa_sul_sudeste", "bra_copa_norte", "bra_copa_centro_oeste", "bra_copa_verde"]
+  },
+  {
+   "menu": {"pt": "Campeonatos estaduais", "en": "State championships"},
+   "items": [
+    {"menu": "Campeonato Acreano", "items": [{"comp": "bra_ac_acreano", "label": "Série A"}, {"comp": "bra_ac_b", "label": "Série B"}]},
+    {"menu": "Campeonato Alagoano", "items": [{"comp": "bra_al_alagoano", "label": "Série A"}, {"comp": "bra_al_b", "label": "Série B"}]},
+    {"menu": "Campeonato Amapaense", "items": [{"comp": "bra_ap_amapaense", "label": "Série A"}, {"comp": "bra_ap_b", "label": "Série B"}]},
+    {"menu": "Campeonato Amazonense", "items": [{"comp": "bra_am_amazonense", "label": "Série A"}, {"comp": "bra_am_b", "label": "Série B"}]},
+    {"menu": "Campeonato Baiano", "items": [{"comp": "bra_reg_bahia", "label": "Série A"}, {"comp": "bra_ba_b", "label": "Série B"}]},
+    {"menu": "Campeonato Brasiliense", "items": [{"comp": "bra_df_brasiliense", "label": "Série A"}, {"comp": "bra_df_b", "label": "Série B"}]},
+    {"menu": "Campeonato Capixaba", "items": [{"comp": "bra_es_capixaba", "label": "Série A"}, {"comp": "bra_es_b", "label": "Série B"}]},
+    {
+     "menu": "Campeonato Carioca",
+     "items": [
+      {"comp": "bra_reg_rio", "label": "Série A"},
+      {"comp": "bra_rj_a2", "label": "Série A2"},
+      {"comp": "bra_rj_b1", "label": "Série B1"},
+      {"comp": "bra_rj_b2", "label": "Série B2"},
+      {"comp": "bra_rj_c", "label": "Série C"}
+     ]
+    },
+    {
+     "menu": "Campeonato Catarinense",
+     "items": [{"comp": "bra_reg_santa", "label": "Série A"}, {"comp": "bra_sc_b", "label": "Série B"}, {"comp": "bra_sc_c", "label": "Série C"}]
+    },
+    {
+     "menu": "Campeonato Cearense",
+     "items": [{"comp": "bra_ce_cearense", "label": "Série A"}, {"comp": "bra_ce_b", "label": "Série B"}, {"comp": "bra_ce_c", "label": "Série C"}]
+    },
+    {
+     "menu": "Campeonato Gaúcho",
+     "items": [{"comp": "bra_reg_gaucho", "label": "Série A"}, {"comp": "bra_rs_a2", "label": "Série A2"}, {"comp": "bra_rs_b", "label": "Série B"}]
+    },
+    {
+     "menu": "Campeonato Goiano",
+     "items": [
+      {"comp": "bra_reg_goias", "label": "1ª Divisão"},
+      {"comp": "bra_go_acesso", "label": "Divisão de Acesso"},
+      {"comp": "bra_go_terceira", "label": "3ª Divisão"}
+     ]
+    },
+    {"menu": "Campeonato Maranhense", "items": [{"comp": "bra_ma_maranhense", "label": "Série A"}, {"comp": "bra_ma_b", "label": "Série B"}]},
+    {"menu": "Campeonato Mato-Grossense", "items": [{"comp": "bra_mt_matogrossense", "label": "1ª Divisão"}, {"comp": "bra_mt_segunda", "label": "2ª Divisão"}]},
+    {
+     "menu": "Campeonato Mineiro",
+     "items": [
+      {"comp": "bra_reg_minas_gerais", "label": "Módulo I"},
+      {"comp": "bra_mg_modulo_ii", "label": "Módulo II"},
+      {"comp": "bra_mg_segunda", "label": "2ª Divisão"}
+     ]
+    },
+    {
+     "menu": "Campeonato Paraense",
+     "items": [{"comp": "bra_pa_paraense", "label": "Série A1"}, {"comp": "bra_pa_a2", "label": "Série A2"}, {"comp": "bra_pa_a3", "label": "Série A3"}]
+    },
+    {
+     "menu": "Campeonato Paraibano",
+     "items": [
+      {"comp": "bra_pb_paraibano", "label": "1ª Divisão"},
+      {"comp": "bra_pb_segunda", "label": "2ª Divisão"},
+      {"comp": "bra_pb_terceira", "label": "3ª Divisão"}
+     ]
+    },
+    {
+     "menu": "Campeonato Paranaense",
+     "items": [
+      {"comp": "bra_reg_parana", "label": "1ª Divisão"},
+      {"comp": "bra_pr_segunda", "label": "2ª Divisão"},
+      {"comp": "bra_pr_terceira", "label": "3ª Divisão"}
+     ]
+    },
+    {
+     "menu": "Campeonato Paulista",
+     "items": [
+      {"comp": "bra_reg_sp", "label": "Série A1"},
+      {"comp": "bra_sp_a2", "label": "Série A2"},
+      {"comp": "bra_sp_a3", "label": "Série A3"},
+      {"comp": "bra_sp_a4", "label": "Série A4"},
+      {"comp": "bra_sp_segunda", "label": "2ª Divisão"}
+     ]
+    },
+    {"menu": "Campeonato Pernambucano", "items": [{"comp": "bra_reg_pern", "label": "2º turno"}, {"comp": "bra_pe_primeiro_turno", "label": "1º turno"}]},
+    {"menu": "Campeonato Piauiense", "items": [{"comp": "bra_pi_piauiense", "label": "Série A"}, {"comp": "bra_pi_b", "label": "Série B"}]},
+    {"menu": "Campeonato Potiguar", "items": [{"comp": "bra_rn_potiguar", "label": "1ª Divisão"}, {"comp": "bra_rn_segunda", "label": "2ª Divisão"}]},
+    {"menu": "Campeonato Rondoniense", "items": [{"comp": "bra_ro_rondoniense", "label": "1ª Divisão"}, {"comp": "bra_ro_b", "label": "2ª Divisão"}]},
+    {"comp": "bra_rr_roraimense", "label": "Campeonato Roraimense"},
+    {"menu": "Campeonato Sergipano", "items": [{"comp": "bra_se_sergipano", "label": "Série A1"}, {"comp": "bra_se_a2", "label": "Série A2"}]},
+    {"menu": "Campeonato Sul-Mato-Grossense", "items": [{"comp": "bra_ms_sulmatogrossense", "label": "Série A"}, {"comp": "bra_ms_b", "label": "Série B"}]},
+    {"menu": "Campeonato Tocantinense", "items": [{"comp": "bra_to_tocantinense", "label": "1ª Divisão"}, {"comp": "bra_to_segunda", "label": "2ª Divisão"}]}
+   ]
+  },
+  {
+   "menu": {"pt": "Copas estaduais", "en": "State cups"},
+   "items": [
+    {"comp": "bra_al_copa_alagoas", "label": "Copa Alagoas"},
+    {"comp": "bra_es_copa_espirito_santo", "label": "Copa Espírito Santo"},
+    {"comp": "bra_rs_copa_fgf", "label": "Copa FGF (RS)"},
+    {"comp": "bra_mt_copa_fmf", "label": "Copa FMF (MT)"},
+    {"comp": "bra_se_copa_governo", "label": "Copa Governo do Estado (SE)"},
+    {"comp": "bra_pa_copa_grao_para", "label": "Copa Grão-Pará"},
+    {"comp": "bra_ms_copa_ms", "label": "Copa MS"},
+    {"comp": "bra_pb_copa_paraiba", "label": "Copa Paraíba"},
+    {"comp": "bra_pr_copa_parana", "label": "Copa Paraná"},
+    {"comp": "bra_sp_copa_paulista", "label": "Copa Paulista"},
+    {"comp": "bra_rj_copa_rio", "label": "Copa Rio"},
+    {"comp": "bra_sc_copa_santa_catarina", "label": "Copa Santa Catarina"},
+    {"comp": "bra_ce_taca_fares_lopes", "label": "Taça Fares Lopes (CE)"},
+    {"comp": "bra_mg_trofeu_inconfidencia", "label": "Troféu Inconfidência (MG)"}
+   ]
+  },
+  {
+   "menu": {"pt": "Sub-20", "en": "Under 20"},
+   "items": [
+    {"comp": "bra_copinha", "label": "Copa São Paulo (Copinha)"},
+    {"comp": "bra_u20_league", "label": {"pt": "Brasileiro Sub-20 Série A", "en": "Under 20 Série A"}},
+    {"comp": "bra_u20_league_b", "label": {"pt": "Brasileiro Sub-20 Série B", "en": "Under 20 Série B"}},
+    {"comp": "bra_u20_cup", "label": {"pt": "Copa do Brasil Sub-20", "en": "Under 20 Copa do Brasil"}}
+   ]
+  }
+ ],
+ "season": {
+  "start": "04/01",
+  "start_weekday": null,
+  "start_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "end": "14/12",
+  "end_weekday": "sun",
+  "end_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "end_day": "03/01",
+  "season_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": true,
+  "unselected": {
+   "start": "04/01",
+   "start_next_year": true,
+   "start_weekday": null,
+   "end": "14/12",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "01/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 4,
+  "windows": [
+   {"open": "05/01", "open_moves_to": null, "close": "03/03", "close_moves_to": null},
+   {"open": "20/07", "open_moves_to": null, "close": "11/09", "close_moves_to": null}
+  ],
+  "loans": {"mode": "always"},
+  "loan_end": "any_time",
+  "loan_period": "month_plus_3",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": {"reserve": null, "default": 9},
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "every_competition", "except": ["friendly", "reserve"], "code": 4},
+  "late_signing": null,
+  "contract_type_5_plays": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "brazil_national",
+   "rule_set": 6,
+   "scale": 5,
+   "slot": "league",
+   "rules": {"league": 6, "cup": 7, "continental": 2},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1, "take_off": 3},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 7, "from_red": 2}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "regional",
+   "name": "brazil_regional",
+   "rule_set": 7,
+   "scale": 5,
+   "slot": "cup",
+   "rules": {"league": 6, "cup": 7, "continental": 2},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1, "take_off": 3},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 7, "from_red": 2}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "callups_ignored": true
+ },
+ "key_row": 11,
+ "variants": [
+  {"from": 2026, "squad": {"foreigners_named": {"bra_rj_a2": 7, "bra_reg_goias": 5, "bra_ce_cearense": null}}},
+  {"from": 2027, "until": 2027, "squad": {"foreigners_named": {"reserve": null, "default": 8}}},
+  {"from": 2028, "until": 2028, "squad": {"foreigners_named": {"reserve": null, "default": 7}}},
+  {"from": 2029, "until": 2029, "squad": {"foreigners_named": {"reserve": null, "bra_rj_a2": 6, "default": 6}}},
+  {"from": 2030, "squad": {"foreigners_named": {"reserve": null, "bra_rj_a2": 5, "default": 5}}}
+ ]
+}

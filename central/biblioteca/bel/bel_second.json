@@ -1,0 +1,598 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bel_second",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Belgian Second Division",
+  "nation": "bel",
+  "roles": []
+ },
+ "class": {
+  "type": "league",
+  "class": "BelSecond",
+  "modes": {
+   "turnover": "pyramid_chain",
+   "format": "periods"
+  }
+ },
+ "constructor": {
+  "year": "game",
+  "discipline": 4,
+  "importance": 20,
+  "stages": 4,
+  "ground_capacity": null,
+  "ground_seated": null
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 4,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 67,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": [
+   "wins",
+   "goal_difference",
+   "goals_for"
+  ],
+  "promotion": {
+   "direct": 1,
+   "playoff_up": 0,
+   "playoff_down": 1,
+   "relegated": 2
+  },
+  "league_above": "bel_first",
+  "league_below": "bel_third"
+ },
+ "table": {
+  "division": "bel_second",
+  "clubs": 18,
+  "prize_share": 10000,
+  "tv": 40000,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "23/08",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "30/08",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "03/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "10/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "24/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "01/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "10/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "07/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "14/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "21/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/05",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "rounds_from_main": [
+    1,
+    10
+   ],
+   "places": {
+    "direct": 0,
+    "playoff_up": 1,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "importance": 0,
+   "bits": 2,
+   "label": 1081,
+   "winner": {
+    "qualifies": "playoff_up"
+   }
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "rounds_from_main": [
+    11,
+    22
+   ],
+   "places": {
+    "direct": 0,
+    "playoff_up": 1,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "importance": 0,
+   "bits": 2,
+   "label": 1082,
+   "winner": {
+    "qualifies": "playoff_up"
+   }
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "rounds_from_main": [
+    23,
+    34
+   ],
+   "places": {
+    "direct": 0,
+    "playoff_up": 1,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "importance": 0,
+   "bits": 2,
+   "label": 1083,
+   "winner": {
+    "qualifies": "playoff_up"
+   }
+  },
+  {
+   "type": "league",
+   "rounds": [
+    {
+     "date": "13/05",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "17/05",
+     "year": 1,
+     "weekday": "thu",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "20/05",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "24/05",
+     "year": 1,
+     "weekday": "thu",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "27/05",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "31/05",
+     "year": 1,
+     "weekday": "thu",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "label": 160,
+   "stage": 3,
+   "sides": [
+    "table:playoff_up:1",
+    "table:playoff_up:2",
+    "table:playoff_up:3",
+    "table:playoff_up:4"
+   ],
+   "fill_to": 4,
+   "phase": 1,
+   "decides": "promotion",
+   "legs": 2,
+   "places": {
+    "direct": 1,
+    "playoff_up": 0,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "bits": 34,
+   "importance": 20,
+   "records": {
+    "losers": false
+   }
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "08/05",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "14/05",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "evening"
+     },
+     "home": 40,
+     "name": 120,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 5,
+     "teams": [
+      6,
+      3,
+      6,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "15/05",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "21/05",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "evening"
+     },
+     "home": 40,
+     "name": 130,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 5,
+     "teams": [
+      4,
+      2,
+      1,
+      6
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "22/05",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "28/05",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "evening"
+     },
+     "home": 40,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 5,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "label": 1106,
+   "stage": 4,
+   "made": false
+  }
+ ],
+ "entrants": [],
+ "exe": {
+  "id": "0x9cf5a0",
+  "key": "KEY_CLUB_COMP_BELGIAN_SECOND_DIVISION",
+  "constructor": "0x41f030",
+  "size": "0xf9",
+  "turnover": "0x41ff50",
+  "rules": "0x41fea0",
+  "table": "0x41fd70",
+  "calendar": "0x41f340",
+  "routines": {
+   "BelSecond::BelSecond": "0x41f030",
+   "BelSecond::scalar_deleting_destructor": "0x41f260",
+   "BelSecond::~BelSecond": "0x41f280",
+   "BelSecond::create_schedule": "0x41f340",
+   "BelSecond::create_table": "0x41fd70",
+   "BelSecond::set_up_rules": "0x41fea0",
+   "BelSecond::start_new_season": "0x41ff50",
+   "BelSecond::add_result": "0x420110",
+   "BelSecond::advance_stage": "0x4201a0",
+   "BelSecond::create_playoff_group": "0x420230",
+   "BelSecond::create_period_stage": "0x4204d0",
+   "BelSecond::update_positions_and_status": "0x420680",
+   "BelSecond::update_staff_records_for_status": "0x420790",
+   "BelSecond::build_fate_news_text": "0x4209c0",
+   "BelSecond::send_period_winner_news": "0x420ca0",
+   "BelSecond::set_club_progress": "0x420d40",
+   "BelSecond::load_extra_data": "0x420e30",
+   "BelSecond::save_extra_data": "0x420e90"
+  },
+  "vtable": "0x9679f4",
+  "source": "0x989b54"
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete",
+ "records": {
+  "qualified": [
+   0,
+   160,
+   45
+  ]
+ }
+}

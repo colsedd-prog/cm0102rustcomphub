@@ -1,0 +1,125 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "lie_cup",
+ "engine": "data",
+ "identity": {"db": "Liechtenstein Cup", "db_aliases": ["Liechtensteiner Cup", "Liechtenstein Football Cup"], "nation": "sui"},
+ "class": {"type": "cup"},
+ "optional": true,
+ "about": {
+  "pt": "A copa de um país de sete clubes, que jogam o campeonato suíço: esta é a única competição só deles, e o campeão vai à Conference League. São jogos únicos, com prorrogação e pênaltis no empate, e até a semifinal joga em casa o clube da divisão mais baixa. Os quatro mais fortes entram só nas quartas de final. A final é em Vaduz, em maio.",
+  "en": "The cup of a country of seven clubs, which play in the Swiss leagues: this is the only competition of their own, and the winner goes to the Conference League. The matches are single ones, with extra time and penalties after a draw, and up to the semi-final the club of the lower division is at home. The four strongest come in only at the quarter-finals. The final is in Vaduz, in May.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "São 18 equipes, porque os clubes inscrevem também os segundos e terceiros times; aqui são os sete clubes. Com tão poucos, as duas primeiras fases somem, a copa começa nas quartas, e um dos mais fortes espera na semifinal.",
+    "en": "There are 18 teams, because clubs also enter their second and third teams; here it is the seven clubs. With so few, the first two stages disappear, the cup starts at the quarter-finals, and one of the strongest waits in the semi-final."
+   },
+   {
+    "pt": "O critério de quem espera nas quartas não foi achado: aqui são sempre os quatro de 2026/27, Vaduz, Eschen-Mauren, Balzers e Ruggell.",
+    "en": "The criterion for who waits in the quarter-finals was not found: here it is always the four of 2026/27, Vaduz, Eschen-Mauren, Balzers and Ruggell."
+   },
+   {"pt": "O dia da final não foi achado: aqui é 05/05, como em 2026.", "en": "The day of the final was not found: here it is 05/05, as in 2026."},
+   {
+    "pt": "Os cartões da copa contam à parte, e a suspensão vem a cada dois jogos com amarelo, a regra simples do jogo: a do regulamento não foi achada.",
+    "en": "The cup's cards are counted separately, and suspension comes every two matches with a yellow, the game's simple rule: the one in the regulations was not found."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições, como na Bundesliga da Áustria: nesta competição não foram conferidos.",
+    "en": "A bench of nine and five substitutions, as in the Austrian Bundesliga: they were not checked for this competition."
+   },
+   {
+    "pt": "O prêmio é uma estimativa pelo tamanho da copa em 2001: não se achou quanto ela paga hoje.",
+    "en": "The prize money is an estimate from the size of the cup in 2001: how much it pays today was not found."
+   }
+  ]
+ },
+ "new_competition": {"name": "Liechtenstein Cup", "short_name": "Liechtenstein Cup", "abbreviation": "LIC", "reputation": 2},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 10000},
+ "dates": {"start": "06/08", "end": "05/05"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/08", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [null, null, null, null],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [null, null, null, null],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [null, null, null, null],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "12/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [1, 3, 0],
+     "match_category": 6,
+     "teams": [null, null, null, null],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "05/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "venue": {"stadium": "Rheinpark Stadion", "aliases": ["Rheinpark Stadion Vaduz"]},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [null, null, null, null],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [{"name": "FC Schaan", "guest": true}, {"name": "FC Triesen", "guest": true}, {"name": "FC Triesenberg", "aliases": ["Triesenberg"], "guest": true}],
+   "round": 1,
+   "class": 1
+  },
+  {
+   "clubs": [
+    {"name": "FC Ruggell", "guest": true},
+    {"name": "FC Balzers", "guest": true},
+    {"name": "USV Eschen/Mauren", "aliases": ["USV Eschen-Mauren"], "guest": true}
+   ],
+   "round": 3,
+   "class": 2
+  },
+  {"clubs": [{"name": "FC Vaduz", "guest": true}], "round": 3, "class": 3}
+ ]
+}

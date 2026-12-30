@@ -1,0 +1,436 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_copinha",
+ "label": "Copa São Paulo de Futebol Júnior",
+ "about": {
+  "pt": "A Copinha abre o ano do futebol brasileiro: 128 times de base em janeiro, em 32 grupos de quatro, cada grupo inteiro numa cidade do estado de São Paulo. Os quatro se enfrentam uma vez e passam os dois primeiros. Daí em diante é mata-mata em jogo único, de 64 times até a final, com pênaltis no empate. Em 2027 jogam nascidos a partir de 2006, e a final é no Pacaembu, em 25 de janeiro, aniversário da cidade. A edição de 2027 tem os grupos sorteados de verdade. Os times de base que o banco de dados não tem são criados quando a carreira começa: ninguém precisa cadastrar nada.",
+  "en": "The Copinha opens the Brazilian football year: 128 youth teams in January, in 32 groups of four, each whole group in one town of the state of São Paulo. The four meet once and the first two go through. From there it is a knockout of single matches, from 64 teams to the final, with penalties when level. In 2027 the players are born from 2006 on, and the final is at the Pacaembu on 25 January, the birthday of the city. The edition of 2027 has the groups as they were really drawn. The youth teams the database does not have are made when the career begins: nobody has to enter anything.",
+  "model": "cup_with_groups",
+  "regulation": {
+   "pt": "57ª edição, 2027 (FPF): os grupos, as datas, as idades, os desempates e os cruzamentos, pelo guia do regulamento na imprensa; o banco e as substituições são os da 56ª, de 2026",
+   "en": "57th edition, 2027 (FPF): the groups, dates, ages, tie-breakers and pairings, by the guides to the regulations in the press; the bench and the substitutions are those of the 56th, of 2026"
+  },
+  "not_as_real": [
+   {
+    "pt": "As sedes são as de 2027 em todas as edições, e cada uma recebe o mesmo grupo; na realidade algumas mudam a cada ano.",
+    "en": "The venues are those of 2027 in every edition, and each hosts the same group; in reality some change every year."
+   },
+   {
+    "pt": "Fora de 2027 os grupos saem de um sorteio: a sede, um dos 32 clubes mais conhecidos do país entre os que têm time de base e dois dos outros. A federação não publica os critérios dela.",
+    "en": "Outside 2027 the groups come from a draw: the host, one of the 32 best-known clubs in the country among those with a youth team, and two of the others. The federation does not publish its criteria."
+   },
+   {
+    "pt": "Os grupos jogam entre 2 e 11 de janeiro; os dias de cada um são uma escolha daqui: metade em 2, 5 e 8, metade em 3, 7 e 11.",
+    "en": "The groups play between 2 and 11 January; the days for each are a choice made here: half on 2, 5 and 8, half on 3, 7 and 11."
+   },
+   {
+    "pt": "Cada fase do mata-mata é jogada num dia só, o segundo dos dois que ela tem de verdade.",
+    "en": "Each knockout stage is played on a single day, the second of the two it really has."
+   },
+   {
+    "pt": "O mata-mata é jogado na cidade em que o primeiro clube do confronto fez os grupos; na realidade a federação escolhe o campo de cada jogo.",
+    "en": "The knockout is played in the city where the first club of the tie played its groups; in reality the federation chooses the ground for each match."
+   },
+   {"pt": "Os cartões não são zerados quando acabam os grupos.", "en": "Cards are not wiped when the groups end."},
+   {
+    "pt": "As seis substituições não têm o limite de três paradas, e não há a lista de 30 inscritos: joga quem está no time e tem a idade.",
+    "en": "The six substitutions do not have the limit of three stoppages, and there is no list of 30 registered players: whoever is in the team and is the right age plays."
+   },
+   {
+    "pt": "O jogador que o jogo gera para completar um time não fica na carreira e não pode ser contratado.",
+    "en": "The player that the game generates to complete a team does not stay in the career and cannot be signed."
+   },
+   {
+    "pt": "Um estádio que a base não tem nasce com 5.000 lugares, menos o Pacaembu.",
+    "en": "A stadium that the database does not have is created with 5,000 seats, except Pacaembu."
+   }
+  ]
+ },
+ "engine": "data",
+ "teams": "youth",
+ "identity": {"db": "São Paulo Junior Cup", "db_aliases": ["Copa São Paulo de Futebol Júnior", "Copinha"], "nation": "bra", "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 5, "stages": 32},
+ "discipline": {
+  "scale": 5,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "single",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 2, "every": 2, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "red",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"bench": 9, "subs": 6, "club_type": 1},
+ "squad": {"age_rule": {"age": 21, "by": "year", "over": 0}},
+ "table": {"clubs": 128, "prize_fund": 0},
+ "dates": {"setup": "10/12", "start": "02/01", "end": "25/01"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 30],
+   "count": 32,
+   "size": 4,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "head_to_head", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1000,
+   "labels": {
+    "groups": [
+     "Grupo 1", "Grupo 2", "Grupo 3", "Grupo 4", "Grupo 5", "Grupo 6", "Grupo 7", "Grupo 8", "Grupo 9", "Grupo 10", "Grupo 11", "Grupo 12", "Grupo 13",
+     "Grupo 14", "Grupo 15", "Grupo 16", "Grupo 17", "Grupo 18", "Grupo 19", "Grupo 20", "Grupo 21", "Grupo 22", "Grupo 23", "Grupo 24", "Grupo 25", "Grupo 26",
+     "Grupo 27", "Grupo 28", "Grupo 29", "Grupo 30", "Grupo 31", "Grupo 32"
+    ]
+   },
+   "rounds_by_group_half": [
+    [
+     {"date": "02/01", "year": 0, "weekday": null, "slot": "afternoon", "value": "host", "tv": []},
+     {"date": "05/01", "year": 0, "weekday": null, "slot": "afternoon", "value": "host", "tv": []},
+     {"date": "08/01", "year": 0, "weekday": null, "slot": "afternoon", "value": "host", "tv": []}
+    ],
+    [
+     {"date": "03/01", "year": 0, "weekday": null, "slot": "afternoon", "value": "host", "tv": []},
+     {"date": "07/01", "year": 0, "weekday": null, "slot": "afternoon", "value": "host", "tv": []},
+     {"date": "11/01", "year": 0, "weekday": null, "slot": "afternoon", "value": "host", "tv": []}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 31,
+   "phase": 1,
+   "label": 0,
+   "decides": "title",
+   "sides": [
+    "table:1", "stage:0:2", "stage:0:1", "table:2", "stage:1:1", "stage:2:2", "stage:2:1", "stage:1:2", "stage:3:1", "stage:4:2", "stage:4:1", "stage:3:2",
+    "stage:5:1", "stage:6:2", "stage:6:1", "stage:5:2", "stage:7:1", "stage:8:2", "stage:8:1", "stage:7:2", "stage:9:1", "stage:10:2", "stage:10:1",
+    "stage:9:2", "stage:11:1", "stage:12:2", "stage:12:1", "stage:11:2", "stage:13:1", "stage:14:2", "stage:14:1", "stage:13:2", "stage:15:1", "stage:16:2",
+    "stage:16:1", "stage:15:2", "stage:17:1", "stage:18:2", "stage:18:1", "stage:17:2", "stage:19:1", "stage:20:2", "stage:20:1", "stage:19:2", "stage:21:1",
+    "stage:22:2", "stage:22:1", "stage:21:2", "stage:23:1", "stage:24:2", "stage:24:1", "stage:23:2", "stage:25:1", "stage:26:2", "stage:26:1", "stage:25:2",
+    "stage:27:1", "stage:28:2", "stage:28:1", "stage:27:2", "stage:29:1", "stage:30:2", "stage:30:1", "stage:29:2"
+   ],
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "12/01", "year": 0, "weekday": null},
+     "match": {"date": "13/01", "year": 0, "weekday": null, "slot": "evening"},
+     "home": "host",
+     "name": 20,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "14/01", "year": 0, "weekday": null},
+     "match": {"date": "15/01", "year": 0, "weekday": null, "slot": "evening"},
+     "home": "host",
+     "name": 30,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "16/01", "year": 0, "weekday": null},
+     "match": {"date": "17/01", "year": 0, "weekday": null, "slot": "evening"},
+     "home": "host",
+     "name": 40,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "18/01", "year": 0, "weekday": null},
+     "match": {"date": "19/01", "year": 0, "weekday": null, "slot": "evening"},
+     "home": "host",
+     "name": 120,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "20/01", "year": 0, "weekday": null},
+     "match": {"date": "22/01", "year": 0, "weekday": null, "slot": "evening"},
+     "home": "host",
+     "name": 130,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "23/01", "year": 0, "weekday": null},
+     "match": {"date": "25/01", "year": 0, "weekday": null, "slot": "afternoon"},
+     "home": "neutral",
+     "venue": {"stadium": "Pacaembu", "aliases": ["Paulo Machado de Carvalho"], "town": "São Paulo", "capacity": 26000},
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from_year": 2027,
+   "until": 2027,
+   "note": "Os 32 grupos da 57ª edição, na ordem do sorteio; o primeiro de cada um é a sede.",
+   "clubs": [
+    {"name": "Votuporanguense", "aliases": ["Clube Atlético Votuporanguense"], "group": 1, "town": "Votuporanga", "ground": "Arena Plínio Marin"},
+    {"name": "Fortaleza", "aliases": ["Fortaleza Esporte Clube"], "group": 1},
+    {"name": "Mirassol", "aliases": ["Mirassol Futebol Clube"], "group": 1},
+    {"name": "Paulistano (MT)", "group": 1},
+    {"name": "José Bonifácio", "aliases": ["José Bonifácio Esporte Clube"], "group": 2, "town": "José Bonifácio", "ground": "Antônio Pereira Braga"},
+    {"name": "América (RJ)", "aliases": ["America Football Club (RJ)"], "group": 2},
+    {"name": "Guarani", "aliases": ["Guarani Futebol Clube"], "group": 2},
+    {"name": "Olímpico (SE)", "group": 2},
+    {
+     "name": "América (SP)",
+     "aliases": ["América Futebol Clube (SP)"],
+     "group": 3,
+     "town": "São José do Rio Preto",
+     "ground": {"stadium": "Teixeirão", "aliases": ["Benedito Teixeira"]}
+    },
+    {"name": "Grêmio", "aliases": ["Grêmio Foot-Ball Porto-Alegrense", "Grêmio Foot-Ball Porto Alegrense"], "group": 3},
+    {"name": "Araucária", "group": 3},
+    {"name": "Athletic Club (MG)", "aliases": ["Athletic Club"], "group": 3},
+    {"name": "Olímpia (SP)", "aliases": ["Olímpia Futebol Clube"], "group": 4, "town": "Olímpia", "ground": "Maria Tereza Breda"},
+    {"name": "Goiás", "aliases": ["Goiás Esporte Clube"], "group": 4},
+    {"name": "Red Bull Bragantino", "aliases": ["RB Bragantino", "Bragantino", "Clube Atlético Bragantino"], "group": 4},
+    {"name": "Juventude Samas", "group": 4},
+    {"name": "VOCEM", "aliases": ["Vila Operária Clube Esporte Mariano"], "group": 5, "town": "Assis", "ground": "Tonicão"},
+    {"name": "Vitória", "aliases": ["Esporte Clube Vitória"], "group": 5},
+    {"name": "CSA", "aliases": ["Centro Sportivo Alagoano"], "group": 5},
+    {"name": "Fluminense (PI)", "aliases": ["Fluminense Esporte Clube (PI)"], "group": 5},
+    {
+     "name": "Grêmio Prudente",
+     "aliases": ["Grêmio Desportivo Prudente"],
+     "group": 6,
+     "town": "Presidente Prudente",
+     "ground": {"stadium": "Prudentão", "aliases": ["Paulo Constantino"]}
+    },
+    {"name": "Chapecoense", "aliases": ["Associação Chapecoense de Futebol"], "group": 6},
+    {"name": "Bangu", "aliases": ["Bangu Atlético Clube"], "group": 6},
+    {"name": "Rio Branco (ES)", "aliases": ["Rio Branco Atlético Clube (ES)"], "group": 6},
+    {"name": "Referência", "aliases": ["Referência Futebol Clube"], "group": 7, "town": "Embu das Artes", "ground": "Hermínio Espósito"},
+    {"name": "América (RN)", "aliases": ["América Futebol Clube (RN)"], "group": 7},
+    {"name": "Sertãozinho", "aliases": ["Sertãozinho Futebol Clube"], "group": 7},
+    {"name": "Monte Roraima", "aliases": ["Atlético Monte Roraima"], "group": 7},
+    {"name": "Real Soccer", "group": 8, "town": "Sorocaba", "ground": {"stadium": "CIC", "aliases": ["Walter Ribeiro"]}},
+    {"name": "Corinthians", "aliases": ["Sport Club Corinthians Paulista"], "group": 8},
+    {"name": "Cerrado (GO)", "group": 8},
+    {"name": "Tirol (CE)", "aliases": ["CEFAT Tirol"], "group": 8},
+    {
+     "name": "Francana",
+     "aliases": ["Associação Atlética Francana"],
+     "group": 9,
+     "town": "Franca",
+     "ground": {"stadium": "Lancha Filho", "aliases": ["José Lancha Filho"]}
+    },
+    {"name": "Atlético (MG)", "aliases": ["Atlético Mineiro", "Clube Atlético Mineiro"], "group": 9},
+    {"name": "Ponte Preta", "aliases": ["Associação Atlética Ponte Preta"], "group": 9},
+    {"name": "União (TO)", "aliases": ["União Atlética Carmolandense"], "group": 9},
+    {"name": "Meia-Noite", "aliases": ["Clube Atlético Meia-Noite"], "group": 10, "town": "Patrocínio Paulista", "ground": "Galileu de Andrade Lopes"},
+    {"name": "Cuiabá", "aliases": ["Cuiabá Esporte Clube"], "group": 10},
+    {"name": "Coimbra (MG)", "aliases": ["Coimbra", "Coimbra Esporte Clube"], "group": 10},
+    {"name": "CSE", "aliases": ["Clube Sociedade Esportiva"], "group": 10},
+    {"name": "XV de Jaú", "aliases": ["Esporte Clube XV de Novembro (Jaú)"], "group": 11, "town": "Jaú", "ground": "Zezinho Magalhães"},
+    {"name": "Bahia", "aliases": ["Esporte Clube Bahia"], "group": 11},
+    {"name": "Novorizontino", "aliases": ["Grêmio Novorizontino"], "group": 11},
+    {"name": "Ji-Paraná", "aliases": ["Ji-Paraná Futebol Clube"], "group": 11},
+    {"name": "Comercial Tietê", "aliases": ["Comercial Futebol Clube (Tietê)"], "group": 12, "town": "Tietê", "ground": "Ferreirão"},
+    {"name": "Náutico", "aliases": ["Clube Náutico Capibaribe"], "group": 12},
+    {"name": "Ituano", "aliases": ["Ituano Futebol Clube"], "group": 12},
+    {"name": "Macapá", "aliases": ["Esporte Clube Macapá"], "group": 12},
+    {"name": "Comercial (SP)", "aliases": ["Comercial Futebol Clube (SP)"], "group": 13, "town": "Ribeirão Preto", "ground": "Palma Travassos"},
+    {"name": "Botafogo", "aliases": ["Botafogo de Futebol e Regatas"], "group": 13},
+    {"name": "Capivariano", "aliases": ["Capivariano Futebol Clube"], "group": 13},
+    {"name": "QFC (RN)", "group": 13},
+    {"name": "I9", "group": 14, "town": "Cravinhos", "ground": "José Vessi"},
+    {"name": "Coritiba", "aliases": ["Coritiba Foot Ball Club"], "group": 14},
+    {"name": "Botafogo (SP)", "aliases": ["Botafogo Futebol Clube (SP)"], "group": 14},
+    {"name": "União ABC", "group": 14},
+    {
+     "name": "Grêmio São-Carlense",
+     "aliases": ["Grêmio Desportivo São-Carlense"],
+     "group": 15,
+     "town": "São Carlos",
+     "ground": {"stadium": "Luisão", "aliases": ["Luís Augusto de Oliveira"]}
+    },
+    {"name": "São Paulo", "aliases": ["São Paulo Futebol Clube"], "group": 15},
+    {"name": "Quixadá", "aliases": ["Quixadá Futebol Clube"], "group": 15},
+    {"name": "Capitão Poço", "group": 15},
+    {"name": "Paulinense", "aliases": ["Paulinense Atlético Clube"], "group": 16, "town": "Paulínia", "ground": "Luís Perissinotto"},
+    {"name": "Avaí", "aliases": ["Avaí Futebol Clube"], "group": 16},
+    {"name": "Noroeste", "aliases": ["Esporte Clube Noroeste"], "group": 16},
+    {"name": "São José (RS)", "aliases": ["Esporte Clube São José"], "group": 16},
+    {"name": "Cosmopolitano", "aliases": ["Cosmopolitano Futebol Clube"], "group": 17, "town": "Cosmópolis", "ground": "Thelmo de Almeida"},
+    {"name": "Remo", "aliases": ["Clube do Remo"], "group": 17},
+    {"name": "Água Santa", "aliases": ["Esporte Clube Água Santa"], "group": 17},
+    {"name": "Madureira", "aliases": ["Madureira Esporte Clube"], "group": 17},
+    {"name": "União São João", "aliases": ["União São João Esporte Clube"], "group": 18, "town": "Araras", "ground": "Hermínio Ometto"},
+    {"name": "Santos", "aliases": ["Santos Futebol Clube"], "group": 18},
+    {"name": "Itabaiana", "aliases": ["Associação Olímpica de Itabaiana"], "group": 18},
+    {"name": "Porto Vitória", "aliases": ["Porto Vitória Futebol Clube"], "group": 18},
+    {"name": "Flamengo (SP)", "aliases": ["Associação Atlética Flamengo"], "group": 19, "town": "Guarulhos", "ground": "Antônio Soares de Oliveira"},
+    {"name": "Ceará", "aliases": ["Ceará Sporting Club"], "group": 19},
+    {"name": "XV de Piracicaba", "aliases": ["Esporte Clube XV de Novembro (Piracicaba)"], "group": 19},
+    {"name": "Campo Grande (MS)", "group": 19},
+    {"name": "Terceiro Milênio", "group": 20, "town": "São Paulo", "ground": "CDC Maria Felizarda"},
+    {"name": "Retrô", "aliases": ["Retrô Futebol Clube Brasil"], "group": 20},
+    {"name": "Portuguesa", "aliases": ["Associação Portuguesa de Desportos"], "group": 20},
+    {"name": "Tailândia", "group": 20},
+    {
+     "name": "União Mogi",
+     "aliases": ["União Futebol Clube (Mogi das Cruzes)"],
+     "group": 21,
+     "town": "Mogi das Cruzes",
+     "ground": {"stadium": "Nogueirão", "aliases": ["Francisco Ribeiro Nogueira"]}
+    },
+    {"name": "Vasco", "aliases": ["Vasco da Gama", "Club de Regatas Vasco da Gama"], "group": 21},
+    {"name": "Camaçariense", "group": 21},
+    {"name": "Barra (SC)", "aliases": ["Barra", "Barra Futebol Clube"], "group": 21},
+    {"name": "Itaquaquecetuba", "aliases": ["Itaquaquecetuba Atlético Clube"], "group": 22, "town": "Itaquaquecetuba", "ground": "Campo do Brasil"},
+    {"name": "América (MG)", "aliases": ["América Mineiro", "América Futebol Clube (MG)"], "group": 22},
+    {"name": "Ferroviária", "aliases": ["Associação Ferroviária de Esportes"], "group": 22},
+    {"name": "Sobradinho", "aliases": ["Sobradinho Esporte Clube"], "group": 22},
+    {
+     "name": "Taubaté",
+     "aliases": ["Esporte Clube Taubaté"],
+     "group": 23,
+     "town": "Taubaté",
+     "ground": {"stadium": "Joaquinzão", "aliases": ["Joaquim de Morais Filho"]}
+    },
+    {"name": "Internacional", "aliases": ["Sport Club Internacional"], "group": 23},
+    {"name": "Independência (AC)", "aliases": ["Independência", "Independência Futebol Clube"], "group": 23},
+    {"name": "GAS", "aliases": ["Grêmio Atlético Sampaio"], "group": 23},
+    {
+     "name": "Atlético Guaratinguetá",
+     "group": 24,
+     "town": "Guaratinguetá",
+     "ground": {"stadium": "Dário Rodrigues Leite", "aliases": ["Dario Rodrigues Leite"]}
+    },
+    {"name": "Vila Nova", "aliases": ["Vila Nova (GO)", "Vila Nova Futebol Clube"], "group": 24},
+    {"name": "São José (SP)", "aliases": ["São José Esporte Clube"], "group": 24},
+    {"name": "Rio Grande (RN)", "group": 24},
+    {
+     "name": "Palmeiras",
+     "aliases": ["Sociedade Esportiva Palmeiras"],
+     "group": 25,
+     "town": "Barueri",
+     "ground": {"stadium": "Arena Barueri", "aliases": ["Arena Crefisa Barueri"]}
+    },
+    {"name": "Santa Cruz (PE)", "aliases": ["Santa Cruz Futebol Clube", "Santa Cruz"], "group": 25},
+    {"name": "Cascavel", "aliases": ["FC Cascavel", "Futebol Clube Cascavel"], "group": 25},
+    {"name": "Pinheiro", "group": 25},
+    {"name": "Sfera", "aliases": ["Sfera Futebol Clube"], "group": 26, "town": "Santana de Parnaíba", "ground": "Gabriel Marques da Silva"},
+    {"name": "Juventude", "aliases": ["Esporte Clube Juventude"], "group": 26},
+    {"name": "Fluminense de Feira", "aliases": ["Fluminense de Feira Futebol Clube"], "group": 26},
+    {"name": "São Paulo (AP)", "group": 26},
+    {"name": "Osasco Sporting", "group": 27, "town": "Osasco", "ground": "José Liberatti"},
+    {"name": "Fluminense", "aliases": ["Fluminense Football Club"], "group": 27},
+    {"name": "Fast Clube", "aliases": ["Nacional Fast Clube"], "group": 27},
+    {"name": "Batalhão", "aliases": ["Batalhão Futebol Clube"], "group": 27},
+    {"name": "Centro Olímpico", "group": 28, "town": "São Paulo", "ground": "Ceret"},
+    {"name": "CRB", "aliases": ["Clube de Regatas Brasil"], "group": 28},
+    {"name": "Portuguesa Santista", "aliases": ["Associação Atlética Portuguesa (Santos)"], "group": 28},
+    {"name": "Sampaio Corrêa (RJ)", "aliases": ["Sampaio Corrêa Futebol e Esporte"], "group": 28},
+    {"name": "Nacional (SP)", "aliases": ["Nacional Atlético Clube (SP)"], "group": 29, "town": "São Paulo", "ground": "Nicolau Alayon"},
+    {"name": "Sport", "aliases": ["Sport Recife", "Sport Club do Recife"], "group": 29},
+    {"name": "São Bernardo FC", "aliases": ["São Bernardo Futebol Clube"], "group": 29},
+    {"name": "Patriotas (PR)", "group": 29},
+    {
+     "name": "Juventus (SP)",
+     "aliases": ["Clube Atlético Juventus"],
+     "group": 30,
+     "town": "São Paulo",
+     "ground": {"stadium": "Rua Javari", "aliases": ["Conde Rodolfo Crespi"]}
+    },
+    {"name": "Criciúma", "aliases": ["Criciúma Esporte Clube"], "group": 30},
+    {"name": "EC São Bernardo", "aliases": ["São Bernardo (SP)", "Esporte Clube São Bernardo"], "group": 30},
+    {"name": "Canaã (DF)", "group": 30},
+    {
+     "name": "Santo André",
+     "aliases": ["Esporte Clube Santo André"],
+     "group": 31,
+     "town": "Santo André",
+     "ground": {"stadium": "Bruno José Daniel", "aliases": ["Bruno Daniel"]}
+    },
+    {"name": "Cruzeiro", "aliases": ["Cruzeiro Esporte Clube"], "group": 31},
+    {"name": "Treze", "aliases": ["Treze Futebol Clube"], "group": 31},
+    {"name": "Amadense", "aliases": ["Amadense Esporte Clube"], "group": 31},
+    {"name": "Ibrachina", "aliases": ["Ibrachina Futebol Clube"], "group": 32, "town": "São Paulo", "ground": "Ibrachina Arena"},
+    {"name": "Atlético (GO)", "aliases": ["Atlético Goianiense", "Atlético Clube Goianiense"], "group": 32},
+    {"name": "Brasiliense", "aliases": ["Brasiliense Futebol Clube"], "group": 32},
+    {"name": "Paysandu", "aliases": ["Paysandu Sport Club", "Paysandu SC"], "group": 32}
+   ]
+  },
+  {
+   "note": "As sedes, cabeças dos grupos 1 a 32.",
+   "clubs": [
+    {"name": "Votuporanguense", "aliases": ["Clube Atlético Votuporanguense"]},
+    {"name": "José Bonifácio", "aliases": ["José Bonifácio Esporte Clube"]},
+    {"name": "América (SP)", "aliases": ["América Futebol Clube (SP)"]},
+    {"name": "Olímpia (SP)", "aliases": ["Olímpia Futebol Clube"]},
+    {"name": "VOCEM", "aliases": ["Vila Operária Clube Esporte Mariano"]},
+    {"name": "Grêmio Prudente", "aliases": ["Grêmio Desportivo Prudente"]},
+    {"name": "Referência", "aliases": ["Referência Futebol Clube"]},
+    "Real Soccer",
+    {"name": "Francana", "aliases": ["Associação Atlética Francana"]},
+    {"name": "Meia-Noite", "aliases": ["Clube Atlético Meia-Noite"]},
+    {"name": "XV de Jaú", "aliases": ["Esporte Clube XV de Novembro (Jaú)"]},
+    {"name": "Comercial Tietê", "aliases": ["Comercial Futebol Clube (Tietê)"]},
+    {"name": "Comercial (SP)", "aliases": ["Comercial Futebol Clube (SP)"]},
+    "I9",
+    {"name": "Grêmio São-Carlense", "aliases": ["Grêmio Desportivo São-Carlense"]},
+    {"name": "Paulinense", "aliases": ["Paulinense Atlético Clube"]},
+    {"name": "Cosmopolitano", "aliases": ["Cosmopolitano Futebol Clube"]},
+    {"name": "União São João", "aliases": ["União São João Esporte Clube"]},
+    {"name": "Flamengo (SP)", "aliases": ["Associação Atlética Flamengo"]},
+    "Terceiro Milênio",
+    {"name": "União Mogi", "aliases": ["União Futebol Clube (Mogi das Cruzes)"]},
+    {"name": "Itaquaquecetuba", "aliases": ["Itaquaquecetuba Atlético Clube"]},
+    {"name": "Taubaté", "aliases": ["Esporte Clube Taubaté"]},
+    "Atlético Guaratinguetá",
+    {"name": "Palmeiras", "aliases": ["Sociedade Esportiva Palmeiras"]},
+    {"name": "Sfera", "aliases": ["Sfera Futebol Clube"]},
+    "Osasco Sporting",
+    "Centro Olímpico",
+    {"name": "Nacional (SP)", "aliases": ["Nacional Atlético Clube (SP)"]},
+    {"name": "Juventus (SP)", "aliases": ["Clube Atlético Juventus"]},
+    {"name": "Santo André", "aliases": ["Esporte Clube Santo André"]},
+    {"name": "Ibrachina", "aliases": ["Ibrachina Futebol Clube"]}
+   ]
+  },
+  {"note": "Os mais conhecidos do país, um em cada grupo.", "from": {"nation": "bra"}, "order": "reputation", "fill_to": 64},
+  {"note": "Os outros, sorteados.", "from": {"nation": "bra"}, "order": "drawn", "fill_to": 128}
+ ],
+ "deal": [{"entries": [33, 64], "shuffle": true}, {"entries": [65, 128], "shuffle": true}, {"pots": 32}],
+ "variants": [{"from": 2027, "until": 2027, "deal": []}],
+ "new_competition": {"name": "São Paulo Junior Cup", "short_name": "Copinha", "gender": "f", "abbreviation": "CJR", "reputation": 5}
+}

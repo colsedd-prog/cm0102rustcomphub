@@ -1,0 +1,153 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "usa_open_cup",
+ "label": "US Open Cup",
+ "engine": "data",
+ "source": "2026",
+ "about": {
+  "pt": "A copa aberta dos Estados Unidos, em jogo único, de março a outubro, tem oitenta clubes. Na primeira fase são 64, metade profissionais das ligas da USL e metade amadores, que se enfrentam. Dezesseis clubes da MLS entram na terceira fase, contra os dezesseis que passaram das duas primeiras. Os confrontos são entre clubes próximos no mapa, e o empate leva à prorrogação e aos pênaltis. A copa para de maio a setembro, por causa da Copa do Mundo, e o campeão vai à Copa dos Campeões da CONCACAF.",
+  "en": "The open cup of the United States, of single matches from March to October, has eighty clubs. The first round has 64, half professionals of the USL leagues and half amateurs, who meet each other. Sixteen clubs of the MLS enter in the third round, against the sixteen that came through the first two. The clubs meet others that are near on the map, and a draw leads to extra time and penalties. The cup stops from May to September for the World Cup, and the winner goes to the CONCACAF Champions Cup.",
+  "model": "cup_single",
+  "regulation": {"pt": "2026 (U.S. Soccer, formato publicado em dezembro de 2025)", "en": "2026 (U.S. Soccer, format published in December 2025)"},
+  "prize_real": {
+   "pt": "Campeão 600 mil dólares, vice 250 mil e 50 mil ao melhor de cada divisão de baixo (2026)",
+   "en": "Champion 600,000 dollars, runner-up 250,000 and 50,000 to the best of each lower division (2026)"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os 16 clubes da MLS são os dos Estados Unidos fora da Copa dos Campeões da CONCACAF, a começar pelos que acabaram mais abaixo na temporada anterior. No regulamento também ficam fora os da Leagues Cup, que no jogo só são escolhidos em julho.",
+    "en": "The 16 MLS clubs are those of the United States outside the CONCACAF Champions Cup, starting with those that finished lowest in the previous season. In the regulations those in the Leagues Cup are also left out, which in the game are only chosen in July."
+   },
+   {
+    "pt": "Os amadores são sorteados entre os clubes do país que a base tem fora das três ligas. No regulamento vêm de eliminatórias e de títulos, e dois lugares são de times da MLS NEXT Pro.",
+    "en": "The amateurs are drawn from the clubs of the country that the database has outside the three leagues. In the regulations they come from qualifiers and titles, and two places go to MLS NEXT Pro teams."
+   },
+   {
+    "pt": "Os vizinhos são os de uma mesma faixa do mapa, de oeste a leste: oito faixas nas três primeiras fases, quatro nas oitavas e duas nas quartas. O regulamento só diz que os confrontos vão pela geografia.",
+    "en": "The neighbours are those in the same band of the map, from west to east: eight bands in the first three stages, four in the round of 16 and two in the quarter-finals. The regulations only say that the ties go by geography."
+   },
+   {
+    "pt": "O mando é sorteado em todas as fases, também na final: em 2026 ela foi na casa de um dos finalistas.",
+    "en": "Home advantage is drawn at every stage, the final included: in 2026 it was at the home ground of one of the finalists."
+   },
+   {
+    "pt": "A edição de 2027 terá 96 clubes, com todos os da MLS dos Estados Unidos: aqui todas são como a de 2026.",
+    "en": "The 2027 edition will have 96 clubs, with all the US MLS clubs: here all editions are like the 2026 one."
+   },
+   {"pt": "O número de substituições não foi achado: aqui são cinco.", "en": "The number of substitutions was not found: here it is five."}
+  ]
+ },
+ "identity": {"db": "US Open Cup", "nation": "usa", "roles": ["nation.main_cup"], "db_aliases": ["Lamar Hunt U.S. Open Cup", "U.S. Open Cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"year": "start(0)", "discipline": 30, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 80, "prize_fund": 1000000},
+ "dates": {"setup": "13/01", "start": "17/03", "end": "21/10"},
+ "generator": {
+  "weekdays": ["wed"],
+  "midweek": ["tue"],
+  "slot": "evening",
+  "midweek_slot": "evening",
+  "draw_days": 6,
+  "breaks": [{"from": "21/05", "to": "15/09"}]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "27/01", "year": 0, "weekday": "tue"},
+     "match": {"date": "18/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 8}
+    },
+    {
+     "draw": {"date": "20/03", "year": 0, "weekday": "fri"},
+     "match": {"date": "01/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 8}
+    },
+    {
+     "draw": {"date": "02/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "15/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 16, 64],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 8}
+    },
+    {
+     "draw": {"date": "16/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 4}
+    },
+    {
+     "draw": {"date": "30/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 2}
+    },
+    {
+     "draw": {"date": "21/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "usa", "divisions": ["usa_mls"]}, "continental": "none", "order": "worst", "count": 16, "round": 3, "class": 3},
+  {"from": {"nation": "usa", "divisions": ["usa_usl_championship"]}, "order": "position", "count": 17, "class": 2},
+  {"from": {"nation": "usa", "divisions": ["usa_usl_league_one"]}, "order": "position", "count": 13, "class": 2},
+  {"from": {"nation": "usa", "outside_divisions": true}, "order": "drawn", "fill_to": 80, "class": 1}
+ ],
+ "variants": []
+}

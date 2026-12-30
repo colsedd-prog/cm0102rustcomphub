@@ -1,0 +1,130 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "can_first",
+ "engine": "data",
+ "identity": {"db": "Canadian Premier League", "nation": "can"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Oito clubes se enfrentam quatro vezes (28 jogos cada), depois os quatro primeiros jogam semifinais em ida e volta e uma final em jogo único no campo do melhor classificado. Ninguém cai.",
+  "en": "Eight clubs play each other four times (28 matches each), then the top four play two-legged semi-finals and a one-match final hosted by the better seed. Nobody goes down.",
+  "model": "table_and_finals",
+  "regulation": "2026",
+  "not_as_real": []
+ },
+ "new_competition": {"name": "Canadian Premier League", "short_name": "Canadian Premier League", "abbreviation": "CPL", "reputation": 8},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 4,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "can_first",
+  "clubs": 8,
+  "prize_share": 6000,
+  "prize_mode": 1,
+  "tv": 10000,
+  "zones": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "lines": [{"places": 4, "name": {"pt": "Mata-mata do título", "en": "Title play-offs"}, "mark": {"pt": "M", "en": "PO"}, "color": "blue"}]
+ },
+ "dates": {"start": "04/04", "end": "21/11"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/11", "to": "31/03"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 160,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "seeds": [4, 1, 3, 2],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "25/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "15/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "27/10", "end": "21/11"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "22/11", "to": "31/03"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   }
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["can_first", {"db": "A Lower Division"}], "feeder": {"picks": 4, "b_teams": "never"}}
+}

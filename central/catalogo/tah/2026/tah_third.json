@@ -1,0 +1,78 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tah_third",
+ "engine": "data",
+ "identity": {"db": "Moorea League", "nation": "tah"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Liga independente de oito clubes da ilha de Moorea; os dois primeiros entram na Super Liga. Corre ao lado da liga do Taiti, não abaixo. Sobem 2.",
+  "en": "Independent eight-club league of the island of Moorea; its top two enter the Super Ligue. It runs next to the Tahiti league, not under it. 2 go up.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "Não se achou divisão de baixo nem rebaixamento: ninguém cai.", "en": "No lower division or relegation was found: nobody goes down."},
+   {
+    "pt": "Quantos clubes trocam com a divisão de cima não foi achado: aqui são 2.",
+    "en": "How many clubs swap with the division above was not found: here it is 2."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 12/09 a 08/05.", "en": "The dates were not found: here they run from 12/09 to 08/05."},
+   {
+    "pt": "Quantas vezes os clubes se enfrentam não foi achado em todas as fases: aqui vai o mais comum.",
+    "en": "How many times the clubs play each other was not found for every stage: here the most common is used."
+   },
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Moorea League", "short_name": "Moorea League", "abbreviation": "ML", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "tah_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "tah_third", "clubs": 8, "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "12/09", "end": "08/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": []
+}

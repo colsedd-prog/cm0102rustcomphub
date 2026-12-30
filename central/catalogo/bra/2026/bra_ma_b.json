@@ -1,0 +1,196 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ma_b",
+ "label": "Campeonato Maranhense Série B",
+ "about": {
+  "pt": "Segunda divisão do Maranhão, de maio a julho, com doze clubes em três grupos. O grupo A tem seis, em turno único; o B e o C têm três cada um, em ida e volta. Passam quatro do A e dois de cada um dos outros, que entram numa classificação só. As quartas cruzam o A com os outros dois, e o melhor de um lado pega o pior do outro. Quartas e semifinais são em ida e volta, e a final é em jogo único. Os dois finalistas sobem. Em 2027 sobem três: os finalistas e, dos dois que perdem a semifinal, o de melhor campanha. De 2028 em diante, com dez clubes na primeira divisão, sobram dez aqui, e o grupo A fica com quatro.",
+  "en": "The second level in Maranhão, from May to July, with twelve clubs in three groups. Group A has six, which meet once; B and C have three each, home and away. Four of A go on, and two of each of the others, which are placed together. The quarter-finals are between A and the other two, the best of one side against the worst of the other. Quarter-finals and semi-finals have two legs, and the final is one match. Both finalists go up. In 2027 three go up: the finalists and, of the two beaten in the semi-finals, the one with the better campaign. From 2028 on, with ten clubs in the first division, ten are left here, and group A has four.",
+  "model": "groups_and_finals",
+  "regulation": {"pt": "Regulamento do Maranhense Série B 2026 (FMF), arts. 4 a 14", "en": "Regulamento do Maranhense Série B 2026 (FMF), arts. 4 to 14"},
+  "not_as_real": [
+   {
+    "pt": "O grupo A é o da Grande São Luís, e os outros são do interior; aqui os grupos são sorteados.",
+    "en": "Group A is the Greater São Luís one, and the others are from the interior; here the groups are drawn."
+   },
+   {
+    "pt": "A campanha que dá o mando nas semifinais não conta a primeira rodada do grupo A; aqui conta.",
+    "en": "The record that gives home advantage in the semi-finals does not count the first round of group A; here it does."
+   },
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12. As 5 trocas não foram lidas no regulamento.",
+    "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12. The 5 substitutions were not read in the regulations."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Maranhão Série B",
+  "db_aliases": ["Campeonato Maranhense Série B", "Campeonato Maranhense Segunda Divisão", "Brazilian Campeonato Maranhense Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_ma_maranhense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 7, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_ma_maranhense",
+  "league_below": null
+ },
+ "table": {"division": "bra_ma_b", "clubs": 6, "order": "drawn", "label": 1055, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "30/05", "end": "25/07"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "label": 1056,
+   "size": 3,
+   "legs": 2,
+   "places": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 0,
+   "label": 1057,
+   "size": 3,
+   "legs": 2,
+   "places": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "carry": "sum",
+   "sides": ["stage:0:1", "stage:1:1", "stage:0:2", "stage:1:2"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:2:4", "table:1", "stage:2:3", "table:2", "table:3", "stage:2:2", "table:4", "stage:2:1"],
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 3,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:3:1", "stage:3:3", "stage:3:2", "stage:3:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "16/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 4,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:4:1", "stage:4:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 10000, 5000]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 6,
+   "phase": 4,
+   "label": 0,
+   "made": false,
+   "carry": "sum",
+   "decides": "promotion",
+   "sides": ["stage:4:3", "stage:4:4"],
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Maranhão Série B", "short_name": "Maranhão Série B", "abbreviation": "MA2", "reputation": 3},
+ "variants": [{"from": 2027, "until": 2027, "stages": {"6": {"made": true}}}, {"from": 2028, "table": {"clubs": 4}}]
+}

@@ -1,0 +1,139 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_europe_playoffs",
+ "label": "World Cup qualifying, European play-offs",
+ "engine": "data",
+ "identity": {"confederation": "uefa"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "A repescagem europeia da Copa, em março do ano dela: 22 seleções em onze confrontos de ida e volta, e as onze vencedoras vão à Copa. Entram 18 da Liga 1 das eliminatórias, as melhores depois das que já se classificaram, as três vencedoras de grupo da Liga 2 e a melhor segunda dela. As onze melhores são cabeças de chave e decidem em casa. No empate, prorrogação e pênaltis, sem gol fora.",
+  "en": "The European play-offs of the World Cup, in March of its year: 22 national teams in eleven ties of two legs, and the eleven winners go to the World Cup. In are 18 of League 1 of the qualifiers, the best after the ones already through, the three group winners of League 2 and its best second. The eleven best are seeds and have the second leg at home. Level ties go to extra time and penalties, without away goals.",
+  "model": "cup_two_legs",
+  "regulation": {"pt": "Copa de 2030 (conceito aprovado pela UEFA em 20/05/2026)", "en": "2030 World Cup (concept approved by UEFA on 20/05/2026)"},
+  "not_as_real": [
+   {
+    "pt": "Quantas seleções jogam a repescagem, quais e em quantos jogos não foi publicado: esta é a conta mais simples que dá as 16 vagas da Europa, com 3 diretas e as de Espanha e Portugal.",
+    "en": "How many national teams play the play-off, which ones and in how many matches has not been published: this is the simplest calculation that gives Europe's 16 places, with 3 direct and those of Spain and Portugal."
+   },
+   {
+    "pt": "As eliminatórias e a repescagem são uma competição só no regulamento.",
+    "en": "The qualifiers and the play-off are a single competition in the regulations."
+   },
+   {
+    "pt": "Quando uma sede vence o grupo dela, a vaga vai para a melhor das que perdem a repescagem.",
+    "en": "When a host wins its group, the place goes to the best of the play-off losers."
+   }
+  ]
+ },
+ "new_competition": {
+  "name": "World Cup European Qualifying Play-offs",
+  "short_name": "World Cup Play-offs (EUR)",
+  "gender": "f",
+  "abbreviation": "WEP",
+  "reputation": 20
+ },
+ "constructor": {"importance": 15},
+ "rules": {"match_category": 10, "club_type": 4, "bench": 9, "subs": 5},
+ "table": {"clubs": 22, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2030}},
+ "dates": {"setup": "10/12"},
+ "entrants": [
+  {
+   "places": [
+    "fifa_wcq_europe:stage:5:3", "fifa_wcq_europe:3", "fifa_wcq_europe:stage:0:3", "fifa_wcq_europe:stage:1:3", "fifa_wcq_europe:4",
+    "fifa_wcq_europe:stage:0:4", "fifa_wcq_europe:stage:1:4", "fifa_wcq_europe:5", "fifa_wcq_europe:stage:0:5", "fifa_wcq_europe:stage:1:5",
+    "fifa_wcq_europe:6"
+   ],
+   "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 0}}],
+   "class": 0
+  },
+  {
+   "places": [
+    "fifa_wcq_europe:stage:0:6", "fifa_wcq_europe:stage:1:6", "fifa_wcq_europe:7", "fifa_wcq_europe:stage:0:7", "fifa_wcq_europe:stage:1:7",
+    "fifa_wcq_europe:best:8:2", "fifa_wcq_europe:best:8:3"
+   ],
+   "class": 1
+  },
+  {"places": ["fifa_wcq_europe:stage:2:1", "fifa_wcq_europe:stage:3:1", "fifa_wcq_europe:stage:4:1", "fifa_wcq_europe:stage:6:1"], "class": 1}
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "11/12", "year": -1, "weekday": null},
+     "match": {"date": "25/03", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 1028, 7],
+     "match_category": 10,
+     "teams": [22, 11, 22, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "when": "one_exempt",
+   "entrants": [
+    {
+     "places": [
+      "fifa_wcq_europe:stage:5:2", "fifa_wcq_europe:stage:5:3", "fifa_wcq_europe:3", "fifa_wcq_europe:stage:0:3", "fifa_wcq_europe:stage:1:3",
+      "fifa_wcq_europe:4", "fifa_wcq_europe:stage:0:4", "fifa_wcq_europe:stage:1:4", "fifa_wcq_europe:5", "fifa_wcq_europe:stage:0:5",
+      "fifa_wcq_europe:stage:1:5", "fifa_wcq_europe:6", "fifa_wcq_europe:stage:0:6", "fifa_wcq_europe:stage:1:6", "fifa_wcq_europe:7",
+      "fifa_wcq_europe:stage:0:7", "fifa_wcq_europe:stage:1:7", "fifa_wcq_europe:best:8:2", "fifa_wcq_europe:best:8:3"
+     ],
+     "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 0}}],
+     "class": 0,
+     "count": 11
+    },
+    {
+     "places": [
+      "fifa_wcq_europe:stage:5:2", "fifa_wcq_europe:stage:5:3", "fifa_wcq_europe:3", "fifa_wcq_europe:stage:0:3", "fifa_wcq_europe:stage:1:3",
+      "fifa_wcq_europe:4", "fifa_wcq_europe:stage:0:4", "fifa_wcq_europe:stage:1:4", "fifa_wcq_europe:5", "fifa_wcq_europe:stage:0:5",
+      "fifa_wcq_europe:stage:1:5", "fifa_wcq_europe:6", "fifa_wcq_europe:stage:0:6", "fifa_wcq_europe:stage:1:6", "fifa_wcq_europe:7",
+      "fifa_wcq_europe:stage:0:7", "fifa_wcq_europe:stage:1:7", "fifa_wcq_europe:best:8:2", "fifa_wcq_europe:best:8:3"
+     ],
+     "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 0}}],
+     "class": 1,
+     "count": 7
+    },
+    {"places": ["fifa_wcq_europe:stage:2:1", "fifa_wcq_europe:stage:3:1", "fifa_wcq_europe:stage:4:1", "fifa_wcq_europe:stage:6:1"], "class": 1}
+   ]
+  },
+  {
+   "from": 2030,
+   "until": 2030,
+   "entrants": [
+    {
+     "places": [
+      "fifa_wcq_europe:stage:5:1", "fifa_wcq_europe:stage:5:2", "fifa_wcq_europe:stage:5:3", "fifa_wcq_europe:3", "fifa_wcq_europe:stage:0:3",
+      "fifa_wcq_europe:stage:1:3", "fifa_wcq_europe:4", "fifa_wcq_europe:stage:0:4", "fifa_wcq_europe:stage:1:4", "fifa_wcq_europe:5",
+      "fifa_wcq_europe:stage:0:5", "fifa_wcq_europe:stage:1:5", "fifa_wcq_europe:6", "fifa_wcq_europe:stage:0:6", "fifa_wcq_europe:stage:1:6",
+      "fifa_wcq_europe:7", "fifa_wcq_europe:stage:0:7", "fifa_wcq_europe:stage:1:7", "fifa_wcq_europe:best:8:2", "fifa_wcq_europe:best:8:3"
+     ],
+     "exclude": [{"nations": ["Spain", "Portugal"]}],
+     "class": 0,
+     "count": 11
+    },
+    {
+     "places": [
+      "fifa_wcq_europe:stage:5:1", "fifa_wcq_europe:stage:5:2", "fifa_wcq_europe:stage:5:3", "fifa_wcq_europe:3", "fifa_wcq_europe:stage:0:3",
+      "fifa_wcq_europe:stage:1:3", "fifa_wcq_europe:4", "fifa_wcq_europe:stage:0:4", "fifa_wcq_europe:stage:1:4", "fifa_wcq_europe:5",
+      "fifa_wcq_europe:stage:0:5", "fifa_wcq_europe:stage:1:5", "fifa_wcq_europe:6", "fifa_wcq_europe:stage:0:6", "fifa_wcq_europe:stage:1:6",
+      "fifa_wcq_europe:7", "fifa_wcq_europe:stage:0:7", "fifa_wcq_europe:stage:1:7", "fifa_wcq_europe:best:8:2", "fifa_wcq_europe:best:8:3"
+     ],
+     "exclude": [{"nations": ["Spain", "Portugal"]}],
+     "class": 1,
+     "count": 7
+    },
+    {"places": ["fifa_wcq_europe:stage:2:1", "fifa_wcq_europe:stage:3:1", "fifa_wcq_europe:stage:4:1", "fifa_wcq_europe:stage:6:1"], "class": 1}
+   ]
+  }
+ ]
+}

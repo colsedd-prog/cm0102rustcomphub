@@ -1,0 +1,349 @@
+use super::*;
+
+// The comparers of the routines in ../match_man.rs.
+
+/// Comparer for `select_automatically`.
+pub(crate) unsafe extern "thiscall" fn compare_select_automatically(t: u32, other: u32, mode: u32) -> i8 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> i8>(IDX_SELECT_AUTOMATICALLY as u32)(t, other, mode)
+}
+
+/// Comparer for `apply_squad_rule`.
+#[allow(clippy::too_many_arguments)]
+pub(crate) unsafe extern "C" fn compare_apply_squad_rule(
+    club: u32, manager: u32, rule: u32, mode: u32, nt: u32, nb: u32, nr: u32, starters: u32, bench: u32, reserve: u32,
+    out: u32, codes: u32, curtos: u32, marks: u32, bytes: u32, side: u32,
+) {
+    let o = original_fn::<unsafe extern "C" fn(u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32)>(IDX_APPLY_SQUAD_RULE as u32);
+    if is_recording_top_level() {
+        return o(club, manager, rule, mode, nt, nb, nr, starters, bench, reserve, out, codes, curtos, marks, bytes, side);
+    }
+    let n = |v: u32| (v as u8 as i8).max(0) as u32;
+    let mut reg = crate::rng::STATE_REGIONS.to_vec();
+    reg.push((out, 4 * (n(nt) + n(nb))));
+    if bench != 0 {
+        reg.push((bench, 4 * n(nb)));
+    }
+    if reserve != 0 {
+        reg.push((reserve, 4 * n(nr)));
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(
+        &reg,
+        || o(club, manager, rule, mode, nt, nb, nr, starters, bench, reserve, out, codes, curtos, marks, bytes, side),
+        || crate::rng::without_counting(|| apply_squad_rule(club, manager, rule, mode, nt, nb, nr, starters, bench, reserve, out, codes, curtos, marks, bytes, side)),
+    );
+    SCOREBOARD.record(igual, || format!("apply_squad_rule(rule {:x?}) {:x?} x {:x?}", core::slice::from_raw_parts(rule as *const u8, 6), mo, mr));
+}
+
+/// Comparer for `off_match_score`.
+pub(crate) unsafe extern "C" fn compare_off_match_score(p: u32, pos: u32, flags: u32, club: u32, limit: i32, o: u32) -> i32 {
+    let f = original_fn::<unsafe extern "C" fn(u32, u32, u32, u32, i32, u32) -> i32>(IDX_OFF_MATCH_SCORE as u32);
+    if is_recording_top_level() {
+        return f(p, pos, flags, club, limit, o);
+    }
+    // simplification: without the draw generator’s regions. The rating does not draw: the only random roll comes from 0x62ed70, which
+    // updates the player’s fitness (0x62c680) only on the first query and stores it; the copy, after the
+    // original, it does not redo it. Restoring the roller between the two exposed this cache difference.
+    let reg = vec![(G_CONTRACT_LOOKUP_RESULT, 4u32)];
+    let rastros = core::cell::RefCell::new((Vec::new(), Vec::new()));
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(
+        &reg,
+        || {
+            let (r, v) = crate::rng::trace(|| f(p, pos, flags, club, limit, o));
+            rastros.borrow_mut().0 = v;
+            r
+        },
+        || {
+            let (r, v) = crate::rng::trace(|| crate::rng::without_counting(|| off_match_score(p, pos, flags, club, limit, o)));
+            rastros.borrow_mut().1 = v;
+            r
+        },
+    );
+    SCOREBOARD.record(igual && r == n, || format!("off_match_score({:#x}, pos {:#x}, flags {:#x}, limit {}) original={} rust={} sorteios {:?} x {:?} {:x?} x {:x?}", p, pos as u16, flags, limit, r, n, rastros.borrow().0, rastros.borrow().1, mo, mr));
+    r
+}
+
+/// Comparer for `lineup_slot_score`.
+#[allow(clippy::too_many_arguments)]
+pub(crate) unsafe extern "C" fn compare_lineup_slot_score(
+    p: u32, f: u32, reg: u32, pos: u32, flags: u32, club: u32, side: u32, manager: u32, limit: i32, mark: u32, marca_alta: u32,
+    bytes: u32, tactic: u32, pos2: u32, holiday: u32,
+) -> i32 {
+    let o = original_fn::<unsafe extern "C" fn(u32, u32, u32, u32, u32, u32, u32, u32, i32, u32, u32, u32, u32, u32, u32) -> i32>(IDX_LINEUP_SLOT_SCORE as u32);
+    if is_recording_top_level() {
+        return o(p, f, reg, pos, flags, club, side, manager, limit, mark, marca_alta, bytes, tactic, pos2, holiday);
+    }
+    // without the randomizer’s regions, for the same reason as the rating outside the match (0x62ed70 with cache)
+    let regions = vec![(G_CONTRACT_LOOKUP_RESULT, 4u32)];
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(
+        &regions,
+        || o(p, f, reg, pos, flags, club, side, manager, limit, mark, marca_alta, bytes, tactic, pos2, holiday),
+        || crate::rng::without_counting(|| lineup_slot_score(p, f, reg, pos, flags, club, side, manager, limit, mark, marca_alta, bytes, tactic, pos2, holiday)),
+    );
+    SCOREBOARD.record(igual && r == n, || format!("lineup_slot_score({:#x}, pos {:#x}/{:#x}, flags {:#x}, mark {:#x}) original={} rust={} {:x?} x {:x?}", p, pos as u16, pos2 as u16, flags, mark, r, n, mo, mr));
+    r
+}
+
+/// Comparer for `select_side`.
+#[allow(clippy::too_many_arguments)]
+pub(crate) unsafe extern "thiscall" fn compare_select_side(t: u32, m: u32, manager: u32, rows: u32, players: u32, side: u32, club: u32, other: u32, game: u32, slots: *mut i8) -> i8 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32, u32, u32, u32, *mut i8) -> i8>(IDX_SELECT_SIDE as u32)(t, m, manager, rows, players, side, club, other, game, slots)
+}
+
+/// Comparer for `perceived_ability`.
+pub(crate) unsafe extern "C" fn compare_perceived_ability(o: u32, p: u32, c: u32, kind: i8, rep: i16) -> i16 {
+    let r = original_fn::<unsafe extern "C" fn(u32, u32, u32, i8, i16) -> i16>(IDX_PERCEIVED_ABILITY as u32)(o, p, c, kind, rep);
+    let n = perceived_ability(o, p, c, kind, rep);
+    SCOREBOARD.record(r == n, || format!("perceived_ability({:#x}, {:#x}, {}, {}) original={} rust={}", o, p, kind, rep, r, n));
+    r
+}
+
+/// Comparer for `pick`.
+#[allow(clippy::too_many_arguments)]
+pub(crate) unsafe extern "C" fn compare_pick(
+    a1: u32, a2: u32, a3: u32, a4: u32, a5: u32, a6: u32, a7: u32, a8: u32, a9: u32, a10: u32, a11: u32, a12: u32, a13: u32, a14: u32, a15: u32,
+) -> u8 {
+    let o = original_fn::<unsafe extern "C" fn(u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32) -> u8>(IDX_PICK as u32);
+    let call = || o(a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15);
+    let n1 = (a2 as u8 as i8).max(0) as u32;
+    let n = ((a4 as u8 as i8 as i32 + a5 as u8 as i8 as i32).max(0)) as u32;
+    if is_recording_top_level() {
+        // inside a comparison with tape: unit with vectors (the scale reads and writes the caller’s stack)
+        return call_recording_buffers(
+            0x6e2000,
+            0,
+            [0, a2, a7, a8 as u32, a9 as u32],
+            &[(a1, 4 * n1), (a3, 2 * n), (a12, 8 * n), (a13, n), (a15, 2 * n)],
+            &[(a6, 4 * n)],
+            || call() as u32,
+        ) as u8;
+    }
+    // A sonda do lixo de pilha de 0x6dbc50 (modo 2, escala do 1o espaco extra) saiu em 17/11/2026: ela media se zerar
+    // o lixo mudava a escala e a resposta foi nao em 13.412 casos de 26.486 escalas, em varias carreiras. Enquanto
+    // existiu, ela chamava a rotina uma vez a mais por ativacao sem restaurar o gerador, e 0x6dbc50 faz 7 sorteios:
+    // consumia ~94 mil sorteios por carreira do fluxo real, e a ativacao depende do lixo (logo do arranjo de memoria),
+    // o que tornava a comparacao irreproduzivel entre builds. Esta em git (ver levas/302/correcoes.md).
+    // the output and the static dates that the rating (0x6e2f20) touches
+    let reg = [(a6, 4 * n), (G_DAYS_SINCE_SCRATCH_DATE, 8), (0xae2418, 1), (G_SUB_DAYS_RESULT_DATE, 8), (0xae249e, 1)];
+    let (r, rr, igual, mo, mr) = crate::comparison::side_by_side(&reg, call, || pick(a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15));
+    SCOREBOARD.record(igual && r == rr, || format!("pick(n {} slots {}+{} mode {:#x}) original={} rust={} {:x?} x {:x?}", a2 as u8 as i8, a4 as u8 as i8, a5 as u8 as i8, a7, r, rr, mo, mr));
+    r
+}
+
+/// Comparer for `stance`.
+pub(crate) unsafe extern "thiscall" fn compare_stance(c: u32) -> u8 {
+    let c = MatchManager(c);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32) -> u8>(IDX_STANCE as u32);
+    let m = c.engine();
+    // the active ones (engine+4/+5, 0x6cbbb0), the factor of both sides, the dates (0x54cdb0) and the pointer of the
+    // table that the league search (0x4a4850) sorts
+    let reg = [(m.addr() + 4, 2), (m.addr() + engine::STANCE_FACTOR, 8), (G_DAYS_SINCE_SCRATCH_DATE, 8), (0xae2418, 1), (G_COMP_STATS_SORT_CONTEXT, 4)];
+    let (r, rr, igual, mo, mr) = crate::comparison::side_by_side_light(&reg, || o(c.addr()), || stance(c.addr()));
+    SCOREBOARD.record(igual && r == rr, || format!("stance(side {}) original={} rust={} {:x?} x {:x?}", c.side(), r, rr, mo, mr));
+    r
+}
+
+/// Comparer for `choose_formation`.
+pub(crate) unsafe extern "thiscall" fn compare_choose_formation(c: u32, sheets: u32, a2: u32, a3: u32, a4: u32) -> u8 {
+    let c = MatchManager(c);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32) -> u8>(IDX_CHOOSE_FORMATION as u32);
+    let n = (a2 as u8 as i8).max(0) as u32;
+    if is_recording_top_level() {
+        // inside a comparison with a tape: unit with vectors (the profiles are on the caller’s stack)
+        return call_recording_buffers(0x6e0230, c.addr(), [0, a2, a3, a4, 0], &[(sheets, 4 * n)], &[], || o(c.addr(), sheets, a2, a3, a4) as u32) as u8;
+    }
+    // the random roll, the engine, the tactic copy (+0x2b), the club’s rows in the tactics bank (the formation
+    // written and what the instructions touch), the rating dates (0x6e2f20) and the search pointer in the league
+    let m = c.engine();
+    let mut reg = crate::rng::STATE_REGIONS.to_vec();
+    reg.extend([(m.addr(), ENGINE_SIZE), (c.tactics(), 0x18e3), (G_MOUSE_LEFT_BUTTON_DOWN, 4), (G_DAYS_SINCE_SCRATCH_DATE, 8), (0xae2418, 1), (G_SUB_DAYS_RESULT_DATE, 8), (0xae249e, 1), (G_COMP_STATS_SORT_CONTEXT, 4)]);
+    let taticas = read_usize(G_TACTICS);
+    let row: unsafe extern "stdcall" fn(u32, u32) -> i32 = core::mem::transmute(FN_TACTICS_GET_CLUB_TACTICS_INDEX as usize);
+    let club = c.club();
+    for human in 0..2u32 {
+        let l = if club.is_null() { -1 } else { row(club.addr(), human) };
+        if l != -1 {
+            reg.push((read_usize(taticas + tactics_fields::ROWS).wrapping_add((l as u32).wrapping_mul(0x91)), 0x91));
+        }
+    }
+    let (r, rr, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(c.addr(), sheets, a2, a3, a4), || choose_formation(c.addr(), sheets, a2, a3, a4));
+    SCOREBOARD.record(igual && r == rr, || {
+        // the first differing byte (the regions are large)
+        let dif = mo.0.iter().zip(mr.0.iter()).find_map(|(a, b)| {
+            a.1.iter().zip(b.1.iter()).position(|(x, y)| x != y).map(|k| format!("{:#x}+{:#x}: {:x?} x {:x?}", a.0, k, &a.1[k..(k + 8).min(a.1.len())], &b.1[k..(k + 8).min(b.1.len())]))
+        });
+        format!("choose_formation(n {} mode {:#x} {}) original={} rust={} {}", a2 as u8 as i8, a3, a4 as u8, r, rr, dif.unwrap_or_default())
+    });
+    r
+}
+
+/// Comparer for `instructions`.
+pub(crate) unsafe extern "thiscall" fn compare_instructions(c: u32) {
+    let c = MatchManager(c);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_INSTRUCTIONS as u32);
+    // the random roll, the engine (man-marking in the tactics block), the copied tactics (+0x2b) and the rows
+    // of the club in the tactics database
+    let m = c.engine();
+    let mut reg = crate::rng::STATE_REGIONS.to_vec();
+    reg.extend([(m.addr(), ENGINE_SIZE), (c.tactics(), 0x18e3), (G_MOUSE_LEFT_BUTTON_DOWN, 4)]);
+    let taticas = read_usize(G_TACTICS);
+    let row: unsafe extern "stdcall" fn(u32, u32) -> i32 = core::mem::transmute(FN_TACTICS_GET_CLUB_TACTICS_INDEX as usize);
+    let club = c.club();
+    for human in 0..2u32 {
+        let l = if club.is_null() { -1 } else { row(club.addr(), human) };
+        if l != -1 {
+            reg.push((read_usize(taticas + tactics_fields::ROWS).wrapping_add((l as u32).wrapping_mul(0x91)), 0x91));
+        }
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(c.addr()), || instructions(c.addr()));
+    SCOREBOARD.record(igual, || {
+        let dif = mo.0.iter().zip(mr.0.iter()).find_map(|(a, b)| {
+            a.1.iter().zip(b.1.iter()).position(|(x, y)| x != y).map(|k| format!("{:#x}+{:#x}: {:x?} x {:x?}", a.0, k, &a.1[k..(k + 8).min(a.1.len())], &b.1[k..(k + 8).min(b.1.len())]))
+        });
+        format!("instructions(side {}) {}", c.side(), dif.unwrap_or_default())
+    });
+}
+
+/// Comparer for `put_in_place`.
+pub(crate) unsafe extern "thiscall" fn compare_put_in_place(c: u32, pos: u32, person: u32, extra: u32) -> u8 {
+    let c = MatchManager(c);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32) -> u8>(IDX_PUT_IN_PLACE as u32);
+    if is_recording_top_level() {
+        // inside the starters (or the staff): tape unit
+        return call_recording(FN_MATCH_MAN_PLACE_PLAYER_IN_TEAM, c.addr(), [pos, person as u32, extra, 0, 0], || o(c.addr(), pos, person, extra) as u32) as u8;
+    }
+    let mut reg = crate::rng::STATE_REGIONS.to_vec();
+    reg.extend([(c.engine().addr(), ENGINE_SIZE), (G_MOUSE_LEFT_BUTTON_DOWN, 4)]);
+    let (r, rr, igual, sequencia, k) = compare_com_fita(reg, || o(c.addr(), pos, person, extra), |chamar| {
+        place_in_slot_with(c, pos, person, extra, &mut |rotina, this, args| chamar(rotina, this, args, [u32::MAX, u32::MAX, 0xff, 0xff, 0xff]))
+    });
+    SCOREBOARD.record(igual && sequencia && r == rr, || format!("put_in_place({}, {:#x}) original={} rust={} {} chamadas: {}", pos as u8 as i8, person, r, rr, k, tape_detail()));
+    r
+}
+
+/// Comparer for `order_by_table`.
+pub(crate) unsafe extern "C" fn compare_order_by_table(a: *const u32, b: *const u32) -> i32 {
+    let r = original_fn::<unsafe extern "C" fn(*const u32, *const u32) -> i32>(IDX_ORDER_BY_TABLE as u32)(a, b);
+    let n = order_by_table(a, b);
+    SCOREBOARD.record(r == n, || format!("order_by_table({:#x}, {:#x}) original={} rust={}", *a, *b, r, n));
+    r
+}
+
+/// Comparer for `order_by_condition`.
+pub(crate) unsafe extern "C" fn compare_order_by_condition(a: *const u32, b: *const u32) -> i32 {
+    let r = original_fn::<unsafe extern "C" fn(*const u32, *const u32) -> i32>(IDX_ORDER_BY_CONDITION as u32)(a, b);
+    let n = order_by_condition(a, b);
+    SCOREBOARD.record(r == n, || format!("order_by_condition({:#x}, {:#x}) original={} rust={}", *a, *b, r, n));
+    r
+}
+
+/// Comparer for `starters`.
+pub(crate) unsafe extern "thiscall" fn compare_starters(c: u32) -> u8 {
+    let c = MatchManager(c);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32) -> u8>(IDX_STARTERS as u32);
+    if is_recording_top_level() {
+        // inside the staff at the start of the match: tape unit
+        return call_recording(FN_MATCH_MAN_PLACE_SELECTED_PLAYERS, c.addr(), [0, 0, 0, 0, 0], || o(c.addr()) as u32) as u8;
+    }
+    let mut reg = crate::rng::STATE_REGIONS.to_vec();
+    reg.extend([(c.engine().addr(), ENGINE_SIZE), (G_MOUSE_LEFT_BUTTON_DOWN, 4)]);
+    let (r, rr, igual, sequencia, k) = compare_com_fita(reg, || o(c.addr()), |chamar| {
+        starters_with(c, &mut |rotina, this, args| chamar(rotina, this, args, [0xff, u32::MAX, 0xff, 0, 0]))
+    });
+    SCOREBOARD.record(igual && sequencia && r == rr, || format!("starters(side {}) original={} rust={} {} chamadas: {}", c.side(), r, rr, k, tape_detail()));
+    r
+}
+
+/// Comparer for `store_tactic`.
+pub(crate) unsafe extern "thiscall" fn compare_store_tactic(c: u32) {
+    let c = MatchManager(c);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_STORE_TACTIC as u32);
+    let mut reg = club_rows(c.club().addr());
+    reg.push((G_MOUSE_LEFT_BUTTON_DOWN, 4));
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(c.addr()), || store_tactic(c.addr()));
+    SCOREBOARD.record(igual, || format!("store_tactic(human {}) {}", c.tactic_slot(), first_difference(&mo, &mr)));
+}
+
+/// Comparer for `substitute`.
+pub(crate) unsafe extern "thiscall" fn compare_substitute(c: u32, goalkeeper: u32) {
+    let c = MatchManager(c);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_SUBSTITUTE as u32);
+    if is_recording_top_level() {
+        call_recording(FN_MATCH_MAN_MAKE_SUBSTITUTIONS, c.addr(), [goalkeeper, 0, 0, 0, 0], || {
+            o(c.addr(), goalkeeper);
+            0
+        });
+        return;
+    }
+    let m = c.engine();
+    let mut reg = crate::rng::STATE_REGIONS.to_vec();
+    reg.extend([(m.addr(), ENGINE_SIZE), (G_MOUSE_LEFT_BUTTON_DOWN, 4)]);
+    let mut fix = false;
+    let (_, _, igual, sequencia, k) = compare_com_fita(reg, || o(c.addr(), goalkeeper), |chamar| {
+        fix = crate::comparison::with_fix_check(|| substitute_with(c, goalkeeper as u8, &mut |rotina, this, args| {
+            let mask = match rotina {
+                0x6d6f70 => [0xffff, u32::MAX, 0xff, 0xff, 0xff],
+                0x897760 => [u32::MAX, 0xff, u32::MAX, 0, 0],
+                0x6e1aa0 => [0, 0, 0, 0, 0],
+                _ => [0, 0xff, u32::MAX, u32::MAX, u32::MAX],
+            };
+            chamar(rotina, this, args, mask)
+        })).1;
+    });
+    // the fix 0x6e1090 (a person who is twice in the squad takes one place) is not a divergence
+    SCOREBOARD.record((igual && sequencia) || fix, || format!("substitute(goalkeeper {}) {} chamadas: {}", goalkeeper as u8, k, tape_detail()));
+}
+
+/// Comparer for `redo_team`.
+pub(crate) unsafe extern "thiscall" fn compare_redo_team(c: u32) {
+    let c = MatchManager(c);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_REDO_TEAM as u32);
+    if is_recording_top_level() {
+        call_recording(FN_MATCH_MAN_REASSIGN_POSITIONS, c.addr(), [0, 0, 0, 0, 0], || {
+            o(c.addr());
+            0
+        });
+        return;
+    }
+    let m = c.engine();
+    let mut reg = crate::rng::STATE_REGIONS.to_vec();
+    reg.extend([(m.addr(), ENGINE_SIZE), (G_MOUSE_LEFT_BUTTON_DOWN, 4)]);
+    let (_, _, igual, sequencia, k) = compare_com_fita(reg, || o(c.addr()), |chamar| {
+        rebuild_team_with(c, &mut |rotina, this, args| {
+            let mask = match rotina {
+                0x6d6f70 => [0xffff, u32::MAX, 0xff, 0xff, 0xff],
+                0x6e0230 => [0, 0xff, u32::MAX, u32::MAX, 0],
+                _ => [0, 0xff, u32::MAX, u32::MAX, u32::MAX],
+            };
+            chamar(rotina, this, args, mask)
+        })
+    });
+    SCOREBOARD.record(igual && sequencia, || format!("redo_team() {} chamadas: {}", k, tape_detail()));
+}
+
+/// Comparer for `best_in_list`.
+pub(crate) unsafe extern "thiscall" fn compare_best_in_list(this: u32, list: *const u32, n: i8) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *const u32, i8) -> u32>(IDX_BEST_IN_LIST as u32);
+    let reg = [crate::rng::STATE_REGIONS[0], crate::rng::STATE_REGIONS[1], (G_DAYS_SINCE_SCRATCH_DATE, 8), (0xae2418, 1)];
+    let (r, rr, igual, _, _) = crate::comparison::side_by_side_light(&reg, || o(this, list, n), || best_in_list(this, list, n));
+    SCOREBOARD.record(igual && r == rr, || format!("best_in_list({}) original={:#x} rust={:#x}", n, r, rr));
+    r
+}
+
+/// Comparer for `best_rated`.
+pub(crate) unsafe extern "thiscall" fn compare_best_rated(this: u32) -> i8 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32) -> i8>(IDX_BEST_RATED as u32);
+    let reg = [crate::rng::STATE_REGIONS[0], crate::rng::STATE_REGIONS[1], (G_DAYS_SINCE_SCRATCH_DATE, 8), (0xae2418, 1)];
+    let (r, n, igual, _, _) = crate::comparison::side_by_side_light(&reg, || o(this), || best_rated(this));
+    SCOREBOARD.record(igual && r == n, || format!("best_rated() original={} rust={}", r, n));
+    r
+}
+
+/// Comparer for `rate_player`.
+pub(crate) unsafe extern "C" fn compare_rate_player(person: u32, player: u32, club: u32) -> i16 {
+    let o = original_fn::<unsafe extern "C" fn(u32, u32, u32) -> i16>(IDX_RATE_PLAYER as u32);
+    // 0x54cdb0 touches its static date: the comparison restores it
+    let reg = [crate::rng::STATE_REGIONS[0], crate::rng::STATE_REGIONS[1], (G_DAYS_SINCE_SCRATCH_DATE, 8), (0xae2418, 1)];
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&reg, || o(person, player, club), || rate_player(person, player, club));
+    SCOREBOARD.record(igual && r == n, || format!("rate_player() original={} rust={} {:x?} x {:x?}", r, n, mo, mr));
+    r
+}

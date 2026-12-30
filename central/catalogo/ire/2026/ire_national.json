@@ -1,0 +1,143 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_national",
+ "label": "FAI National League",
+ "about": {
+  "pt": "A terceira divisão, criada em 2026 e amadora. Na primeira edição foram quinze clubes em três grupos de cinco, em turno e returno, de agosto a outubro. Os três vencedores e o melhor segundo jogam semifinais e final em jogo único, em campo neutro, e daí sai o campeão. A partir de 2027 ele enfrenta o último da First Division por um lugar nela. Ninguém cai daqui.",
+  "en": "The third level, created in 2026 and amateur. Its first edition had fifteen clubs in three groups of five, home and away, from August to October. The three winners and the best second place play semi-finals and a final in single matches, on neutral ground, for the title. From 2027 on the champion meets the last of the First Division for a place in it. Nobody goes down from here.",
+  "model": "groups_and_finals",
+  "regulation": {
+   "pt": "FAI National League, edição de 2026, com a decisão de acesso que vale desde 2027",
+   "en": "FAI National League, 2026 edition, with the promotion play-off that applies from 2027"
+  },
+  "not_as_real": [
+   {
+    "pt": "Em 2027 a competição passa a ocupar o ano todo, num formato que ainda não foi publicado.",
+    "en": "In 2027 the competition will take up the whole year, in a format that has not been published yet."
+   },
+   {
+    "pt": "A decisão com o último da First Division é um jogo só, em campo neutro, como a do 9º da Premier Division: o número de jogos não foi achado.",
+    "en": "The play-off with the bottom club of the First Division is a single match, on neutral ground, like the one for 9th place in the Premier Division: the number of matches was not found."
+   },
+   {
+    "pt": "No original os quinze clubes foram escolhidos pela federação; aqui são os da divisão na base ou, sem ela, os mais bem colocados das ligas regionais.",
+    "en": "In the original the fifteen clubs were chosen by the federation; here they are those of the division in the database or, without it, the best placed of the regional leagues."
+   },
+   {"pt": "Os grupos são sorteados a cada temporada.", "en": "The groups are drawn every season."},
+   {
+    "pt": "Os desempates não foram achados: valem o saldo e os gols, como na League of Ireland.",
+    "en": "The tie-breakers were not found: goal difference and goals apply, as in the League of Ireland."
+   },
+   {
+    "pt": "O tamanho do banco não foi confirmado: são nove, com cinco substituições.",
+    "en": "The size of the bench was not confirmed: it is nine, with five substitutions."
+   },
+   {
+    "pt": "O começo e o fim da temporada são os reais; os dias das outras rodadas saíram do gerador.",
+    "en": "The start and end of the season are the real ones; the days of the other rounds came from the generator."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "FAI National League", "db_aliases": ["Irish National League"], "nation": "ire", "tier": 3, "roles": []},
+ "new_competition": {"name": "FAI National League", "short_name": "National League", "abbreviation": "NAT", "reputation": 1},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"discipline": 16, "importance": 20, "stages": 4, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+  "league_above": "ire_first",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"clubs": 5, "division": "ire_national", "prize_share": null, "tv": 0, "prize_mode": 2, "clubs_per": "group", "label": 1055, "order": "drawn"},
+ "dates": {"start": "29/08", "end": "31/10"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": [], "slot": "afternoon"},
+ "calendar": {
+  "rounds": [
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056},
+  {"type": "league", "stage": 1, "phase": 0, "label": 1057},
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "sides": ["table:1", "stage:0:1", "stage:1:1", "best:2:1"],
+   "label": 1131,
+   "first_round": "draw",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "sides": ["stage:2:1", "ire_first:10"],
+   "label": 1112,
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 240,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

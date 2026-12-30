@@ -1,0 +1,617 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_south_america",
+ "source": "3.9.68",
+ "identity": {
+  "db": "World Cup South American Qualifying Section",
+  "nation": null,
+  "confederation": "conmebol",
+  "roles": [
+   "world_cup_family"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "format": "format_by_exempt"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 240,
+  "discipline": 0,
+  "importance": 20,
+  "stages": 0,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 10,
+  "promotion": {
+   "playoff_up": 1,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "bench": 7,
+  "subs": 3,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "club_type": 4,
+  "bits": 36,
+  "league_above": "fifa_wcq_oceania",
+  "league_below": "fifa_wcq_africa",
+  "word_ab": 0,
+  "word_db": 0,
+  "games_per_club": -1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 4
+  },
+  "setup": "create_world_cup_comps"
+ },
+ "stages": [
+  {
+   "type": "league",
+   "name": "league",
+   "stage": -1,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "29/03",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "26/04",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "04/06",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "28/06",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "19/07",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "26/07",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "16/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "06/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "15/11",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "29/03",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "26/04",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "04/06",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "16/08",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "06/09",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/10",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "08/11",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "15/11",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    }
+   ],
+   "variants": [
+    {
+     "when": "two_or_more_exempt",
+     "rounds": [
+      {
+       "tv": [],
+       "date": "29/03",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "04/06",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "28/06",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "19/07",
+       "year": 0,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "16/08",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "06/09",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "07/10",
+       "year": 0,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "29/03",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "26/04",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "16/08",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "06/09",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "07/10",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "08/11",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      },
+      {
+       "tv": [],
+       "date": "15/11",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continent": "South America",
+   "pool": 10,
+   "minus": [
+    "World Cup hosts",
+    "last World Cup winner"
+   ],
+   "source": "motor/comp/worldcup/wc_south_american_league.rs 0x9202b0"
+  }
+ ],
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 4,
+    "first": 2000
+   }
+  },
+  "dates": {
+   "setup": "15/12"
+  },
+  "rules": {
+   "promotion": {
+    "direct": 4
+   }
+  },
+  "entrants": [
+   {
+    "from": {
+     "confederation": "conmebol"
+    },
+    "order": "reputation",
+    "exclude": [
+     {
+      "hosts": {
+       "of": "fifa_world_cup",
+       "years": 2
+      }
+     },
+     {
+      "from": "fifa_world_cup",
+      "winner": true
+     }
+    ]
+   }
+  ],
+  "stages": [
+   {
+    "type": "groups",
+    "name": "league",
+    "stage": -1,
+    "count": 1,
+    "size": 10,
+    "legs": 2,
+    "rounds": [
+     {
+      "tv": [],
+      "date": "29/03",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "26/04",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "04/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "28/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "19/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "26/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "16/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "06/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "15/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "29/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "26/04",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "04/06",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "16/08",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "06/09",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/10",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "08/11",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "15/11",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     }
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "when": "one_exempt",
+    "rules": {
+     "promotion": {
+      "direct": 3
+     }
+    }
+   },
+   {
+    "when": "two_or_more_exempt",
+    "rules": {
+     "promotion": {
+      "direct": 2
+     }
+    }
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf778",
+  "key": "KEY_CLUB_COMP_WORLD_CUP_SOUTH_AMERICAN_QUALIFYING_SECT",
+  "class": "WcSouthAmericanLeague",
+  "constructor": "0x9202b0",
+  "source_file": "motor/comp/worldcup/wc_south_american_league.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "set_up_rules": "0x921040",
+   "start_new_season": "0x921470",
+   "update_for_date": "0x921160",
+   "WcSouthAmericanLeague": "0x9202b0",
+   "create_schedule": "0x920590",
+   "count_exempt_nations": "0x920d10",
+   "build_team_slots": "0x920eb0",
+   "get_qualification_status": "0x921630",
+   "get_qualification_status_change": "0x921670",
+   "update_staff_records_for_status": "0x920a50",
+   "build_fate_news_text": "0x920b40",
+   "load_extra_data": "0x921590",
+   "~WcSouthAmericanLeague": "0x920500",
+   "scalar_deleting_destructor": "0x9204e0",
+   "write_progress_text": "0x921390",
+   "add_fixed_fixture": "0x922350",
+   "load_2002_campaign": "0x9216d0"
+  },
+  "sources": [
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_europe_league.rs",
+   "motor/comp/worldcup/wc_south_american_league.rs",
+   "motor/comp/worldcup/wc_south_american_league.rs",
+   "motor/comp/worldcup/wc_south_american_league.rs",
+   "motor/comp/worldcup/wc_south_american_league.rs",
+   "motor/comp/worldcup/wc_south_american_league.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "wc_south_american_league_format",
+   "label": "pack_2021, pack_2023..2026, saturn_v8, pack_2022",
+   "rule": "format",
+   "patch": null
+  },
+  {
+   "name": "wc_south_american_league_historic_2002",
+   "label": "start_year",
+   "rule": "historic_2002",
+   "patch": null
+  }
+ ],
+ "status": [
+  "variants: the 2002 campaign (WC_SOUTH_AMERICA_2002_RESULTS)",
+  "presets: the patch values of wc_south_american_league_format, wc_south_american_league_historic_2002"
+ ]
+}

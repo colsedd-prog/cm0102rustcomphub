@@ -1,0 +1,93 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "prk_cup",
+ "engine": "data",
+ "identity": {"db": "Hwaebul Cup", "nation": "prk"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "Doze clubes em dois grupos, turno único, os dois primeiros de cada grupo vão a duas semifinais e uma final em 28 de agosto (Dia da Juventude); disputada a partir de julho ou agosto. O Amnokgang é o último campeão listado.",
+  "en": "Twelve clubs in two groups, single round-robin, the first two of each group going to two semi-finals and a final on 28 August (Youth Day); played from July or August. Amnokgang is the latest listed holder.",
+  "model": "cup_with_groups",
+  "regulation": "2025/26",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As regras são as da temporada 2025/26.", "en": "The rules are those of the 2025/26 season."},
+   {"pt": "O primeiro dia não foi achado: aqui é 25/12.", "en": "The first day was not found: here it is 25/12."}
+  ]
+ },
+ "new_competition": {"name": "Hwaebul Cup", "short_name": "Hwaebul Cup", "abbreviation": "HC", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 12, "prize_fund": 15000},
+ "dates": {"start": "25/12", "end": "28/08"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 6,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "26/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/06", "year": 1, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 15000,
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "08/07", "year": 1, "weekday": "thu"},
+     "match": {"date": "14/07", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "22/08", "year": 1, "weekday": "sun"},
+     "match": {"date": "28/08", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "prk_first", "class": 2}],
+ "deal": [{"sort": "reputation"}, {"pots": 2}]
+}

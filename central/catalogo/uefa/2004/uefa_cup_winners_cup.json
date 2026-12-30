@@ -1,0 +1,148 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_cup_winners_cup",
+ "label": "Recopa Europeia (1994 a 1999)",
+ "source": "1998/99",
+ "about": {
+  "pt": "A copa dos vencedores das copas nacionais, na forma da última edição, em 1998/99. São 49 clubes, um por país e mais o detentor do título; quando o vencedor da copa está na Liga dos Campeões, entra o vice. Trinta e quatro jogam uma fase prévia em agosto, e os quinze dos melhores países entram na primeira fase, de 32. Todo confronto é em ida e volta, com gol fora, até a final em campo neutro. Ela vem desligada: os vencedores das copas hoje vão à Copa da UEFA.",
+  "en": "The cup of the winners of the national cups, as in its last edition, in 1998/99. There are 49 clubs, one for each country and the holder; when the winner of the cup is in the Champions League, the runner-up comes in. Thirty-four play a qualifying round in August, and the fifteen of the best countries enter in the first round, of 32. Every tie has two legs, with away goals, up to a final on neutral ground. It comes turned off: the winners of the cups now go to the UEFA Cup.",
+  "model": "continental_knockout",
+  "regulation": {
+   "pt": "UEFA, regulamento da Recopa 1998/99 (eliminatória desde 1994/95)",
+   "en": "UEFA, regulations of the 1998/99 Cup Winners' Cup (knockout since 1994/95)"
+  },
+  "not_as_real": [
+   {
+    "pt": "Está desligada neste pacote. Ligada junto com ele, fica com os clubes seguintes de cada país, porque a Copa da UEFA escolhe antes os vencedores das copas.",
+    "en": "It is switched off in this package. If switched on alongside it, it gets the next clubs of each country, because the UEFA Cup picks the cup winners first."
+   },
+   {
+    "pt": "O jogo não tem o coeficiente de clubes da UEFA: as cabeças de chave da fase prévia vão pelo ranking dos países.",
+    "en": "The game has no UEFA club coefficient: the seeds of the qualifying stage go by the country ranking."
+   },
+   {
+    "pt": "Num país que a carreira não joga não há copa nacional: a vaga do campeão da copa vai ao clube seguinte de maior reputação.",
+    "en": "In a country that the career does not play there is no national cup: the cup winner's place goes to the next club with the highest reputation."
+   },
+   {
+    "pt": "Quando o detentor está na Liga dos Campeões a vaga dele vai ao vencedor da copa do 15º país, que tem mais um clube; na realidade ninguém a ocupava.",
+    "en": "When the holder is in the Champions League, its place goes to the cup winner of the 15th country, which gets one more club; in reality nobody took it."
+   },
+   {
+    "pt": "A volta da primeira fase não foi achada: aqui é duas semanas depois da ida.",
+    "en": "The second leg of the first stage was not found: here it is two weeks after the first leg."
+   },
+   {"pt": "Os prêmios não foram achados: aqui não há.", "en": "Prize money was not found: here there is none."},
+   {"pt": "O banco não foi achado: aqui é de sete.", "en": "The bench was not found: here it is seven."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "European Cup Winners Cup",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": ["european_place", "european_registration"],
+  "db_aliases": ["UEFA Cup Winners' Cup", "European Cup Winners' Cup"]
+ },
+ "optional": true,
+ "new_competition": {"name": "UEFA Cup Winners' Cup", "short_name": "Cup Winners' Cup", "gender": "f", "abbreviation": "CWC", "reputation": 17},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 1, "importance": 20, "stages": 0},
+ "rules": {"club_type": 2, "bench": 7, "subs": 3},
+ "mark": true,
+ "coefficient": true,
+ "table": {"clubs": 49, "prize_fund": 0},
+ "dates": {"start": "13/08", "end": "19/05"},
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "main",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 220,
+     "draw": {"date": "31/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "13/08", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 3],
+     "match_category": 7,
+     "teams": [34, 17, 34, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "name": 10,
+     "draw": {"date": "28/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "17/09", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 3],
+     "match_category": 7,
+     "teams": [32, 16, 15, 34],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "name": 20,
+     "draw": {"date": "02/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/10", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 8,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "name": 120,
+     "draw": {"date": "11/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "04/03", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 8,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "name": 130,
+     "draw": {"date": "19/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "08/04", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "name": 150,
+     "draw": {"date": "23/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "19/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 32,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "uefa_cup_winners_cup", "winner": true, "round": 2, "class": 2},
+  {
+   "from": {"rank": [1, 15], "of": "uefa", "role": "nation.main_cup"},
+   "winner": true,
+   "repeat": ["runner_up", "next_in_table"],
+   "round": 2,
+   "fill_to": 15,
+   "class": 2
+  },
+  {"from": {"rank": [15, 31], "of": "uefa", "role": "nation.main_cup"}, "winner": true, "repeat": ["runner_up", "next_in_table"], "class": 1},
+  {"from": {"rank": [32, 55], "of": "uefa", "role": "nation.main_cup"}, "winner": true, "repeat": ["runner_up", "next_in_table"]}
+ ],
+ "variants": [],
+ "presets": []
+}

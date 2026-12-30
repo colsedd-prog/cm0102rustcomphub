@@ -1,0 +1,100 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "caf_african_nations_cup_qualifying",
+ "label": "Africa Cup of Nations qualifying",
+ "engine": "data",
+ "identity": {
+  "db": "African Cup of Nations Qualifying",
+  "db_aliases": ["Africa Cup of Nations Qualifying", "Africa Cup of Nations Qualification"],
+  "confederation": "caf"
+ },
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "As 42 melhores seleções da África e as seis vencedoras da fase prévia, em doze grupos de 4, em turno e returno, de setembro a março. As duas primeiras de cada grupo vão à Copa Africana. As sedes também jogam: no grupo de uma delas, que já está dentro, só entra a melhor das outras três. É de dois em dois anos; os grupos de 2026 são os do sorteio real.",
+  "en": "The 42 best national teams of Africa and the six winners of the preliminary round, in twelve groups of 4, home and away, from September to March. The first two of each group go to the Africa Cup of Nations. The hosts play too: in the group of one, who is in already, only the best of the other three qualifies. It is held every two years; the groups of 2026 are those of the real draw.",
+  "model": "qualifying_groups",
+  "regulation": {"pt": "Copa Africana de 2027", "en": "Africa Cup of Nations 2027"},
+  "not_as_real": [
+   {
+    "pt": "Depois de 2027, nos grupos com sede, o segundo também entra quando é um dos melhores segundos: o jogo não sabe em que grupo a sede caiu.",
+    "en": "After 2027, in the groups with a host, the runner-up also goes through when it is one of the best runners-up: the game does not know which group the host fell in."
+   }
+  ]
+ },
+ "new_competition": {"name": "African Cup of Nations Qualifying", "short_name": "African Nations Quals", "gender": "f", "abbreviation": "ACQ", "reputation": 12},
+ "constructor": {"importance": 12},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "head_to_head_away_goals", "goal_difference", "goals_for", "away_goals", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 5,
+  "bits": 36
+ },
+ "table": {"clubs": 48, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 2, "first": 2026}},
+ "dates": {"setup": "01/07"},
+ "entrants": [
+  {
+   "from_year": 2026,
+   "until": 2026,
+   "from": {"confederation": "caf"},
+   "nations": [
+    "Morocco", "Egypt", "Ivory Coast", "South Africa", "Democratic Republic of Congo", "DR Congo", "Burkina Faso", "Cameroon", "Tunisia", "Algeria", "Senegal",
+    "Mali", "Nigeria", "Gabon", "Angola", "Ghana", "Guinea", "Equatorial Guinea", "Benin", "Comoros", "Uganda", "Zambia", "Mozambique", "Cape Verde Islands",
+    "Cape Verde", "Madagascar", "Niger", "Malawi", "The Gambia", "Gambia", "Kenya", "Sierra Leone", "Mauritania", "Namibia", "Libya", "Togo", "Sudan", "Rwanda",
+    "Tanzania", "Lesotho", "South Sudan", "Somalia", "Eritrea", "Zimbabwe", "Central African Republic", "The Congo", "Congo", "Botswana", "Burundi", "Ethiopia",
+    "Liberia", "Guinea-Bissau"
+   ]
+  },
+  {
+   "from": {"rank": [1, 256], "of": "caf"},
+   "exclude": [
+    {
+     "places": [
+      "caf_african_nations_cup_preliminary:1", "caf_african_nations_cup_preliminary:2", "caf_african_nations_cup_preliminary:3",
+      "caf_african_nations_cup_preliminary:4", "caf_african_nations_cup_preliminary:5", "caf_african_nations_cup_preliminary:6",
+      "caf_african_nations_cup_preliminary:7", "caf_african_nations_cup_preliminary:8", "caf_african_nations_cup_preliminary:9",
+      "caf_african_nations_cup_preliminary:10", "caf_african_nations_cup_preliminary:11", "caf_african_nations_cup_preliminary:12"
+     ]
+    }
+   ],
+   "count": 42
+  },
+  {
+   "places": [
+    "caf_african_nations_cup_preliminary:1", "caf_african_nations_cup_preliminary:2", "caf_african_nations_cup_preliminary:3",
+    "caf_african_nations_cup_preliminary:4", "caf_african_nations_cup_preliminary:5", "caf_african_nations_cup_preliminary:6"
+   ],
+   "fill_to": 48
+  },
+  {"from": {"confederation": "caf"}, "order": "reputation", "fill_to": 48}
+ ],
+ "deal": [{"shuffle_each": 12}, {"pots": 12}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 10],
+   "count": 12,
+   "size": 4,
+   "legs": 2,
+   "qualify": 2,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "29/09", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "25/03", "year": 1, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "30/03", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []}
+   ]
+  }
+ ],
+ "variants": [{"from": 2026, "until": 2026, "deal": [{"pots": 12}]}]
+}

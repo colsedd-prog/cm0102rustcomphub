@@ -1,0 +1,125 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_se_copa_governo",
+ "label": "Copa Governo do Estado de Sergipe",
+ "about": {
+  "pt": "Copa do meio do ano, também chamada de Copa Lotese. Jogam seis clubes do campeonato do estado, uma vez entre si. Os quatro primeiros fazem as semifinais, em jogo único na casa do melhor colocado, que passa também com o empate. A final é em ida e volta, com pênaltis na igualdade. Cada clube leva a cada jogo no máximo dez jogadores acima de 20 anos. O campeão ganha uma vaga na Série D do Brasileiro.",
+  "en": "A cup in the middle of the year, also called Copa Lotese. Six clubs of the championship of the state play it, each meeting the others once. The first four play the semi-finals, single matches at the ground of the better placed, which goes through with a draw too. The final has two legs, with penalties when level. Each club names at most ten players over 20 in a match. The winner gets a place in the national Série D.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "Regulamento da Copa Lotese 2026 (FSF), arts. 7 a 25", "en": "Regulations of the 2026 Copa Lotese (FSF), arts. 7 to 25"},
+  "not_as_real": [
+   {
+    "pt": "Quem quer se inscreve; aqui entram do 4º ao 9º do campeonato do mesmo ano.",
+    "en": "Any club that wants to can enter; here 4th to 9th of the same year's championship take part."
+   },
+   {
+    "pt": "O jogo só aceita um limite de relacionados: com o da idade, o de estrangeiros não vale aqui.",
+    "en": "The game only accepts one limit on named players: with the age one, the foreign-player limit does not apply here."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12.", "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12."},
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Copa Governo do Estado de Sergipe",
+  "db_aliases": ["Copa Lotese", "Copa Governo de Sergipe", "Sergipe State Cup", "Brazilian Copa Governo do Estado SE"],
+  "nation": "bra",
+  "roles": []
+ },
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "needs": ["bra_se_sergipano"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 2},
+ "rules": {"match_category": 4, "club_type": 1, "bench": 9, "subs": 5},
+ "squad": {"age_rule": {"age": 20, "by": "year", "over": 10}},
+ "table": {"clubs": 6, "prize_fund": 0},
+ "dates": {"setup": "15/07", "start": "29/07", "end": "30/08"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 6,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 4,
+   "bits": 40,
+   "label": 0,
+   "rounds": [
+    {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:4", "table:2", "table:3"],
+   "seeds": [1, 4, 2, 3],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "16/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 2048, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "20/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 10000, 5000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "until": 2026,
+   "places": [
+    "bra_se_sergipano:stage:4:2", "bra_se_sergipano:stage:2:4", "bra_se_sergipano:stage:2:5", "bra_se_sergipano:stage:2:6", "bra_se_sergipano:8",
+    "bra_se_sergipano:9"
+   ]
+  },
+  {
+   "from_year": 2027,
+   "places": [
+    "bra_se_sergipano:stage:3:3", "bra_se_sergipano:stage:3:4", "bra_se_sergipano:stage:2:3", "bra_se_sergipano:stage:2:4", "bra_se_sergipano:7",
+    "bra_se_sergipano:8"
+   ]
+  },
+  {"from": {"nation": "bra"}, "section": ["bra_se_sergipano"], "order": "reputation", "fill_to": 6}
+ ],
+ "new_competition": {"name": "Copa Governo do Estado de Sergipe", "short_name": "Copa Governo de Sergipe", "abbreviation": "CGS", "reputation": 3}
+}

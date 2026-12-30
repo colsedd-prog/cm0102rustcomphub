@@ -1,0 +1,182 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bel_fa_cup",
+ "label": "Croky Cup",
+ "about": {
+  "pt": "A Copa da Bélgica de 2023/24 teve 358 clubes e onze fases, do fim de julho a maio. Os clubes entram conforme a divisão: os provinciais na 1ª, sorteada em dez grupos de região, os amadores mais fortes nas seguintes, a segunda divisão na 6ª e os dezesseis da Pro League na 7ª, em novembro, sem se enfrentarem. É jogo único em todas as fases, menos na semifinal, em ida e volta. Nas quatro primeiras o empate vai direto aos pênaltis; depois há prorrogação. A final foi em Bruxelas, em 9 de maio.",
+  "en": "The Belgian Cup of 2023/24 had 358 clubs and eleven rounds, from the end of July to May. Clubs come in by their division: the provincial ones at the 1st round, drawn in ten regional groups, the stronger amateurs at the next ones, the second division at the 6th and the sixteen of the Pro League at the 7th, in November, kept apart from each other. Every round is one match but the semi-finals, which are over two legs. In the first four a draw goes straight to penalties; after them there is extra time. The final was in Brussels, on the 9th of May.",
+  "model": "cup_mixed",
+  "regulation": "Croky Cup 2023/24",
+  "not_as_real": [
+   {
+    "pt": "Numa base com menos de 358 clubes belgas, a copa começa uma ou duas fases depois.",
+    "en": "In a database with fewer than 358 Belgian clubs, the cup starts one or two stages later."
+   },
+   {
+    "pt": "Os clubes amadores jogam em casa contra os profissionais; aqui, na 6ª e na 7ª fase, joga em casa o clube da divisão de baixo.",
+    "en": "Amateur clubs play at home against professionals; here, in the 6th and 7th stages, the club from the lower division plays at home."
+   },
+   {
+    "pt": "As datas exatas das quartas e da volta da semifinal não foram achadas.",
+    "en": "The exact dates of the quarter-finals and of the semi-final second leg were not found."
+   }
+  ]
+ },
+ "source": "2023/24",
+ "engine": "data",
+ "identity": {"db": "Belgian Cup", "db_aliases": ["Coupe de Belgique", "Beker van België", "Croky Cup"], "nation": "bel", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "game", "discipline": 5, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 800000},
+ "dates": {"start": "30/07", "end": "09/05"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed", "thu"], "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "28/06", "year": 0, "weekday": "wed"},
+     "match": {"date": "30/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [204, 102, 204, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 2, "longitude": 5}
+    },
+    {
+     "draw": {"date": "31/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [164, 82, 62, 204],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "07/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [132, 66, 50, 266],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "14/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "20/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [80, 40, 14, 316],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "21/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "27/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [40, 20, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 60,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 12, 330],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "11/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 70,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 16, 342],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 80,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "20/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "21/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 35],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "09/05", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 4,
+     "venue": {
+      "stadium": "Koning Boudewijnstadion",
+      "aliases": ["Stade Roi Baudouin", "Koning Boudewijnstadion - Stade Roi Baudouin", "Roi Baudouin", "King Baudouin Stadium"]
+     },
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bel_first", "order": "last_season", "count": 16, "round": 7, "class": 1},
+  {"from": "bel_second", "exclude": "b_teams", "order": "last_season", "fill_to": 28, "round": 6},
+  {"from": "bel_second", "exclude": "b_teams", "round": 4},
+  {"from": "bel_third", "exclude": "b_teams", "order": "last_season", "fill_to": 42, "round": 4},
+  {"from": "bel_third", "exclude": "b_teams", "round": 3},
+  {"from": ["bel_fourth_vv", "bel_fourth_acff"], "exclude": "b_teams", "order": "last_season", "fill_to": 92, "round": 3},
+  {"from": ["bel_fourth_vv", "bel_fourth_acff"], "exclude": "b_teams", "round": 2},
+  {"from": {"nation": "bel", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "fill_to": 154, "round": 2},
+  {"from": {"nation": "bel", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "fill_to": 358, "round": 1}
+ ],
+ "variants": []
+}

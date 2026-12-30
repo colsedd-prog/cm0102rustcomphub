@@ -1,0 +1,148 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "fin",
+ "label": "Finlândia",
+ "about": {
+  "pt": "As regras do futebol finlandês em 2026. A temporada cabe no ano, de abril ao começo de novembro, sem jogos no fim de semana do solstício de verão. São quatro divisões nacionais e uma copa. Os clubes contratam em duas janelas, no fim do inverno e no verão. Os times reservas jogam nas divisões de baixo: nunca passam do time principal e descem junto com ele. Na copa eles jogam, como o Klubi 04 do HJK.",
+  "en": "The rules of Finnish football in 2026. The season fits in the year, from April to the beginning of November, with no matches on midsummer weekend. There are four national divisions and one cup. Clubs sign players in two windows, at the end of the winter and in the summer. The reserve teams play in the lower divisions: they never pass the first team and they go down with it. They do play the cup, as HJK's Klubi 04.",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Nenhum limite de estrangeiros foi achado para hoje: aqui não há nenhum. O jogo também não tem a cota de jogadores formados no país.",
+    "en": "No limit on foreign players was found for today: here there is none. The game also does not have the quota of home-grown players."
+   },
+   {
+    "pt": "Os empréstimos seguem a regra do jogo original, com as datas das janelas de hoje.",
+    "en": "Loans follow the rule of the original game, with the dates of today's windows."
+   },
+   {
+    "pt": "Os cartões e as suspensões são os do jogo original: a regra de hoje não foi achada.",
+    "en": "The cards and suspensions are those of the original game: today's rule was not found."
+   }
+  ]
+ },
+ "source": "2026",
+ "identity": {"db": "Finland", "continent": "europe"},
+ "roles": {"top_league": "fin_prm", "main_cup": "fin_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "fin_prm"}, {"id": "fin_first"}, {"id": "fin_second"}, {"id": "fin_third"}, {"id": "fin_cup"}],
+ "menu": [
+  {"comp": "fin_prm", "label": "Veikkausliiga"},
+  {"comp": "fin_first", "label": "Ykkösliiga"},
+  {"comp": "fin_second", "label": "Ykkönen"},
+  {"comp": "fin_third", "label": "Kakkonen"},
+  "-",
+  {"comp": "fin_cup", "label": "Suomen Cup"}
+ ],
+ "b_teams": {
+  "pairs": [
+   [{"name": "HJK Helsinki", "aliases": ["HJK", "Helsingin Jalkapalloklubi"]}, {"name": "Klubi 04", "aliases": ["Klubi-04"]}],
+   [{"name": "SJK Seinäjoki", "aliases": ["SJK", "Seinäjoen Jalkapallokerho"]}, {"name": "SJK Akatemia", "aliases": []}],
+   [{"name": "KuPS Kuopio", "aliases": ["KuPS", "Kuopion Palloseura"]}, {"name": "KuPS Akatemia", "aliases": ["KuPS II"]}],
+   [{"name": "FC Inter Turku", "aliases": ["FC Inter", "Inter Turku"]}, {"name": "FC Inter Turku II", "aliases": ["Inter Turku II", "FC Inter 2"]}],
+   [{"name": "Ilves Tampere", "aliases": ["Ilves", "Tampereen Ilves"]}, {"name": "Ilves/2", "aliases": ["Ilves II"]}],
+   [{"name": "VPS Vaasa", "aliases": ["VPS", "Vaasan Palloseura"]}, {"name": "VPS Akatemia", "aliases": []}],
+   [{"name": "FF Jaro", "aliases": ["Jaro"]}, {"name": "Jaro Akademi", "aliases": ["FF Jaro Akademi"]}]
+  ],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": true
+ },
+ "season": {
+  "start": "04/04",
+  "start_weekday": "sat",
+  "start_year": {"base": "start_date", "offset": 0},
+  "end": "01/11",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "27/12",
+  "season_year": {"base": "start_date", "offset": 0},
+  "calendar_year": true,
+  "year_step": 0,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "04/04",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "01/11",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "27/12"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "04/02", "close": "31/03", "open_moves_to": null, "close_moves_to": null},
+   {"open": "30/06", "close": "24/08", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "finland", "window_only": true, "ai_days": [35, 300]},
+  "loan_end": {"mode": "not_between", "from": "01/09", "to": "15/11"},
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": true,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "naturalisation": {"years": 8, "eu_too": false, "country_of": "club", "by_origin": [{"nations": ["nordic"], "years": 2}]}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "finland_league",
+   "rule_set": 10,
+   "scale": 7,
+   "slot": "league",
+   "rules": {"league": 10, "cup": 11, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 7}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "finland_cup",
+   "rule_set": 11,
+   "scale": 7,
+   "slot": "cup",
+   "rules": {"league": 10, "cup": 11, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 7}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "variants": []
+}

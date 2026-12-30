@@ -1,0 +1,203 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ma_maranhense",
+ "label": "Campeonato Maranhense",
+ "about": {
+  "pt": "Oito clubes se enfrentam uma vez, em sete rodadas, de janeiro ao começo de fevereiro. Os quatro primeiros vão às semifinais. Semifinais e final são em ida e volta, com o segundo jogo na casa do melhor colocado e pênaltis na igualdade. O último cai para a Série B. O 6º e o 7º jogam um play-off em ida e volta, e quem perde cai também. Em 2027 cai só o último, sem play-off, e sobem três, para a divisão ter dez clubes em 2028; o formato de 2028 ainda não saiu, e aqui é o mesmo de 2026, com nove rodadas.",
+  "en": "Eight clubs meet once, in seven rounds, from January to early February. The first four go to the semi-finals. Semi-finals and final have two legs, the second at the ground of the better placed, with penalties when level. The last goes down to Série B. The 6th and the 7th play a play-off over two legs, and the loser goes down too. In 2027 only the last goes down, without a play-off, and three come up, for the division to have ten clubs in 2028; the format of 2028 is not out yet, and here it is that of 2026, with nine rounds.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento Específico do Campeonato Maranhense Série A 2026, texto definitivo (FMF), arts. 4 e 11 a 14",
+   "en": "Specific regulations of the 2026 Campeonato Maranhense Série A, final text (FMF), arts. 4 and 11 to 14"
+  },
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Norte do jogo original, que não existe na realidade, para os clubes do Maranhão.",
+    "en": "It takes the place of the original game's Campeonato do Norte, which does not exist in reality, for the clubs of Maranhão."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os sete maranhenses que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the seven Maranhão clubs it has play."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12. As 5 trocas não foram lidas no regulamento.",
+    "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12. The 5 substitutions were not read in the regulations."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Maranhão State Championship",
+  "db_aliases": ["Campeonato Maranhense", "Campeonato Maranhense Série A", "Brazilian Campeonato Maranhense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 2, "relegated": 1},
+  "league_above": null,
+  "league_below": "bra_ma_b"
+ },
+ "table": {"division": "bra_ma_maranhense", "clubs": 8, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "11/01", "end": "01/03"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "11/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "02/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1106,
+   "decides": "relegation",
+   "sides": ["table:7", "table:6"],
+   "rounds": [
+    {
+     "draw": {"date": "02/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "12/02", "year": 0, "weekday": "thu"},
+     "match": {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 50000, 25000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "Sampaio Corrêa Futebol Clube", "Maranhão Atlético Clube", "Moto Clube de São Luís", "Sociedade Imperatriz de Desportos", "Bacabal Esporte Clube",
+    "Americano Futebol Clube (MA)", "Associação Esportiva Caxiense"
+   ],
+   "if": {"not": {"from": {"nation": "bra"}, "section": "bra_ma_maranhense"}}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_ma_maranhense", "bra_ma_b"]},
+ "records": {"qualified": [0, 130, 50]},
+ "new_competition": {"name": "Brazilian Maranhão State Championship", "short_name": "Maranhão State", "abbreviation": "MA1", "reputation": 7},
+ "variants": [
+  {"from": 2027, "until": 2027, "rules": {"promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 1}}, "stages": {"1": {"made": false}}},
+  {
+   "from": 2028,
+   "table": {"clubs": 10},
+   "calendar": {
+    "rounds": [
+     {"date": "11/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "09/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 130,
+       "bits": [0, 0, 5],
+       "match_category": 8,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 4],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "1": {
+     "sides": ["table:9", "table:8"],
+     "rounds": [
+      {
+       "draw": {"date": "09/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 190,
+       "bits": [0, 0, 5],
+       "match_category": 5,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 4],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

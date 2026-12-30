@@ -1,0 +1,103 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_nations_league_playoffs",
+ "label": "UEFA Nations League play-offs",
+ "engine": "data",
+ "identity": {"confederation": "uefa"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "As repescagens entre as ligas da Liga das Nações, em março, em ida e volta: quem vence joga a próxima edição na liga de cima, e quem perde, na de baixo. Em 2027, os dois piores terceiros e os dois melhores quartos da Liga A enfrentam os segundos da B, e os quartos da B, os segundos da C. De 2029 em diante, o quarto e o quinto de cada grupo enfrentam o terceiro e o segundo da liga de baixo. A volta é na casa da seleção da liga de cima; no empate, prorrogação e pênaltis, sem gol fora.",
+  "en": "The play-offs between the leagues of the Nations League, in March, over two legs: the winner plays the next edition in the league above, and the loser in the one below. In 2027 the two worst thirds and the two best fourths of League A meet the seconds of B, and the fourths of B the seconds of C. From 2029 on the fourth and the fifth of each group meet the third and the second of the league below. The second leg is at home of the team of the higher league; level, extra time and penalties, without away goals.",
+  "model": "cup_two_legs",
+  "regulation": {"pt": "2026/27; de 2028/29 em diante, o formato anunciado", "en": "2026/27; from 2028/29 onwards, the announced format"},
+  "not_as_real": [
+   {
+    "pt": "Os confrontos são fixos, pelo número dos grupos; na realidade são sorteados.",
+    "en": "The ties are fixed, by group number; in reality they are drawn."
+   },
+   {"pt": "A liga e as repescagens são uma competição só no regulamento.", "en": "The league and the play-offs are a single competition in the regulations."}
+  ]
+ },
+ "new_competition": {"name": "UEFA Nations League Play-offs", "short_name": "Nations League Play-offs", "gender": "f", "abbreviation": "NLP", "reputation": 16},
+ "constructor": {"importance": 15},
+ "rules": {"match_category": 10, "club_type": 4, "bench": 9, "subs": 5},
+ "table": {"clubs": 16, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 2, "first": 2027}},
+ "dates": {"setup": "20/11"},
+ "entrants": [
+  {
+   "until": 2026,
+   "places": [
+    "uefa_nations_league:stage:3:2", "uefa_nations_league:3", "uefa_nations_league:stage:4:2", "uefa_nations_league:stage:0:3", "uefa_nations_league:stage:5:2",
+    "uefa_nations_league:stage:1:3", "uefa_nations_league:stage:6:2", "uefa_nations_league:stage:2:3", "uefa_nations_league:stage:7:2",
+    "uefa_nations_league:stage:3:3", "uefa_nations_league:stage:8:2", "uefa_nations_league:stage:4:3", "uefa_nations_league:stage:9:2",
+    "uefa_nations_league:stage:5:3", "uefa_nations_league:stage:10:2", "uefa_nations_league:stage:6:3"
+   ]
+  },
+  {
+   "from_year": 2027,
+   "until": 2028,
+   "places": [
+    "uefa_nations_league:stage:3:2", "uefa_nations_league:stage:13:3", "uefa_nations_league:stage:4:2", "uefa_nations_league:stage:13:4",
+    "uefa_nations_league:stage:5:2", "uefa_nations_league:stage:14:1", "uefa_nations_league:stage:6:2", "uefa_nations_league:stage:14:2",
+    "uefa_nations_league:stage:7:2", "uefa_nations_league:stage:3:4", "uefa_nations_league:stage:8:2", "uefa_nations_league:stage:4:4",
+    "uefa_nations_league:stage:9:2", "uefa_nations_league:stage:5:4", "uefa_nations_league:stage:10:2", "uefa_nations_league:stage:6:4"
+   ]
+  },
+  {
+   "from_year": 2029,
+   "places": [
+    "uefa_nations_league_2028:stage:2:3", "uefa_nations_league_2028:4", "uefa_nations_league_2028:stage:3:3", "uefa_nations_league_2028:stage:0:4",
+    "uefa_nations_league_2028:stage:4:3", "uefa_nations_league_2028:stage:1:4", "uefa_nations_league_2028:stage:2:2", "uefa_nations_league_2028:5",
+    "uefa_nations_league_2028:stage:3:2", "uefa_nations_league_2028:stage:0:5", "uefa_nations_league_2028:stage:4:2", "uefa_nations_league_2028:stage:1:5",
+    "uefa_nations_league_2028:stage:5:3", "uefa_nations_league_2028:stage:2:4", "uefa_nations_league_2028:stage:6:3", "uefa_nations_league_2028:stage:3:4",
+    "uefa_nations_league_2028:stage:7:3", "uefa_nations_league_2028:stage:4:4", "uefa_nations_league_2028:stage:5:2", "uefa_nations_league_2028:stage:2:5",
+    "uefa_nations_league_2028:stage:6:2", "uefa_nations_league_2028:stage:3:5", "uefa_nations_league_2028:stage:7:2", "uefa_nations_league_2028:stage:4:5"
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "21/11", "year": -1, "weekday": null},
+     "match": {"date": "25/03", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 516, 7],
+     "match_category": 10,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "from": 2029,
+   "table": {"clubs": 24},
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "21/11", "year": -1, "weekday": null},
+       "match": {"date": "25/03", "year": 0, "weekday": "thu", "slot": "evening"},
+       "home": 0,
+       "name": 160,
+       "bits": [0, 516, 7],
+       "match_category": 10,
+       "teams": [24, 12, 24, 0],
+       "pairing": [0, 2, 3],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

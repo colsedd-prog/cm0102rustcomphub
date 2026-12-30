@@ -1,0 +1,178 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "aus_nsl",
+ "about": {
+  "pt": "Doze clubes, dois deles da Nova Zelândia, fazem 26 jogos cada: turno e returno e mais quatro rodadas extras. Os seis primeiros vão às finais. O terceiro recebe o sexto e o quarto recebe o quinto, em jogo único. Os vencedores enfrentam os dois primeiros em ida e volta: o líder pega o que ficou mais abaixo na tabela. A grande final é em jogo único, na casa do mais bem colocado, em junho, e o vencedor dela é o campeão. Ninguém sobe nem cai.",
+  "en": "Twelve clubs, two of them from New Zealand, play 26 matches each: home and away, and four extra rounds. The first six go to the finals. The third receives the sixth and the fourth the fifth, in single matches. The winners face the first two over two legs: the leader takes the one that finished lower in the table. The grand final is a single match at the ground of the better placed, in June, and its winner is the champion. Nobody goes up or down.",
+  "model": "table_and_finals",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os quatro jogos extras vêm depois do turno e returno, com adversários sorteados; na tabela de verdade eles estão no meio da temporada, e não foi encontrado como são escolhidos.",
+    "en": "The four extra matches come after the first and second rounds of matches, with drawn opponents; in the real table they are in the middle of the season, and how they are chosen was not found."
+   },
+   {
+    "pt": "O primeiro colocado da tabela ganha um troféu próprio, o Premiers Plate, que o jogo não registra.",
+    "en": "The team in first place in the table wins a trophy of its own, the Premiers Plate, which the game does not record."
+   },
+   {"pt": "Na tabela final o confronto direto não desempata.", "en": "In the final table the head-to-head does not separate clubs."},
+   {
+    "pt": "O banco vai de cinco a sete reservas conforme o número de jovens entre os titulares; aqui são sete.",
+    "en": "The bench has from five to seven substitutes depending on the number of young players in the starting line-up; here it is seven."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "australian national soccer league",
+  "db_aliases": ["Australian A-League", "A-League Men", "Australian A-League Men", "A-League"],
+  "nation": "aus",
+  "roles": ["nation.top_league"]
+ },
+ "class": {"type": "league", "modes": {"format": null}},
+ "constructor": {"year": "game", "discipline": 34, "importance": 10, "stages": 4, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference", "goals_for", "wins", "head_to_head", "fewest_cards", "away_goal_difference", "away_goals", "home_goal_difference", "home_goals", "lots"
+  ],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "aus_nsl", "clubs": 12, "prize_share": null, "tv": 0, "prize_mode": 2, "label": null},
+ "dates": {"start": "16/10", "end": "11/04"},
+ "generator": {"weekdays": ["sat", "sun", "fri"], "midweek": ["wed", "tue"], "breaks": [{"from": "09/11", "to": "17/11"}, {"from": "22/03", "to": "30/03"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Rodadas extras", "en": "Extra rounds"}, "gender": "f"},
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "legs": 1,
+   "games_per_club": 4,
+   "opponents": {"pots": 1},
+   "importance": 10,
+   "rounds": [
+    {"date": "16/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Tabela final", "en": "Final ladder"}, "gender": "f"},
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "carry": "sum",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 6, "playoff_down": 0, "relegated": 0},
+   "bits": 8,
+   "importance": 10,
+   "lines": [{"places": "playoff_up", "name": {"pt": "Fase final", "en": "Finals"}, "mark": "F", "color": "blue"}]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 160,
+   "sides": ["stage:1:3", "stage:1:6", "stage:1:4", "stage:1:5"],
+   "tree": true,
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "10/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 320,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 4,
+   "label": 160,
+   "sides": ["stage:1:1", "stage:1:2", "stage:2:1", "stage:2:2"],
+   "cross": "places",
+   "seeds": "places",
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "17/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "31/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "05/06", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 360,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 12000, 5000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["aus_nsl", {"db": "A Lower Division"}]},
+ "presets": []
+}

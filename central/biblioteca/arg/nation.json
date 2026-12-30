@@ -1,0 +1,222 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "arg",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Argentina",
+  "key": "KEY_NATION_ARGENTINA",
+  "key_text": "ARGENTINA",
+  "continent": "south_america"
+ },
+ "roles": {
+  "top_league": "arg_prm",
+  "main_cup": null,
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "arg_prm"
+  },
+  {
+   "id": "arg_second"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 2
+ },
+ "season": {
+  "start": "23/08",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "19/07",
+  "end_weekday": "sun",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "01/08",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "09/08",
+   "start_next_year": false,
+   "start_weekday": null,
+   "end": "19/07",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "01/08"
+  }
+ },
+ "transfers": {
+  "rules_id": 1,
+  "windows": [
+   {
+    "open": "24/07",
+    "open_moves_to": "mon",
+    "close": "06/08",
+    "close_moves_to": "thu"
+   },
+   {
+    "open": "14/12",
+    "open_moves_to": "mon",
+    "close": "04/03",
+    "close_moves_to": "thu"
+   }
+  ],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": {
+   "window": 2,
+   "max_signings": 2,
+   "refusal": 14
+  }
+ },
+ "squad": {
+  "foreigners_squad": 20,
+  "non_eu_squad": null,
+  "foreigners_named": 4,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": null,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 5,
+  "subs_used": 3,
+  "subs_source": "arg_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "argentina",
+   "rule_set": 3,
+   "scale": 10,
+   "slot": "league",
+   "rules": {
+    "league": 3,
+    "cup": 255,
+    "continental": 2
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {
+     "from": 5,
+     "every": 5,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": null
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96e9f4",
+    "constructor": "0x7db100",
+    "source": "ruling_body/rb_argentina.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 5,
+  "reserve_fixtures": true
+ },
+ "key_row": 8,
+ "exe": {
+  "key": "0x9cf218",
+  "create": "0x832100",
+  "create_fn": "create_argentine_comps",
+  "create_spec": "ARGENTINE_COMPS",
+  "setup_row": "0x311f",
+  "transfer_rules": "0x40a580",
+  "transfer_rules_slot": 1
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "19/06",
+       "open_moves_to": null,
+       "close": "10/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "25/01",
+       "open_moves_to": null,
+       "close": "24/02",
+       "close_moves_to": null
+      }
+     ],
+     "signing_limits": null
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "01/08",
+     "end": "01/07"
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

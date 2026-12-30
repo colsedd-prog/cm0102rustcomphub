@@ -1,0 +1,313 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "concacaf_champions_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "CONCACAF Champions Cup",
+  "nation": null,
+  "confederation": "concacaf",
+  "roles": [
+   "continent.main_cup"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {
+   "draw": "open"
+  }
+ },
+ "constructor": {
+  "year": "start(0)",
+  "object_size": 178,
+  "discipline": 255,
+  "importance": 20,
+  "stages": 0,
+  "discipline_body": "none"
+ },
+ "rules": {
+  "club_type": 2,
+  "bench": 5,
+  "subs": 3
+ },
+ "table": {
+  "clubs": 8,
+  "prize_fund": 2000000
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_north_american_club_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "main",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "01/08",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "28/09",
+      "year": 0,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "29/09",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "01/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "02/10",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "04/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": [
+     "Mexico"
+    ]
+   },
+   "order": "reputation",
+   "shuffle_best": 2,
+   "count": 2,
+   "source": "motor/comp/eurocomp/con_champ.rs"
+  },
+  {
+   "from": {
+    "nation": [
+     "Belize",
+     "Canada",
+     "Costa Rica",
+     "El Salvador",
+     "Guatemala",
+     "Honduras",
+     "Nicaragua",
+     "Panama"
+    ]
+   },
+   "order": "reputation",
+   "shuffle_best": 3,
+   "count": 3,
+   "source": "motor/comp/eurocomp/con_champ.rs"
+  },
+  {
+   "from": {
+    "nation": [
+     "Anguilla",
+     "Antigua & Barbuda",
+     "Aruba",
+     "Bahamas",
+     "Barbados",
+     "Bermuda",
+     "British Virgin Islands",
+     "Cayman Islands",
+     "Cuba",
+     "Dominica",
+     "Dominican Republic",
+     "Grenada",
+     "Guyana",
+     "Haiti",
+     "Jamaica",
+     "Montserrat",
+     "Netherlands Antilles",
+     "Puerto Rico",
+     "St Kitts & Nevis",
+     "Saint Lucia",
+     "St Vincent & The Grenadines",
+     "Surinam",
+     "Trinidad & Tobago",
+     "Turks and Caicos Islands",
+     "US Virgin Islands"
+    ]
+   },
+   "order": "reputation",
+   "shuffle_best": 1,
+   "count": 1,
+   "source": "motor/comp/eurocomp/con_champ.rs"
+  },
+  {
+   "from": "usa_mls",
+   "winner": true,
+   "if": {
+    "plays": "usa_open_cup"
+   },
+   "source": "motor/comp/eurocomp/con_champ.rs"
+  },
+  {
+   "from": "usa_open_cup",
+   "winner": true,
+   "if": {
+    "plays": "usa_open_cup"
+   },
+   "source": "motor/comp/eurocomp/con_champ.rs"
+  },
+  {
+   "if_same_club": {
+    "from": "usa_mls",
+    "runner_up": true
+   },
+   "if": {
+    "plays": "usa_open_cup"
+   },
+   "source": "motor/comp/eurocomp/con_champ.rs"
+  },
+  {
+   "from": "usa_mls",
+   "read": 12,
+   "order": "reputation",
+   "shuffle_best": 1,
+   "count": 2,
+   "if": {
+    "not": {
+     "plays": "usa_open_cup"
+    }
+   },
+   "source": "motor/comp/eurocomp/con_champ.rs"
+  }
+ ],
+ "exe": {
+  "id": "0x9cf72c",
+  "key": "KEY_CLUB_COMP_CONCACAF_CHAMPIONS_CUP",
+  "class": "ConChamp",
+  "constructor": "0x4c0c40",
+  "source_file": "motor/comp/eurocomp/con_champ.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "select_qualified_clubs": "0x4c11a0",
+   "update_for_date": "0x4c1620",
+   "set_up_rounds": "0x4c15f0",
+   "create_round_table": "0x4c0f00",
+   "start_new_season": "0x4c1440",
+   "ConChamp": "0x4c0c40",
+   "~ConChamp": "0x4c0e30",
+   "scalar_deleting_destructor": "0x4c0e10"
+  },
+  "sources": [
+   "motor/comp/eurocomp/con_champ.rs",
+   "motor/comp/eurocomp/con_champ.rs",
+   "motor/comp/eurocomp/con_champ.rs",
+   "motor/comp/eurocomp/intertoto_cup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "con_champ_format",
+   "label": "saturn_v2 / pack_*",
+   "rule": "format",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "presets: the patch values of con_champ_format"
+ ]
+}

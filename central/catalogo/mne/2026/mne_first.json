@@ -1,0 +1,117 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mne_first",
+ "engine": "data",
+ "identity": {"db": "Montenegrin First Division", "db_aliases": ["Montenegrin First League"], "nation": "mne"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dez clubes jogam entre si quatro vezes (36 rodadas), sem divisão, de 1º de agosto de 2026 a maio de 2027. O último cai; o 8º e o 9º enfrentam o 3º e o 2º da Segunda Liga por duas vagas.",
+  "en": "Ten clubs play each other four times (36 rounds), no split, from 1 August 2026 to May 2027. The last club goes down; the 8th and 9th play the 3rd and 2nd of the Second League for two places.",
+  "model": "round_robin_playoffs",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Montenegrin First Division", "short_name": "First Division", "abbreviation": "MFD", "reputation": 6},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 4,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 2, "relegated": 1},
+  "league_above": null,
+  "league_below": "mne_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "mne_first",
+  "clubs": 10,
+  "prize_share": 3000,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [
+   {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+   {
+    "places": {"cup": "uefa_champions_league"},
+    "name": {"pt": "Liga dos Campeões", "en": "Champions League"},
+    "mark": {"pt": "LC", "en": "CL"},
+    "color": "blue"
+   },
+   {"places": {"cup": "uefa_cup"}, "name": {"pt": "Liga Europa", "en": "Europa League"}, "mark": {"pt": "LE", "en": "EL"}, "color": "orange"},
+   {"places": {"cup": "uefa_conference_league"}, "name": {"pt": "Liga Conferência", "en": "Conference League"}, "mark": "CO", "color": "green"},
+   {
+    "places": "playoff_down",
+    "name": {"pt": "Play-off da permanência", "en": "Relegation play-off"},
+    "mark": {"pt": "PP", "en": "RP"},
+    "color": "yellow",
+    "from": "bottom"
+   },
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "01/08", "end": "24/05"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "16/12", "to": "31/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {"ladder": ["mne_first", "mne_second", "mne_third", {"db": "A Lower Division"}], "feeder": {"picks": 4, "b_teams": "never"}}
+}

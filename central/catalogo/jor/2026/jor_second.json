@@ -1,0 +1,62 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jor_second",
+ "engine": "data",
+ "identity": {"db": "Jordan Second Division", "nation": "jor"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Liga por ano civil. Doze clubes em 2026, todos contra todos em turno único (66 jogos), de 10/09 a 03/12/2026. Terá dez clubes a partir de 2027. Sobem 2. Caem 4.",
+  "en": "Calendar-year league. Twelve clubs in 2026, each playing the others once (66 matches), 10 Sep to 3 Dec 2026. It has ten clubs from 2027. 2 go up. 4 go down.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "A mudança para dez clubes em 2027 não está aqui: a liga segue com 12.", "en": "The change to ten clubs in 2027 is not here: the league goes on with 12."},
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Jordan Second Division", "short_name": "Jordan Second Division", "abbreviation": "JSD", "reputation": 3},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 4},
+  "league_above": "jor_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "jor_second", "clubs": 12, "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "10/09", "end": "03/12"},
+ "generator": {"weekdays": ["fri", "sat"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "06/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "13/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": []
+}

@@ -1,0 +1,101 @@
+use super::*;
+
+// The comparers of the routines in ../key_nation.rs.
+
+/// Comparer for `key_nation_index_of_nation`.
+pub(crate) unsafe extern "C" fn compare_key_nation_index_of_nation(nation: u32) -> u8 {
+    let r = original_fn::<unsafe extern "C" fn(u32) -> u8>(IDX_KEY_NATION_INDEX_OF_NATION as u32)(nation);
+    let n = key_nation_index_of_nation(nation);
+    SCOREBOARD.record(r == n, || format!("key_nation_index_of_nation(nation {:x}) original={} rust={}", nation, r, n));
+    r
+}
+
+/// Comparer for `key_nation_index_of_club`.
+pub(crate) unsafe extern "C" fn compare_key_nation_index_of_club(club: u32) -> u8 {
+    let o = original_fn::<unsafe extern "C" fn(u32) -> u8>(IDX_KEY_NATION_INDEX_OF_CLUB as u32);
+    if hits_key_nation_error(Club(club)) {
+        return o(club);
+    }
+    let r = o(club);
+    let n = key_nation_index_of_club(club);
+    SCOREBOARD.record(r == n, || format!("key_nation_index_of_club(club {:x}) original={} rust={}", club, r, n));
+    r
+}
+
+/// Comparer for `key_nation_get_club_season_year`.
+pub(crate) unsafe extern "C" fn compare_key_nation_get_club_season_year(club: u32) -> u16 {
+    let o = original_fn::<unsafe extern "C" fn(u32) -> u16>(IDX_KEY_NATION_GET_CLUB_SEASON_YEAR as u32);
+    if club != 0 && hits_key_nation_error(Club(club)) {
+        return o(club);
+    }
+    let r = o(club);
+    let n = key_nation_get_club_season_year(club);
+    SCOREBOARD.record(r == n, || format!("key_nation_get_club_season_year(club {:x}) original={} rust={}", club, r, n));
+    r
+}
+
+/// Comparer for `key_nation_club_in_season`.
+pub(crate) unsafe extern "C" fn compare_key_nation_club_in_season(club: u32, start: u32, end: u32) -> u32 {
+    let r = original_fn::<unsafe extern "C" fn(u32, u32, u32) -> u32>(IDX_KEY_NATION_CLUB_IN_SEASON as u32)(club, start, end);
+    let (mut i, mut f) = ([0u8; 8], [0u8; 8]);
+    let n = key_nation_club_in_season(
+        club,
+        if start != 0 { i.as_mut_ptr() as u32 } else { 0 },
+        if end != 0 { f.as_mut_ptr() as u32 } else { 0 },
+    );
+    let read = |p: u32| if p != 0 { *(p as *const [u8; 8]) } else { [0u8; 8] };
+    let (oi, of) = (read(start), read(end));
+    let ok = r == n && (start == 0 || oi == i) && (end == 0 || of == f);
+    SCOREBOARD.record(ok, || {
+        format!("key_nation_club_in_season(club {:x}) original={} {:02x?} {:02x?} rust={} {:02x?} {:02x?}", club, r, oi, of, n, i, f)
+    });
+    r
+}
+
+/// Comparer for `key_nation_get_main_continent`.
+pub(crate) unsafe extern "C" fn compare_key_nation_get_main_continent() -> u32 {
+    let r = original_fn::<unsafe extern "C" fn() -> u32>(IDX_KEY_NATION_GET_MAIN_CONTINENT as u32)();
+    let n = key_nation_get_main_continent();
+    SCOREBOARD.record(r == n, || format!("key_nation_get_main_continent() original={:x} rust={:x}", r, n));
+    r
+}
+
+/// Comparer for `key_nation_get_main_nation`.
+pub(crate) unsafe extern "C" fn compare_key_nation_get_main_nation() -> u32 {
+    let r = original_fn::<unsafe extern "C" fn() -> u32>(IDX_KEY_NATION_GET_MAIN_NATION as u32)();
+    let n = key_nation_get_main_nation();
+    SCOREBOARD.record(r == n, || format!("key_nation_get_main_nation() original={:x} rust={:x}", r, n));
+    r
+}
+
+/// Comparer for `key_nation_is_world_cup_comp`.
+pub(crate) unsafe extern "C" fn compare_key_nation_is_world_cup_comp(comp: u32) -> u32 {
+    let o = original_fn::<unsafe extern "C" fn(u32) -> u32>(IDX_KEY_NATION_IS_WORLD_CUP_COMP as u32);
+    if comp == 0 {
+        return o(comp);
+    }
+    let r = o(comp);
+    let n = key_nation_is_world_cup_comp(comp);
+    SCOREBOARD.record(r == n, || format!("key_nation_is_world_cup_comp(competition {}) original={} rust={}", read_usize(comp) as i32, r, n));
+    r
+}
+
+/// Comparer for `key_nation_is_international_comp`.
+pub(crate) unsafe extern "C" fn compare_key_nation_is_international_comp(comp: u32) -> u32 {
+    let o = original_fn::<unsafe extern "C" fn(u32) -> u32>(IDX_KEY_NATION_IS_INTERNATIONAL_COMP as u32);
+    if comp == 0 {
+        return o(comp);
+    }
+    let r = o(comp);
+    let n = key_nation_is_international_comp(comp);
+    SCOREBOARD.record(r == n, || format!("key_nation_is_international_comp(competition {}) original={} rust={}", read_usize(comp) as i32, r, n));
+    r
+}
+
+/// Comparer for `key_nation_index_of_comp`.
+pub(crate) unsafe extern "C" fn compare_key_nation_index_of_comp(comp: u32) -> u8 {
+    let r = original_fn::<unsafe extern "C" fn(u32) -> u8>(IDX_KEY_NATION_INDEX_OF_COMP as u32)(comp);
+    let n = key_nation_index_of_comp(comp);
+    SCOREBOARD.record(r == n, || format!("key_nation_index_of_comp(competition {}) original={} rust={}", read_usize(comp) as i32, r, n));
+    r
+}

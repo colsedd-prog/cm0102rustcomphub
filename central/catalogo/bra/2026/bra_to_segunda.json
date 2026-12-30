@@ -1,0 +1,122 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_to_segunda",
+ "label": "Campeonato Tocantinense, 2ª divisão",
+ "about": {
+  "pt": "Segunda divisão do Tocantins, de setembro a novembro, com os dois clubes que caíram em abril. São oito, que se enfrentam uma vez, em sete rodadas. Os quatro primeiros vão às semifinais, em ida e volta. Os dois vencedores sobem e decidem o título num jogo só, na casa de quem tem a melhor campanha.",
+  "en": "The second level in Tocantins, from September to November, with the two clubs that went down in April. There are eight, which meet once, in seven rounds. The first four go to the semi-finals, over two legs. The two winners go up and play for the title in one match, at the ground of the club with the better record.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Campeonato Tocantinense da segunda divisão de 2026 (FTF), pelo Futebol Interior (23/10/2026) e pela tabela de resultados",
+   "en": "Campeonato Tocantinense second division of 2026 (FTF), by Futebol Interior (23/10/2026) and the table of results"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os pares das semifinais e o que decide depois do saldo de gols não foram confirmados: aqui 1º x 4º e 2º x 3º, com pênaltis.",
+    "en": "The semi-final pairings and what decides after goal difference were not confirmed: here 1st v 4th and 2nd v 3rd, with penalties."
+   },
+   {"pt": "Os critérios de desempate são os da primeira divisão.", "en": "The tie-breakers are those of the first division."},
+   {
+    "pt": "Na base do jogo original ela só tem os dois que caem: faltam clubes para jogá-la.",
+    "en": "In the original game's database it only has the two relegated clubs: there are not enough clubs to play it."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Tocantins Segunda Divisão",
+  "db_aliases": ["Campeonato Tocantinense Segunda Divisão", "Campeonato Tocantinense Série B", "Brazilian Campeonato Tocantinense Segunda Divisão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_to_tocantinense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_to_tocantinense",
+  "league_below": null
+ },
+ "table": {"division": "bra_to_segunda", "clubs": 8, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "05/09", "end": "07/11"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "11/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 4000, 2000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Tocantins Segunda Divisão", "short_name": "Tocantins Segunda", "abbreviation": "TO2", "reputation": 2}
+}

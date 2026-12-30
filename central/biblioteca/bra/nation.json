@@ -1,0 +1,333 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "bra",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Brazil",
+  "key": "KEY_NATION_BRAZIL",
+  "key_text": "BRAZIL",
+  "continent": "south_america"
+ },
+ "roles": {
+  "top_league": "bra_nat_first",
+  "main_cup": "bra_cup",
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "bra_nat_first"
+  },
+  {
+   "id": "bra_nat_second"
+  },
+  {
+   "id": "bra_nat_third"
+  },
+  {
+   "id": "bra_reg_bahia"
+  },
+  {
+   "id": "bra_reg_central"
+  },
+  {
+   "id": "bra_reg_gaucho"
+  },
+  {
+   "id": "bra_reg_goias"
+  },
+  {
+   "id": "bra_reg_minas_gerais"
+  },
+  {
+   "id": "bra_reg_north"
+  },
+  {
+   "id": "bra_reg_northeast"
+  },
+  {
+   "id": "bra_reg_parana"
+  },
+  {
+   "id": "bra_reg_pern"
+  },
+  {
+   "id": "bra_reg_rio"
+  },
+  {
+   "id": "bra_reg_santa"
+  },
+  {
+   "id": "bra_reg_sp"
+  },
+  {
+   "id": "bra_cup"
+  },
+  {
+   "id": "bra_champ_cup"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 17
+ },
+ "season": {
+  "start": "18/01",
+  "start_weekday": "sun",
+  "start_year": {
+   "base": "start_date_plus_4_weeks",
+   "offset": 0
+  },
+  "end": "14/12",
+  "end_weekday": "sun",
+  "end_year": {
+   "base": "start_date_plus_4_weeks",
+   "offset": 0
+  },
+  "end_day": "12/01",
+  "season_year": {
+   "base": "start_date_plus_4_weeks",
+   "offset": 0
+  },
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": true,
+  "unselected": {
+   "start": "18/01",
+   "start_next_year": true,
+   "start_weekday": null,
+   "end": "14/12",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "01/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 4,
+  "windows": [
+   {
+    "open": "11/12",
+    "open_moves_to": "thu",
+    "close": "08/11",
+    "close_moves_to": "sat"
+   }
+  ],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "month_plus_3",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 3,
+  "non_eu_squad": null,
+  "foreigners_named": {
+   "reserve": null,
+   "default": 2
+  },
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "every_competition",
+   "except": [
+    "friendly",
+    "reserve"
+   ],
+   "code": 4
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": null,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "bra_nat_first"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "brazil_national",
+   "rule_set": 6,
+   "scale": 5,
+   "slot": "league",
+   "rules": {
+    "league": 6,
+    "cup": 7,
+    "continental": 2
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": false,
+    "when": "exact",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 3,
+     "matches": 1,
+     "take_off": 3
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 7,
+      "from_red": 2
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ea94",
+    "constructor": "0x7dc080",
+    "source": "ruling_body/rb_brazil_national.rs"
+   }
+  },
+  {
+   "id": "regional",
+   "name": "brazil_regional",
+   "rule_set": 7,
+   "scale": 5,
+   "slot": "cup",
+   "rules": {
+    "league": 6,
+    "cup": 7,
+    "continental": 2
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": false,
+    "when": "exact",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 3,
+     "matches": 1,
+     "take_off": 3
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 7,
+      "from_red": 2
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96eab4",
+    "constructor": "0x7dc3c0",
+    "source": "ruling_body/rb_brazil_regional.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "callups_ignored": true
+ },
+ "key_row": 11,
+ "exe": {
+  "key": "0x9cf260",
+  "create": "0x832980",
+  "create_fn": "create_brazilian_comps",
+  "create_spec": "BRAZILIAN_COMPS",
+  "setup_row": "0x31e6",
+  "transfer_rules": "0x43f0e0",
+  "transfer_rules_slot": 4
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "28/01",
+       "open_moves_to": null,
+       "close": "20/04",
+       "close_moves_to": null
+      },
+      {
+       "open": "20/06",
+       "open_moves_to": null,
+       "close": "19/07",
+       "close_moves_to": null
+      }
+     ]
+    },
+    "squad": {
+     "foreigners_squad": 50
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "subs_brazil_9",
+   "label": "Subs: 9 Brazil",
+   "targets": [
+    "bra_nat_first",
+    "bra_nat_second",
+    "bra_nat_third",
+    "bra_reg_bahia",
+    "bra_reg_central",
+    "bra_reg_gaucho",
+    "bra_reg_goias",
+    "bra_reg_minas_gerais",
+    "bra_reg_north",
+    "bra_reg_northeast",
+    "bra_reg_parana",
+    "bra_reg_pern",
+    "bra_reg_rio",
+    "bra_reg_santa",
+    "bra_reg_sp",
+    "bra_cup",
+    "bra_champ_cup"
+   ],
+   "patch": {
+    "rules": {
+     "bench": 9
+    }
+   },
+   "note": "only where the competition names 7"
+  }
+ ],
+ "status": "complete"
+}

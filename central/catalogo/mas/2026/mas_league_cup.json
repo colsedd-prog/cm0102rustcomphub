@@ -1,0 +1,86 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mas_league_cup",
+ "engine": "data",
+ "identity": {"db": "Malaysia Cup", "db_aliases": ["Malaysian League Cup"], "nation": "mas"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Taça da Malásia, 16 clubes: 12 da Super Liga e os quatro primeiros da A1 no meio da temporada.",
+  "en": "Malaysia Cup, 16 clubs: 12 from the Super League and the top four of the A1 at mid-season.",
+  "model": "cup_two_legs",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   }
+  ]
+ },
+ "new_competition": {"name": "Malaysian League Cup", "short_name": "Malaysian League Cup", "abbreviation": "MLC", "reputation": 4},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 16, "prize_fund": 15000},
+ "dates": {"start": "22/01", "end": "29/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "17/01", "year": 1, "weekday": "sun"},
+     "match": {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 4, 7],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 4, 7],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "14/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "mas_first", "class": 3}, {"from": "mas_second", "order": "last_season", "count": 4, "class": 2}]
+}

@@ -1,0 +1,115 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_al_copa_alagoas",
+ "label": "Copa Alagoas",
+ "about": {
+  "pt": "Copa do começo do ano, jogada ao lado do campeonato do estado. São doze clubes: os oito da primeira divisão do ano anterior e os quatro semifinalistas da segunda, com o CRB e o CSA de time B. Eles jogam em dois grupos de seis, em turno único. Os dois primeiros de cada grupo vão às semifinais, o 1º de um contra o 2º do outro. Semifinais e final são em jogo único, com pênaltis no empate. O campeão leva a quarta vaga de Alagoas na Copa do Brasil.",
+  "en": "A cup at the start of the year, played beside the championship of the state. There are twelve clubs: the eight of the first level of the year before and the four semi-finalists of the second, with CRB and CSA sending their second teams. They play in two groups of six, each meeting the others once. The first two of each group go to the semi-finals, the 1st of one against the 2nd of the other. Semi-finals and final are single matches, with penalties after a draw. The winner takes the fourth place of Alagoas in the Copa do Brasil.",
+  "model": "cup_with_groups",
+  "regulation": {
+   "pt": "Regulamento Específico da Copa Alagoas 2026 (FAF), arts. 1 a 29",
+   "en": "Regulamento Específico da Copa Alagoas 2026 (FAF), arts. 1 to 29"
+  },
+  "not_as_real": [
+   {
+    "pt": "Onde a base não tem o time B do CRB e o do CSA, jogam os principais.",
+    "en": "Where the database does not have the B team of CRB and CSA, the first teams play."
+   },
+   {"pt": "Em 2026 um clube desistiu e jogaram onze.", "en": "In 2026 one club withdrew and eleven played."},
+   {"pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12.", "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12."},
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Alagoas", "db_aliases": ["Copa Alagoas de Futebol", "Alagoas State Cup", "Brazilian Copa Alagoas"], "nation": "bra", "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "needs": ["bra_al_alagoano"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 3},
+ "rules": {"match_category": 4, "club_type": 1, "bench": 9, "subs": 5},
+ "table": {"clubs": 12, "prize_fund": 0},
+ "dates": {"start": "28/01", "end": "01/04"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 6,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "11/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "18/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "19/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "22/03", "year": 0, "weekday": "sun"},
+     "match": {"date": "01/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 15000, 7000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"clubs": [{"name": "Clube de Regatas Brasil B", "aliases": ["CRB B"]}, {"name": "Centro Sportivo Alagoano B", "aliases": ["CSA B"]}]},
+  {
+   "from": "bra_al_alagoano",
+   "by": "reserve_division",
+   "last_season": true,
+   "order": "position",
+   "count": 6,
+   "exclude": [{"clubs": ["Clube de Regatas Brasil", "Centro Sportivo Alagoano"]}]
+  },
+  {"from": "bra_al_b", "by": "reserve_division", "last_season": true, "order": "position", "count": 4},
+  {"clubs": ["Clube de Regatas Brasil", "Centro Sportivo Alagoano"], "fill_to": 12, "in_front": true}
+ ],
+ "deal": [{"entries": [1, 8], "shuffle": true}, {"entries": [9, 12], "shuffle": true}, {"pots": 2}],
+ "new_competition": {"name": "Copa Alagoas", "short_name": "Copa Alagoas", "abbreviation": "CAL", "reputation": 4}
+}

@@ -1,0 +1,134 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_pr_segunda",
+ "label": "Campeonato Paranaense Segunda Divisão",
+ "about": {
+  "pt": "Segundo nível do Paraná. Dez clubes jogam uma vez entre si, em nove rodadas, e os oito primeiros vão às quartas de final. Quartas, semifinais e final são em ida e volta, com o segundo jogo na casa de quem tem a melhor campanha e pênaltis na igualdade. Os dois finalistas sobem, e os dois últimos caem para a Terceira Divisão do ano seguinte.",
+  "en": "The second level in Paraná. Ten clubs meet once, in nine rounds, and the first eight go to the quarter-finals. Quarter-finals, semi-finals and final have two legs, the second at the ground of the club with the better record, with penalties when level. Both finalists go up, and the last two go down to the Terceira Divisão of the next year.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "REC Paranaense 2ª Divisão 2026 (FPF), arts. 7 a 17", "en": "REC of the 2026 Paranaense second division (FPF), arts. 7 to 17"},
+  "not_as_real": [
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o jogo paga na primeira divisão do estado.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the game pays in the state's top division."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Paraná Segunda Divisão",
+  "db_aliases": ["Campeonato Paranaense Segunda Divisão", "Paranaense Segunda Divisão", "Brazilian Campeonato Paranaense Segunda Divisão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Paraná Segunda Divisão", "short_name": "Paraná Segunda", "abbreviation": "PR2", "reputation": 6},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_reg_parana"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 12, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 8, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_reg_parana",
+  "league_below": "bra_pr_terceira"
+ },
+ "table": {"division": "bra_pr_segunda", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "27/02", "end": "06/06"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:8", "table:1", "table:7", "table:2", "table:6", "table:3", "table:5", "table:4"],
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 0, "weekday": "sun"},
+     "match": {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "wipe_bookings": true
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:0:1", "stage:0:4", "stage:0:2", "stage:0:3"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "11/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "25/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 18000, 9000]
+    }
+   ],
+   "wipe_bookings": true
+  }
+ ]
+}

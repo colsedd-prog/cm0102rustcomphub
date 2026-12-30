@@ -1,0 +1,99 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "isr_league_cup",
+ "engine": "data",
+ "identity": {"db": "Israel League Cup", "db_aliases": ["Israel Toto Cup"], "nation": "isr"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "Toto Cup Al: os 14 clubes da elite; os quatro que estão na Europa pulam a fase de grupos e os outros dez jogam em dois grupos de cinco, uma vez cada.",
+  "en": "Toto Cup Al: the 14 Premier League clubs; the four in Europe skip the group stage and the other ten play in two groups of five, once each.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {
+    "pt": "Os clubes que entram direto no mata-mata jogam aqui também os grupos.",
+    "en": "The clubs that enter the knockout directly also play the groups here."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 08/09 a 30/01.", "en": "The dates were not found: here they run from 8 September to 30 January."}
+  ]
+ },
+ "new_competition": {"name": "Israel League Cup", "short_name": "Israel League Cup", "abbreviation": "ILC", "reputation": 7},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 14, "prize_fund": 80000},
+ "dates": {"start": "08/09", "end": "30/01"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "23/12", "to": "03/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 7,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 80000,
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "07/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "13/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/01", "year": 1, "weekday": "sun"},
+     "match": {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "isr_first", "class": 2}],
+ "deal": [{"sort": "reputation"}, {"pots": 2}]
+}

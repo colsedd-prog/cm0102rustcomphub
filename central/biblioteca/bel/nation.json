@@ -1,0 +1,291 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "bel",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Belgium",
+  "key": "KEY_NATION_BELGIUM",
+  "key_text": "BELGIUM",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "bel_first",
+  "main_cup": "bel_fa_cup",
+  "league_cup": null,
+  "super_cup": "bel_super"
+ },
+ "competitions": [
+  {
+   "id": "bel_first"
+  },
+  {
+   "id": "bel_second"
+  },
+  {
+   "id": "bel_third"
+  },
+  {
+   "id": "bel_fa_cup"
+  },
+  {
+   "id": "bel_super"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 5
+ },
+ "season": {
+  "start": "03/08",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "01/06",
+  "end_weekday": "sun",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "07/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "01/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 3,
+  "windows": [
+   {
+    "open": "01/06",
+    "open_moves_to": null,
+    "close": "30/06",
+    "close_moves_to": null
+   },
+   {
+    "open": "01/06",
+    "open_moves_to": null,
+    "close": "31/12",
+    "close_moves_to": null
+   },
+   {
+    "open": "01/06",
+    "open_moves_to": null,
+    "close": "31/03",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": {
+   "window": 2,
+   "from_same_nation": "more_reputable_division_or_first",
+   "window_3": "first_division_clubs_not_from_belgian_clubs"
+  }
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": {
+   "age": 21,
+   "over": 2,
+   "read_by_engine": false
+  },
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": 5,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "bel_first"
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "belgium_league",
+   "rule_set": 4,
+   "scale": 5,
+   "slot": "league",
+   "rules": {
+    "league": 4,
+    "cup": 5,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 3,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": {
+      "by_bookings": [
+       0,
+       1
+      ]
+     },
+     "offence_ban": {
+      "starts": {
+       "day_of_month": 15
+      }
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ea74",
+    "constructor": "0x7dbca0",
+    "source": "ruling_body/rb_belgium_league.rs"
+   }
+  },
+  {
+   "id": "cup",
+   "name": "belgium_cup",
+   "rule_set": 5,
+   "scale": 5,
+   "slot": "cup",
+   "rules": {
+    "league": 4,
+    "cup": 5,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 3,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": {
+       "day_of_month": 15
+      }
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ea54",
+    "constructor": "0x7db8f0",
+    "source": "ruling_body/rb_belgium_cup.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true
+ },
+ "key_row": 10,
+ "exe": {
+  "key": "0x9cf244",
+  "create": "0x8325d0",
+  "create_fn": "create_belgian_comps",
+  "create_spec": "BELGIAN_COMPS",
+  "setup_row": "0x31a1",
+  "transfer_rules": "0x424b90",
+  "transfer_rules_slot": 3
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "01/02",
+       "close_moves_to": null
+      }
+     ],
+     "signing_limits": null
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "24/06",
+     "end": "01/06"
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

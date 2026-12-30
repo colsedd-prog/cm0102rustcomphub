@@ -1,0 +1,117 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_champ_cup",
+ "label": "Supercopa do Brasil",
+ "about": {
+  "pt": "Um jogo só abre o calendário nacional: o campeão da Série A contra o da Copa do Brasil do ano anterior. Se o mesmo clube ganhou os dois, entra o vice da Série A. O campo é neutro: em 2026 foi o Mané Garrincha, em Brasília, que recebe também o jogo de 2027. O empate vai direto aos pênaltis. A Supercopa existiu em 1990 e 1991 e voltou em 2020; hoje se chama Supercopa Rei.",
+  "en": "One match opens the national calendar: the champion of Série A against the winner of the Copa do Brasil of the year before. If one club won both, the runner-up of Série A comes in. The ground is neutral: in 2026 it was the Mané Garrincha, in Brasília, which also stages the 2027 match. A draw goes straight to penalties. The Supercopa was played in 1990 and 1991 and came back in 2020; today it is called Supercopa Rei.",
+  "model": "super_cup",
+  "regulation": {
+   "pt": "Edições de 2026 e 2027, pelo REC do Brasileirão Série A 2026 (CBF), art. 5, e pelas notícias da CBF; o regulamento da Supercopa não foi achado",
+   "en": "The 2026 and 2027 editions, by the REC of the 2026 Brasileirão Série A (CBF), art. 5, and the news of the CBF; the regulations of the Supercopa were not found"
+  },
+  "prize_real": {"pt": "2026: campeão R$ 11,35 milhões, vice R$ 6,36 milhões", "en": "2026: champion R$ 11.35 million, runner-up R$ 6.36 million"},
+  "not_as_real": [
+   {
+    "pt": "Ela usa a linha da antiga Copa dos Campeões do jogo de 2001, e nada mais dela.",
+    "en": "It uses the row of the old Champions Cup from the 2001 game, and nothing else from it."
+   },
+   {
+    "pt": "De 2028 em diante ela é num campo neutro qualquer do país: a CBF escolhe o estádio a cada ano.",
+    "en": "From 2028 onwards it is played at any neutral ground in the country: the CBF chooses the stadium each year."
+   },
+   {"pt": "Os prêmios do arquivo são os da Copa dos Campeões do jogo original.", "en": "The file's prize money is that of the original game's Champions Cup."},
+   {
+    "pt": "O tamanho do banco e o número de substituições são os da Série A: o regulamento desta não foi conferido.",
+    "en": "The size of the bench and the number of substitutions are those of the Série A: this competition's regulations were not checked."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Champions Cup",
+  "db_aliases": ["Supercopa do Brasil", "Supercopa Rei", "Brazilian Super Cup"],
+  "nation": "bra",
+  "roles": ["nation.super_cup"]
+ },
+ "class": {"type": "super_cup", "modes": {"entrants": null, "draw": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 12, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/01", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 800000, 400000],
+     "venue": {"stadium": "Mané Garrincha", "aliases": ["Estádio Nacional Mané Garrincha", "Estádio Mané Garrincha"], "town": "Brasília", "capacity": 72788}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_nat_first", "winner": true},
+  {"from": "bra_nat_first", "order": "reputation", "fill_to": 1},
+  {"from": "bra_cup", "winner": true},
+  {"if_same_club": {"from": "bra_nat_first", "runner_up": true}},
+  {"from": "bra_nat_first", "order": "reputation", "fill_to": 2}
+ ],
+ "variants": [
+  {
+   "from": 2027,
+   "until": 2027,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "05/01", "year": 0, "weekday": "tue"},
+       "match": {"date": "24/01", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 40,
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 800000, 400000],
+       "venue": {"stadium": "Mané Garrincha", "aliases": ["Estádio Nacional Mané Garrincha", "Estádio Mané Garrincha"], "town": "Brasília", "capacity": 72788}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2028,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "05/01", "year": 0, "weekday": "tue"},
+       "match": {"date": "24/01", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 40,
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 800000, 400000]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": [],
+ "needs": []
+}

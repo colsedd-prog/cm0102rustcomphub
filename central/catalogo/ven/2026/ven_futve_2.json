@@ -1,0 +1,176 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ven_futve_2",
+ "engine": "data",
+ "about": {
+  "pt": "Dezessete clubes em dois grupos regionais, um de nove e um de oito, que jogam quatro turnos dentro do grupo. Passam os quatro primeiros do Centro-Occidental, os três do Centro-Oriental e o vencedor de um jogo entre o 5º de um e o 4º do outro. Quartas, semifinais e final em ida e volta, com a volta em casa de quem fez a melhor campanha; na final o mando é sorteado. O agregado empatado vai aos pênaltis. Só o campeão sobe, e ninguém cai.",
+  "en": "Seventeen clubs in two regional groups, one of nine and one of eight, that play four round robins inside the group. The first four of the west go on, the first three of the east, and the winner of a match between the 5th of one and the 4th of the other. Quarter-finals, semi-finals and final are two legs, the second at the one with the better season; in the final the grounds are drawn. A level aggregate goes to penalties. Only the champion goes up, and nobody goes down.",
+  "model": "groups_and_finals",
+  "regulation": "Liga FUTVE 2, 2026",
+  "not_as_real": [
+   {"pt": "As filiais não sobem: não foi achado se podem.", "en": "The affiliate teams are not promoted: it was not found whether they can be."},
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "O dinheiro é estimado pelo de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Venezuelan Liga FUTVE 2",
+  "db_aliases": ["Venezuelan Segunda División", "Venezuelan Second Division"],
+  "nation": "ven",
+  "roles": [],
+  "tier": 2
+ },
+ "class": {"type": "league", "modes": {"format": "zones_and_promotion_cup"}},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20, "stages": 4},
+ "rules": {
+  "legs": 4,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "tiebreaks_three": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "ven_liga_futve",
+  "league_below": {"db": "Venezuelan Liga FUTVE 3", "db_aliases": ["Venezuelan Third Division", "Venezuelan Lower Division", "A Lower Division"]},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "ven_futve_2", "clubs": 9, "prize_share": 5000, "tv": 0, "prize_mode": 1, "label": 1055, "order": "longitude", "b_teams": "barred"},
+ "dates": {"start": "21/02", "end": "06/12"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"], "breaks": [{"from": "06/06", "to": "24/07"}, {"from": "26/10", "to": "31/12"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 8},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 160,
+   "sides": ["table:5", "stage:0:4"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "25/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 513, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 1112,
+   "sides": ["stage:1:1", "table:1", "table:3", "stage:0:3", "table:4", "stage:0:1", "stage:0:2", "table:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "12/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 1113,
+   "sides": ["stage:2:1", "stage:2:2"],
+   "first_round": "draw",
+   "decides": "title",
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Venezuelan Liga FUTVE 2", "short_name": "Venezuelan Liga FUTVE 2", "abbreviation": "VL2", "reputation": 5}
+}

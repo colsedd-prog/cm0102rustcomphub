@@ -1,0 +1,52 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_pres_cup",
+ "label": "President of Ireland's Cup",
+ "about": {
+  "pt": "O jogo que abre a temporada, no fim de janeiro, entre o campeão da liga e o da FAI Cup do ano anterior, na casa de um dos dois. Se o mesmo clube ganhou os dois, joga o vice da liga. O empate é decidido nos pênaltis.",
+  "en": "The match that opens the season, at the end of January, between the champion of the league and the winner of the FAI Cup of the year before, at the ground of one of the two. If the same club won both, the runner-up of the league plays. A draw is settled by penalties.",
+  "model": "super_cup",
+  "regulation": {"pt": "President of Ireland's Cup, edição de 2026", "en": "President of Ireland's Cup, 2026 edition"},
+  "not_as_real": [
+   {"pt": "O mando é sorteado entre os dois clubes.", "en": "Home advantage is drawn between the two clubs."},
+   {"pt": "Não se sabe se há prorrogação antes dos pênaltis: não há.", "en": "It is not known whether there is extra time before penalties: there is not."},
+   {
+    "pt": "O tamanho do banco não foi confirmado: são nove, com cinco substituições.",
+    "en": "The size of the bench was not confirmed: it is nine, with five substitutions."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Irish Presidents Cup", "db_aliases": ["President of Ireland's Cup"], "nation": "ire", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "President of Ireland's Cup", "short_name": "President's Cup", "abbreviation": "PRC"},
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"discipline": 16, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "31/01", "end": "31/01"},
+ "generator": {"weekdays": ["sat"], "midweek": [], "draw_days": 12},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "19/01", "year": 0, "weekday": "mon"},
+     "match": {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "ire_prm", "winner": true}, {"from": "ire_chal_cup", "winner": true}, {"if_same_club": {"from": "ire_prm", "runner_up": true}}],
+ "variants": []
+}

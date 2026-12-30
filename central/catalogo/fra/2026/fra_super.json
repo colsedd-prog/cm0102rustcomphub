@@ -1,0 +1,80 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fra_super",
+ "label": "Trophée des Champions",
+ "about": {
+  "pt": "Um jogo só, em agosto, antes de começar a Ligue 1, entre o campeão da liga e o vencedor da Copa da França. Se os dois são o mesmo clube, ou se a copa ficou com um amador, entra o vice da liga. O empate nos 90 minutos vai direto aos pênaltis. A liga escolhe o estádio a cada ano (em 2026, o de Lens).",
+  "en": "One match, in August, before Ligue 1 begins, between the champion of the league and the winner of the French Cup. When both are the same club, or an amateur one has won the cup, the runner-up of the league plays. A draw after 90 minutes goes straight to penalties. The league chooses the ground each year (in 2026, the one of Lens).",
+  "model": "super_cup",
+  "regulation": {
+   "pt": "Regulamento das competições da LFP, edição 2025/26, com as datas e as vagas de 2026/27",
+   "en": "LFP competitions regulation, 2025/26 edition, with the dates and places of 2026/27"
+  },
+  "not_as_real": [
+   {
+    "pt": "Fora 2026, o estádio de cada ano é sorteado entre seis dos maiores do país.",
+    "en": "Except for 2026, each year's stadium is drawn from six of the largest in the country."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "engine": "data",
+ "identity": {"db": "French Champions Trophy", "db_aliases": ["Trophée des Champions"], "nation": "fra", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": {"venue": "drawn_of_six"}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 12, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "16/08", "end": "16/08"},
+ "generator": {"weekdays": ["sun"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "03/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/08", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": "drawn",
+     "name": 0,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [60000, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "fra_first", "winner": true},
+  {"from": "fra_cup", "winner": true, "came_from": ["fra_first", "fra_second", "fra_third"]},
+  {"from": "fra_first", "runner_up": true}
+ ],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "03/08", "year": 0, "weekday": "mon"},
+       "match": {"date": "16/08", "year": 0, "weekday": "sun", "slot": "evening"},
+       "home": 8,
+       "venue": {"stadium": "Stade Bollaert-Delelis", "aliases": ["Bollaert-Delelis", "Stade Félix-Bollaert", "Stade Félix Bollaert"]},
+       "name": 0,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [60000, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "concacaf_merconorte",
+ "source": "3.9.68",
+ "identity": {
+  "db": "CONCACAF Merconorte Cup",
+  "nation": null,
+  "confederation": "conmebol",
+  "roles": [],
+  "db_aliases": [
+   "Merconorte Cup"
+  ]
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {
+   "draw": "open"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "year": "start(0)",
+  "object_size": 246,
+  "discipline": 255,
+  "importance": 15,
+  "stages": 4,
+  "discipline_body": "none"
+ },
+ "rules": {
+  "legs": 2,
+  "club_type": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 7,
+  "promotion": {
+   "direct": 1,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "league_above": null,
+  "league_below": null,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "start": {
+   "date": "01/08",
+   "weekday": null
+  },
+  "bits": 40,
+  "bench": 5,
+  "subs": 3
+ },
+ "table": {
+  "clubs": 16,
+  "prize_fund": 2000000
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_north_american_club_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    2
+   ],
+   "count": 4,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 1,
+   "draw": "open",
+   "label_base": 1001,
+   "rounds": [
+    {
+     "date": "09/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "23/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "07/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "21/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "04/11",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "18/11",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 3,
+   "sides": [
+    "table:1",
+    "stage:0:1",
+    "stage:1:1",
+    "stage:2:1"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {
+      "date": "19/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "25/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "03/12",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "09/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": "usa_mls",
+   "winner": true,
+   "if": {
+    "plays": "usa_open_cup"
+   },
+   "source": "motor/comp/eurocomp/con_merc_cup.rs 0x4c2560"
+  },
+  {
+   "from": "usa_open_cup",
+   "winner": true,
+   "if": {
+    "plays": "usa_open_cup"
+   },
+   "source": "motor/comp/eurocomp/con_merc_cup.rs 0x4c2560"
+  },
+  {
+   "if_same_club": {
+    "from": "usa_mls",
+    "runner_up": true
+   },
+   "if": {
+    "plays": "usa_open_cup"
+   },
+   "source": "motor/comp/eurocomp/con_merc_cup.rs 0x4c2560"
+  },
+  {
+   "from": "usa_mls",
+   "read": 12,
+   "order": "reputation",
+   "shuffle_best": 2,
+   "count": 2,
+   "if": {
+    "not": {
+     "plays": "usa_open_cup"
+    }
+   },
+   "source": "motor/comp/eurocomp/con_merc_cup.rs 0x4c2560"
+  },
+  {
+   "from": {
+    "nation": "Mexico"
+   },
+   "read": 30,
+   "order": "reputation",
+   "shuffle_best": 4,
+   "count": 4,
+   "source": "motor/comp/eurocomp/con_merc_cup.rs 0x4c2560"
+  },
+  {
+   "from": {
+    "nation": "Colombia"
+   },
+   "read": 30,
+   "order": "reputation",
+   "shuffle_best": 5,
+   "count": 5,
+   "source": "motor/comp/eurocomp/con_merc_cup.rs 0x4c2560"
+  },
+  {
+   "from": {
+    "nation": "Peru"
+   },
+   "read": 30,
+   "order": "reputation",
+   "shuffle_best": 3,
+   "count": 3,
+   "source": "motor/comp/eurocomp/con_merc_cup.rs 0x4c2560"
+  },
+  {
+   "from": {
+    "nation": "Bolivia"
+   },
+   "read": 30,
+   "order": "reputation",
+   "shuffle_best": 2,
+   "count": 2,
+   "source": "motor/comp/eurocomp/con_merc_cup.rs 0x4c2560"
+  }
+ ],
+ "dates": {
+  "setup": "01/08"
+ },
+ "deal": [
+  {
+   "shuffle": true
+  }
+ ],
+ "exe": {
+  "id": "0x9cf68c",
+  "key": "KEY_CLUB_COMP_CONCACAF_MERCONORTE_CUP",
+  "class": "ConMercCup",
+  "constructor": "0x4c16f0",
+  "source_file": "motor/comp/eurocomp/con_merc_cup.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_semi_final_stage": "0x4c2330",
+   "advance_stage": "0x4c20b0",
+   "select_invited_clubs": "0x4c2560",
+   "update_for_date": "0x4c2c90",
+   "create_first_group_table": "0x4c1de0",
+   "create_group_stage": "0x4c2140",
+   "create_schedule": "0x4c1960",
+   "set_up_rules": "0x4c1ed0",
+   "update_staff_records_for_status": "0x4c2940",
+   "ConMercCup": "0x4c16f0",
+   "start_new_season": "0x4c1fb0",
+   "set_predicted_positions": "0x4c2a90",
+   "~ConMercCup": "0x4c18a0",
+   "scalar_deleting_destructor": "0x4c1880",
+   "build_fate_news_text": "0x4c1cc0",
+   "set_club_progress": "0x4c2e40"
+  },
+  "sources": [
+   "motor/comp/cups/bra_champ_cup.rs",
+   "motor/comp/cups/bra_champ_cup.rs",
+   "motor/comp/eurocomp/con_merc_cup.rs",
+   "motor/comp/eurocomp/con_merc_cup.rs",
+   "motor/comp/eurocomp/con_merc_cup.rs",
+   "motor/comp/eurocomp/con_merc_cup.rs",
+   "motor/comp/eurocomp/conmebol_liber.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": "complete"
+}

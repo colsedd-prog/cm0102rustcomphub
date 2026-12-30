@@ -1,0 +1,118 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_mg_trofeu_inconfidencia",
+ "label": "Troféu Inconfidência",
+ "about": {
+  "pt": "Torneio de consolação do Campeonato Mineiro, jogado na mesma época das semifinais e da final dele. Entram os dois segundos dos grupos que ficaram fora das semifinais e os dois melhores terceiros, e o melhor desses segundos pega o pior desses terceiros. De 2027 em diante entram os quatro que perdem nas quartas de final, e a semifinal junta os dois de cada grupo. Semifinais e final são em ida e volta, com pênaltis na igualdade. O campeão fica com a quinta vaga de Minas Gerais na Copa do Brasil.",
+  "en": "A consolation tournament of the championship of Minas Gerais, played at the time of its semi-finals and final. The two runners-up of the groups that missed the semi-finals come in with the two best thirds, and the better of those runners-up meets the worse of those thirds. From 2027 the four losers of the quarter-finals enter, and the semi-finals join the two of each group. Semi-finals and final have two legs, with penalties when level. The winner takes the fifth place of Minas Gerais in the Copa do Brasil.",
+  "model": "cup_two_legs",
+  "regulation": {
+   "pt": "Troféu Inconfidência 2026 (FMF); em 2027, REC Campeonato Mineiro Módulo I 2027 (FMF), arts. 12, 18 e 19",
+   "en": "Troféu Inconfidência 2026 (FMF); in 2027, REC of the 2027 Campeonato Mineiro Módulo I (FMF), arts. 12, 18 and 19"
+  },
+  "not_as_real": [
+   {
+    "pt": "Não li o regulamento: quem entra e com quem joga eu tirei dos jogos de 2026.",
+    "en": "I did not read the regulations: who enters and who plays whom I took from the 2026 matches."
+   },
+   {
+    "pt": "Na final, a regra dá o segundo jogo à melhor campanha; aqui, a quem foi melhor na primeira fase do Mineiro.",
+    "en": "In the final, the rule gives the second leg to the better record; here, to whoever did better in the first stage of the Mineiro."
+   },
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O torneio não paga prêmio aqui: não achei nenhum valor.", "en": "The tournament pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Troféu Inconfidência", "db_aliases": ["Taça Inconfidência"], "nation": "bra", "roles": []},
+ "new_competition": {"name": "Troféu Inconfidência", "short_name": "Troféu Inconfidência", "abbreviation": "TIN", "reputation": 5},
+ "class": {"type": "cup"},
+ "optional": true,
+ "needs": ["bra_reg_minas_gerais"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 8, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "dates": {"setup": "16/02", "start": "21/02", "end": "07/03"},
+ "entrants": [
+  {"places": ["bra_reg_minas_gerais:best:3:2"], "fallback": {"nation": "bra"}, "section": "bra_reg_minas_gerais", "order": "reputation", "count": 1, "class": 4},
+  {"places": ["bra_reg_minas_gerais:best:2:2"], "fallback": {"nation": "bra"}, "section": "bra_reg_minas_gerais", "order": "reputation", "count": 1, "class": 1},
+  {"places": ["bra_reg_minas_gerais:best:3:1"], "fallback": {"nation": "bra"}, "section": "bra_reg_minas_gerais", "order": "reputation", "count": 1, "class": 3},
+  {"places": ["bra_reg_minas_gerais:best:2:3"], "fallback": {"nation": "bra"}, "section": "bra_reg_minas_gerais", "order": "reputation", "count": 1, "class": 2}
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "label": 0,
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "17/02", "year": 0, "weekday": "tue"},
+     "match": {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 5],
+     "match_category": 4,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 5],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "from": 2027,
+   "entrants": [
+    {
+     "places": ["bra_reg_minas_gerais:stage:3:5"],
+     "fallback": {"nation": "bra"},
+     "section": "bra_reg_minas_gerais",
+     "order": "reputation",
+     "count": 1,
+     "class": 1
+    },
+    {
+     "places": ["bra_reg_minas_gerais:stage:3:6"],
+     "fallback": {"nation": "bra"},
+     "section": "bra_reg_minas_gerais",
+     "order": "reputation",
+     "count": 1,
+     "class": 1
+    },
+    {
+     "places": ["bra_reg_minas_gerais:stage:3:7"],
+     "fallback": {"nation": "bra"},
+     "section": "bra_reg_minas_gerais",
+     "order": "reputation",
+     "count": 1,
+     "class": 1
+    },
+    {
+     "places": ["bra_reg_minas_gerais:stage:3:8"],
+     "fallback": {"nation": "bra"},
+     "section": "bra_reg_minas_gerais",
+     "order": "reputation",
+     "count": 1,
+     "class": 1
+    }
+   ]
+  }
+ ]
+}

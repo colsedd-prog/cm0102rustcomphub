@@ -1,0 +1,331 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "rus_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "russian cup",
+  "nation": "rus",
+  "roles": [
+   "nation.main_cup"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 39,
+  "discipline_name": "russia",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 48,
+  "prize_fund": 800000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "23/06",
+      "year": 0,
+      "weekday": "wed"
+     },
+     "match": {
+      "date": "30/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      32,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "10/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "12/10",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      8,
+      1027,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      16,
+      32
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "13/10",
+      "year": 0,
+      "weekday": "wed"
+     },
+     "match": {
+      "date": "13/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 40,
+     "bits": [
+      0,
+      1027,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "14/11",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "04/04",
+      "year": 1,
+      "weekday": "tue",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      1027,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "05/04",
+      "year": 1,
+      "weekday": "wed"
+     },
+     "match": {
+      "date": "03/05",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      1027,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "04/05",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "21/05",
+      "year": 1,
+      "weekday": "tue",
+      "slot": "evening"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "rus_first",
+   "in_front": true,
+   "class": 2,
+   "class_if": {
+    "from": "rus_cup",
+    "winner": true,
+    "class": 1
+   }
+  },
+  {
+   "from": [
+    {
+     "db": "russian second division - west"
+    },
+    {
+     "db": "russian second division - central"
+    },
+    {
+     "db": "russian second division - south"
+    },
+    {
+     "db": "russian second division - volga"
+    },
+    {
+     "db": "russian second division - ural"
+    },
+    {
+     "db": "russian second division - east"
+    }
+   ],
+   "read": 100,
+   "fill_to": 32,
+   "order": "reputation",
+   "shuffle_best": 14,
+   "in_front": true,
+   "class": 2
+  },
+  {
+   "from": "rus_prm",
+   "class": 1
+  }
+ ],
+ "exe": {
+  "vtable": "0x96f124",
+  "id": "0x9cf934",
+  "key": "KEY_CLUB_COMP_RUSSIAN_CUP",
+  "constructor": "0x7e9210",
+  "routines": {
+   "select_entrants": "0x7e99a0",
+   "constructor": "0x7e9210",
+   "create_round_table": "0x7e9530",
+   "start_new_season": "0x7e9d10",
+   "update_for_date": "0x7e9ec0",
+   "~RusCup": "0x7e9420",
+   "scalar_deleting_destructor": "0x7e9400"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack Ireland - Russia swap (the Russian Cup from July to May)"
+ ],
+ "dates": {
+  "setup": "01/06"
+ }
+}

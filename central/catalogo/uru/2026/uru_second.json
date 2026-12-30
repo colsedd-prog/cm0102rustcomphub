@@ -1,0 +1,215 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uru_second",
+ "engine": "data",
+ "identity": {
+  "db": "Uruguayan Second Division",
+  "db_aliases": ["Segunda División Profesional", "Uruguayan Segunda División", "Segunda División de Uruguay"],
+  "nation": "uru"
+ },
+ "new_competition": {"name": "Uruguayan Second Division", "short_name": "Uruguayan Second", "abbreviation": "USD", "reputation": 6},
+ "about": {
+  "pt": "O ano abre com o Torneo Competencia: duas séries de sete clubes, em turno único, e a final entre os líderes. Depois os 14 se enfrentam em turno e returno, e os pontos do Competencia somam na tabela. Os dois primeiros sobem. Do 3º ao 6º, jogam em ida e volta pela terceira vaga; o campeão do Competencia toma o lugar do 6º, se acabou abaixo dele. Caem para a Divisional C os dois piores na média de pontos de dois anos.",
+  "en": "The year opens with the Torneo Competencia: two series of seven clubs, meeting once, and the final between the leaders. Then the 14 clubs play each other home and away, and the points of the Competencia count in the table. The first two go up. The 3rd to the 6th play over two legs for the third place; the winner of the Competencia takes the place of the 6th, if he ended below him. The two with the worst average of points over two years go down to the Divisional C.",
+  "model": "round_robin_playoffs",
+  "regulation": {"pt": "Regulamento da Segunda División Profesional 2026 (AUF).", "en": "Regulations of the Segunda División Profesional 2026 (AUF)."},
+  "not_as_real": [
+   {
+    "pt": "As séries do Competencia são sorteadas; não achei como são montadas.",
+    "en": "The Competencia series are drawn; it was not found how they are put together."
+   },
+   {
+    "pt": "A média divide os pontos do ano pelos 26 jogos da fase regular, sem contar os seis do Competencia: é igual para todos, e não muda quem cai.",
+    "en": "The average divides the year's points by the 26 matches of the regular stage, not counting the six of the Competencia: it is the same for everyone, and does not change who is relegated."
+   },
+   {
+    "pt": "Empate na semifinal do play-off classifica o mais bem colocado, como em 2025, e na final vai aos pênaltis: a regra de 2026 não foi encontrada.",
+    "en": "A tie in the play-off semi-final sends the better-placed club through, as in 2025, and in the final goes to penalties: the 2026 rule was not found."
+   },
+   {
+    "pt": "Não achei os prêmios: os valores são proporcionais aos do exemplo do Chile de 2002.",
+    "en": "I did not find the prize money: the amounts are proportional to those of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "league", "modes": {"relegation": "average_3_seasons", "format": "two_league_stages_and_final"}},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "uru_premier",
+  "league_below": "uru_divisional_c",
+  "bench": "nation",
+  "subs": "nation",
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "division": "uru_second",
+  "clubs": 7,
+  "prize_share": 10000,
+  "tv": 35000,
+  "prize_mode": 1,
+  "label": 0,
+  "clubs_per": "group",
+  "order": "drawn",
+  "labels": {"stage": "Torneo Competencia", "gender": "m", "groups": ["Serie A", "Serie B"]},
+  "zones": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "dates": {"start": "15/03", "end": "05/12"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": []},
+ "calendar": {
+  "rounds": [
+   {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "label": 0,
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "22/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "29/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "05/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "19/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "26/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "labels": {"stage": "Torneo Competencia", "gender": "m"},
+   "sides": ["table:1", "stage:0:1"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "27/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 2, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": {"pt": "Fase regular", "en": "Regular stage"}, "gender": "f"},
+   "sides": {"division": "uru_second"},
+   "legs": 2,
+   "rounds": [
+    {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 1112,
+   "decides": "promotion",
+   "tree": true,
+   "seeds": [6, 3, 5, 4],
+   "sides": [{"first_of": ["stage:1:1", "stage:2:6"], "without": ["stage:2:1", "stage:2:2"]}, "stage:2:3", "stage:2:5", "stage:2:4"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 180,
+     "bits": [8, 4, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "19/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 170,
+     "bits": [8, 516, 1],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 10],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "modes_params": {
+  "averages": {
+   "seasons": 2,
+   "table": "stage:2",
+   "before": [
+    {"club": {"name": "Club Atlético Atenas", "aliases": ["CA Atenas de San Carlos", "Atenas de San Carlos"]}, "points": [57], "games": [26]},
+    {"club": {"name": "Colón Fútbol Club", "aliases": ["Colón FC", "Colón Montevideo"]}, "points": [54], "games": [26]},
+    {"club": {"name": "Club Atlético Rentistas", "aliases": ["CA Rentistas", "Rentistas"]}, "points": [44], "games": [26]},
+    {"club": {"name": "Club Oriental de Football", "aliases": ["Club Oriental", "Oriental de La Paz"]}, "points": [50], "games": [26]},
+    {"club": {"name": "Centro Atlético Fénix", "aliases": ["CA Fénix"]}, "points": [43], "games": [26]},
+    {"club": {"name": "Tacuarembó Fútbol Club", "aliases": ["Tacuarembó FC", "Tacuarembó"]}, "points": [51], "games": [26]},
+    {"club": {"name": "La Luz Fútbol Club", "aliases": ["La Luz FC", "La Luz"]}, "points": [31], "games": [26]},
+    {"club": {"name": "Club Sportivo Cerrito", "aliases": ["CS Cerrito", "Cerrito"]}, "points": [26], "games": [26]},
+    {"club": {"name": "Uruguay Montevideo Football Club", "aliases": ["Uruguay Montevideo FC", "Uruguay Montevideo"]}, "points": [26], "games": [26]}
+   ]
+  }
+ }
+}

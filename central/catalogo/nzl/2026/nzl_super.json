@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nzl_super",
+ "engine": "data",
+ "identity": {"db": "New Zealand Super Cup", "nation": "nzl"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "Um jogo entre o campeão da Liga Nacional e o vencedor da Copa Chatham.",
+  "en": "One match between the National League champion and the Chatham Cup winner.",
+  "model": "super_cup",
+  "regulation": "2027",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As regras são as da temporada 2027.", "en": "The rules are those of the 2027 season."},
+   {"pt": "Se um clube ganhou a liga e a copa, entra o vice da copa.", "en": "If a club won the league and the cup, the cup runner-up enters."},
+   {"pt": "O dia não foi achado: aqui é na semana antes da liga.", "en": "The day was not found: here it is the week before the league."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "New Zealand Super Cup", "short_name": "New Zealand Super Cup", "abbreviation": "NZS", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "16/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 1000, 500]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "nzl_first", "winner": true},
+  {"from": "nzl_cup", "winner": true, "fallback": "nzl_first"},
+  {"if_same_club": {"from": "nzl_cup", "runner_up": true}},
+  {"from": "nzl_first", "order": "position", "fill_to": 2}
+ ]
+}

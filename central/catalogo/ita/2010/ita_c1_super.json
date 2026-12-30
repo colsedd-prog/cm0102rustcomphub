@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_c1_super",
+ "label": "Supercopa da Lega Pro",
+ "engine": "data",
+ "source": "2010/11",
+ "about": {
+  "pt": "O confronto em ida e volta entre os vencedores dos dois grupos da Prima Divisione, em maio, logo depois do fim da liga. Na soma igual vale o gol fora de casa, e depois os pênaltis, sem prorrogação. Foi assim de 2000 a 2014. Em 2011 a Nocerina empatou com o Gubbio por 1 a 1 e venceu a volta por 1 a 0.",
+  "en": "A tie over two legs between the winners of the two groups of the Prima Divisione, in May, right after the end of the league. When level, away goals count, and then penalties, without extra time. It was so from 2000 to 2014. In 2011 Nocerina drew 1-1 with Gubbio and won the second leg 1-0.",
+  "model": "super_cup_two_legs",
+  "regulation": {"pt": "1999/00 a 2013/14, com as datas de 2010/11", "en": "1999/00 to 2013/14, with the dates of 2010/11"},
+  "not_as_real": [
+   {
+    "pt": "Os dois jogos são uma semana mais tarde do que em 2011 (21 e 26/05), para que a liga já tenha acabado em qualquer ano.",
+    "en": "The two matches are a week later than in 2011 (21 and 26 May), so that the league has already finished in any year."
+   },
+   {"pt": "O mando do primeiro jogo é sorteado.", "en": "The home side of the first match is drawn."}
+  ]
+ },
+ "identity": {"db": "italian c1 super cup", "nation": "ita", "roles": []},
+ "optional": true,
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"year": "game", "discipline": 17, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"setup": "20/05", "start": "28/05", "end": "02/06", "year": 1},
+ "generator": {"weekdays": ["sat"], "midweek": ["thu"], "slot": "afternoon", "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "28/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 1],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["ita_ser_c1a", "ita_ser_c1b"], "places": ["ita_ser_c1a:1", "ita_ser_c1b:1"], "order": "position", "count": 2},
+  {"from": ["ita_ser_c1a", "ita_ser_c1b"], "order": "position", "fill_to": 2}
+ ],
+ "notes": null,
+ "variants": []
+}

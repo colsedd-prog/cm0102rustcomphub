@@ -1,0 +1,37 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "pack",
+ "id": "no_basque_rule",
+ "label": "Sem clubes só de bascos",
+ "source": "Opção `no_basque_rule` da caixa. Os 23 clubes bascos contratam quem quiserem. A Real Sociedad continua sem contratar espanhóis que não sejam bascos.",
+ "inactive": [],
+ "files": [
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "spa",
+   "squad": {
+    "clubs_sign_only": [
+     {
+      "clubs": [
+       {
+        "name": "Real Sociedad C.F."
+       },
+       {
+        "name": "Real Sociedad C.F. B"
+       }
+      ],
+      "nations": [
+       {
+        "db": "Pays Basque"
+       }
+      ],
+      "applies_to": "nationals"
+     }
+    ]
+   }
+  }
+ ]
+}

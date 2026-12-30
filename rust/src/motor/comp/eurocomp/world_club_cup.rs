@@ -1,0 +1,220 @@
+use super::*;
+
+/// rule: the Intercontinental Cup (the European against the South American champion [inference]) is a single match on 1
+/// December, drawn on 10 October, venue 4 (Tokyo [inference]), category 6, tie-break 3
+/// Original: `WorldClubCup::create_round_table` (0x92b770, world_club_cup.cpp, thiscall, ret 0x10).
+pub(crate) unsafe extern "thiscall" fn world_club_cup_create_round_table(this: u32, stage: u32, rounds: *mut i16, extra: *mut i16, out: *mut i32) -> u32 {
+    // Packs: 2020 "German Super Cup" (every yearly pack) and Saturn v1 "German Super Cup": the class plays the German Super Cup (0x92b82e, 0x92b849,
+    // 0x92b890): drawn on 20 July, played on 15 August, a winner's prize of 550,000.
+    if opt_packs::pack_on(opt_packs::SUPER_CUP_RECOPA) && stage as u8 == 0xff {
+        fixed!("option pack German Super Cup", "the German Super Cup's round: 15 August");
+        return eng_cc_cup_create_single_stage_round_table(Cup(this), stage, rounds, extra, out, &GERMAN_SUPER_CUP_ROUNDS, 0xad5848, 0x9a, "cqp_13 tabela da intercontinental");
+    }
+    eng_cc_cup_create_single_stage_round_table(Cup(this), stage, rounds, extra, out, &INTERCONTINENTAL_CUP_ROUNDS, 0xad5848, 0x9a, "cqp_13 tabela da intercontinental")
+}
+
+/// The season turnover of the World Club Cup: last season's tables freed, the season archived, the year moved on by one
+/// and the clubs, the round table and the tie tree rebuilt; finally the predicted positions.
+///
+/// The cup turnover template (`start_new_cup_season`, checked instruction by instruction): the clubs from
+/// WorldClubCup::select_teams (`FN_WORLDCLUBCUP_SELECT_TEAMS`, thiscall, ret 0) and the world_club_cup.cpp boxes at
+/// lines 0x176, 0x17d and 0x184.
+/// Original: `WorldClubCup::start_new_season` (0x92bda0, world_club_cup.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn world_club_cup_start_new_season(this: u32) -> u32 {
+    start_new_cup_season(Cup(this), FN_WORLDCLUBCUP_SELECT_TEAMS, WORLD_CLUB_CUP_CPP, [0x176, 0x17d, 0x184], 1, "mwg_10 world club cup rollover")
+}
+
+/// Comparer for `world_club_cup_start_new_season`: only the original runs; the year must go up by one.
+pub(crate) unsafe extern "thiscall" fn compare_world_club_cup_start_new_season(this: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32) -> u32>(IDX_WORLD_CLUB_CUP_START_NEW_SEASON as u32);
+    compare_cup_new_season("world_club_cup_start_new_season", Cup(this), || o(this))
+}
+
+/// The Intercontinental Cup of the game's year, at career creation, with the two clubs (the European and the South
+/// American winners) picked at once by WorldClubCup::pick_qualifiers (0x92b8b0): vtable 0x971250, +0x52 = 3, 3
+/// substitutions, error boxes of source 0xad5848 (`build_two_club_cup`). The original's SEH frame only matters for
+/// exceptions.
+/// Original: `WorldClubCup::WorldClubCup` (0x92b4b0, world_club_cup.cpp, thiscall, ret 8).
+pub(crate) unsafe extern "thiscall" fn construct_world_club_cup(this: u32, year: u32, record: u32) -> u32 {
+    covered!("cqw_12 intercontinental cup");
+    let year = year; // cqw12: the Intercontinental Cup of the game's year
+    // Packs: 2020 "German Super Cup" (every yearly pack) and Saturn v1 "German Super Cup": a national cup (club sides 1, 0x92b517) with the discipline
+    // rule 14 (0x92b525).
+    if opt_packs::pack_on(opt_packs::SUPER_CUP_RECOPA) {
+        fixed!("option pack German Super Cup", "the German Super Cup built (club sides 1, discipline rule 14)");
+        return build_two_club_cup(Cup(this), year, record, 0x971250, 3, 3, 0x92b8b0, 0xad5848, (1, 0xe));
+    }
+    build_two_club_cup(Cup(this), year, record, 0x971250, 3, 3, 0x92b8b0, 0xad5848, (2, 0xff))
+}
+
+/// Comparer for `construct_world_club_cup`.
+pub(crate) unsafe extern "thiscall" fn compare_construct_world_club_cup(this: u32, year: u32, record: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_CONSTRUCT_WORLD_CLUB_CUP as u32);
+    compare_intercontinental_cup_ctor("construct_world_club_cup", this, year, record, 0x971250, || o(this, year, record))
+}
+
+/// The two Intercontinental Cup clubs. Place 0 is Europe's: the Champions League winner
+/// ([`KEY_CLUB_COMP_UEFA_EUROPEAN_CHAMPIONS_LEAGUE`]), or a European club with reputation above 5,000 drawn when Europe
+/// has no loaded league outside 2001 (the error box of line 0xea with none; a null winner: the error box of line 0xd1
+/// and 0). Place 1 is South America's: the Libertadores winner ([`KEY_CLUB_COMP_SOUTH_AMERICAN_COPA_LIBERTADORES`]) or
+/// the draw in the same way (boxes at lines 0x12a and 0xff); when it is the winner and the winner is South American,
+/// the Libertadores runner-up takes its place if it is South American too. Returns 1 (−1 out of memory). (Stack frame
+/// 0x11a4.)
+/// Original: `WorldClubCup::pick_qualifiers` (0x92b8b0, world_club_cup.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn world_club_cup_pick_qualifiers(this: u32) -> i32 {
+    // Packs: 2020 "German Super Cup" (every yearly pack) and Saturn v1 "German Super Cup": the Bundesliga champion against the German Cup winner.
+    if opt_packs::pack_on(opt_packs::SUPER_CUP_RECOPA) {
+        let r = pack_super_cup_clubs(this, 0xad5848, KEY_CLUB_COMP_GERMAN_FIRST_DIVISION, KEY_CLUB_COMP_GERMAN_CUP);
+        let t = read_usize(this + cup::TEAM_TABLE);
+        fixed!("option pack German Super Cup", "the clubs: {:#x} and {:#x} ({})", if t != 0 { read_usize(t) } else { 0 }, if t != 0 { read_usize(t + 6) } else { 0 }, r);
+        return r;
+    }
+    let Some(t) = intercontinental_cup_team_table(this, 0xad5848) else {
+        return -1;
+    };
+    let (europe, by_winner, fallback) = intercontinental_cup_slot(this, KEY_CONTINENT_EUROPE, 0x1388, KEY_CLUB_COMP_UEFA_EUROPEAN_CHAMPIONS_LEAGUE, 0, 0xad5848, 0xea); // cqu13: the European champion
+    write_usize(t + if fallback { 6 } else { 0 }, europe);
+    if by_winner {
+        covered!("cqu_13 european club");
+        if europe == 0 {
+            show_error_at(0xad5848, 0xd1);
+            return 0;
+        }
+    }
+    let (south, by_winner, _) = intercontinental_cup_slot(this, KEY_CONTINENT_SOUTH_AMERICA, 0x1388, KEY_CLUB_COMP_SOUTH_AMERICAN_COPA_LIBERTADORES, 0, 0xad5848, 0x12a);
+    write_usize(read_usize(this + cup::TEAM_TABLE) + 6, south);
+    if by_winner {
+        if south == 0 {
+            show_error_at(0xad5848, 0xff);
+            return 0;
+        }
+        if intercontinental_club_in_continent(south, KEY_CONTINENT_SOUTH_AMERICA) {
+            let runner_up = exe::comp_util_get_latest_placed_club(comp_record_of_key(KEY_CLUB_COMP_SOUTH_AMERICAN_COPA_LIBERTADORES), 1);
+            if intercontinental_club_in_continent(runner_up, KEY_CONTINENT_SOUTH_AMERICA) {
+                write_usize(read_usize(this + cup::TEAM_TABLE) + 6, runner_up);
+            }
+        }
+    }
+    intercontinental_cup_finish(this)
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_world_club_cup_pick_qualifiers(this: u32) -> i32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32) -> i32>(IDX_WORLD_CLUB_CUP_PICK_QUALIFIERS as u32);
+    intercontinental_cup_check_clubs("world_club_cup_pick_qualifiers", this, (KEY_CONTINENT_EUROPE, KEY_CONTINENT_SOUTH_AMERICA), || o(this))
+}
+
+/// Packs: 2020 "German Super Cup" (WorldClubCup::pick_qualifiers, 0x92b8b0) and "Recopa Sudamericana"
+/// (InterAmerCup::select_teams, 0x632480), the same code (every yearly pack): `cup::TEAM_COUNT` = 2 and a team table of
+/// two (`exe::crt_malloc`(0xc); out of memory, the box of line 0xc2 of `file` and −1); place 0 the latest winner of the
+/// competition of key `first`, place 1 that of `second`; when they are the same club, place 0 is `first`'s runner-up.
+/// A missing club: the box of line 0xcb (place 0), 0xd4 (place 1) or 0xe0 (the runner-up) and 0. Otherwise the
+/// status bytes of both zeroed and 1.
+pub(crate) unsafe fn pack_super_cup_clubs(this: u32, file: u32, first: u32, second: u32) -> i32 {
+    write_i16(this + cup::TEAM_COUNT, 2);
+    let t = exe::crt_malloc(0xc);
+    write_usize(this + cup::TEAM_TABLE, t);
+    if t == 0 {
+        show_error_at(file, 0xc2);
+        return -1;
+    }
+    let latest = |key: u32, place: u32| exe::comp_util_get_latest_placed_club(comp_record_of_key(key), place);
+    write_usize(t, latest(first, 0));
+    if read_usize(t) == 0 {
+        show_error_at(file, 0xcb);
+        return 0;
+    }
+    write_usize(t + 6, latest(second, 0));
+    if read_usize(t + 6) == 0 {
+        show_error_at(file, 0xd4);
+        return 0;
+    }
+    if read_usize(t) == read_usize(t + 6) {
+        write_usize(t, latest(first, 1));
+        if read_usize(t) == 0 {
+            show_error_at(file, 0xe0);
+            return 0;
+        }
+    }
+    intercontinental_cup_finish(this)
+}
+
+/// Packs: 2020 "German Super Cup": the round drawn on 20 July and played on 15 August at venue 4, category 6, a
+/// winner's prize of 550,000 (the World Club Cup's round with the patch's dates and prize).
+pub(crate) const GERMAN_SUPER_CUP_ROUNDS: [EngCcCupCupRound; 1] = [
+    cql10r((0x14, 6, 0, 5), (0xf, 7, 0, 1, 2, 4), 0, (0, 3, 0), 6, (2, 1, 2, 0), (0, 1, 0), (0, 0x86470, 0)),
+];
+
+/// The body of a two-club inter-continental cup (the Intercontinental Cup; the Interamerican Cup, 0x632080, has the same
+/// shape).
+///
+/// Cup::Cup (`exe::new_cup`, thiscall, ret 0); the year (`set_year`), the competition record at +4, the vtable, the
+/// common fields (`intercontinental_cup_common_fields`), `club_sides` and `discipline_index` = `sides_rule` (2 and 0xff),
+/// +0x52 = `b52`, 7 `substitutes_named`, `substitutions_allowed` = `substitutions` and `run_by_stages` 0. If the saved state loads,
+/// returns this. Otherwise the two clubs (the routine `select_teams`, WorldClubCup::pick_qualifiers in the Intercontinental Cup, thiscall, ret 0; negative: the error box of line
+/// 0x41 of source `file` and this), the common end (`finish_intercontinental_cup`) and, when it got to the end, the
+/// predicted positions (Cup::rank_teams 0x5223a0, thiscall, ret 0). Returns this.
+#[allow(clippy::too_many_arguments)]
+pub(crate) unsafe fn build_two_club_cup(this: Cup, year: u32, record: u32, vtable: u32, b52: u8, substitutions: u8, select_teams: u32, file: u32, sides_rule: (u8, u8)) -> u32 {
+    let select_teams: unsafe extern "thiscall" fn(u32) -> i32 = core::mem::transmute(select_teams as usize);
+    let rank_teams: unsafe extern "thiscall" fn(u32) = core::mem::transmute(FN_CUP_RANK_TEAMS as usize); // Cup::rank_teams
+    exe::new_cup(this);
+    this.set_year(year as i16);
+    write_u32(this.addr() + 4, record as u32);
+    write_u32(this.addr(), vtable as u32);
+    intercontinental_cup_common_fields(this);
+    this.set_club_sides(sides_rule.0);
+    write_u8(this.addr() + league::SQUAD_FLAGS, b52);
+    this.set_substitutes_named(7);
+    this.set_substitutions_allowed(substitutions);
+    this.set_discipline_index(sides_rule.1);
+    this.set_run_by_stages(0);
+    if intercontinental_cup_loads(this) {
+        return this.addr();
+    }
+    if select_teams(this.addr()) < 0 {
+        show_error_at(file, 0x41);
+        return this.addr();
+    }
+    if finish_intercontinental_cup(this, file) {
+        rank_teams(this.addr());
+    }
+    this.addr()
+}
+
+/// Is the club's continent ([[`club::NATION`] + `nation::CONTINENT`]] (dword)) the one of the key `continent`?
+pub(crate) unsafe fn intercontinental_club_in_continent(c: u32, continent: u32) -> bool {
+    let c = Club(c);
+    let n = c.nation();
+    if n.is_null() {
+        return false;
+    }
+    let k = n.continent();
+    k != 0 && read_usize(k) == read_usize(continent)
+}
+
+/// "E:\dev\CM3\cm3 00-01\cm3\code\comp\eurocomp\world_club_cup.cpp".
+pub(crate) const WORLD_CLUB_CUP_CPP: u32 = 0xad5848;
+
+/// WorldClubCup::select_teams (thiscall, ret 0): the World Club Cup's clubs.
+pub(crate) const FN_WORLDCLUBCUP_SELECT_TEAMS: u32 = 0x92b8b0;
+
+/// Destroys the Intercontinental Cup (`drop_national_cup`).
+/// Original: `WorldClubCup::~WorldClubCup` (0x92b6a0, world_club_cup.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn drop_world_club_cup(this: u32) {
+    drop_national_cup(this, 0x971250);
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_drop_world_club_cup(this: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_DROP_WORLD_CLUB_CUP as u32)(this)
+}
+
+/// The scalar deleting destructor of the FIFA Club World Cup: `WorldClubCup::~WorldClubCup` (0x92b6a0) and, with bit 0 of `flags`, the object
+/// (`delete_through`). Returns the object.
+/// Original: `WorldClubCup::scalar_deleting_destructor` (0x92b680, world_club_cup.cpp, thiscall, ret 4).
+pub(crate) unsafe extern "thiscall" fn delete_world_club_cup(this: u32, flags: u32) -> u32 {
+    delete_through(this, flags, 0x92b6a0)
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_delete_world_club_cup(this: u32, flags: u32) -> u32 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_DELETE_WORLD_CLUB_CUP as u32)(this, flags)
+}

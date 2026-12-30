@@ -1,0 +1,583 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_club_world_championship",
+ "source": "3.9.68",
+ "identity": {
+  "db": "FIFA Club World Championship",
+  "nation": null,
+  "confederation": "fifa",
+  "roles": [
+   "world.club_championship",
+   "club_world_cup"
+  ]
+ },
+ "class": {
+  "type": "continental",
+  "modes": {
+   "entrants": "continental_champions",
+   "draw": "seeded_pots_by_continent"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 246,
+  "discipline": 255,
+  "importance": 15,
+  "stages": 3,
+  "discipline_body": "none"
+ },
+ "rules": {
+  "points_win": 3,
+  "subs": 3,
+  "legs": 1,
+  "points_draw": 1,
+  "match_category": 23,
+  "promotion": {
+   "direct": 1,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "bench": 7,
+  "bits": 40,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "head_to_head"
+  ]
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 2,
+   "first": 2003
+  },
+  "setup": "create_world_club_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    1
+   ],
+   "count": 3,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 1,
+   "best_runners_up": 1,
+   "draw": "seeded_pots_by_continent",
+   "label_base": 1001,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "29/07",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "02/08",
+     "year": 0,
+     "weekday": "thu",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "05/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 1
+    }
+   ],
+   "group_matches": [
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "sat",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "thu",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "thu",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "tue",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "fri",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "mon",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     }
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 2,
+   "rounds": [
+    {
+     "draw": {
+      "date": "07/08",
+      "year": 0,
+      "weekday": "tue"
+     },
+     "match": {
+      "date": "09/08",
+      "year": 0,
+      "weekday": "thu",
+      "slot": "afternoon"
+     },
+     "home": 64,
+     "name": 130,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 23,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "10/08",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "12/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "evening"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 23,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      6000000,
+      5000000
+     ]
+    },
+    {
+     "draw": {
+      "date": "10/08",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "12/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 64,
+     "name": 140,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 23,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      4000000,
+      3000000
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "by_continent": [
+    {
+     "continent": "Africa",
+     "places": 2
+    },
+    {
+     "continent": "Asia",
+     "places": 2
+    },
+    {
+     "continent": "Europe",
+     "places": 2
+    },
+    {
+     "continent": "North America",
+     "places": 2
+    },
+    {
+     "continent": "South America",
+     "places": 2
+    },
+    {
+     "continent": "Oceania",
+     "places": 1
+    },
+    {
+     "host": 1,
+     "from": {
+      "role": "nation.top_league"
+     },
+     "winner": true
+    }
+   ],
+   "source": "motor/comp/eurocomp/world_club_champ.rs"
+  },
+  {
+   "from": "continental main cup",
+   "winner": true,
+   "repeat": "runner_up",
+   "if_no_selected_nation": "a drawn club of high reputation (not in 2001)",
+   "source": "motor/comp/eurocomp/world_club_champ.rs"
+  },
+  {
+   "europe_second": "uefa_cup",
+   "winner": true,
+   "source": "motor/comp/eurocomp/world_club_champ.rs"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": null,
+    "bids": [
+     [
+      "Spain"
+     ]
+    ],
+    "status": "fixed",
+    "decision": null
+   }
+  ]
+ },
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 2,
+    "first": 2003
+   }
+  },
+  "dates": {
+   "setup": "10/07"
+  },
+  "entrants": [
+   {
+    "hosts": true,
+    "order": "reputation",
+    "count": 1,
+    "from_year": 2003
+   },
+   {
+    "from": "uefa_champions_league",
+    "winner": true,
+    "from_year": 2003
+   },
+   {
+    "from": "uefa_cup",
+    "winner": true,
+    "from_year": 2003
+   },
+   {
+    "from": "conmebol_libertadores",
+    "winner": true,
+    "from_year": 2003
+   },
+   {
+    "from": "conmebol_mercosur",
+    "winner": true,
+    "from_year": 2003
+   },
+   {
+    "from": "afc_champions_cup",
+    "winner": true,
+    "from_year": 2003
+   },
+   {
+    "from": "concacaf_champions_cup",
+    "winner": true,
+    "from_year": 2003
+   },
+   {
+    "from": "ofc_club_championship",
+    "winner": true,
+    "from_year": 2003
+   },
+   {
+    "from": "afc_cup_winners_cup",
+    "winner": true,
+    "fallback": "afc_champions_cup",
+    "from_year": 2003
+   },
+   {
+    "from": "concacaf_champions_cup",
+    "runner_up": true,
+    "from_year": 2003
+   },
+   {
+    "from": {
+     "confederation": "caf"
+    },
+    "order": "reputation",
+    "max_per_nation": 1,
+    "count": 2,
+    "from_year": 2003
+   }
+  ],
+  "deal": [
+   {
+    "sort": "reputation"
+   },
+   {
+    "shuffle_each": 3
+   },
+   {
+    "pots": 3
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf7bc",
+  "key": "KEY_CLUB_COMP_FIFA_CLUB_WORLD_CHAMPIONSHIP",
+  "class": "WorldClubChamp",
+  "constructor": "0x929140",
+  "source_file": "motor/comp/eurocomp/world_club_champ.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_schedule": "0x929390",
+   "set_up_rules": "0x929bb0",
+   "update_for_date": "0x92a6b0",
+   "~WorldClubChamp": "0x9292d0",
+   "build_fate_news_text": "0x9298a0",
+   "set_club_progress": "0x92ad50",
+   "WorldClubChamp": "0x929140",
+   "start_new_season": "0x929d40",
+   "advance_stage": "0x929dd0",
+   "update_staff_records_for_status": "0x929c70",
+   "draw_first_group": "0x929aa0",
+   "set_predicted_positions": "0x92aba0",
+   "create_second_and_third_groups": "0x929e60",
+   "pick_entrants": "0x92a8b0",
+   "pick_entrant": "0x92ae60",
+   "create_knockout_stage": "0x92a140"
+  },
+  "sources": [
+   "motor/comp/eurocomp/world_club_champ.rs",
+   "motor/comp/eurocomp/world_club_champ.rs",
+   "motor/comp/eurocomp/world_club_champ.rs",
+   "motor/comp/eurocomp/world_club_champ.rs",
+   "motor/comp/eurocomp/world_club_champ.rs",
+   "motor/comp/eurocomp/world_club_champ.rs",
+   "motor/comp/eurocomp/world_club_champ.rs",
+   "motor/comp/eurocomp/world_club_champ.rs",
+   "motor/comp/eurocomp/world_club_champ.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": "complete"
+}

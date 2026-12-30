@@ -1,0 +1,103 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cmr_second",
+ "engine": "data",
+ "identity": {"db": "Cameroonian Second Division", "nation": "cmr"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Doze clubes em um grupo único, ida e volta, de 24/10/2026 a 24/04/2027, com pausa de 3 a 22 de janeiro. O campeão sobe para a Elite One. Na temporada passada eram 16 clubes em dois grupos, seguidos de play-offs.",
+  "en": "Twelve clubs in a single group, home and away, from 24 Oct 2026 to 24 Apr 2027 with a break from 3 to 22 Jan. The champion goes up to Elite One. Last season had 16 clubs in two pools followed by play-offs.",
+  "model": "round_robin_playoffs",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Quantos clubes caem não foi achado: aqui caem 2.", "en": "How many clubs go down was not found: here 2 go down."},
+   {"pt": "Quantos jogos tem a repescagem não foi achado: aqui, ida e volta.", "en": "How many matches the play-off has was not found: here, two legs."},
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Cameroonian Second Division", "short_name": "Second Division", "abbreviation": "CSD", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 2},
+  "league_above": "cmr_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "cmr_second", "clubs": 12, "prize_share": 250, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "24/10", "end": "24/04"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue", "thu", "mon"], "breaks": [], "min_rest_days": 1},
+ "calendar": {
+  "rounds": [
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:playoff_up:1", "cmr_first:playoff_down:1"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "04/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "10/05", "year": 1, "weekday": "mon", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "10/05", "end": "16/05"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

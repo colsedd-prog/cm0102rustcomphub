@@ -1,0 +1,138 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_mt_matogrossense",
+ "label": "Campeonato Mato-Grossense",
+ "about": {
+  "pt": "Primeira divisão de Mato Grosso. Dez clubes jogam uma vez entre si, em nove rodadas. O 1º e o 2º vão direto às semifinais; do 3º ao 6º jogam as quartas, em jogo único na casa do mais bem colocado. Semifinais e final são em ida e volta, com o segundo jogo na casa de quem tem a melhor campanha. A igualdade vai aos pênaltis. Os dois últimos caem para a Segunda Divisão.",
+  "en": "The first division of Mato Grosso. Ten clubs meet once, in nine rounds. The 1st and the 2nd go straight to the semi-finals; the 3rd to the 6th play the quarter-finals, single matches at the ground of the better placed. Semi-finals and final have two legs, the second at the ground of the club with the better record. A level tie goes to penalties. The last two go down to the Segunda Divisão.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento Específico do Campeonato Mato-Grossense 1ª Divisão 2026 (FMF), arts. 5 a 24",
+   "en": "Specific regulations of the 2026 Campeonato Mato-Grossense first division (FMF), arts. 5 to 24"
+  },
+  "not_as_real": [
+   {
+    "pt": "O regulamento não diz quantos ficam no banco: aqui são 9, o máximo do jogo.",
+    "en": "The regulations do not say how many are on the bench: here there are 9, the game's maximum."
+   },
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é o de Mato Grosso do Sul, o único que achei entre os estados do mesmo tamanho.",
+    "en": "I did not find today's prize money: the figure is that of Mato Grosso do Sul, the only one I found among states of the same size."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Mato Grosso State Championship",
+  "db_aliases": ["Campeonato Mato-Grossense", "Campeonato Matogrossense", "Campeonato Mato-Grossense Primeira Divisão", "Brazilian Campeonato Mato-Grossense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Mato Grosso State Championship", "short_name": "Mato Grosso State C'ship", "abbreviation": "MT", "reputation": 6},
+ "class": {"type": "league"},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_yellows", "fewest_reds", "lots"],
+  "promotion": {"direct": 6, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "bra_mt_segunda"
+ },
+ "table": {"division": "bra_mt_matogrossense", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "10/01", "end": "08/03"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "10/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "17/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "24/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:5", "table:3", "table:6"],
+   "rounds": [
+    {
+     "draw": {"date": "09/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "table:1", "stage:0:2", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "12/02", "year": 0, "weekday": "thu"},
+     "match": {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": {"by": "campaign", "without": [0]},
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 7000, 4000]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_mt_matogrossense", "bra_mt_segunda"]},
+ "records": {"qualified": [0, 120, 50]}
+}

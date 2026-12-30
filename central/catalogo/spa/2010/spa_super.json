@@ -1,0 +1,53 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "spa_super",
+ "label": "Supercopa de España",
+ "source": "2010/11",
+ "engine": "data",
+ "about": {
+  "pt": "O campeão da La Liga contra o da Copa do Rei, em dois jogos no mês de agosto, antes de a temporada começar. O primeiro é na casa do campeão da Copa. Se um clube ganhou as duas, entra o vice da Copa. No empate da soma vale o gol fora de casa, depois a prorrogação e os pênaltis.",
+  "en": "The champion of La Liga against the winner of the Copa del Rey, in two matches in August, before the season starts. The first is at the ground of the cup winner. If one club won both, the runner-up of the cup comes in. If the two legs are level, away goals count first, then extra time and penalties.",
+  "model": "super_cup_two_legs",
+  "regulation": "RFEF, Supercopa de España 2010",
+  "not_as_real": [
+   {
+    "pt": "O desempate é o das outras copas espanholas da época; o da Supercopa não foi achado.",
+    "en": "The tie-breaker is that of the other Spanish cups of the period; that of the Supercopa was not found."
+   }
+  ]
+ },
+ "identity": {"db": "Spanish Super Cup", "db_aliases": ["Supercopa de España", "Spanish Supercopa de España"], "nation": "spa", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"discipline": 26, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 0,
+     "draw": {"date": "06/07", "year": 0, "weekday": "tue"},
+     "match": {"date": "14/08", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "bits": [8, 512, 3],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "spa_first", "winner": true, "class": 1},
+  {"from": "spa_cup", "winner": true, "class": 2},
+  {"if_same_club": {"from": "spa_cup", "runner_up": true, "class": 2}}
+ ],
+ "variants": [],
+ "presets": []
+}

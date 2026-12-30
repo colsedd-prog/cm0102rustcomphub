@@ -1,0 +1,185 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_charity",
+ "source": "3.9.68",
+ "identity": {
+  "db": "English Charity Shield",
+  "nation": "eng",
+  "roles": [
+   "nation.super_cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 9,
+  "discipline_name": "england",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 5,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 300000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "13/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 0,
+     "bits": [
+      0,
+      1,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "eng_prm",
+   "winner": true
+  },
+  {
+   "from": "eng_fa_cup",
+   "winner": true
+  },
+  {
+   "if_same_club": {
+    "from": "eng_prm",
+    "runner_up": true
+   }
+  }
+ ],
+ "exe": {
+  "vtable": "0x9699d4",
+  "id": "0x9cf754",
+  "key": "KEY_CLUB_COMP_ENGLISH_CHARITY_SHIELD",
+  "constructor": "0x56d380",
+  "routines": {
+   "create_round_table": "0x56d640",
+   "select_teams": "0x56d780",
+   "start_new_season": "0x56d9b0",
+   "constructor": "0x56d380",
+   "~EngCharity": "0x56d570",
+   "scalar_deleting_destructor": "0x56d550"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "pack_saturn_v8_charity_shield_reschedule",
+   "label": "pack Saturn v8 \"English FA Community Shield fixture reschedule\"",
+   "patch": {
+    "stages": [
+     {
+      "rounds": [
+       {
+        "draw": {
+         "date": "05/07",
+         "year": 0,
+         "weekday": "sat"
+        },
+        "match": {
+         "date": "06/08",
+         "year": 0,
+         "weekday": "sun",
+         "slot": "afternoon"
+        },
+        "home": 4,
+        "name": 0,
+        "bits": [
+         0,
+         1,
+         0
+        ],
+        "match_category": 6,
+        "teams": [
+         2,
+         1,
+         2,
+         0
+        ],
+        "pairing": [
+         0,
+         1,
+         0
+        ],
+        "prizes": [
+         0,
+         0,
+         0
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "source": "CHARITY_SHIELD_ROUNDS_SATURN"
+  },
+  {
+   "name": "subs_seven",
+   "label": "Subs: 7 named",
+   "patch": {
+    "rules": {
+     "subs": 6
+    }
+   }
+  },
+  {
+   "name": "subs_england_9_5",
+   "label": "Subs: 9+5 England",
+   "patch": {
+    "rules": {
+     "bench": 9
+    }
+   }
+  }
+ ],
+ "notes": {
+  "note": "a missing one: error box"
+ },
+ "status": "complete"
+}

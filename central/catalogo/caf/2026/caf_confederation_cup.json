@@ -1,0 +1,196 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "caf_confederation_cup",
+ "about": {
+  "pt": "É a segunda copa da África, no mesmo formato da Liga dos Campeões. Os 12 países mais bem colocados mandam dois clubes, o campeão da copa e o terceiro da liga, e os outros mandam um: 56 clubes. Os oito primeiros da lista esperam a segunda fase. Duas fases em ida e volta deixam 16 clubes, em quatro grupos de quatro, e os dois primeiros de cada grupo vão às quartas. As quartas, a semifinal e a final são em ida e volta, com o gol fora de casa e depois os pênaltis. O campeão joga a Supercopa; desde 2023/24 nenhum clube desce da Liga dos Campeões para ela.",
+  "en": "It is the second cup of Africa, in the same format as the Champions League. The 12 countries best placed send two clubs, the cup winner and the third of the league, and the others one: 56 clubs. The first eight of the list wait for the second round. Two rounds of two legs leave 16 clubs, in four groups of four, and the first two of each group reach the quarter-finals. The quarter-finals, the semi-finals and the final have two legs, with away goals and then penalties. The winner plays the Super Cup; since 2023/24 no club comes down to it from the Champions League.",
+  "model": "cup_groups_in_the_middle",
+  "regulation": "2026/27",
+  "prize_real": {
+   "pt": "Dólares, tabela da CAF de agosto de 2026: campeão 4.000.000; vice 1.000.000; semifinal 750.000; quartas 550.000; 3º e 4º do grupo 400.000",
+   "en": "Dollars, CAF table of August 2026: champion 4,000,000; runner-up 1,000,000; semi-final 750,000; quarter-final 550,000; 3rd and 4th in the group 400,000"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os oito que esperam a segunda fase são os campeões da copa dos oito países mais bem colocados; os de verdade são os oito clubes com mais pontos no ranking da CAF.",
+    "en": "The eight that wait for the second stage are the cup champions of the eight best-placed countries; the real ones are the eight clubs with the most points in the CAF ranking."
+   },
+   {
+    "pt": "Num país que a carreira não joga não há campeão de copa: entra o clube seguinte de maior reputação.",
+    "en": "In a country that the career does not play there is no cup champion: the next club of highest reputation enters."
+   },
+   {
+    "pt": "Os países são postos na ordem do ranking da FIFA, porque o ranking de cinco anos da CAF não existe no jogo: a lista dos 12 com dois clubes não é a de verdade.",
+    "en": "Countries are put in FIFA ranking order, because the CAF five-year ranking does not exist in the game: the list of the 12 with two clubs is not the real one."
+   },
+   {
+    "pt": "O sorteio das duas primeiras fases só separa clubes do mesmo país; o da CAF tem níveis pelo ranking e potes por região.",
+    "en": "The draw for the first two stages only keeps clubs of the same country apart; the CAF's has levels by ranking and pots by region."
+   },
+   {
+    "pt": "O número de reservas no banco não foi encontrado: 9, o máximo do jogo.",
+    "en": "The number of substitutes on the bench was not found: 9, the game's maximum."
+   },
+   {
+    "pt": "As datas da final são suposição: só se conhece o período, de 09/05 a 31/05.",
+    "en": "The dates of the final are an assumption: only the period is known, 9 May to 31 May."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "CAF Confederation Cup", "nation": null, "confederation": "caf", "tier": 2, "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 6},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "one_per_match",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "table": {"clubs": 56, "prize_fund": 0},
+ "mark": true,
+ "dates": {"setup": "26/06", "start": "06/09", "end": "16/05"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "30/06", "year": 0, "weekday": "tue"},
+     "match": {"date": "06/09", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [12, 0, 1],
+     "match_category": 8,
+     "teams": [48, 24, 48, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "by_order": true,
+   "sides": [
+    "entrant:1", "entrant:2", "entrant:3", "entrant:4", "entrant:5", "entrant:6", "entrant:7", "entrant:8", "table:1", "table:2", "table:3", "table:4",
+    "table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11", "table:12", "table:13", "table:14", "table:15", "table:16", "table:17",
+    "table:18", "table:19", "table:20", "table:21", "table:22", "table:23", "table:24"
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "16/09", "year": 0, "weekday": "wed"},
+     "match": {"date": "18/10", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [12, 0, 1],
+     "match_category": 8,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [1, 4],
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "sides": {
+    "drawn": [
+     ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+     ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8"],
+     ["stage:0:9", "stage:0:10", "stage:0:11", "stage:0:12"],
+     ["stage:0:13", "stage:0:14", "stage:0:15", "stage:0:16"]
+    ]
+   },
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "away_goals", "lots"],
+   "qualify": 2,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 2,
+   "label_base": 1054,
+   "prize_on_entry": 33000,
+   "rounds": [
+    {"date": "29/11", "year": 0, "weekday": "sun", "slot": "evening", "value": 0, "tv": []},
+    {"date": "06/12", "year": 0, "weekday": "sun", "slot": "evening", "value": 0, "tv": []},
+    {"date": "20/12", "year": 0, "weekday": "sun", "slot": "evening", "value": 0, "tv": []},
+    {"date": "10/01", "year": 1, "weekday": "sun", "slot": "evening", "value": 0, "tv": []},
+    {"date": "17/01", "year": 1, "weekday": "sun", "slot": "evening", "value": 0, "tv": []},
+    {"date": "24/01", "year": 1, "weekday": "sun", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 3,
+   "wipe_bookings": true,
+   "by_order": true,
+   "pots": [["stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1"], ["stage:1:2", "stage:2:2", "stage:3:2", "stage:4:2"]],
+   "apart": ["group"],
+   "rounds": [
+    {
+     "draw": {"date": "02/02", "year": 1, "weekday": "tue"},
+     "match": {"date": "28/02", "year": 1, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 1],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [12500, 0, 0]
+    },
+    {
+     "draw": {"date": "15/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "11/04", "year": 1, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 1],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [16500, 0, 0]
+    },
+    {
+     "draw": {"date": "20/04", "year": 1, "weekday": "tue"},
+     "match": {"date": "09/05", "year": 1, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 1],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 268000, 20500]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"rank": [1, 8], "of": "caf", "role": "nation.main_cup"}, "winner": true, "repeat": ["runner_up", "next_in_table"], "round": 2, "class": 0},
+  {"from": {"rank": [9, 12], "of": "caf", "role": "nation.main_cup"}, "winner": true, "repeat": ["runner_up", "next_in_table"], "class": 0},
+  {"from": {"rank": [1, 12], "of": "caf"}, "positions": [3], "repeat": "next_in_table", "class": 0},
+  {"from": {"rank": [13, 56], "of": "caf", "role": "nation.main_cup"}, "winner": true, "repeat": ["runner_up", "next_in_table"], "class": 1}
+ ],
+ "variants": [],
+ "new_competition": {"name": "CAF Confederation Cup", "short_name": "CAF Confederation Cup", "gender": "f", "abbreviation": "CCC", "reputation": 7}
+}

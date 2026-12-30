@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "pack",
+ "id": "loans_increase",
+ "label": "Mais empréstimos",
+ "source": "Opção `loans_increase` da caixa. Na Inglaterra, 9 empréstimos por temporada e até 8 outros emprestados ao mesmo tempo. Na Irlanda, 9 por temporada. Na França e na Irlanda, o empréstimo pode acabar a qualquer hora. Na Escócia, vai até o fim da temporada em qualquer idade.",
+ "inactive": [],
+ "files": [
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "eng",
+   "transfers": {
+    "loans": {
+     "per_season": 9,
+     "max_other_on_loan": 8
+    }
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "ire",
+   "transfers": {
+    "loans": {
+     "per_season": 9
+    },
+    "loan_end": "any_time"
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "fra",
+   "transfers": {
+    "loan_end": "any_time"
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "sco",
+   "transfers": {
+    "loan_period": {
+     "under_age": 100
+    }
+   }
+  }
+ ]
+}

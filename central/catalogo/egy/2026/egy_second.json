@@ -1,0 +1,97 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "egy_second",
+ "about": {
+  "pt": "Vinte clubes jogam todos contra todos, em casa e fora: 38 rodadas, do fim de agosto a maio. Os três primeiros sobem para a primeira divisão, sem mata-mata. Os últimos caem para a Segunda Divisão B, que é disputada em grupos regionais e não é jogada aqui; no lugar deles entram três clubes de baixo.",
+  "en": "Twenty clubs meet home and away: 38 rounds from the end of August to May. The first three go up to the Premier League, without play-offs. The last ones go down to the Second Division B, which has regional groups and is not played here; three clubs from below take their places.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Quantos caem em 2026/27 não foi encontrado: são quatro em 2026/27 e 2027/28, para a divisão ficar com 20 clubes com os quatro que descem da primeira, e três nos outros anos.",
+    "en": "How many are relegated in 2026/27 was not found: it is four in 2026/27 and 2027/28, so that the division has 20 clubs with the four coming down from the first, and three in the other years."
+   },
+   {
+    "pt": "Os três que sobem da Segunda Divisão B são sorteados entre os de maior reputação de fora das duas divisões.",
+    "en": "The three that come up from the Second Division B are drawn from those with the highest reputation outside the two divisions."
+   },
+   {
+    "pt": "O desempate não foi encontrado: vale o da primeira divisão, saldo e gols marcados.",
+    "en": "The tie-breaker was not found: the first division's applies, goal difference and goals scored."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Egyptian Second Division A", "nation": "egy", "tier": 2, "roles": []},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 3, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": "egy_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "egy_second", "clubs": 20, "prize_share": 2000, "tv": 0, "prize_mode": 1},
+ "dates": {"start": "28/08", "end": "22/05"},
+ "generator": {"weekdays": ["fri", "sat"], "midweek": ["tue", "wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "28/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/01", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "08/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "variants": [{"from": 2026, "until": 2027, "rules": {"promotion": {"relegated": 4}}}],
+ "new_competition": {"name": "Egyptian Second Division A", "short_name": "Egyptian Second Div. A", "abbreviation": "EG2", "reputation": 6}
+}

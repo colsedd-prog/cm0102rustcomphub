@@ -1,0 +1,97 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "wel",
+ "label": "País de Gales",
+ "about": {
+  "pt": "As regras do País de Gales de 2026/27: a Cymru Premier com 16 clubes e dividida em três no fim, a Cymru North e a Cymru South no segundo nível e a Copa do País de Gales. As janelas de transferência são duas, no verão e em janeiro, e não há limite de estrangeiros.",
+  "en": "The rules of Wales in 2026/27: the Cymru Premier with 16 clubs and split in three at the end, the Cymru North and the Cymru South at the second level, and the Welsh Cup. There are two transfer windows, in the summer and in January, and no limit of foreigners.",
+  "model": "split_table",
+  "regulation": {"pt": "Temporada 2026/27", "en": "Season 2026/27"},
+  "not_as_real": [{"pt": "Os cartões e as suspensões são os do jogo original.", "en": "Cards and suspensions are those of the original game."}]
+ },
+ "identity": {"db": "Wales", "continent": "europe"},
+ "roles": {"top_league": "wel_first", "main_cup": "wel_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "wel_first"}, {"id": "wel_cymru_north"}, {"id": "wel_cymru_south"}, {"id": "wel_cup"}, {"id": "wel_lge_cup"}],
+ "menu": ["wel_first", "wel_cymru_north", "wel_cymru_south", "-", "wel_cup", "wel_lge_cup"],
+ "season": {
+  "start": "31/07",
+  "start_weekday": "fri",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "15/05",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "31/07",
+   "start_next_year": false,
+   "start_weekday": "fri",
+   "end": "15/05",
+   "end_next_year": false,
+   "end_weekday": "sat",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "15/06", "close": "01/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "01/01", "close": "01/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": "db_region_uk_and_ireland",
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_foreign": ["eng", "sco", "wel", "nir", "ire"],
+  "naturalisation": {"years": 5, "eu_too": false, "country_of": "club"}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "wales",
+   "rule_set": 40,
+   "scale": 8,
+   "slot": "league",
+   "rules": {"league": 40, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "partner_calendar": "eng"
+ }
+}

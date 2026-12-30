@@ -1,0 +1,195 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ksa_premier",
+ "about": {
+  "pt": "Dezoito clubes jogam todos contra todos, em casa e fora: 34 rodadas, de agosto a maio. O empate em pontos é decidido primeiro pelos jogos entre os empatados, depois pelo saldo e pelos gols. Os três últimos caem e sobem três da Primeira Divisão. Em 2026/27 a liga para de 24 de dezembro a 7 de fevereiro, porque o país recebe a Copa da Ásia. Os três primeiros, pelo menos, vão à Liga dos Campeões da Ásia.",
+  "en": "Eighteen clubs meet home and away: 34 rounds, from August to May. Clubs level on points are separated first by the matches between them, then by goal difference and goals. The last three go down and three come up from the First Division. In 2026/27 the league stops from 24 December to 7 February, because the country hosts the Asian Cup. The first three, at least, go to the AFC Champions League.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "De 2027/28 em diante, ainda sem tabela publicada, o arquivo tem um calendário sem a parada da Copa da Ásia.",
+    "en": "From 2027/28 onwards, with no fixture list published yet, the file has a calendar without the Asian Cup break."
+   },
+   {
+    "pt": "Os prêmios e a TV do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prizes and TV money in the file are an estimate on the game's scale (2001): the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Saudi Pro League", "nation": "ksa", "tier": 1, "roles": ["nation.top_league"]},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": null,
+  "league_below": "ksa_first",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "ksa_premier",
+  "clubs": 18,
+  "prize_share": 50000,
+  "tv": 3000000,
+  "prize_mode": 1,
+  "lines": [
+   {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+   {
+    "places": {"cup": "afc_champions_cup"},
+    "name": {"pt": "Liga dos Campeões da Ásia", "en": "AFC Champions League"},
+    "mark": {"pt": "LC", "en": "CL"},
+    "color": "blue"
+   },
+   {
+    "places": {"cup": "afc_cup_winners_cup"},
+    "name": {"pt": "Liga dos Campeões 2", "en": "Champions League Two"},
+    "mark": {"pt": "L2", "en": "CL2"},
+    "color": "orange"
+   },
+   {"places": {"cup": "afc_challenge_league"}, "name": "Challenge League", "mark": "CH", "color": "green"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "13/08", "end": "29/05"},
+ "generator": {
+  "weekdays": ["fri", "sat", "thu"],
+  "midweek": ["tue", "wed"],
+  "slot": "evening",
+  "midweek_slot": "evening",
+  "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}],
+  "breaks": [
+   {"from": "21/09", "to": "06/10"},
+   {"from": "09/11", "to": "17/11"},
+   {"from": "22/03", "to": "30/03"},
+   {"from": "24/12", "to": "07/02"},
+   {"from": "28/02", "to": "09/03"}
+  ]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "13/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "28/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "01/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "13/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "06/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "20/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "24/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "12/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "16/02", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "02/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "06/04", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "09/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "23/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "30/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "04/05", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "21/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+   {"date": "29/05", "year": 1, "weekday": "sat", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "tie_matches": {"between": ["title", "relegation"], "level": "all"},
+   "rounds": [
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "02/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["ksa_premier", "ksa_first", {"db": "A Lower Division"}], "feeder": {"picks": 4, "count": 3, "b_teams": "never"}},
+ "variants": [
+  {
+   "from": 2027,
+   "generator": {
+    "weekdays": ["fri", "sat", "thu"],
+    "midweek": ["tue", "wed"],
+    "slot": "evening",
+    "midweek_slot": "evening",
+    "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}],
+    "breaks": [{"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}, {"from": "22/03", "to": "30/03"}]
+   },
+   "calendar": {
+    "rounds": [
+     {"date": "13/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+     {"date": "20/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+     {"date": "27/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "03/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "10/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "17/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "08/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "15/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "22/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "29/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "05/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "19/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "26/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "03/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "10/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "31/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "07/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "14/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+     {"date": "21/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "28/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "04/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "11/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "18/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "25/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+     {"date": "04/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "11/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "01/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+     {"date": "08/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "15/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "22/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "29/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "13/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "20/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 1}]},
+     {"date": "28/05", "year": 1, "weekday": "sat", "slot": "evening", "tv": []}
+    ]
+   }
+  }
+ ],
+ "new_competition": {"name": "Saudi Pro League", "short_name": "Saudi Pro League", "abbreviation": "SPL", "reputation": 12}
+}

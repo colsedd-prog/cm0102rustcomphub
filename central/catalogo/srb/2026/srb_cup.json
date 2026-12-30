@@ -1,0 +1,109 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "srb_cup",
+ "engine": "data",
+ "identity": {"db": "Yugoslav Cup", "db_aliases": ["Serbian Cup"], "nation": "srb"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Trinta e seis clubes: uma fase preliminar de quatro confrontos reduz para 32, depois mata-mata até a final em 12 de maio de 2027.",
+  "en": "Thirty-six clubs: a preliminary round of four ties cuts the field to 32, then a straight knockout to the final on 12 May 2027.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "Quantos jogos tem cada confronto não foi achado: aqui, jogo único.", "en": "How many matches each tie has was not found: here, a single match."}
+  ]
+ },
+ "new_competition": {"name": "Serbian Cup", "short_name": "Serbian Cup", "abbreviation": "SC", "reputation": 9},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 36, "prize_fund": 100000},
+ "dates": {"start": "02/09", "end": "15/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "16/12", "to": "31/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "27/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 28, 8],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "24/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "srb_first", "round": 2, "class": 4},
+  {"from": "srb_second", "order": "last_season", "count": 14, "round": 2, "class": 3},
+  {"from": "srb_second", "round": 1, "class": 3},
+  {"from": "srb_third", "order": "last_season", "count": 6, "round": 1, "class": 2}
+ ]
+}

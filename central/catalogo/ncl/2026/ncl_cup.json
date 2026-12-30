@@ -1,0 +1,104 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ncl_cup",
+ "engine": "data",
+ "identity": {"db": "New Caledonia Cup", "nation": "ncl"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Coupe de Calédonie, fundada em 1954, com 32 clubes atualmente; os clubes da Super Ligue entram junto com os classificados provinciais.",
+  "en": "Coupe de Calédonie, founded 1954, 32 clubs at present; the Super Ligue clubs join provincial qualifiers.",
+  "model": "cup_single",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "O primeiro dia não foi achado: aqui é 31/03.", "en": "The first day was not found: here it is 31 March."},
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "New Caledonia Cup", "short_name": "New Caledonia Cup", "abbreviation": "NCC", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 32, "prize_fund": 2000},
+ "dates": {"start": "31/03", "end": "12/09"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "26/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "17/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "06/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ncl_first", "class": 2},
+  {"from": {"nation": "ncl", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 22, "class": 1}
+ ]
+}

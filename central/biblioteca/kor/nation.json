@@ -1,0 +1,241 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "kor",
+ "source": "3.9.68",
+ "identity": {
+  "db": "South Korea",
+  "key": "KEY_NATION_SOUTH_KOREA",
+  "key_text": "SOUTH_KOREA",
+  "continent": "asia"
+ },
+ "roles": {
+  "top_league": "kor_league",
+  "main_cup": "kor_fa_cup",
+  "league_cup": null,
+  "super_cup": "kor_super_cup"
+ },
+ "competitions": [
+  {
+   "id": "kor_league"
+  },
+  {
+   "id": "kor_fa_cup"
+  },
+  {
+   "id": "kor_league_cup"
+  },
+  {
+   "id": "kor_super_cup"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 4
+ },
+ "season": {
+  "start": "25/03",
+  "start_weekday": "sun",
+  "start_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end": "25/11",
+  "end_weekday": "sat",
+  "end_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end_day": "20/01",
+  "season_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "25/03",
+   "start_next_year": true,
+   "start_weekday": "sun",
+   "end": "25/11",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "20/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 27,
+  "windows": [
+   {
+    "open": "25/11",
+    "open_moves_to": "mon",
+    "close": "25/07",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 7,
+  "non_eu_squad": null,
+  "foreigners_named": 3,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": null,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "kor_league"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "korea",
+   "rule_set": 42,
+   "scale": 8,
+   "slot": "league",
+   "rules": {
+    "league": 42,
+    "cup": 255,
+    "continental": 41
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": {
+     "from": 2,
+     "every": 3
+    }
+   },
+   "exe": {
+    "vtable": "0x96ecf4",
+    "constructor": "0x7e0730",
+    "source": "ruling_body/rb_korea.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true
+ },
+ "key_row": 29,
+ "exe": {
+  "key": "0x9cf484",
+  "create": "0x837200",
+  "create_fn": "create_south_korean_comps",
+  "create_spec": "SOUTH_KOREAN_COMPS",
+  "setup_row": "0x36e9",
+  "transfer_rules": "0x66e630",
+  "transfer_rules_slot": 27
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "05/01",
+       "open_moves_to": null,
+       "close": "28/03",
+       "close_moves_to": null
+      },
+      {
+       "open": "30/06",
+       "open_moves_to": null,
+       "close": "29/07",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "china_for_korea",
+   "label": "Swap S.Korea for China",
+   "patch": {
+    "identity": {
+     "db": "China"
+    },
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "28/02",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "31/07",
+       "close_moves_to": null
+      }
+     ]
+    },
+    "squad": {
+     "foreigners_squad": 4
+    }
+   },
+   "note": "the South Korean rows of the key table, the rules and the ruling body go to China; the League Cup is not built"
+  }
+ ],
+ "status": "complete"
+}

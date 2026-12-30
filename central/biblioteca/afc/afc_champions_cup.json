@@ -1,0 +1,462 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_champions_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Asian Champions Cup",
+  "nation": null,
+  "confederation": "afc",
+  "roles": [
+   "continent.main_cup"
+  ],
+  "db_aliases": [
+   "Asian Club Championship"
+  ]
+ },
+ "class": {
+  "type": "continental",
+  "modes": {
+   "entrants": "zones_by_reputation",
+   "draw": "open"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 186,
+  "discipline": 41,
+  "importance": 15,
+  "stages": 4,
+  "discipline_body": "RbAsia"
+ },
+ "rules": {
+  "club_type": 2,
+  "bench": 5,
+  "subs": 3
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 4000000
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_asian_club_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "zone_qualifying",
+   "stage": [
+    -1,
+    0
+   ],
+   "zones": [
+    "east",
+    "west"
+   ],
+   "rounds": [
+    {
+     "draw": {
+      "date": "01/08",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "23/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      16,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      21
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "14/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "20/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "name": "final_groups",
+   "stage": [
+    1,
+    2
+   ],
+   "count": 2,
+   "size": 3,
+   "rounds": [
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "matches": 3,
+       "value": 16
+      },
+      {
+       "match": 1,
+       "weekday": "wed",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 16
+      }
+     ],
+     "date": "21/03",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "fri",
+       "slot": "evening",
+       "matches": 3,
+       "value": 16
+      },
+      {
+       "match": 1,
+       "weekday": "fri",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 16
+      }
+     ],
+     "date": "23/03",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "sun",
+       "slot": "evening",
+       "matches": 3,
+       "value": 16
+      },
+      {
+       "match": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 16
+      }
+     ],
+     "date": "25/03",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "finals",
+   "stage": 3,
+   "rounds": [
+    {
+     "draw": {
+      "date": "26/03",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "24/05",
+      "year": 1,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 1,
+     "name": 130,
+     "bits": [
+      0,
+      899,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "thu",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 16
+      },
+      {
+       "slot": 1,
+       "weekday": "thu",
+       "time": "evening",
+       "code": 3,
+       "venue": 16
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "25/05",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "26/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "evening"
+     },
+     "home": 16,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "25/05",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "26/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 16,
+     "name": 140,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "zones": {
+    "east": 16,
+    "west": 16,
+    "east_nations": "ASIAN_CLUB_CHAMP_EAST_ZONE_KEYS"
+   },
+   "source": "motor/comp/eurocomp/asia_club_champ.rs"
+  },
+  {
+   "from": "afc_champions_cup",
+   "winner": true,
+   "place": "first of its zone",
+   "source": "motor/comp/eurocomp/asia_club_champ.rs"
+  },
+  {
+   "from": {
+    "db": "Japanese J-League 1"
+   },
+   "winner": true,
+   "repeat": "runner_up",
+   "if_selected": true,
+   "source": "motor/comp/eurocomp/asia_club_champ.rs"
+  },
+  {
+   "from": {
+    "db": "Korean League"
+   },
+   "winner": true,
+   "if_selected": true,
+   "source": "motor/comp/eurocomp/asia_club_champ.rs"
+  },
+  {
+   "fill": "Asian clubs by reputation, shuffled, one per nation in its zone",
+   "source": "motor/comp/eurocomp/asia_club_champ.rs"
+  }
+ ],
+ "exe": {
+  "id": "0x9cf64c",
+  "key": "KEY_CLUB_COMP_ASIAN_CHAMPIONS_CUP",
+  "class": "AsiaClubChamp",
+  "constructor": "0x40aae0",
+  "source_file": "motor/comp/eurocomp/asia_club_champ.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_round_table": "0x40ae90",
+   "build_team_table": "0x40b620",
+   "select_qualified_clubs": "0x40b950",
+   "create_second_zone_cup_stage": "0x40bec0",
+   "rank_teams": "0x40c720",
+   "update_staff_records_for_status": "0x40c5b0",
+   "AsiaClubChamp": "0x40aae0",
+   "build_fate_news_text": "0x40b460",
+   "~AsiaClubChamp": "0x40ad70",
+   "scalar_deleting_destructor": "0x40ad50",
+   "set_club_progress": "0x40ca20",
+   "start_new_season": "0x40b700"
+  },
+  "sources": [
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "china_for_korea",
+   "label": "china_for_korea (NickPatcher): China in place of Korea",
+   "patch": null
+  },
+  {
+   "name": "asia_club_champ_entrants",
+   "label": "china_for_korea (China in place of Korea)",
+   "rule": "entrants",
+   "patch": null
+  },
+  {
+   "name": "asia_club_champ_format",
+   "label": "saturn_v2 / pack_*",
+   "rule": "format",
+   "patch": null
+  },
+  {
+   "name": "asia_club_champ_dates",
+   "label": "pack_2021..2026",
+   "rule": "dates",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "rules: the group rule fields of the final groups (set on the stage objects)",
+  "presets: the patch values of china_for_korea, asia_club_champ_entrants, asia_club_champ_format, asia_club_champ_dates"
+ ]
+}

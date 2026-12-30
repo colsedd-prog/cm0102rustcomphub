@@ -1,0 +1,417 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "sco",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Scotland",
+  "key": "KEY_NATION_SCOTLAND",
+  "key_text": "SCOTLAND",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "sco_prm",
+  "main_cup": "sco_fa_cup",
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "sco_prm"
+  },
+  {
+   "id": "sco_first"
+  },
+  {
+   "id": "sco_second"
+  },
+  {
+   "id": "sco_third"
+  },
+  {
+   "id": "sco_fa_cup"
+  },
+  {
+   "id": "sco_lge_cup"
+  },
+  {
+   "id": "sco_chal_cup"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 7
+ },
+ "season": {
+  "start": "02/08",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "24/05",
+  "end_weekday": "sat",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "fixed",
+   "year": 2001
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "02/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "24/05",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 21,
+  "windows": [
+   {
+    "open": "30/05",
+    "open_moves_to": "sun",
+    "close": "30/03",
+    "close_moves_to": "fri"
+   }
+  ],
+  "loans": {
+   "mode": "scotland",
+   "same_division": {
+    "sco_prm": false,
+    "default": true
+   }
+  },
+  "loan_end": "any_time",
+  "loan_period": {
+   "mode": "scotland",
+   "under_age": 22,
+   "young": "season_end",
+   "others_months": 3
+  },
+  "free_transfer": true,
+  "work_permit": "db_region_uk_and_ireland",
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 30,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": {
+   "age": 21,
+   "over": {
+    "sco_prm": 2
+   },
+   "read_by_engine": false,
+   "reserves_of_premier_clubs": {
+    "age": 21,
+    "over": 3,
+    "read_by_engine": true
+   }
+  },
+  "cup_tied": {
+   "mode": "listed_for_rounds",
+   "competitions": [
+    "sco_fa_cup",
+    "sco_lge_cup"
+   ],
+   "rounds": 2,
+   "code": 1
+  },
+  "late_signing": null,
+  "contract_type_5_plays": true,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": [
+   "eng",
+   "sco",
+   "wel",
+   "nir",
+   "ire"
+  ],
+  "naturalisation": {
+   "years": 5,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 5,
+  "subs_used": 3,
+  "subs_source": "sco_prm"
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "scotland_league",
+   "rule_set": 24,
+   "scale": 5,
+   "slot": "league",
+   "rules": {
+    "league": 24,
+    "cup": 25,
+    "continental": 1
+   },
+   "mode": "points",
+   "params": {
+    "booking_points": {
+     "by_offence": [
+      {
+       "from": 0,
+       "value": 2
+      },
+      {
+       "from": 4,
+       "value": 3
+      },
+      {
+       "from": 9,
+       "value": 5
+      },
+      {
+       "from": 10,
+       "value": 12
+      },
+      {
+       "from": 11,
+       "value": 32
+      }
+     ]
+    },
+    "when": "while_held",
+    "bans": [
+     {
+      "at": 16,
+      "matches": 1,
+      "take_off": 16
+     }
+    ],
+    "then": null,
+    "grows_with_seasons": 2,
+    "amount": "since_last",
+    "starts": 14,
+    "red": {
+     "matches": 1,
+     "offence_ban": null,
+     "points": {
+      "by_offence": [
+       {
+        "from": -1,
+        "value": 0
+       },
+       {
+        "from": 0,
+        "value": 12
+       },
+       {
+        "from": 9,
+        "value": 5
+       },
+       {
+        "from": 10,
+        "value": 12
+       },
+       {
+        "from": 12,
+        "value": 32
+       }
+      ]
+     },
+     "starts": 0
+    },
+    "reason_of_both": "count",
+    "new_season": "roll_bans",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ee14",
+    "constructor": "0x7e2470",
+    "source": "ruling_body/rb_scotland_league.rs"
+   }
+  },
+  {
+   "id": "cup",
+   "name": "scotland_cup",
+   "rule_set": 25,
+   "scale": 5,
+   "slot": "cup",
+   "rules": {
+    "league": 24,
+    "cup": 25,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "while_held",
+    "bans": [
+     {
+      "at": 2,
+      "matches": 1,
+      "take_off": 2
+     }
+    ],
+    "then": null,
+    "amount": "after_match",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": null,
+     "league_points": {
+      "by_bookings": [
+       12,
+       12,
+       0
+      ]
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96edf4",
+    "constructor": "0x7e21a0",
+    "source": "ruling_body/rb_scotland_cup.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "reserve_young_players": {
+   "competitions": [
+    "sco_prm"
+   ],
+   "min_under_22": 15
+  }
+ },
+ "key_row": 28,
+ "exe": {
+  "key": "0x9cf45c",
+  "create": "0x836dc0",
+  "create_fn": "create_scottish_comps",
+  "create_spec": "SCOTTISH_COMPS",
+  "setup_row": "0x36a1",
+  "transfer_rules": "0x7f6390",
+  "transfer_rules_slot": 21
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "01/02",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "24/06",
+     "end": "01/06"
+    }
+   }
+  },
+  {
+   "name": "loans_same_division",
+   "label": "Loans: same division",
+   "patch": {
+    "transfers": {
+     "loans": {
+      "same_division": true
+     }
+    }
+   }
+  },
+  {
+   "name": "loans_no_4_month_limit",
+   "label": "Loans: no 4-month limit",
+   "patch": {
+    "transfers": {
+     "loan_period": {
+      "under_age": 100
+     }
+    }
+   }
+  },
+  {
+   "name": "loans_increase",
+   "label": "Loans: more (Saturn)",
+   "patch": {
+    "transfers": {
+     "loan_period": {
+      "under_age": 100
+     }
+    }
+   }
+  },
+  {
+   "name": "loans_update",
+   "label": "Loans: update",
+   "patch": {
+    "transfers": {
+     "loan_period": {
+      "under_age": 100
+     }
+    }
+   }
+  },
+  {
+   "name": "subs_seven",
+   "label": "Subs: 7 named",
+   "targets": [
+    "sco_prm"
+   ],
+   "patch": {
+    "rules": {
+     "bench": 7
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

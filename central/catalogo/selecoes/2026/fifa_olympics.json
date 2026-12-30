@@ -1,0 +1,265 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_olympics",
+ "label": "Olympic football tournament",
+ "identity": {
+  "db": "Football Tournament of the Olympic Games",
+  "nation": null,
+  "confederation": "fifa",
+  "roles": ["international_finals", "international_tournament"],
+  "db_aliases": ["Olympic Games"]
+ },
+ "about": {
+  "pt": "Seleções de base disputam o torneio olímpico a cada quatro anos, em julho, no país da Olimpíada. São dezesseis seleções, em quatro grupos de quatro, e as duas primeiras de cada um vão ao mata-mata. Há disputa da medalha de bronze e final. Quem joga e quem entra é o jogo original que decide: o país-sede e os melhores de cada continente, com as seleções sub-21.",
+  "en": "Youth national teams play the Olympic tournament every four years, in July, in the country of the Games. There are sixteen teams, in four groups of four, and the first two of each go to the knockout. There are a match for the bronze medal and a final. Who plays and who enters is decided by the original game: the host country and the best of each continent, with their under-21 teams.",
+  "model": "finals_groups",
+  "regulation": {"pt": "2024, com o calendário de 2028", "en": "2024, with the 2028 calendar"},
+  "not_as_real": [
+   {
+    "pt": "Em Los Angeles, em 2028, serão doze seleções, e não dezesseis: o número é do código do jogo, porque a central ainda não joga com seleções de base.",
+    "en": "In Los Angeles in 2028 there will be twelve national teams, not sixteen: the number comes from the game's code, because the central file does not yet play with youth national teams."
+   },
+   {
+    "pt": "No torneio real jogam atletas de até 23 anos e três mais velhos; aqui, as seleções sub-21.",
+    "en": "In the real tournament players aged up to 23 and three older ones play; here, the under-21 national teams."
+   },
+   {
+    "pt": "As vagas de cada continente são as do jogo original, sem os torneios que as dão: Europa 4, Ásia e África 3, Américas do Norte e do Sul 2, Oceania 1 e a sede.",
+    "en": "The places for each continent are those of the original game, without the tournaments that award them: Europe 4, Asia and Africa 3, North and South America 2, Oceania 1 and the host."
+   },
+   {"pt": "O Reino Unido, sede em 2012, joga como Inglaterra.", "en": "The United Kingdom, host in 2012, plays as England."}
+  ]
+ },
+ "class": {"type": "international", "modes": {"entrants": "continental_quotas_under_21", "draw": "seeded_pots_by_reputation"}},
+ "constructor": {"discipline": 0, "importance": 15},
+ "rules": {"bench": 7, "subs": 5},
+ "hosts": {
+  "mode": "bid_table",
+  "editions": [
+   {"year": 2004, "bids": [["Greece"]], "status": "fixed", "decision": null},
+   {"year": 2008, "bids": [["China"]], "status": "fixed", "decision": null},
+   {"year": 2012, "bids": [["England"]], "status": "fixed", "decision": null},
+   {"year": 2016, "bids": [["Brazil"]], "status": "fixed", "decision": null},
+   {"year": 2020, "bids": [["Japan"]], "status": "fixed", "decision": null},
+   {"year": 2024, "bids": [["France"]], "status": "fixed", "decision": null},
+   {"year": 2028, "bids": [["United States"]], "status": "fixed", "decision": null},
+   {"year": 2032, "bids": [["Australia"]], "status": "fixed", "decision": null}
+  ]
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 4,
+   "qualify": 2,
+   "label_base": 1001,
+   "rounds_by_group": [
+    [
+     {
+      "tv": [
+       {"match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 4},
+       {"match": 1, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 128}
+      ],
+      "date": "12/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {"match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 4},
+       {"match": 1, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 128}
+      ],
+      "date": "15/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {"match": 0, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 4},
+       {"match": 1, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 128}
+      ],
+      "date": "18/07",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {"match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 64},
+       {"match": 1, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 256}
+      ],
+      "date": "12/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {"match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 64},
+       {"match": 1, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 256}
+      ],
+      "date": "15/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {"match": 0, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 64},
+       {"match": 1, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 256}
+      ],
+      "date": "18/07",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {"match": 0, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 64},
+       {"match": 1, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 256}
+      ],
+      "date": "12/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {"match": 0, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 64},
+       {"match": 1, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 256}
+      ],
+      "date": "15/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {"match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 64},
+       {"match": 1, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 256}
+      ],
+      "date": "18/07",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {"match": 0, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 4},
+       {"match": 1, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 128}
+      ],
+      "date": "12/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {"match": 0, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 4},
+       {"match": 1, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 128}
+      ],
+      "date": "15/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {"match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 4},
+       {"match": 1, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 128}
+      ],
+      "date": "18/07",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 3,
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "22/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "evening", "code": 3, "venue": 256},
+      {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 128},
+      {"slot": 2, "weekday": "sat", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 3, "weekday": "sat", "time": "evening", "code": 3, "venue": 4}
+     ]
+    },
+    {
+     "draw": {"date": "23/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "25/07", "year": 0, "weekday": "tue", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 1, "weekday": "wed", "time": "afternoon", "code": 3, "venue": 4}
+     ]
+    },
+    {
+     "draw": {"date": "27/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "29/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "27/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "28/07", "year": 0, "weekday": "fri", "slot": "afternoon"},
+     "home": 64,
+     "name": 140,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

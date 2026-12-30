@@ -1,0 +1,181 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "aus_championship",
+ "about": {
+  "pt": "O torneio nacional dos clubes de fora da A-League, no fim do ano, depois das ligas estaduais. São 16: oito fundadores, que entram sempre, e oito campeões estaduais. Jogam quatro grupos de quatro em turno e returno, e passam dois de cada um. Na fase de grupos o empate vai direto aos pênaltis: quem ganha leva dois pontos, quem perde leva um. Quartas, semifinais e final são em jogo único. O campeão não sobe para a A-League, mas ganha uma vaga na Copa da Austrália seguinte.",
+  "en": "The national tournament of the clubs outside the A-League, at the end of the year, after the state leagues. There are 16: eight foundation clubs, which are always in, and eight state champions. They play four groups of four, home and away, and two of each go through. In the group stage a draw goes straight to penalties: the winner takes two points and the loser one. Quarter-finals, semi-finals and final are single matches. The winner does not go up to the A-League, but has a place in the next Australia Cup.",
+  "model": "groups_and_finals",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "O campeão de cada liga estadual é sorteado entre os três clubes de maior reputação da região dela: essas ligas não são jogadas.",
+    "en": "The champion of each state league is drawn from among the three clubs with the highest reputation in its region: those leagues are not played."
+   },
+   {
+    "pt": "O fundador que a base não tem, ou que nela está na A-League, dá o lugar ao clube de maior reputação de fora dela.",
+    "en": "A founder that the database does not have, or that is in the A-League in it, gives its place to the club with the highest reputation outside it."
+   },
+   {
+    "pt": "Nas semifinais joga em casa quem fez a melhor campanha nos grupos: foi assim nas duas primeiras edições, mas a regra escrita não foi encontrada.",
+    "en": "In the semi-finals the team with the best record in the groups plays at home: that is how it was in the first two editions, but the written rule was not found."
+   },
+   {"pt": "A final é sempre no AAMI Park, de Melbourne, a sede de 2026.", "en": "The final is always at AAMI Park, Melbourne, the 2026 venue."},
+   {
+    "pt": "Os prêmios do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prize money in the file is an estimate on the game's scale (2001): the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Australian Championship", "nation": "aus", "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 10, "stages": 4},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1, "word_ab": 1, "points_shootout": 2},
+ "table": {"clubs": 16, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_rules": 1,
+   "match_category": 4,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "tree": true,
+   "seeds": "campaign",
+   "sides": ["table:1", "stage:1:2", "stage:0:1", "stage:2:2", "stage:2:1", "stage:0:2", "stage:1:1", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "23/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 515, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "07/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "venue": {"stadium": "Melbourne Rectangular Stadium", "aliases": ["AAMI Park"], "town": "Melbourne", "capacity": 30050},
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 12000, 5000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "clubs": [
+    {"name": "South Melbourne FC", "aliases": ["South Melbourne"]},
+    {"name": "Preston Lions FC", "aliases": ["Preston Lions"]},
+    {"name": "Marconi Stallions FC", "aliases": ["Marconi Stallions"]},
+    {"name": "Sydney Olympic FC", "aliases": ["Sydney Olympic", "Sydney Olympic Sharks"]},
+    {"name": "Sydney United 58 FC", "aliases": ["Sydney United 58", "Sydney United"]},
+    {"name": "APIA Leichhardt FC", "aliases": ["APIA Leichhardt", "Wests APIA", "Leichhardt Tigers"]},
+    {"name": "Wollongong Wolves FC", "aliases": ["Wollongong Wolves"]}
+   ]
+  },
+  {"if": {"plays": "aus_nsl"}, "from": {"nation": "aus", "outside_divisions": true}, "clubs": ["Avondale FC"]},
+  {"from": {"nation": "aus", "outside_divisions": true}, "order": "reputation", "fill_to": 8},
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Sydney", "Blacktown", "Parramatta", "Penrith", "Liverpool", "Dee Why", "Gosford", "Wollongong", "Bathurst"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Melbourne", "Geelong", "Dandenong", "Cranbourne", "Sunbury", "Ballarat", "Bendigo", "Shepparton", "Morwell"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Brisbane", "Ipswich*", "Gold Coast", "Redcliffe", "Sunshine Coast", "Toowoomba", "Bundaberg", "Rockhampton", "Mackay", "Townsville", "Cairns"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Adelaide", "Port Pirie", "Whyalla", "Mount Gambier"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Perth*", "Fremantle", "Rockingham", "Mandurah", "Bunbury", "Geraldton"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Newcastle*", "Maitland", "Lake Macquarie*", "Weston", "Cessnock", "Tamworth", "Coffs Harbour"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Canberra", "Queanbeyan", "Gungahlin", "Cooma"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Hobart", "Clarence", "Launceston", "Devonport", "Burnie", "Ulverstone"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {"from": {"nation": "aus", "outside_divisions": true}, "order": "reputation", "shuffle_best": true, "fill_to": 16}
+ ],
+ "deal": [{"entries": [1, 8], "shuffle": true}, {"entries": [9, 16], "shuffle": true}, {"pots": 4}],
+ "new_competition": {"name": "Australian Championship", "short_name": "Australian Championship", "abbreviation": "ACH", "reputation": 5}
+}

@@ -1,0 +1,299 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_challenge_league",
+ "about": {
+  "pt": "É a terceira copa da Ásia, para os países de menor ranking. Dezoito clubes jogam em agosto uma preliminar de jogo único, cinco confrontos no Oeste e quatro no Leste. Os nove vencedores, oito clubes diretos e os três derrotados na preliminar da Champions League Two formam cinco grupos de quatro, três no Oeste e dois no Leste, em turno único e numa semana só de outubro. No Oeste passam os três primeiros e o melhor segundo; no Leste, os dois primeiros de cada grupo. As quartas e a semifinal são em ida e volta, dentro da região, e a final é um jogo na casa de um dos finalistas. O campeão vai para os grupos da Champions League Two seguinte, e o vice, para a preliminar dela.",
+  "en": "It is the third cup of Asia, for the countries lower in the ranking. In August eighteen clubs play a preliminary stage of single matches, five ties in the West and four in the East. The nine winners, eight direct clubs and the three beaten in the preliminary stage of the Champions League Two make five groups of four, three in the West and two in the East, which play each other once in a single week of October. In the West the three winners and the best second go through; in the East, the first two of each group. The quarter-finals and the semi-finals have two legs, inside the region, and the final is one match on the ground of one of the finalists. The winner goes to the groups of the next Champions League Two, and the runner-up to its preliminary stage.",
+  "model": "cup_groups_in_the_middle",
+  "regulation": "2026/27",
+  "prize_real": {
+   "pt": "Dólares, tabela de 2024/25: campeão 1.000.000; vice 500.000; semifinal 120.000; quartas 80.000; fase de grupos 100.000 por clube",
+   "en": "Dollars, 2024/25 table: champion 1,000,000; runner-up 500,000; semi-final 120,000; quarter-final 80,000; group stage 100,000 per club"
+  },
+  "not_as_real": [
+   {
+    "pt": "A sede de cada grupo é a casa do clube do primeiro pote; de verdade a AFC escolhe um dos quatro.",
+    "en": "The venue of each group is the home ground of the club in the first pot; in reality the AFC picks one of the four."
+   },
+   {
+    "pt": "As vagas de cada país, os confrontos da preliminar e os potes são os de 2026/27 e não mudam com o ranking da AFC; o clube é o mais bem colocado da liga ainda sem copa ou, se a carreira não a joga, o de maior reputação.",
+    "en": "The places of each country, the preliminary ties and the pots are those of 2026/27 and do not change with the AFC ranking; the club is the best placed of the league without a cup yet or, when the career does not play it, the one of highest reputation."
+   },
+   {
+    "pt": "Quatro jogos da preliminar foram em outros dias, de 12 de agosto a 15 de setembro; aqui os nove são em 11 de agosto.",
+    "en": "Four preliminary matches were played on other days, from 12 August to 15 September; here all nine are on 11 August."
+   },
+   {
+    "pt": "O número de reservas no banco não foi encontrado: 9, como nas outras copas da AFC.",
+    "en": "The number of substitutes on the bench was not found: 9, as in the other AFC cups."
+   },
+   {
+    "pt": "Uma base sem clubes do Timor-Leste, como a do jogo original, põe um de Macau no lugar dele.",
+    "en": "A database without Timor-Leste clubs, like that of the original game, puts one from Macau in its place."
+   },
+   {
+    "pt": "Os prêmios de 2026/27 não foram encontrados: são os de 2024/25, na proporção dos da Elite.",
+    "en": "The 2026/27 prize money was not found: it is that of 2024/25, in proportion to that of the Elite."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "AFC Challenge League", "nation": null, "confederation": "afc", "tier": 3, "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "optional": true,
+ "needs": ["afc_cup_winners_cup"],
+ "constructor": {"year": "game", "discipline": 41, "importance": 10, "stages": 8},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "table": {"clubs": 26, "prize_fund": 0},
+ "mark": true,
+ "dates": {"setup": "27/06", "start": "11/08", "end": "08/05"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "30/06", "year": 0, "weekday": "tue"},
+     "match": {"date": "11/08", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 230,
+     "bits": [8, 515, 0],
+     "match_category": 8,
+     "teams": [18, 9, 18, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "count": 2,
+   "size": 4,
+   "legs": 1,
+   "sides": {"drawn": [["afc_cup_winners_cup:6", "entrant:6"], ["entrant:7", "entrant:8"], ["table:6", "table:7"], ["table:8", "table:9"]], "apart": ["nation"]},
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 2,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 1,
+   "label_base": 1058,
+   "prize_on_entry": 8000,
+   "rounds": [
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "evening", "value": "host", "tv": []},
+    {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening", "value": "host", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "evening", "value": "host", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [2, 4],
+   "count": 3,
+   "size": 4,
+   "legs": 1,
+   "sides": {
+    "drawn": [
+     ["afc_cup_winners_cup:4", "afc_cup_winners_cup:5", "entrant:3"],
+     ["entrant:5", "entrant:1", "entrant:2"],
+     ["entrant:4", "table:2", "table:3"],
+     ["table:1", "table:4", "table:5"]
+    ],
+    "apart": ["nation"]
+   },
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 1,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 1,
+   "label_base": 1053,
+   "prize_on_entry": 8000,
+   "best_runners_up": 1,
+   "rounds": [
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "evening", "value": "host", "tv": []},
+    {"date": "20/10", "year": 0, "weekday": "tue", "slot": "evening", "value": "host", "tv": []},
+    {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "value": "host", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 2,
+   "label": 1153,
+   "pots": [["stage:2:1", "stage:3:1", "stage:4:1", "best:2:1"]],
+   "apart": ["group"],
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 7],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [6500, 0, 0]
+    },
+    {
+     "draw": {"date": "20/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 7],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [10000, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 2,
+   "label": 1152,
+   "pots": [["stage:0:1", "stage:1:1"], ["stage:0:2", "stage:1:2"]],
+   "apart": ["group"],
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/03", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 7],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [6500, 0, 0]
+    },
+    {
+     "draw": {"date": "20/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "08/04", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 7],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [10000, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 3,
+   "sides": ["stage:5:1", "stage:6:1"],
+   "rounds": [
+    {
+     "draw": {"date": "17/04", "year": 1, "weekday": "sat"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 82500, 41000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"db": "Lebanese Premier League"}, "last_season": true, "order": "position", "round": 2, "max_per_nation": 2},
+  {"from": {"nation": "Lebanon"}, "order": "reputation", "round": 2, "max_per_nation": 2},
+  {"from": {"db": "Turkmenistan Higher League"}, "last_season": true, "order": "position", "round": 2, "max_per_nation": 1},
+  {"from": {"nation": "Turkmenistan"}, "order": "reputation", "round": 2, "max_per_nation": 1},
+  {"from": {"nation": "Tajikistan"}, "order": "reputation", "count": 1, "round": 2},
+  {"from": {"db": "Kuwait Premier League"}, "last_season": true, "order": "position", "round": 2, "max_per_nation": 1},
+  {"from": {"nation": "Kuwait"}, "order": "reputation", "round": 2, "max_per_nation": 1},
+  {
+   "from": {
+    "nation": [
+     "India", "Turkmenistan", "Tajikistan", "Lebanon", "Kyrgyzstan", "Syria", "Bangladesh", "Maldives", "Palestine", "Nepal", "Sri Lanka", "Bhutan",
+     "Afghanistan", "Pakistan", "Yemen"
+    ]
+   },
+   "order": "reputation",
+   "fill_to": 5,
+   "round": 2
+  },
+  {
+   "from": {"db": "Indonesian Premier Division", "db_aliases": ["Indonesian First Division", "Indonesian Super League"]},
+   "last_season": true,
+   "order": "position",
+   "round": 2,
+   "max_per_nation": 1
+  },
+  {"from": {"nation": "Indonesia"}, "order": "reputation", "round": 2, "max_per_nation": 1},
+  {"from": {"db": "Philippine First Division"}, "last_season": true, "order": "position", "round": 2, "max_per_nation": 1},
+  {"from": {"nation": "The Philippines"}, "order": "reputation", "round": 2, "max_per_nation": 1},
+  {"from": {"nation": "Myanmar"}, "order": "reputation", "count": 1, "round": 2},
+  {
+   "from": {
+    "nation": ["Macau", "Guam", "North Korea", "Laos", "Cambodia", "Myanmar", "Brunei Darussalam", "Mongolia", "Chinese Taipei", "Indonesia", "The Philippines"]
+   },
+   "order": "reputation",
+   "fill_to": 8,
+   "round": 2,
+   "exclude": {"clubs": ["Brunei DPMM FC II"]}
+  },
+  {"from": {"nation": "Kyrgyzstan"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "Syria"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"nation": "Bangladesh"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "Kyrgyzstan"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"nation": "Syria"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "Bangladesh"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"db": "Bhutan Premier League"}, "last_season": true, "order": "position", "class": 1, "max_per_nation": 1},
+  {"from": {"nation": "Bhutan"}, "order": "reputation", "class": 1, "max_per_nation": 1},
+  {"from": {"nation": "Afghanistan"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"db": "Maldives Premier League"}, "last_season": true, "order": "position", "class": 1, "max_per_nation": 1},
+  {"from": {"nation": "Maldives"}, "order": "reputation", "class": 1, "max_per_nation": 1},
+  {"from": {"nation": "Tajikistan"}, "order": "reputation", "count": 1, "class": 0},
+  {
+   "from": {
+    "nation": [
+     "India", "Turkmenistan", "Tajikistan", "Lebanon", "Kyrgyzstan", "Syria", "Bangladesh", "Maldives", "Palestine", "Nepal", "Sri Lanka", "Bhutan",
+     "Afghanistan", "Pakistan", "Yemen"
+    ]
+   },
+   "order": "reputation",
+   "fill_to": 18
+  },
+  {"from": {"nation": "Mongolia"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "Chinese Taipei"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"nation": "Mongolia"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "Chinese Taipei"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"nation": "Myanmar"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"db": "Lao First Division", "db_aliases": ["Lao League 1"]}, "last_season": true, "order": "position", "class": 0, "max_per_nation": 1},
+  {"from": {"nation": "Laos"}, "order": "reputation", "class": 0, "max_per_nation": 1},
+  {"from": {"db": "Brunei First Division", "db_aliases": ["Brunei Super League"]}, "last_season": true, "order": "position", "class": 1, "max_per_nation": 1},
+  {"from": {"nation": "Brunei Darussalam"}, "order": "reputation", "class": 1, "max_per_nation": 1, "exclude": {"clubs": ["Brunei DPMM FC II"]}},
+  {"from": {"nation": ["Timor-Leste", "East Timor"]}, "order": "reputation", "count": 1, "class": 0},
+  {
+   "from": {"db": "Macau First Division"},
+   "last_season": true,
+   "order": "position",
+   "if": {"not": {"from": {"nation": ["Timor-Leste", "East Timor"]}}},
+   "class": 0,
+   "max_per_nation": 1
+  },
+  {"if": {"not": {"from": {"nation": ["Timor-Leste", "East Timor"]}}}, "from": {"nation": "Macau"}, "order": "reputation", "class": 0, "max_per_nation": 1},
+  {
+   "from": {
+    "nation": ["Macau", "Guam", "North Korea", "Laos", "Cambodia", "Myanmar", "Brunei Darussalam", "Mongolia", "Chinese Taipei", "Indonesia", "The Philippines"]
+   },
+   "order": "reputation",
+   "fill_to": 26,
+   "exclude": {"clubs": ["Brunei DPMM FC II"]}
+  }
+ ],
+ "variants": [],
+ "new_competition": {"name": "AFC Challenge League", "short_name": "Challenge League", "gender": "f", "abbreviation": "ACG", "reputation": 5}
+}

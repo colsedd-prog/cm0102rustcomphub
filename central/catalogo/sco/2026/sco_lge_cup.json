@@ -1,0 +1,132 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_lge_cup",
+ "label": "Scottish League Cup",
+ "about": {
+  "pt": "Quarenta clubes em oito grupos de cinco, que jogam em turno único no mês de julho, cada um com quatro jogos e uma folga. O empate vai aos pênaltis: quem os vence leva dois pontos, e o outro, um. Os grupos têm um clube de cada força. Passam os oito vencedores e os três melhores segundos, que se juntam aos cinco clubes que estão nas copas europeias. São 16 em jogos únicos, com os cinco europeus e os três melhores vencedores de grupo como cabeças de chave na primeira fase. As semifinais e a final, em dezembro, são em Hampden Park.",
+  "en": "Forty clubs in eight groups of five that meet once in July, four matches and a rest for each. A draw goes to penalties: the winner of the shoot-out takes two points and the loser one. Every group has one club of each strength. The eight winners and the three best second places go through and join the five clubs in the European cups. The 16 play single matches, with those five and the three best group winners seeded in the first round. The semi-finals and the final, in December, are at Hampden Park.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "Scottish League Cup, temporada 2026/27", "en": "Scottish League Cup, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "Quando a Escócia tem menos de cinco clubes nas copas europeias, os melhores da Premiership completam os que entram depois dos grupos.",
+    "en": "When Scotland has fewer than five clubs in the European cups, the best of the Premiership fill the places entering after the groups."
+   },
+   {
+    "pt": "O banco e as substituições desta copa não foram confirmados: são os da SPFL.",
+    "en": "The bench and substitutions of this cup were not confirmed: they are those of the SPFL."
+   },
+   {
+    "pt": "O campeão da Lowland League, no real um só, é o mais bem colocado das duas ligas de hoje.",
+    "en": "The Lowland League champion, in reality just one, is the best placed of today's two leagues."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Scottish League Cup", "nation": "sco", "roles": ["nation.league_cup"]},
+ "class": {"type": "group_cup", "modes": {"exemptions": null}},
+ "constructor": {"discipline": 25, "importance": 20, "stages": 8},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1, "word_ab": 1, "points_shootout": 2},
+ "table": {"clubs": 45, "prize_fund": 1000000},
+ "dates": {"setup": "22/06", "start": "11/07", "end": "13/12"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["tue", "wed"]},
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [-1, 6],
+   "count": 8,
+   "size": 5,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_rules": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "wins", "away_wins", "lots"],
+   "qualify": 1,
+   "best_runners_up": 3,
+   "match_category": 4,
+   "bits": 40,
+   "label_base": 1001,
+   "rounds": [
+    {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "14/07", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "21/07", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 1,
+   "sides": [
+    "entrant:41", "entrant:42", "entrant:43", "entrant:44", "entrant:45", "best:1:1", "best:1:2", "best:1:3", "best:1:4", "best:1:5", "best:1:6", "best:1:7",
+    "best:1:8", "best:2:1", "best:2:2", "best:2:3"
+   ],
+   "seeds": [2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1],
+   "first_round": "draw",
+   "prize_fund": 1000000,
+   "rounds": [
+    {
+     "draw": {"date": "26/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 2, "venue": {"stadium": "Hampden Park"}},
+      {"slot": 1, "weekday": "sun", "time": "afternoon", "code": 2, "venue": {"stadium": "Hampden Park"}}
+     ]
+    },
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "Hampden Park"}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["sco_prm", "sco_first", "sco_second", "sco_third"], "exclude": "european", "order": "last_season", "in_front": true},
+  {"from": ["sco_lowland", "sco_lowland_west"], "exclude": "b_teams", "order": "position", "count": 1, "in_front": true},
+  {"from": "sco_highland", "exclude": "b_teams", "order": "position", "count": 2, "in_front": true},
+  {"from": ["sco_prm", "sco_first", "sco_second", "sco_third"], "order": "worst"}
+ ],
+ "deal": [{"entries": [1, 40], "shuffle_each": 8}, {"pots": 8}],
+ "variants": []
+}

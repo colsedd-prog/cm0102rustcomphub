@@ -1,0 +1,141 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_es_capixaba",
+ "label": "Campeonato Capixaba",
+ "about": {
+  "pt": "Primeira divisão do Espírito Santo. Dez clubes jogam uma vez entre si, em nove rodadas, e os oito primeiros vão às quartas de final. Todo o mata-mata é em ida e volta, com o segundo jogo na casa de quem foi melhor na primeira fase. Na igualdade das quartas passa o melhor colocado; nas semifinais e na final decidem os pênaltis. Os dois últimos caem para a Série B.",
+  "en": "The first division of Espírito Santo. Ten clubs meet once, in nine rounds, and the first eight go to the quarter-finals. The whole knockout has two legs, the second at the ground of the club that did better in the first stage. When level, the better placed goes through in the quarter-finals; penalties decide the semi-finals and the final. The last two go down to Série B.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento do Capixabão Série A 2027 (FES), arts. 4 a 14 e 28, nas datas de 2026",
+   "en": "Regulations of the 2027 Capixabão Série A (FES), arts. 4 to 14 and 28, on the 2026 dates"
+  },
+  "not_as_real": [
+   {
+    "pt": "Acaba em 21/03, uma semana antes do real, para não bater com a Copa Centro-Oeste.",
+    "en": "It ends on 21 March, a week before the real date, so as not to clash with the Copa Centro-Oeste."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é o de Mato Grosso do Sul, parecido com o que a Série B do estado paga.",
+    "en": "I did not find today's prize money: the figure is that of Mato Grosso do Sul, similar to what the state's Série B pays."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Espírito Santo State Championship",
+  "db_aliases": ["Campeonato Capixaba", "Campeonato Capixaba Série A", "Capixabão", "Brazilian Campeonato Capixaba"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Espírito Santo State Championship", "short_name": "Espírito Santo State", "abbreviation": "ES", "reputation": 6},
+ "class": {"type": "league"},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 8, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "bra_es_b"
+ },
+ "table": {"division": "bra_es_capixaba", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "13/01", "end": "21/03"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "17/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "24/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:8", "table:1", "table:7", "table:2", "table:6", "table:3", "table:5", "table:4"],
+   "seeds": [8, 1, 7, 2, 6, 3, 5, 4],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "16/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "stage:0:4", "stage:0:2", "stage:0:3"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "09/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 7000, 4000]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_es_capixaba", "bra_es_b"]},
+ "records": {"qualified": [0, 120, 50]}
+}

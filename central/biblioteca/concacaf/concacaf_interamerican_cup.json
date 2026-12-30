@@ -1,0 +1,287 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "concacaf_interamerican_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "inter-american cup",
+  "nation": null,
+  "confederation": "concacaf",
+  "roles": []
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {
+   "entrants": "champions_of"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 178,
+  "discipline": 255,
+  "importance": 20,
+  "stages": 0,
+  "discipline_body": "none"
+ },
+ "rules": {
+  "club_type": 2,
+  "bench": 7,
+  "subs": 3
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_world_club_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "final",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "10/10",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "26/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": "concacaf_champions_cup",
+   "winner": true,
+   "if": {
+    "plays": "concacaf_champions_cup"
+   },
+   "source": "motor/comp/eurocomp/inter_amer_cup.rs"
+  },
+  {
+   "from": "concacaf_champions_cup",
+   "winner": true,
+   "until": 2001,
+   "if": {
+    "not": {
+     "plays": "concacaf_champions_cup"
+    }
+   },
+   "source": "motor/comp/eurocomp/inter_amer_cup.rs"
+  },
+  {
+   "from": {
+    "confederation": "concacaf"
+   },
+   "order": "reputation",
+   "shuffle_best": 1,
+   "count": 1,
+   "from_year": 2002,
+   "if": {
+    "not": {
+     "plays": "concacaf_champions_cup"
+    }
+   },
+   "source": "motor/comp/eurocomp/inter_amer_cup.rs"
+  },
+  {
+   "from": "conmebol_libertadores",
+   "winner": true,
+   "if": {
+    "plays": "conmebol_libertadores"
+   },
+   "source": "motor/comp/eurocomp/inter_amer_cup.rs"
+  },
+  {
+   "from": "conmebol_libertadores",
+   "winner": true,
+   "until": 2001,
+   "if": {
+    "not": {
+     "plays": "conmebol_libertadores"
+    }
+   },
+   "source": "motor/comp/eurocomp/inter_amer_cup.rs"
+  },
+  {
+   "from": {
+    "confederation": "conmebol"
+   },
+   "order": "reputation",
+   "shuffle_best": 1,
+   "count": 1,
+   "from_year": 2002,
+   "if": {
+    "not": {
+     "plays": "conmebol_libertadores"
+    }
+   },
+   "source": "motor/comp/eurocomp/inter_amer_cup.rs"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": 1999,
+    "bids": [
+     [
+      "Paraguay"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2000,
+    "bids": [
+     [
+      "United States"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2001,
+    "bids": [
+     [
+      "Argentina"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2002,
+    "bids": [
+     [
+      "Mexico"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2003,
+    "bids": [
+     [
+      "Uruguay"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2004,
+    "bids": [
+     [
+      "Brazil"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf95c",
+  "key": "KEY_CLUB_COMP_INTER_AMERICAN_CUP",
+  "class": "InterAmerCup",
+  "constructor": "0x632080",
+  "source_file": "motor/comp/eurocomp/inter_amer_cup.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_round_table": "0x632340",
+   "start_new_season": "0x632910",
+   "InterAmerCup": "0x632080",
+   "select_teams": "0x632480",
+   "~InterAmerCup": "0x632270",
+   "scalar_deleting_destructor": "0x632250"
+  },
+  "sources": [
+   "motor/comp/eurocomp/inter_amer_cup.rs",
+   "motor/comp/eurocomp/inter_amer_cup.rs",
+   "motor/comp/eurocomp/inter_amer_cup.rs",
+   "motor/comp/eurocomp/inter_amer_cup.rs",
+   "motor/comp/eurocomp/intertoto_cup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "recopa_sudamericana",
+   "label": "Recopa Sudamericana (yearly packs): the class plays the South American Recopa",
+   "patch": {
+    "constructor": {
+     "discipline": 2
+    },
+    "stages": [
+     {
+      "rounds_from": "RECOPA_ROUNDS"
+     }
+    ]
+   }
+  },
+  {
+   "name": "inter_amer_cup_entrants",
+   "label": "pack_2020..2026 and saturn_v1 (becomes the South American Recopa)",
+   "rule": "entrants",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "presets: the patch values of inter_amer_cup_entrants"
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_confederations_cup",
+ "label": "FIFA Confederations Cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {
+  "db": "confederations cup",
+  "db_aliases": ["FIFA Confederations Cup"],
+  "confederation": "fifa",
+  "roles": ["international_finals", "international_tournament"]
+ },
+ "about": {
+  "pt": "Oito seleções jogam no ano anterior ao da Copa do Mundo, em junho, no país que vai recebê-la: a sede, a campeã do mundo e as campeãs dos seis continentes. São dois grupos de quatro, em turno único, e as duas primeiras vão às semifinais, com disputa de terceiro lugar e final. O empate no mata-mata vai a prorrogação e pênaltis. Quando uma seleção ganhou dois títulos, entra também a vice do continente dela.",
+  "en": "Eight national teams play in the year before the World Cup, in June, in the country that will host it: the hosts, the world champions and the champions of the six continents. There are two groups of four, who meet once, and the first two go to the semi-finals, with a match for the third place and a final. A knockout match that ends level goes to extra time and penalties. When a team has won two titles, the runner-up of its continent enters too.",
+  "model": "finals_groups",
+  "regulation": {"pt": "2009 e 2013", "en": "2009 and 2013"},
+  "not_as_real": [
+   {
+    "pt": "A competição acabou depois de 2017: por isso só está ativa neste pacote.",
+    "en": "The competition ended after 2017: that is why it is only active in this package."
+   },
+   {
+    "pt": "As sedes são as da Copa seguinte até 2033; depois voltam na mesma ordem. Com duas sedes, só a primeira entra sem disputar vaga.",
+    "en": "The hosts are those of the following World Cup until 2033; after that they repeat in the same order. With two hosts, only the first enters without competing for a place."
+   }
+  ]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 15, "stages": 2},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 9,
+  "subs": 3,
+  "legs": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null,
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "table": {"clubs": 8, "prize_fund": 0, "show": {"groups": "one"}},
+ "calendar": {"cycle": {"every": 4, "first": 2009}},
+ "dates": {"setup": "20/02"},
+ "hosts": {
+  "mode": "bid_table",
+  "editions": [
+   {"year": 2005, "bids": [["Germany"]], "status": "fixed", "decision": null},
+   {"year": 2009, "bids": [["South Africa"]], "status": "fixed", "decision": null},
+   {"year": 2013, "bids": [["Brazil"]], "status": "fixed", "decision": null},
+   {"year": 2017, "bids": [["Russia"]], "status": "fixed", "decision": null},
+   {"year": 2021, "bids": [["Qatar"]], "status": "fixed", "decision": null},
+   {"year": 2025, "bids": [["Mexico", "United States"]], "status": "fixed", "decision": null},
+   {"year": 2029, "bids": [["Morocco", "Spain"]], "status": "fixed", "decision": null},
+   {"year": 2033, "bids": [["Saudi Arabia"]], "status": "fixed", "decision": null}
+  ],
+  "bidding": null,
+  "decision_jitter_days": null,
+  "source": null
+ },
+ "entrants": [
+  {"hosts": true, "count": 1},
+  {"from": "fifa_world_cup", "winner": true},
+  {"if_same_club": {"from": "fifa_world_cup", "runner_up": true}},
+  {"from": "uefa_euro", "winner": true},
+  {"if_same_club": {"from": "uefa_euro", "runner_up": true}},
+  {"from": "conmebol_copa_america", "winner": true},
+  {"if_same_club": {"from": "conmebol_copa_america", "runner_up": true}},
+  {"from": "concacaf_gold_cup", "winner": true, "fallback": {"nations": ["United States", "Mexico", "Canada"]}},
+  {"if_same_club": {"from": "concacaf_gold_cup", "runner_up": true}},
+  {"from": "caf_african_nations_cup", "winner": true},
+  {"if_same_club": {"from": "caf_african_nations_cup", "runner_up": true}},
+  {"from": "afc_asian_cup", "winner": true},
+  {"if_same_club": {"from": "afc_asian_cup", "runner_up": true}},
+  {"from": "ofc_nations_cup", "winner": true},
+  {"if_same_club": {"from": "ofc_nations_cup", "runner_up": true}}
+ ],
+ "deal": [{"entries": [2, 8], "shuffle": true}, {"pots": 2, "apart": ["confederation"], "most": {"uefa": 2, "default": 1}}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "phase": 0,
+   "count": 2,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1056,
+   "labels": {
+    "stage": {"pt": "Fase de grupos", "en": "Group stage"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}]
+   },
+   "legs": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 64},
+     {"round": 1, "match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 256},
+     {"round": 1, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 512},
+     {"round": 2, "match": 0, "weekday": "sat", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 2, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 4096}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 128},
+     {"round": 0, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 256},
+     {"round": 1, "match": 0, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 1024},
+     {"round": 1, "match": 1, "weekday": "thu", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 2, "match": 0, "weekday": "sun", "slot": "evening", "matches": 3, "value": 8192},
+     {"round": 2, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 16384}
+    ]
+   ],
+   "rounds": [
+    {"date": "15/06", "year": 0, "weekday": "mon", "slot": "evening", "value": 1, "tv": []},
+    {"date": "18/06", "year": 0, "weekday": "thu", "slot": "evening", "value": 1, "tv": []},
+    {"date": "21/06", "year": 0, "weekday": "sun", "slot": "evening", "value": 1, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Fase final", "en": "Finals"}, "gender": "f"},
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "22/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 128},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "26/06", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/06", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "26/06", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/06", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 64,
+     "name": 140,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "from": 2005,
+   "until": 2005,
+   "stages": {
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "22/06", "year": 0, "weekday": "mon"},
+       "match": {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 1,
+       "name": 130,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 128},
+        {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "26/06", "year": 0, "weekday": "fri"},
+       "match": {"date": "28/06", "year": 0, "weekday": "sun", "slot": "evening"},
+       "venue": {"stadium": "Waldstadion", "aliases": ["Commerzbank-Arena", "Deutsche Bank Park"], "town": "Frankfurt"},
+       "name": 150,
+       "bits": [0, 3, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      },
+      {
+       "draw": {"date": "26/06", "year": 0, "weekday": "fri"},
+       "match": {"date": "28/06", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 64,
+       "name": 140,
+       "bits": [0, 3, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2009,
+   "until": 2009,
+   "stages": {
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "22/06", "year": 0, "weekday": "mon"},
+       "match": {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 1,
+       "name": 130,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 128},
+        {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "26/06", "year": 0, "weekday": "fri"},
+       "match": {"date": "28/06", "year": 0, "weekday": "sun", "slot": "evening"},
+       "venue": {"stadium": "Ellis Park", "town": "Johannesburg", "nation": "South Africa", "capacity": 62567, "aliases": ["Coca-Cola Park"]},
+       "name": 150,
+       "bits": [0, 3, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      },
+      {
+       "draw": {"date": "26/06", "year": 0, "weekday": "fri"},
+       "match": {"date": "28/06", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 64,
+       "name": 140,
+       "bits": [0, 3, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

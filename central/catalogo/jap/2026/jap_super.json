@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_super",
+ "about": {
+  "pt": "Jogo único que abre a temporada, no Estádio Nacional, entre o campeão da J1 e o da Copa do Imperador. Se o mesmo clube ganhou os dois, entra o vice da J1. O empate vai direto aos pênaltis.",
+  "en": "A single match that opens the season, at the National Stadium, between the champion of the J1 and the winner of the Emperor's Cup. If one club won both, the runner-up of the J1 comes in. A draw goes straight to penalties.",
+  "model": "super_cup",
+  "regulation": "2025",
+  "not_as_real": [
+   {
+    "pt": "A edição de 8 de fevereiro de 2025 foi a última, segundo o patrocinador: a mudança de calendário acabou com a Supercopa. Aqui ela continua e abre a temporada, em agosto.",
+    "en": "The edition of 8 February 2025 was the last one, by its sponsor: the change of calendar ended the Super Cup. Here it goes on and opens the season, in August."
+   },
+   {
+    "pt": "Os prêmios do arquivo são os do jogo original; os de verdade não foram encontrados.",
+    "en": "The prize money in the file is that of the original game; the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Japanese Xerox Super Cup", "db_aliases": ["Japanese Super Cup", "Japanese Winners Cup"], "nation": "jap", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 0,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 150000, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "jap_j1", "winner": true},
+  {"from": {"nation": "jap"}, "fill_to": 1},
+  {"from": "jap_emp_cup", "winner": true},
+  {"if_same_club": {"from": "jap_j1", "runner_up": true}},
+  {"from": {"nation": "jap"}, "fill_to": 2}
+ ]
+}

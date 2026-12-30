@@ -1,0 +1,121 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ba_b",
+ "label": "Campeonato Baiano Série B",
+ "about": {
+  "pt": "Segunda divisão da Bahia. Dez clubes se enfrentam uma vez, em nove rodadas, de maio a julho. Os quatro primeiros vão às semifinais, em ida e volta, com o segundo jogo na casa do melhor colocado. Os dois vencedores sobem e decidem o título, também em ida e volta. A igualdade nos dois jogos vai aos pênaltis. Os dois últimos da primeira fase caem.",
+  "en": "The second level in Bahia. Ten clubs meet once, in nine rounds, from May to July. The first four go to the semi-finals, over two legs, the second at the ground of the better placed. The two winners go up and play for the title, over two legs too. A level tie goes to penalties. The last two of the first stage go down.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Baiano Série B 2026 (FBF), arts. 6 a 12 e 22",
+   "en": "Regulations of the 2026 Campeonato Baiano Série B (FBF), arts. 6 to 12 and 22"
+  },
+  "not_as_real": [
+   {
+    "pt": "A divisão de baixo não é jogada: quem cai troca de lugar com um clube baiano dela, sorteado entre os de maior reputação.",
+    "en": "The lower division is not played: whoever is relegated swaps places with a Bahia club from it, drawn from those of highest reputation."
+   },
+   {"pt": "Na base do jogo original jogam só cinco clubes.", "en": "In the original game's database only five clubs play."},
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Bahia Série B",
+  "db_aliases": ["Campeonato Baiano Série B", "Campeonato Baiano Segunda Divisão", "Brazilian Campeonato Baiano Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_reg_bahia"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_reg_bahia",
+  "league_below": {"db": "Brazilian Bahia Lower Division"}
+ },
+ "table": {"division": "bra_ba_b", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "03/05", "end": "02/08"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "breaks": [{"from": "22/06", "to": "03/07"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "06/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "wipe_bookings": true
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 30000, 12000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Bahia Série B", "short_name": "Bahia Série B", "abbreviation": "BA2", "reputation": 5}
+}

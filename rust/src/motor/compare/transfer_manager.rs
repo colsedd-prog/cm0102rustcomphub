@@ -1,0 +1,1563 @@
+use super::*;
+
+// The comparers of the routines in ../transfer_manager.rs.
+
+/// Comparer for `add_transfer_offer` (comparison mode: see the header of motor.rs): the comparer of `0x8be300`; only
+/// the original routine runs (it allocates the offer and the lists, removes the old offer, schedules, delivers the
+/// news).
+///
+/// It checks the plan made beforehand: the slot (`find_offer_slot_and_rival`, with the vector that grows when full) and
+/// the serial number written into the incoming offer, and the serial that goes up.
+pub(crate) unsafe extern "thiscall" fn compare_add_transfer_offer(this: u32, offer: u32, terms: u32) {
+    let this = TransferManagerFields(this);
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_ADD_TRANSFER_OFFER as u32);
+    let (alvo, comprador) = (offer.target_staff_id(), offer.buyer_club_id());
+    let first = read_u8(this.person_flags().wrapping_add(alvo.wrapping_mul(8)) + 1) == 0;
+    let (lidas, conta) = (this.offer_capacity() as i32, this.offer_count() as i32);
+    let cap = if conta == lidas { lidas.wrapping_add(0x32) } else { lidas };
+    let (vaga, _) = find_offer_slot_and_rival(read_usize(this.addr()), lidas, cap, conta, alvo, comprador, (this.lowest_free_slot() as u32) as i32, first);
+    let series = this.next_serial();
+    o(this.addr(), offer.addr(), terms); // simplification: original only
+    if vaga == -1 {
+        return;
+    }
+    let (v, s, s2) = (offer.slot_index() as i32, offer.serial(), this.next_serial());
+    // the serial goes up at least once: a nested offer made inside the call (news, scheduling) raises it again
+    // (8-league audit of 07/11/2026, ENG SCO IRL ITA ESP, 2002-050: 4625 against 4624)
+    SCOREBOARD.record(v == vaga && s == series && s2 > series, || format!(
+        "add_transfer_offer(target {}, buyer {}): slot original {} plan {}, series {} plan {}, next {} plan {}",
+        alvo, comprador, v, vaga, s, series, s2, series.wrapping_add(1)));
+}
+
+/// Comparer for `accept_loan_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_accept_loan_offer(this: u32, slot: *mut u32, mark: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, *mut u32, u32)>(IDX_ACCEPT_LOAN_OFFER as u32)(this, slot, mark) // simplification: original only
+}
+
+/// Comparer for `handle_player_accepted_terms`.
+pub(crate) unsafe extern "thiscall" fn compare_handle_player_accepted_terms(this: u32, person: u32, slot: i32, contract: u32, kind: u32, news: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, i32, u32, u32, u32)>(IDX_HANDLE_PLAYER_ACCEPTED_TERMS as u32)(this, person, slot, contract, kind, news) // simplification: original only
+}
+
+/// Comparer for `ai_respond_to_bid`.
+pub(crate) unsafe extern "thiscall" fn compare_ai_respond_to_bid(this: u32, slot: u32, dry_run: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_AI_RESPOND_TO_BID as u32)(this, slot, dry_run) // simplification: original only
+}
+
+/// Comparer for `add_loan_negotiation`.
+pub(crate) unsafe extern "thiscall" fn compare_add_loan_negotiation(this: u32, o: u32, a2: u32, a3: u32, a4: u32, a5: u32) -> u32 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32) -> u32>(IDX_ADD_LOAN_NEGOTIATION as u32)(this, o, a2, a3, a4, a5) // simplification: original only
+}
+
+/// Comparer for `make_exchange_option`.
+///
+/// Comparer of `make_exchange_option`: side by side from the same state of [0xae1080], *saida, *atracao and the random generator
+/// (`exe::transfer_offer_init_transfer_offer` draws at random); the copy runs without counting random draws.
+///
+/// It checks the return value, the attraction, [0xae1080] and the snapshot of each side's new offer; the copy's offer
+/// is destroyed (`exe::drop_transfer_offer`) and freed (`exe::crt_operator_delete`) and everything stays as the original left it.
+pub(crate) unsafe extern "thiscall" fn compare_make_exchange_option(this: u32, buyer: u32, target: u32, offer: u32, out: *mut u32, attraction: *mut i8, value: i32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, *mut u32, *mut i8, i32) -> u32>(IDX_MAKE_EXCHANGE_OPTION as u32);
+    let est = crate::rng::STATE_REGIONS;
+    let regions = [(G_CONTRACT_LOOKUP_RESULT, 4u32), (out as u32, 4), (attraction as u32, 1), est[0], est[1]];
+    let before = crate::comparison::MemorySnapshot::read(&regions);
+    let r = o(this, buyer, target, offer, out, attraction, value);
+    let after = crate::comparison::MemorySnapshot::read(&regions);
+    let (ao, fo) = (*attraction, if r != 0 && *out != 0 { option_offer_snapshot(Offer(*out)) } else { Vec::new() });
+    let e_o = read_usize(G_CONTRACT_LOOKUP_RESULT);
+    before.write_back();
+    let n = crate::rng::pause_trace(|| crate::rng::without_counting(|| make_exchange_option(this, buyer, target, offer, out, attraction, value)));
+    let (an, fn_) = (*attraction, if n != 0 && *out != 0 { option_offer_snapshot(Offer(*out)) } else { Vec::new() });
+    let e_n = read_usize(G_CONTRACT_LOOKUP_RESULT);
+    if n != 0 && *out != 0 {
+        let s = *out;
+        exe::drop_transfer_offer(s);
+        exe::crt_operator_delete(s);
+    }
+    after.write_back();
+    SCOREBOARD.record(r == n && ao == an && e_o == e_n && fo == fn_, || format!(
+        "make_exchange_option(buyer {:#x}, target {:#x}, value {}): original {} rust {}, attraction {} x {}, [G_CONTRACT_LOOKUP_RESULT] {:#x} x {:#x}, offer {:x?} x {:x?}",
+        buyer, target, value, r, n, ao, an, e_o, e_n, fo, fn_));
+    r
+}
+
+/// Comparer for `accept_transfer_bid`.
+pub(crate) unsafe extern "thiscall" fn compare_accept_transfer_bid(this: u32, slot: u32, mark: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_ACCEPT_TRANSFER_BID as u32)(this, slot, mark) // simplification: original only
+}
+
+/// Comparer for `post_offer_made_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_offer_made_news(this: u32, o: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_POST_OFFER_MADE_NEWS as u32)(this, o) // simplification: only the news item
+}
+
+/// Comparer for `transfer_manager_can_loan_player` (`transfer_manager_can_loan_player`; comparison mode: see the header of motor.rs).
+///
+/// Side by side, with [0xae1080], the text at [0xde1f64] and the message (0x100 bytes), and the byte of the player's
+/// 8-byte record at [[0xde1f54]+0x86e] (the only one it can clear); the return value too. The rules, the period and the
+/// dates neither draw random numbers nor write outside the locals.
+pub(crate) unsafe extern "thiscall" fn compare_transfer_manager_can_loan_player(this: u32, club: u32, player: u32, msg: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32) -> u32>(IDX_TRANSFER_MANAGER_CAN_LOAN_PLAYER as u32);
+    let mut regions = [(G_CONTRACT_LOOKUP_RESULT, 4u32), (0xde1f64, 0x100), (0, 0), (0, 0)];
+    let mut k = 2;
+    if msg != 0 {
+        regions[k] = (msg, 0x100);
+        k += 1;
+    }
+    let gm = TransferManagerFields(read_usize(G_TRANSFER_MANAGER));
+    if !gm.is_null() && gm.person_flags() != 0 {
+        regions[k] = (gm.person_flags().wrapping_add(read_usize(player).wrapping_mul(8)), 1);
+        k += 1;
+    }
+    let (r, n, igual, _, _) = crate::comparison::side_by_side(&regions[..k], || o(this, club, player, msg),
+        || crate::rng::without_counting(|| transfer_manager_can_loan_player(this, club, player, msg)));
+    SCOREBOARD.record(igual && r == n, || format!("transfer_manager_can_loan_player(club {:#x}, player {:#x}): original {} rust {}, memory {}",
+        club, player, r, n, if igual { "igual" } else { "diferente" }));
+    r
+}
+
+/// Comparer for `remove_exchange_player` (comparison mode: see the header of motor.rs): the comparer of `0x8c41c0`;
+/// only the original routine runs.
+///
+/// The exchange nodes are freed, the news goes to the managers and the offer continues via `0x8c2f50`, which may close
+/// the transfer and remove other players from exchanges, or be answered by the computer seller, `0x8c8090`, which may
+/// change the slot's offer.
+pub(crate) unsafe extern "thiscall" fn compare_remove_exchange_player(this: u32, person: u32, offer: u32, so_esta: u32, reason: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32)>(IDX_REMOVE_EXCHANGE_PLAYER as u32)(this, person, offer, so_esta, reason) // simplification: o efeito segue por outras rotinas
+}
+
+/// Comparer for `check_offer_work_permits` (`check_offer_work_permits`; comparison mode: see the header of motor.rs).
+///
+/// Only the original runs (the news items allocate, the offer is rescheduled and continues through `advance_offer_to_club_approval`). The plan,
+/// made beforehand with the side-effect-free queries (`player_needs_work_permit`, `contract_offer`, `is_work_permit_granted` without random draw): a refused
+/// target returns 0 with the offer in status 0x10; otherwise 1.
+pub(crate) unsafe extern "thiscall" fn compare_check_offer_work_permits(this: u32, offer: u32, quiet: u32) -> u32 {
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_CHECK_OFFER_WORK_PERMITS as u32);
+    let (precisa, proposta, concedida) = check_work_permit(TransferManagerFields(this), (transfer_manager_staff_by_id(offer.target_staff_id())).addr(), transfer_manager_club_by_id(offer.buyer_club_id()));
+    let refused = precisa && proposta != 0 && !concedida;
+    let r = o(this, offer.addr(), quiet);
+    let ok = if refused { r == 0 && offer.status() == offer_status::CANCELLED } else { r == 1 };
+    SCOREBOARD.record(ok, || format!("check_offer_work_permits(offer {:x}) refused prevista {} returned {}", offer.addr(), refused, r));
+    r
+}
+
+/// Comparer for `transfer_manager_daily_update`.
+///
+/// Comparer of `transfer_manager_daily_update`: only the original routine runs (it processes the offers, which change squads, finances and
+/// news). It checks what it guarantees, against the previous state: running the day (today equal to the base and the
+/// slice equal to +0x855), in slice 2 the base becomes tomorrow, +0x855 goes back to 0 and +0x84c goes up (from 49 to
+/// 0); in the others +0x855 goes up by 1.
+///
+/// And on day 100 of slice 2 each person who meets the condition (the loop is the last step, so the state afterwards is
+/// its own) ends up with +0x1e (the second nationality) = the club's nation: the day-100 naturalisation.
+pub(crate) unsafe extern "thiscall" fn compare_transfer_manager_daily_update(this: u32, today: u32, slice: u32) {
+    let this = TransferManagerFields(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_TRANSFER_MANAGER_DAILY_UPDATE as u32);
+    let f = slice as u8;
+    let without_base = this.current_year() == 0;
+    let roda = if without_base {
+        true
+    } else {
+        read_i16(today + cm_date::YEAR) == this.current_year() && read_i16(today) == this.current_date() && this.current_slice() == f
+    };
+    let (f855, j84c) = (if without_base { f } else { this.current_slice() }, this.day_cursor());
+    let mut tomorrow = [0u8; 8];
+    {
+        let r = exe::date_add_days(today, tomorrow.as_mut_ptr() as u32, 1);
+        tomorrow = core::ptr::read_unaligned(r as *const [u8; 8]);
+    }
+    o(this.addr(), today, slice);
+    if !roda {
+        return;
+    }
+    let mut ok;
+    if f == 2 {
+        let j = j84c.wrapping_add(1);
+        let expected = if (j as i8) >= 0x32 { 0 } else { j };
+        let base = core::ptr::read_unaligned((this.addr() + transfer_manager_fields::CURRENT_DATE) as *const [u8; 4]);
+        ok = this.current_slice() == 0 && this.day_cursor() == expected && base[..] == tomorrow[..4];
+    } else {
+        ok = this.current_slice() == f855.wrapping_add(1);
+    }
+    let mut erradas = 0u32;
+    if f == 2 && read_i16(today) == 100 {
+        let community: unsafe extern "C" fn(u32, u32) -> u32 = core::mem::transmute(FN_DATABASE_IS_STAFF_EU_NATIONAL as usize);
+        let year = read_i16(today + cm_date::YEAR) as u16;
+        let (mut d5, mut d2, mut d10) = ([0u8; 8], [0u8; 8], [0u8; 8]);
+        let p5 = exe::new_date(d5.as_mut_ptr() as u32, 100, year.wrapping_sub(5) as u32);
+        let p2 = exe::new_date(d2.as_mut_ptr() as u32, 100, year.wrapping_sub(2) as u32);
+        let p10 = exe::new_date(d10.as_mut_ptr() as u32, 100, year.wrapping_sub(10) as u32);
+        let mut s = read_usize(G_STAFF_TABLE);
+        for _ in 0..(read_usize(G_STAFF_COUNT) as i32).max(0) {
+            if meets_residency_naturalisation(Staff(s), p2, p5, p10, community) && read_usize(s + staff::SECOND_NATION) != read_usize(read_usize(s + staff::CLUB_JOB) + club::NATION) {
+                erradas += 1;
+            }
+            s += 0x6e;
+        }
+        ok = ok && erradas == 0;
+    }
+    SCOREBOARD.record(ok, || format!("transfer_manager_daily_update(day {}, slice {}): +0x855 {} -> {}, +0x84c {} -> {}, persons without a nation of the club em +0x1e {}",
+        read_i16(today), f, f855, this.current_slice(), j84c, this.day_cursor(), erradas));
+}
+
+/// Comparer for `process_due_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_process_due_offer(this: u32, slot: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_PROCESS_DUE_OFFER as u32)(this, slot) // simplification: original only
+}
+
+/// Comparer for `check_offer_restrictions`.
+pub(crate) unsafe extern "thiscall" fn compare_check_offer_restrictions(this: u32, o: u32, decides: u32, reason: *mut u16, without_squad: u32) -> u8 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, *mut u16, u32) -> u8>(IDX_CHECK_OFFER_RESTRICTIONS as u32)(this, o, decides, reason, without_squad) // simplification: original only
+}
+
+/// Comparer for `pay_former_club_fee_cuts`.
+pub(crate) unsafe extern "thiscall" fn compare_pay_former_club_fee_cuts(this: u32, o: u32) {
+    let o = Offer(o);
+    let original = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_PAY_FORMER_CLUB_FEE_CUTS as u32);
+    let fin = european_cup_club_finance((friendly_club_by_id(o.buyer_club_id())).addr());
+    FORMER_CLUB_FEE_DELIVERIES.store(0, Relaxed);
+    let (_, _, same, mo, mr) = crate::comparison::side_by_side(&[(fin as usize as u32, 0x167), (G_CONTRACT_LOOKUP_RESULT as usize as u32, 4)], || original(this, o.addr()), || {
+        FORMER_CLUB_FEE_DRY_RUN.store(true, Relaxed);
+        crate::rng::without_counting(|| pay_former_club_fee_cuts(this, o.addr()));
+        FORMER_CLUB_FEE_DRY_RUN.store(false, Relaxed);
+    });
+    let entregas = FORMER_CLUB_FEE_DELIVERIES.load(Relaxed);
+    let same = same || (entregas != 0 && mo.0[0] == mr.0[0]);
+    SCOREBOARD.record(same, || format!("pay_former_club_fee_cuts(offer {:#x}) entregas={} original={:x?} rust={:x?}", o.addr(), entregas, mo, mr));
+}
+
+/// Comparer for `pay_next_sale_percentage`.
+///
+/// Comparer of `pay_next_sale_percentage`: the copy in rehearsal mode (without the news item and without the club totals) and the
+/// original routine from the same state, side by side on the two clubs' finances, on [0xae1080] and on the random
+/// generator (`calc_player_value` may draw).
+///
+/// When paid (the original's news item and totals may rewrite [0xae1080]), only the finances and the return value.
+pub(crate) unsafe extern "thiscall" fn compare_pay_next_sale_percentage(this: u32, p: u32, o: u32) -> u32 {
+    let original = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_PAY_NEXT_SALE_PERCENTAGE as u32);
+    let mut regions = vec![(G_CONTRACT_LOOKUP_RESULT, 4u32)];
+    regions.extend(crate::rng::STATE_REGIONS);
+    if let Some((a, b)) = clause_finance_regions(TransferManagerFields(this), p) {
+        regions.push((a, 0x167));
+        regions.push((b, 0x167));
+    }
+    let (r, n, same, mo, mr) = crate::comparison::side_by_side(&regions, || original(this, p, o), || {
+        FORMER_CLUB_FEE_DRY_RUN.store(true, Relaxed);
+        let n = crate::rng::without_counting(|| pay_next_sale_percentage(this, p, o));
+        FORMER_CLUB_FEE_DRY_RUN.store(false, Relaxed);
+        n
+    });
+    let same = r == n && (same || (r != 0 && mo.0[3..] == mr.0[3..]));
+    SCOREBOARD.record(same, || format!("pay_next_sale_percentage(person {:#x}, offer {:#x}) original={} {:x?} rust={} {:x?}", p, o, r, mo, n, mr));
+    r
+}
+
+/// Comparer for `post_sale_percentage_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_sale_percentage_news(this: u32, e: u32, part: i32, o: u32, of_offer: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, i32, u32, u32)>(IDX_POST_SALE_PERCENTAGE_NEWS as u32)(this, e, part, o, of_offer)
+}
+
+/// Comparer for `is_work_permit_granted`.
+pub(crate) unsafe extern "thiscall" fn compare_is_work_permit_granted(this: u32, p: u32, nation: u32, offer: u32, record: u32, sorteio: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32) -> u32>(IDX_IS_WORK_PERMIT_GRANTED as u32);
+    let mut regions = vec![crate::rng::STATE_REGIONS[0], crate::rng::STATE_REGIONS[1]];
+    if p != 0 && (read_usize(p) as i32) < read_usize(G_STAFF_COUNT) as i32 {
+        regions.push((staff_flags_record(TransferManagerFields(this), p), 8));
+    }
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&regions, || o(this, p, nation, offer, record, sorteio),
+        || crate::rng::without_counting(|| is_work_permit_granted(this, p, nation, offer, record, sorteio)));
+    SCOREBOARD.record(igual && r == n, || format!("is_work_permit_granted(person {:#x}, offer {:#x}, record {:#x}, draw {}) original={} {:x?} rust={} {:x?}", p, offer, record, sorteio, r, mo, n, mr));
+    r
+}
+
+/// Comparador da `transfer_manager_get_squad_status_for_reason`: lado a lado em [0xae1080] e no al devolvido.
+pub(crate) unsafe extern "thiscall" fn compare_transfer_manager_get_squad_status_for_reason(this: u32, p: u32, reason: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_TRANSFER_MANAGER_GET_SQUAD_STATUS_FOR_REASON as u32);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&[(G_CONTRACT_LOOKUP_RESULT as usize as u32, 4)], || o(this, p, reason), || transfer_manager_get_squad_status_for_reason(this, p, reason));
+    SCOREBOARD.record(igual && r as u8 == n as u8, || format!("transfer_manager_get_squad_status_for_reason(person {:#x}, reason {:#x}) original={} {:x?} rust={} {:x?}", p, reason, r as u8, mo, n as u8, mr));
+    r
+}
+
+/// Comparer for `get_negotiation_slot`.
+pub(crate) unsafe extern "thiscall" fn compare_get_negotiation_slot(this: u32, i: i32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, i32) -> u32>(IDX_GET_NEGOTIATION_SLOT as u32)(this, i);
+    let n = get_negotiation_slot(this, i);
+    SCOREBOARD.record(r == n, || format!("get_negotiation_slot({}) original={:#x} rust={:#x}", i, r, n));
+    r
+}
+
+/// Comparer for `reject_loan_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_reject_loan_offer(this: u32, slot: *mut u32, mark: u32, reason: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *mut u32, u32, u32)>(IDX_REJECT_LOAN_OFFER as u32);
+    compare_reject_withdraw("reject_loan_offer", TransferManagerFields(this), slot, || o(this, slot, mark, reason), || reject_loan_offer(this, slot, mark, reason))
+}
+
+/// Comparer for `check_squad_limits` (comparison mode: see the header of motor.rs): the comparer of `0x8cd450`.
+///
+/// The copy runs as a dry run (without releasing) and then the original routine, from the same state ([`0xae1080`], the
+/// reason, the cursors of the free queue and of the exchange). Without a release: the return value and those regions
+/// must be equal. With a release (the copy saved the chosen one): the return value must be equal and the chosen one
+/// must have left the club (his contract, via `0x4cf5a0` which only reads, without the club); the rest the original
+/// redoes when releasing. Null club: the box, only the original routine.
+pub(crate) unsafe extern "thiscall" fn compare_check_squad_limits(this: u32, club: u32, o: u32, count_queue: u32, reason: *mut u16) -> u32 {
+    let o = Offer(o);
+    let f = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, *mut u16) -> u32>(IDX_CHECK_SQUAD_LIMITS as u32);
+    if club == 0 {
+        return f(this, club, o.addr(), count_queue, reason);
+    }
+    let mut regions = vec![(G_CONTRACT_LOOKUP_RESULT, 4u32), (read_usize(G_TRANSFER_MANAGER) + transfer_manager_fields::FREE_TRANSFER_QUEUE_CURSOR, 4)];
+    if !reason.is_null() {
+        regions.push((reason as u32, 2));
+    }
+    if !o.exchange_players().is_null() {
+        regions.push((o.exchange_players().addr() + llist::CURSOR, 4));
+    }
+    let before = crate::comparison::MemorySnapshot::read(&regions);
+    SQUAD_LIMITS_DRY_RUN.store(true, Relaxed);
+    SQUAD_LIMITS_RELEASED_PLAYER.store(0, Relaxed);
+    let n = crate::rng::pause_trace(|| check_squad_limits(this, club, o.addr(), count_queue, reason));
+    SQUAD_LIMITS_DRY_RUN.store(false, Relaxed);
+    let released = SQUAD_LIMITS_RELEASED_PLAYER.load(Relaxed);
+    let mr = crate::comparison::MemorySnapshot::read(&regions);
+    before.write_back();
+    let r = f(this, club, o.addr(), count_queue, reason);
+    let mo = crate::comparison::MemorySnapshot::read(&regions);
+    let same = if released == 0 {
+        mo.0 == mr.0
+    } else {
+        let c = Contract(exe::contract_manager_get_contract(read_usize(G_CONTRACT_MANAGER), released));
+        c.is_null() || friendly_club_by_id(c.club()) != Club(club)
+    };
+    SCOREBOARD.record(same && r == n, || {
+        format!("check_squad_limits(club {:x}, offer {:x}, queue {}) original={} rust={} released={:x} {:x?} x {:x?}", club, o.addr(), count_queue, r, n, released, mo, mr)
+    });
+    r
+}
+
+/// Comparer for `find_next_sale_percentage`.
+pub(crate) unsafe extern "thiscall" fn compare_find_next_sale_percentage(this: u32, p: u32) -> u32 {
+    let this = TransferManagerFields(this);
+    let f = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_FIND_NEXT_SALE_PERCENTAGE as u32);
+    let m = this.person_flags().wrapping_add(read_usize(p).wrapping_mul(8));
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&[(m as usize as u32, 1), (G_CONTRACT_LOOKUP_RESULT as usize as u32, 4)], || f(this.addr(), p), || find_next_sale_percentage(this.addr(), p));
+    SCOREBOARD.record(igual && r == n, || format!("find_next_sale_percentage(person {:x}) original={:x} rust={:x} {:x?} x {:x?}", p, r, n, mo, mr));
+    r
+}
+
+/// Comparer for `update_appearance_clauses_after_match`.
+///
+/// The copy as a dry run (without paying the bonuses) and the original from the same state of the work permit array;
+/// the matches (+4) and the misses (+6) must match. National team at home: the original's local squad starts with stack
+/// garbage, so only the original runs. The bonuses are proved by `pay_appearance_money` itself (compared) and by the career.
+pub(crate) unsafe extern "thiscall" fn compare_update_appearance_clauses_after_match(this: u32, game: u32, fixture: u32) {
+    let this = TransferManagerFields(this);
+    let game = Fixture(game);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_UPDATE_APPEARANCE_CLAUSES_AFTER_MATCH as u32);
+    let v = this.work_permits();
+    let n = this.work_permit_count() as i32;
+    if exe::database_is_national_team(game.home_club()) != 0 || v == 0 || n <= 0 {
+        return o(this.addr(), game.addr(), fixture); // simplification: original only (stack garbage or no permissions)
+    }
+    let regions = [(v, n as u32 * 0xe)];
+    let before = crate::comparison::MemorySnapshot::read(&regions);
+    APPEARANCE_CLAUSES_DRY_RUN.store(true, Relaxed);
+    let (_, fix) = crate::comparison::with_fix_check(|| crate::rng::pause_trace(|| crate::rng::without_counting(|| update_appearance_clauses_after_match(this.addr(), game.addr(), fixture))));
+    APPEARANCE_CLAUSES_DRY_RUN.store(false, Relaxed);
+    let mr = crate::comparison::MemorySnapshot::read(&regions);
+    before.write_back();
+    o(this.addr(), game.addr(), fixture);
+    // the original does not reallocate the vector (the awards touch other vectors)
+    let mo = crate::comparison::MemorySnapshot::read(&regions);
+    // the approved fix 0x8c3ba6 (a loaned player's match counts for his work permit) is not a divergence
+    SCOREBOARD.record(mo == mr || fix, || {
+        let (a, b) = (&mo.0[0].1, &mr.0[0].1);
+        let dif: Vec<u32> = (0..a.len()).filter(|&i| a[i] != b[i]).take(16).map(|i| i as u32).collect();
+        format!("update_appearance_clauses_after_match(game {:x}) permissions diferentes nos bytes {:x?}", game.addr(), dif)
+    });
+}
+
+/// Comparer for `add_international_team_appearance_money`.
+pub(crate) unsafe extern "thiscall" fn compare_add_international_team_appearance_money(this: u32, record: u32) {
+    let this = TransferManagerFields(this);
+    let n = this.international_appearance_money_count();
+    let target = core::slice::from_raw_parts(record as *const u8, 0xd).to_vec();
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_ADD_INTERNATIONAL_TEAM_APPEARANCE_MONEY as u32)(this.addr(), record);
+    if this.international_appearance_money() == 0 {
+        return; // out of memory: the box has already shown
+    }
+    let count = this.international_appearance_money_count();
+    let ok = count == n.wrapping_add(1) && vector_contains_record(this.international_appearance_money(), count, 0xd, &target);
+    SCOREBOARD.record(ok, || format!("add_international_team_appearance_money: count {} -> {}, record {:x?}", n, count, target));
+}
+
+/// Comparer for `post_transfer_finalised_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_transfer_finalised_news(this: u32, o: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_POST_TRANSFER_FINALISED_NEWS as u32)(this, o)
+}
+
+/// Comparer for `free_transfer_staff`.
+pub(crate) unsafe extern "thiscall" fn compare_free_transfer_staff(this: u32, p: u32, club: u32, reason: u32, compensation: i32, so_record: u32) {
+    let this = TransferManagerFields(this);
+    let p = Staff(p);
+    let loaned = exe::contract_manager_get_loan_contract(read_usize(G_CONTRACT_MANAGER), p) != 0;
+    let n = this.past_transfer_count();
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, i32, u32)>(IDX_FREE_TRANSFER_STAFF as u32)(this.addr(), p.addr(), club, reason, compensation, so_record);
+    if loaned {
+        SCOREBOARD.record(this.past_transfer_count() == n, || format!("free_transfer_staff(person {}) loaned: count {} -> {}", read_usize(p.addr()), n, this.past_transfer_count()));
+        return;
+    }
+    if this.past_transfers() == 0 {
+        return; // out of memory: the box has already shown
+    }
+    let r = this.past_transfers().wrapping_add(n.wrapping_mul(0x25));
+    let mut ok = this.past_transfer_count() == n.wrapping_add(1)
+        && read_usize(r) == read_usize(p.addr())
+        && read_usize(r + past_transfer::TO_CLUB_ID) as u32 == u32::MAX
+        && read_usize(r + past_transfer::FROM_CLUB_ID) as u32 == if club != 0 { read_usize(club) as u32 } else { u32::MAX }
+        && read_u8(r + past_transfer::MOVE_TYPE) == if so_record != 0 { 5 } else { 3 };
+    if so_record == 0 {
+        ok = ok && get_contract_unstored(p) == 0 && p.value() == 0 && p.squad_selected_for() == euro_registration::NOT_REGISTERED;
+    }
+    SCOREBOARD.record(ok, || format!("free_transfer_staff(person {}, club {:x}, only record {}): count {} -> {}, record {:x?}", read_usize(p.addr()), club, so_record,
+        n, this.past_transfer_count(), core::slice::from_raw_parts(r as *const u8, 0x1d)));
+}
+
+/// Comparer for `post_contract_talks_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_contract_talks_news(this: u32, o: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_POST_CONTRACT_TALKS_NEWS as u32)(this, o)
+}
+
+/// Comparer for `reject_transfer_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_reject_transfer_offer(this: u32, slot: *mut u32, mark: u32, reason: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *mut u32, u32, u32)>(IDX_REJECT_TRANSFER_OFFER as u32);
+    compare_reject_withdraw("reject_transfer_offer", TransferManagerFields(this), slot, || o(this, slot, mark, reason), || reject_transfer_offer(this, slot, mark, reason))
+}
+
+/// Comparer for `withdraw_transfer_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_withdraw_transfer_offer(this: u32, slot: *mut u32, mark: u32, reason: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *mut u32, u32, u32)>(IDX_WITHDRAW_TRANSFER_OFFER as u32);
+    compare_reject_withdraw("withdraw_transfer_offer", TransferManagerFields(this), slot, || o(this, slot, mark, reason), || withdraw_transfer_offer(this, slot, mark, reason))
+}
+
+/// Comparer for `post_offer_rejected_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_offer_rejected_news(this: u32, o: u32, reason: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_POST_OFFER_REJECTED_NEWS as u32)(this, o, reason)
+}
+
+/// Comparer for `unsettle_player_after_bid`.
+///
+/// The copy in rehearsal mode and the original routine from the same state (the offer, [0xae1080] and the random
+/// generator).
+///
+/// Without reaching the complaint (almost always), everything equal; when it is reached, only the original (the
+/// complaint, the walkout and the dislikes cannot run twice and the original draws more).
+pub(crate) unsafe extern "thiscall" fn compare_unsettle_player_after_bid(this: u32, o: u32) {
+    let orig_f = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_UNSETTLE_PLAYER_AFTER_BID as u32);
+    let mut regions = vec![(o, 0x30u32), (G_CONTRACT_LOOKUP_RESULT, 4)];
+    regions.extend(crate::rng::STATE_REGIONS);
+    let before = crate::comparison::MemorySnapshot::read(&regions);
+    UNSETTLE_PLAYER_DRY_RUN.store(true, Relaxed);
+    UNSETTLE_PLAYER_REACHED.store(false, Relaxed);
+    crate::rng::pause_trace(|| crate::rng::without_counting(|| unsettle_player_after_bid(this, o)));
+    UNSETTLE_PLAYER_DRY_RUN.store(false, Relaxed);
+    let mr = crate::comparison::MemorySnapshot::read(&regions);
+    before.write_back();
+    orig_f(this, o);
+    if UNSETTLE_PLAYER_REACHED.load(Relaxed) {
+        return;
+    }
+    let mo = crate::comparison::MemorySnapshot::read(&regions);
+    SCOREBOARD.record(mo == mr, || format!("unsettle_player_after_bid(offer {:#x}) original={:x?} rust={:x?}", o, mo, mr));
+}
+
+/// Comparer for `post_offer_collapsed_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_offer_collapsed_news(this: u32, o: u32, club: u32, reason: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32)>(IDX_POST_OFFER_COLLAPSED_NEWS as u32)(this, o, club, reason)
+}
+
+/// Comparer for `post_appearance_money_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_appearance_money_news(this: u32, clausula: u32, value: u32, kind: u32, silent: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32)>(IDX_POST_APPEARANCE_MONEY_NEWS as u32)(this, clausula, value, kind, silent)
+}
+
+/// Comparer for `finalise_transfer`.
+pub(crate) unsafe extern "thiscall" fn compare_finalise_transfer(this: u32, o: u32) {
+    let o = Offer(o);
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_FINALISE_TRANSFER as u32)(this, o.addr());
+    let e = o.status();
+    SCOREBOARD.record(e == 0x14, || format!("finalise_transfer(offer {:#x}) state={:#x} (plan 0x14)", o.addr(), e));
+}
+
+/// Comparer for `post_transfer_completed_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_transfer_completed_news(this: u32, o: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_POST_TRANSFER_COMPLETED_NEWS as u32)(this, o)
+}
+
+/// Comparer for `post_transfer_agreed_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_transfer_agreed_news(this: u32, o: u32, data: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_POST_TRANSFER_AGREED_NEWS as u32)(this, o, data)
+}
+
+/// Comparer for `add_config_loan`.
+pub(crate) unsafe extern "thiscall" fn compare_add_config_loan(this: u32, p: u32, club: u32, start: u32, end: u32) {
+    let tinha = exe::contract_manager_get_loan_contract(read_usize(G_CONTRACT_MANAGER), p);
+    let passes = config_loan_allowed(p, club, start, end).is_some();
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32)>(IDX_ADD_CONFIG_LOAN as u32)(this, p, club, start, end);
+    let has = exe::contract_manager_get_loan_contract(read_usize(G_CONTRACT_MANAGER), p);
+    let same = if passes { has != 0 } else { has == tinha };
+    SCOREBOARD.record(same, || format!("add_config_loan(person {:#x}) passes={} before={:#x} after={:#x}", read_usize(p), passes, tinha, has));
+}
+
+/// Comparer for `post_transfer_delay_request_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_transfer_delay_request_news(this: u32, o: u32, reason: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_POST_TRANSFER_DELAY_REQUEST_NEWS as u32)(this, o, reason)
+}
+
+/// Comparer for `confirm_offer_by_club`.
+pub(crate) unsafe extern "thiscall" fn compare_confirm_offer_by_club(this: u32, offer: u32, club: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_CONFIRM_OFFER_BY_CLUB as u32);
+    if state_after_approval(Offer(offer), club) == 0xe {
+        return o(this, offer, club);
+    }
+    let regions = [(offer, 0x31u32)];
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&regions, || o(this, offer, club), || confirm_offer_by_club(this, offer, club));
+    SCOREBOARD.record(igual, || format!("confirm_offer_by_club(offer {:#x}, club {:#x}) original={:x?} rust={:x?}", offer, club, mo, mr));
+}
+
+/// Comparer for `try_complete_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_try_complete_offer(this: u32, offer: u32, in_deadline: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_TRY_COMPLETE_OFFER as u32)(this, offer, in_deadline)
+}
+
+/// Comparer for `settle_previous_transfer_clauses`.
+pub(crate) unsafe extern "thiscall" fn compare_settle_previous_transfer_clauses(this: u32, offer: u32) {
+    let this = TransferManagerFields(this);
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_SETTLE_PREVIOUS_TRANSFER_CLAUSES as u32);
+    let marks = this.person_flags();
+    let has = |id: u32| read_u8(marks.wrapping_add(id.wrapping_mul(8))) & 0xe != 0;
+    let l = offer.exchange_players();
+    let mut regions = vec![(marks.wrapping_add(offer.target_staff_id().wrapping_mul(8)), 8u32)];
+    let mut alguma = has(offer.target_staff_id());
+    if !l.is_null() {
+        regions.push((l.addr(), 0xe));
+        // the traversal without moving the list cursor: the nodes (+0 the item, +6 the next) starting from the head +2
+        let mut in_the = l.head();
+        let mut n = 0;
+        while in_the != 0 && n < 64 {
+            let item = read_usize(in_the);
+            if item != 0 && has(read_usize(item)) {
+                alguma = true;
+            }
+            in_the = read_usize(in_the + llist_node::NEXT);
+            n += 1;
+        }
+        if n >= 64 {
+            alguma = true;
+        }
+    }
+    if alguma {
+        return o(this.addr(), offer.addr());
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&regions, || o(this.addr(), offer.addr()), || settle_previous_transfer_clauses(this.addr(), offer.addr()));
+    SCOREBOARD.record(igual, || format!("settle_previous_transfer_clauses(offer {:#x}) original={:x?} rust={:x?}", offer.addr(), mo, mr));
+}
+
+/// Comparer for `advance_offer_to_club_approval`.
+pub(crate) unsafe extern "thiscall" fn compare_advance_offer_to_club_approval(this: u32, offer: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_ADVANCE_OFFER_TO_CLUB_APPROVAL as u32)(this, offer)
+}
+
+/// Comparer for `post_offer_accepted_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_offer_accepted_news(this: u32, offer: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_POST_OFFER_ACCEPTED_NEWS as u32)(this, offer)
+}
+
+/// Comparer for `post_loan_offer_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_loan_offer_news(this: u32, offer: u32, terms: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_POST_LOAN_OFFER_NEWS as u32)(this, offer, terms)
+}
+
+/// Comparer for `add_transfer_negotiation`.
+pub(crate) unsafe extern "thiscall" fn compare_add_transfer_negotiation(this: u32, offer: u32, terms: u32, mark: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32)>(IDX_ADD_TRANSFER_NEGOTIATION as u32)(this, offer, terms, mark)
+}
+
+/// Comparer for `post_player_rejects_move_news`.
+pub(crate) unsafe extern "thiscall" fn compare_post_player_rejects_move_news(this: u32, offer: u32, reason: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_POST_PLAYER_REJECTS_MOVE_NEWS as u32)(this, offer, reason)
+}
+
+/// Comparer for `init_work_permits`.
+pub(crate) unsafe extern "thiscall" fn compare_init_work_permits(this: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_INIT_WORK_PERMITS as u32)(this)
+}
+
+/// Comparer for `get_clause_count`.
+pub(crate) unsafe extern "thiscall" fn compare_get_clause_count(this: u32, person: u32, kind: u32) -> u16 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u16>(IDX_GET_CLAUSE_COUNT as u32)(this, person, kind);
+    let n = get_clause_count(this, person, kind);
+    SCOREBOARD.record(r == n, || format!("get_clause_count(person {}, kind {}) original={} rust={}", read_usize(person), kind as u8, r, n));
+    r
+}
+
+/// Comparer for `find_first_team_appearance_money`.
+pub(crate) unsafe extern "thiscall" fn compare_find_first_team_appearance_money(this: u32, person: u32) -> u32 {
+    let this = TransferManagerFields(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_FIND_FIRST_TEAM_APPEARANCE_MONEY as u32);
+    let m = this.person_flags().wrapping_add(read_usize(person).wrapping_mul(8));
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&[(m as usize as u32, 1)], || o(this.addr(), person), || find_first_team_appearance_money(this.addr(), person));
+    SCOREBOARD.record(igual && r == n, || format!("find_first_team_appearance_money(person {}) original={:x} rust={:x} {:x?} x {:x?}", read_usize(person), r, n, mo, mr));
+    r
+}
+
+/// Comparer for `process_free_transfer_queue`.
+pub(crate) unsafe extern "thiscall" fn compare_process_free_transfer_queue(this: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_PROCESS_FREE_TRANSFER_QUEUE as u32)(this)
+}
+
+/// Comparer for `find_next_window_open_date`.
+pub(crate) unsafe extern "thiscall" fn compare_find_next_window_open_date(this: u32, club: u32, out: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_FIND_NEXT_WINDOW_OPEN_DATE as u32);
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&[(out as usize as u32, 8)], || o(this, club, out), || find_next_window_open_date(this, club, out));
+    SCOREBOARD.record(igual, || format!("find_next_window_open_date(club {:x}) {:x?} x {:x?}", club, mo, mr));
+}
+
+/// Comparer for `find_negotiated_loan_contract`.
+pub(crate) unsafe extern "thiscall" fn compare_find_negotiated_loan_contract(this: u32, person: u32, club: u32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_FIND_NEGOTIATED_LOAN_CONTRACT as u32)(this, person, club);
+    let n = find_negotiated_loan_contract(this, person, club);
+    SCOREBOARD.record(r == n, || format!("find_negotiated_loan_contract(person {}, club {}) original={:x} rust={:x}", read_usize(person), read_usize(club), r, n));
+    r
+}
+
+/// Comparer for `build_clause_offer_option`.
+pub(crate) unsafe extern "thiscall" fn compare_build_clause_offer_option(this: u32, club: u32, player: u32, out: *mut u32, apelo: *mut u8, value: u32) -> u32 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, *mut u32, *mut u8, u32) -> u32>(IDX_BUILD_CLAUSE_OFFER_OPTION as u32)(this, club, player, out, apelo, value)
+}
+
+/// Comparer for `transfer_manager_is_rejection_reason_valid`.
+pub(crate) unsafe extern "stdcall" fn compare_transfer_manager_is_rejection_reason_valid(reason: u32, offer: u32) -> u32 {
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "stdcall" fn(u32, u32) -> u32>(IDX_TRANSFER_MANAGER_IS_REJECTION_REASON_VALID as u32);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&[(G_CONTRACT_LOOKUP_RESULT as usize as u32, 4)], || o(reason, offer.addr()), || transfer_manager_is_rejection_reason_valid(reason, offer.addr()));
+    SCOREBOARD.record(igual && r == n, || format!("transfer_manager_is_rejection_reason_valid({:x}, person {}) original={} rust={} {:x?} x {:x?}", reason as u16, offer.target_staff_id(), r, n, mo, mr));
+    r
+}
+
+/// Comparer for `transfer_manager_get_squad_status_reason`.
+pub(crate) unsafe extern "stdcall" fn compare_transfer_manager_get_squad_status_reason(offer: u32) -> u16 {
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "stdcall" fn(u32) -> u16>(IDX_TRANSFER_MANAGER_GET_SQUAD_STATUS_REASON as u32);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&[(G_CONTRACT_LOOKUP_RESULT as usize as u32, 4)], || o(offer.addr()), || transfer_manager_get_squad_status_reason(offer.addr()));
+    SCOREBOARD.record(igual && r == n, || format!("transfer_manager_get_squad_status_reason(person {}) original={:x} rust={:x} {:x?} x {:x?}", offer.target_staff_id(), r, n, mo, mr));
+    r
+}
+
+/// Comparer for `fill_squad_restrictions`.
+pub(crate) unsafe extern "thiscall" fn compare_fill_squad_restrictions(this: u32, fixture: u32, t: *mut u8, so_main: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut u8, u32)>(IDX_FILL_SQUAD_RESTRICTIONS as u32);
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side_light(&[(t as u32 as usize as u32, 42)], || o(this, fixture, t, so_main), || fill_squad_restrictions(this, fixture, t, so_main));
+    SCOREBOARD.record(igual, || format!("fill_squad_restrictions({:x}, {}) {:x?} x {:x?}", fixture, so_main, mo, mr));
+}
+
+/// Comparer for `transfer_manager_check_matchday_squad_limit`.
+pub(crate) unsafe extern "thiscall" fn compare_transfer_manager_check_matchday_squad_limit(this: u32, club: u32, fixture: u32, msg: u32, players: u32, not_used: u32, out: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32, u32) -> u32>(IDX_TRANSFER_MANAGER_CHECK_MATCHDAY_SQUAD_LIMIT as u32);
+    let mut regions = [(0u32, 0u32); 2];
+    let mut n = 0;
+    if out != 0 {
+        regions[n] = (out, 6);
+        n += 1;
+    }
+    if msg != 0 {
+        regions[n] = (msg, 0x100);
+        n += 1;
+    }
+    let (r, c, igual, mo, mr) = crate::comparison::side_by_side(&regions[..n], || o(this, club, fixture, msg, players, not_used, out), || transfer_manager_check_matchday_squad_limit(this, club, fixture, msg, players, not_used, out));
+    SCOREBOARD.record(igual && r == c, || format!("transfer_manager_check_matchday_squad_limit(club {:x}, match {:x}) original={} rust={} {:x?} x {:x?}", club, fixture, r, c, mo, mr));
+    r
+}
+
+/// Comparer for `player_needs_work_permit`.
+pub(crate) unsafe extern "thiscall" fn compare_player_needs_work_permit(this: u32, player: u32, club: u32, ignorar_a_dada: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32) -> u32>(IDX_PLAYER_NEEDS_WORK_PERMIT as u32);
+    if player == 0 {
+        return o(this, player, club, ignorar_a_dada);
+    }
+    let r = o(this, player, club, ignorar_a_dada);
+    let n = player_needs_work_permit(this, player, club, ignorar_a_dada);
+    SCOREBOARD.record(r == n, || format!("player_needs_work_permit(player {}, club {:x}, {}) original={} rust={}", read_usize(player), club, ignorar_a_dada, r, n));
+    r
+}
+
+/// Comparer for `can_club_bid_for_player`.
+///
+/// Side by side on the reason, the person's mark (+0x86e), the free queue cursor and the return value.
+///
+/// The other writes (clearing mark 0x40, marking +0x2d of the offer under negotiation) the copy repeats over what the
+/// original routine left and arrives at the same result.
+pub(crate) unsafe extern "thiscall" fn compare_can_club_bid_for_player(this: u32, player: u32, club: u32, reason: *mut u16, ignorar_abertas: u32) -> u32 {
+    let this = TransferManagerFields(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, *mut u16, u32) -> u32>(IDX_CAN_CLUB_BID_FOR_PLAYER as u32);
+    let mark = this.person_flags().wrapping_add(read_usize(player).wrapping_mul(8));
+    let regions = [(mark, 1), (this.addr() + transfer_manager_fields::FREE_TRANSFER_QUEUE_CURSOR, 4), (reason as u32, 2)];
+    let n = if reason.is_null() { 2 } else { 3 };
+    let (r, c, igual, mo, mr) = crate::comparison::side_by_side_light(&regions[..n], || o(this.addr(), player, club, reason, ignorar_abertas), || can_club_bid_for_player(this.addr(), player, club, reason, ignorar_abertas));
+    SCOREBOARD.record(igual && r == c, || format!("can_club_bid_for_player(player {}, club {:x}, {}) original={} rust={} {:x?} x {:x?}", read_usize(player), club, ignorar_abertas, r, c, mo, mr));
+    r
+}
+
+/// Comparer for `note_terms_offered_to_exchange_player`.
+pub(crate) unsafe extern "thiscall" fn compare_note_terms_offered_to_exchange_player(this: u32, k: i32, person: u32) {
+    let this = TransferManagerFields(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, i32, u32)>(IDX_NOTE_TERMS_OFFERED_TO_EXCHANGE_PLAYER as u32);
+    if k < 0 || k >= this.offer_capacity() as i32 || read_usize(read_usize(this.addr()).wrapping_add((k as u32).wrapping_mul(4))) == 0 {
+        return o(this.addr(), k, person);
+    }
+    let of = Offer(read_usize(read_usize(this.addr()).wrapping_add((k as u32).wrapping_mul(4))));
+    let l = of.exchange_players();
+    let mut regions = vec![(of.addr() + offer::STATUS, 1), (l.addr() + llist::CURSOR, 4)];
+    for e in llist_collect(l) {
+        regions.push((e + exchange_player::TERMS_STATE, 1));
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&regions, || o(this.addr(), k, person), || note_terms_offered_to_exchange_player(this.addr(), k, person));
+    SCOREBOARD.record(igual, || format!("note_terms_offered_to_exchange_player({}, person {}) {:x?} x {:x?}", k, person, mo, mr));
+}
+
+/// Comparer for `count_club_free_transfer_queue`.
+pub(crate) unsafe extern "thiscall" fn compare_count_club_free_transfer_queue(this: u32, club: u32) -> u8 {
+    let this = TransferManagerFields(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u8>(IDX_COUNT_CLUB_FREE_TRANSFER_QUEUE as u32);
+    if club == 0 {
+        return o(this.addr(), club);
+    }
+    let (r, c, igual, mo, mr) = crate::comparison::side_by_side_light(&[((this.addr() + transfer_manager_fields::FREE_TRANSFER_QUEUE_CURSOR) as usize as u32, 4)], || o(this.addr(), club), || count_club_free_transfer_queue(this.addr(), club));
+    SCOREBOARD.record(igual && r == c, || format!("count_club_free_transfer_queue({:x}) original={} rust={} {:x?} x {:x?}", club, r, c, mo, mr));
+    r
+}
+
+/// Comparer for `get_future_transfer`.
+pub(crate) unsafe extern "thiscall" fn compare_get_future_transfer(this: u32, player: u32, out: *mut u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut u32) -> u32>(IDX_GET_FUTURE_TRANSFER as u32);
+    let regions = [(staff_flags_byte(TransferManagerFields(this), read_usize(player)) as u32, 1), (out as u32, 4)];
+    let n = if out.is_null() { 1 } else { 2 };
+    let (r, c, igual, mo, mr) = crate::comparison::side_by_side_light(&regions[..n], || o(this, player, out), || get_future_transfer(this, player, out));
+    SCOREBOARD.record(igual && r == c, || format!("get_future_transfer(player {}) original={} rust={} {:x?} x {:x?}", read_usize(player), r, c, mo, mr));
+    r
+}
+
+/// Comparer for `remove_future_transfer`.
+pub(crate) unsafe extern "thiscall" fn compare_remove_future_transfer(this: u32, offer: u32) {
+    let this = TransferManagerFields(this);
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_REMOVE_FUTURE_TRANSFER as u32);
+    let mut regions = vec![(this.addr() + transfer_manager_fields::FUTURE_TRANSFER_COUNT, 4), (staff_flags_byte(this, offer.target_staff_id()) as u32, 1)];
+    let n = this.future_transfer_count() as i32;
+    if n > 0 {
+        regions.push((this.future_transfers(), n as u32 * 0xc));
+    }
+    let l = offer.exchange_players();
+    if !l.is_null() {
+        l.set_cursor(l.head());
+        let mut e = exe::llist_get_next(l);
+        while e != 0 {
+            regions.push((staff_flags_byte(this, read_usize(e)) as u32, 1));
+            e = exe::llist_get_next(l);
+        }
+        regions.push((l.addr() + llist::CURSOR, 4));
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&regions, || o(this.addr(), offer.addr()), || remove_future_transfer(this.addr(), offer.addr()));
+    SCOREBOARD.record(igual, || format!("remove_future_transfer(offer {:x}) {:x?} x {:x?}", offer.slot_index(), mo, mr));
+}
+
+/// Comparer for `add_future_transfer`.
+pub(crate) unsafe extern "thiscall" fn compare_add_future_transfer(this: u32, offer: u32, data: u32) {
+    let this = TransferManagerFields(this);
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_ADD_FUTURE_TRANSFER as u32);
+    let n = this.future_transfer_count();
+    let mut target = [0u8; 0xc];
+    target[..8].copy_from_slice(core::slice::from_raw_parts(data as *const u8, 8));
+    target[8..].copy_from_slice(&(offer.slot_index() as u32).to_le_bytes());
+    o(this.addr(), offer.addr(), data);
+    if this.future_transfers() == 0 {
+        return; // out of memory: the box has already shown
+    }
+    let count = this.future_transfer_count();
+    let mark = *staff_flags_byte(this, offer.target_staff_id());
+    let ok = count == n.wrapping_add(1) && vector_contains_record(this.future_transfers(), count, 0xc, &target) && offer.status() == offer_status::FUTURE_TRANSFER && offer.player_aware() == 1 && mark & 0x10 != 0;
+    SCOREBOARD.record(ok, || format!("add_future_transfer(offer {:x}): count {} -> {}, state {:#x}, mark {:#x}", offer.slot_index(), n, count, offer.status(), mark));
+}
+
+/// Comparer for `get_open_offers_for_club_players`.
+pub(crate) unsafe extern "thiscall" fn compare_get_open_offers_for_club_players(this: u32, club: u32, list: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_GET_OPEN_OFFERS_FOR_CLUB_PLAYERS as u32);
+    if list != 0 {
+        let n = get_open_offers_for_club_players(this, club, 0);
+        let r = o(this, club, list);
+        SCOREBOARD.record(r == n, || format!("get_open_offers_for_club_players({:x}, list) original={} rust={}", club, r, n));
+        return r;
+    }
+    let (r, c, igual, mo, mr) = crate::comparison::side_by_side_light(&[(G_CONTRACT_LOOKUP_RESULT as usize as u32, 4)], || o(this, club, 0), || get_open_offers_for_club_players(this, club, 0));
+    SCOREBOARD.record(igual && r == c, || format!("get_open_offers_for_club_players({:x}) original={} rust={} {:x?} x {:x?}", club, r, c, mo, mr));
+    r
+}
+
+/// Comparer for `collapse_offers_for_player`.
+pub(crate) unsafe extern "thiscall" fn compare_collapse_offers_for_player(this: u32, person: u32) {
+    let this = TransferManagerFields(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_COLLAPSE_OFFERS_FOR_PLAYER as u32);
+    if read_u8(this.person_flags().wrapping_add(read_usize(person).wrapping_mul(8)) + 1) == 0 {
+        return o(this.addr(), person);
+    }
+    let mut list = [0u8; 0x10];
+    let l = Llist(list.as_mut_ptr() as u32);
+    exe::new_llist(l);
+    exe::transfer_manager_get_offers_for_player(this, person, l, 0);
+    let mut target = Vec::new();
+    l.set_cursor(l.head());
+    let mut e = exe::llist_get_next(l);
+    while e != 0 {
+        target.push(read_usize(read_usize(this.addr()).wrapping_add(read_usize(e).wrapping_mul(4))));
+        e = exe::llist_get_next(l);
+    }
+    exe::drop_llist(l);
+    o(this.addr(), person);
+    let ok = target.iter().all(|&of| read_u8(of + offer::STATUS) == 0xf && read_u8(of + offer::RESPONSE_ROUND) == 3);
+    SCOREBOARD.record(ok, || format!("collapse_offers_for_player(person {}): {} offers, estados {:x?}", read_usize(person), target.len(), target.iter().map(|&of| (read_u8(of + offer::STATUS), read_u8(of + offer::RESPONSE_ROUND))).collect::<Vec<_>>()));
+}
+
+/// Comparer for `add_next_sale_percentage`.
+pub(crate) unsafe extern "thiscall" fn compare_add_next_sale_percentage(this: u32, record: u32) {
+    let this = TransferManagerFields(this);
+    let n = this.next_sale_percentage_count();
+    let target = core::slice::from_raw_parts(record as *const u8, 0xd).to_vec();
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_ADD_NEXT_SALE_PERCENTAGE as u32)(this.addr(), record);
+    if this.next_sale_percentages() == 0 {
+        return; // out of memory: the box has already shown
+    }
+    let count = this.next_sale_percentage_count();
+    let ok = count == n.wrapping_add(1) && vector_contains_record(this.next_sale_percentages(), count, 0xd, &target);
+    SCOREBOARD.record(ok, || format!("add_next_sale_percentage: count {} -> {}, record {:x?}", n, count, target));
+}
+
+/// Comparer for `transfer_manager_get_offer_completion_date`.
+pub(crate) unsafe extern "thiscall" fn compare_transfer_manager_get_offer_completion_date(this: u32, offer: u32, out: *mut [u32; 2]) -> u16 {
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut [u32; 2]) -> u16>(IDX_TRANSFER_MANAGER_GET_OFFER_COMPLETION_DATE as u32);
+    let reg = date_comparer_regions(&[out as u32]);
+    let (ro, rr, igual, _, _) = crate::comparison::side_by_side(&reg, || o(this, offer.addr(), out), || transfer_manager_get_offer_completion_date(this, offer.addr(), out));
+    SCOREBOARD.record(igual && ro == rr, || format!("transfer_manager_get_offer_completion_date(kind {}) reason {} x {}, memory equal {}", offer.completion_timing() & 0xf, ro, rr, igual));
+    ro
+}
+
+/// Comparer for `find_next_allowed_transfer_date`.
+pub(crate) unsafe extern "thiscall" fn compare_find_next_allowed_transfer_date(this: u32, offer: u32, out: *mut [u32; 2]) -> u16 {
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut [u32; 2]) -> u16>(IDX_FIND_NEXT_ALLOWED_TRANSFER_DATE as u32);
+    let reg = date_comparer_regions(&[out as u32]);
+    let (ro, rr, igual, _, _) = crate::comparison::side_by_side(&reg, || o(this, offer.addr(), out), || find_next_allowed_transfer_date(this, offer.addr(), out));
+    SCOREBOARD.record(igual && ro == rr, || format!("find_next_allowed_transfer_date(kind {}) reason {} x {}, memory equal {}", offer.completion_timing() & 0xf, ro, rr, igual));
+    ro
+}
+
+/// Comparer for `transfer_manager_get_next_window_dates`.
+pub(crate) unsafe extern "stdcall" fn compare_transfer_manager_get_next_window_dates(start: *mut [u32; 2], end: *mut [u32; 2]) {
+    let o = original_fn::<unsafe extern "stdcall" fn(*mut [u32; 2], *mut [u32; 2])>(IDX_TRANSFER_MANAGER_GET_NEXT_WINDOW_DATES as u32);
+    let reg = date_comparer_regions(&[start as u32, end as u32]);
+    let (_, _, igual, _, _) = crate::comparison::side_by_side(&reg, || o(start, end), || transfer_manager_get_next_window_dates(start, end));
+    SCOREBOARD.record(igual, || format!("transfer_manager_get_next_window_dates(today {:x}, end {}) different", read_u32(TODAY), !end.is_null()));
+}
+
+/// Comparer for `transfer_manager_calc_compensation_fee`.
+pub(crate) unsafe extern "stdcall" fn compare_transfer_manager_calc_compensation_fee(person: u32, buyer: u32, without_rules_new: u32) -> i32 {
+    let o = original_fn::<unsafe extern "stdcall" fn(u32, u32, u32) -> i32>(IDX_TRANSFER_MANAGER_CALC_COMPENSATION_FEE as u32);
+    let (ro, rr, igual, _, _) = crate::comparison::side_by_side(&DATE_OP_STATICS, || o(person, buyer, without_rules_new), || transfer_manager_calc_compensation_fee(person, buyer, without_rules_new));
+    SCOREBOARD.record(igual && ro == rr, || format!("transfer_manager_calc_compensation_fee(person {:x}) {} x {}, static equal {}", if person != 0 { read_usize(person) } else { 0 }, ro, rr, igual));
+    ro
+}
+
+/// Comparer for `pay_fee_and_record_clauses`.
+pub(crate) unsafe extern "thiscall" fn compare_pay_fee_and_record_clauses(this: u32, offer: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_PAY_FEE_AND_RECORD_CLAUSES as u32)(this, offer)
+}
+
+/// Comparer for `transfer_manager_selling_club_must_accept`.
+pub(crate) unsafe extern "stdcall" fn compare_transfer_manager_selling_club_must_accept(offer: u32, estrito: u32, reason: *mut u16) -> u32 {
+    let o = original_fn::<unsafe extern "stdcall" fn(u32, u32, *mut u16) -> u32>(IDX_TRANSFER_MANAGER_SELLING_CLUB_MUST_ACCEPT as u32);
+    let mut reg: Vec<(u32, u32)> = vec![(G_CONTRACT_LOOKUP_RESULT, 4)];
+    if !reason.is_null() {
+        reg.push((reason as u32, 2));
+    }
+    reg.extend_from_slice(&DATE_OP_STATICS);
+    let (ro, rr, igual, _, _) = crate::comparison::side_by_side(&reg, || o(offer, estrito, reason), || transfer_manager_selling_club_must_accept(offer, estrito, reason));
+    SCOREBOARD.record(igual && ro == rr, || format!("transfer_manager_selling_club_must_accept(estrito {}) {} x {}, memory equal {}", estrito, ro, rr, igual));
+    ro
+}
+
+/// Comparer for `update_work_permit_on_move`.
+pub(crate) unsafe extern "thiscall" fn compare_update_work_permit_on_move(this: u32, person: u32, club: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_UPDATE_WORK_PERMIT_ON_MOVE as u32)(this, person, club)
+}
+
+/// Comparer for `complete_accepted_contract_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_complete_accepted_contract_offer(this: u32, offer: u32) -> u32 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_COMPLETE_ACCEPTED_CONTRACT_OFFER as u32)(this, offer)
+}
+
+/// Comparer for `offer_contract_to_offer_player`.
+pub(crate) unsafe extern "thiscall" fn compare_offer_contract_to_offer_player(this: u32, club: u32, person: u32, offer: u32) -> u32 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32) -> u32>(IDX_OFFER_CONTRACT_TO_OFFER_PLAYER as u32)(this, club, person, offer)
+}
+
+/// Comparer for `collapse_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_collapse_offer(this: u32, offer: u32, club: u32, reason: u32, remove_future: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32)>(IDX_COLLAPSE_OFFER as u32)(this, offer, club, reason, remove_future)
+}
+
+/// Comparer for `make_loan_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_make_loan_offer(this: u32, player: u32, club: u32, end: u32, percentage: u32, a5: u32, a6: u32) -> u32 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32, u32) -> u32>(IDX_MAKE_LOAN_OFFER as u32)(this, player, club, end, percentage, a5, a6)
+}
+
+/// Comparer for `process_due_future_transfers`.
+pub(crate) unsafe extern "thiscall" fn compare_process_due_future_transfers(this: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_PROCESS_DUE_FUTURE_TRANSFERS as u32)(this)
+}
+
+/// Comparer for `club_rejects_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_club_rejects_offer(this: u32, offer: u32, club: u32, reason: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32)>(IDX_CLUB_REJECTS_OFFER as u32)(this, offer, club, reason)
+}
+
+/// Comparer for `detach_offer_players`.
+pub(crate) unsafe extern "thiscall" fn compare_detach_offer_players(this: u32, offer: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_DETACH_OFFER_PLAYERS as u32)(this, offer)
+}
+
+/// Comparer for `build_cash_offer_option`.
+pub(crate) unsafe extern "thiscall" fn compare_build_cash_offer_option(this: u32, club: u32, player: u32, out: *mut u32, attraction: *mut u8, value: i32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, *mut u32, *mut u8, i32) -> u32>(IDX_BUILD_CASH_OFFER_OPTION as u32)(this, club, player, out, attraction, value);
+    let offer = Offer(*out);
+    let ok = r == 1 && !offer.is_null() && (offer.fee() as i32) == value && *attraction == 0x32;
+    SCOREBOARD.record(ok, || format!("build_cash_offer_option(player {:x}, value {}) returned {}, offer {:x}", read_usize(player), value, r, offer.addr()));
+    r
+}
+
+/// Comparer for `get_offer_response_delay`.
+pub(crate) unsafe extern "thiscall" fn compare_get_offer_response_delay(this: u32, offer: u32, days: *mut u8, slices: *mut u8) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut u8, *mut u8)>(IDX_GET_OFFER_RESPONSE_DELAY as u32);
+    let mut reg = vec![(days as u32, 1u32), (slices as u32, 1), (G_CONTRACT_LOOKUP_RESULT, 4), (G_MOUSE_LEFT_BUTTON_DOWN, 4)];
+    reg.extend(crate::rng::STATE_REGIONS);
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side_light(
+        &reg,
+        || o(this, offer, days, slices),
+        || crate::rng::without_counting(|| get_offer_response_delay(this, offer, days, slices)),
+    );
+    SCOREBOARD.record(igual, || format!("get_offer_response_delay({:#x}) {:x?} x {:x?}", offer, mo, mr));
+}
+
+/// Comparer for `pay_transfer_instalments`.
+pub(crate) unsafe extern "thiscall" fn compare_pay_transfer_instalments(this: u32) {
+    let this = TransferManagerFields(this);
+    let list = this.addr() + transfer_manager_fields::INSTALMENTS;
+    let before = national_teams_list_items(list);
+    let acabam = before.iter().filter(|&&e| read_u8(e + instalment::REMAINING) == 1).count();
+    original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_PAY_TRANSFER_INSTALMENTS as u32)(this.addr());
+    let after = national_teams_list_items(list).len();
+    SCOREBOARD.record(after + acabam == before.len(), || format!("pay_transfer_instalments: {} instalments, {} acabando, {} after", before.len(), acabam, after));
+}
+
+/// Comparer for `remove_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_remove_offer(this: u32, offer: u32) {
+    let this = TransferManagerFields(this);
+    let offer = Offer(offer);
+    let slot = offer.slot_index() as i32;
+    let on = (offer.negotiation_index() as i32) != -1;
+    let (n8, n14, livre) = ((this.offer_count() as i32), this.negotiation_count(), this.lowest_free_slot());
+    let q = this.person_flags().wrapping_add(offer.target_staff_id().wrapping_mul(8)) + 1;
+    let offers = read_u8(q);
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_REMOVE_OFFER as u32)(this.addr(), offer.addr());
+    let ok = read_usize(read_usize(this.addr()).wrapping_add((slot as u32).wrapping_mul(4))) == 0
+        && (this.offer_count() as i32) == n8 - 1
+        && this.negotiation_count() == n14 - on as i32
+        && this.lowest_free_slot() == livre.min(slot)
+        && read_u8(q) == offers.wrapping_sub(1);
+    SCOREBOARD.record(ok, || format!("remove_offer: slot {} contas {}/{} -> {}/{} free {} -> {} offers {} -> {}",
+        slot, n8, n14, (this.offer_count() as i32), this.negotiation_count(), livre, this.lowest_free_slot(), offers, read_u8(q)));
+}
+
+/// Comparer for `club_has_offer_for_player`.
+pub(crate) unsafe extern "thiscall" fn compare_club_has_offer_for_player(this: u32, person: u32, club: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_CLUB_HAS_OFFER_FOR_PLAYER as u32);
+    if person == 0 {
+        return o(this, person, club);
+    }
+    let reg = offer_cursor_region(this, person);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&reg, || o(this, person, club), || club_has_offer_for_player(this, person, club));
+    SCOREBOARD.record(igual && r == n, || format!("club_has_offer_for_player({}, club {}) original={} rust={} {:x?} x {:x?}", read_usize(person), read_usize(club), r, n, mo, mr));
+    r
+}
+
+/// Comparer for `find_club_offer_for_player`.
+pub(crate) unsafe extern "thiscall" fn compare_find_club_offer_for_player(this: u32, person: u32, club: u32, all: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32) -> u32>(IDX_FIND_CLUB_OFFER_FOR_PLAYER as u32);
+    if person == 0 {
+        return o(this, person, club, all);
+    }
+    let reg = offer_cursor_region(this, person);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&reg, || o(this, person, club, all), || find_club_offer_for_player(this, person, club, all));
+    SCOREBOARD.record(igual && r == n, || format!("find_club_offer_for_player({}, club {}, all {}) original={:x} rust={:x} {:x?} x {:x?}", read_usize(person), read_usize(club), all, r, n, mo, mr));
+    r
+}
+
+/// Comparer for `player_has_pending_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_player_has_pending_offer(this: u32, person: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_PLAYER_HAS_PENDING_OFFER as u32);
+    if person == 0 {
+        return o(this, person);
+    }
+    let reg = offer_cursor_region(this, person);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&reg, || o(this, person), || player_has_pending_offer(this, person));
+    SCOREBOARD.record(igual && r == n, || format!("player_has_pending_offer({}) original={} rust={} {:x?} x {:x?}", read_usize(person), r, n, mo, mr));
+    r
+}
+
+/// Comparer for `is_player_under_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_is_player_under_offer(this: u32, person: u32, visao: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_IS_PLAYER_UNDER_OFFER as u32);
+    if person == 0 {
+        return o(this, person, visao);
+    }
+    let reg = offer_cursor_and_lookup_regions(this, person);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&reg, || o(this, person, visao), || is_player_under_offer(this, person, visao));
+    SCOREBOARD.record(igual && r == n, || format!("is_player_under_offer({}, visao {}) original={} rust={} {:x?} x {:x?}", read_usize(person), visao, r, n, mo, mr));
+    r
+}
+
+/// Comparer for `player_club_uses_bosman`.
+pub(crate) unsafe extern "stdcall" fn compare_player_club_uses_bosman(person: u32) -> u32 {
+    let o = original_fn::<unsafe extern "stdcall" fn(u32) -> u32>(IDX_PLAYER_CLUB_USES_BOSMAN as u32);
+    if person == 0 {
+        return o(person);
+    }
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&[(G_CONTRACT_LOOKUP_RESULT as usize as u32, 4)], || o(person), || player_club_uses_bosman(person));
+    SCOREBOARD.record(igual && r == n, || format!("player_club_uses_bosman({}) original={} rust={} {:x?} x {:x?}", read_usize(person), r, n, mo, mr));
+    r
+}
+
+/// Comparer for `check_board_veto`.
+///
+/// The board (`check_board_transfer_veto`) changes the confidence and cannot run twice: the plan beforehand (the player's three words),
+/// then the original runs and it checks: return value 0 or 1; with a reason, 0x24 (the words at 90%), 0x17 or 0x18 when
+/// 1 and untouched when 0; the words untouched outside reason 0x24 (with no reason, untouched or all three at 90%).
+pub(crate) unsafe extern "thiscall" fn compare_check_board_veto(this: u32, offer: u32, buyer: u32, seller: u32, player: u32, decides: u32, reason: *mut u16) -> u32 {
+    let player = Staff(player);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32, *mut u16) -> u32>(IDX_CHECK_BOARD_VETO as u32);
+    let data = if player.is_null() { 0 } else { player.player().addr() };
+    if data == 0 {
+        return o(this, offer, buyer, seller, player.addr(), decides, reason);
+    }
+    let read = || [0xb, 9, 0xd].map(|k| read_i16(data + k));
+    let before = read();
+    let m0 = if reason.is_null() { 0 } else { *reason };
+    let r = o(this, offer, buyer, seller, player.addr(), decides, reason);
+    let after = read();
+    let a_90 = before.map(|v| ftol(v as f64 * read_f64(rdata::F64_0_9)) as i16);
+    let m = if reason.is_null() { 0 } else { *reason };
+    let ok = match (r, reason.is_null()) {
+        (0, false) => m == m0 && after == before,
+        (0, true) => after == before,
+        (1, false) => (m == 0x24 && after == a_90) || ((m == 0x17 || m == 0x18) && after == before),
+        (1, true) => after == before || after == a_90,
+        _ => false,
+    };
+    SCOREBOARD.record(ok, || format!("check_board_veto returned {}, reason {:#x} (before {:#x}), palavras {:?} -> {:?}", r, m, m0, before, after));
+    r
+}
+
+/// Comparer for `add_past_transfer`.
+pub(crate) unsafe extern "thiscall" fn compare_add_past_transfer(this: u32, record: u32) -> u32 {
+    let this = TransferManagerFields(this);
+    let n = this.past_transfer_count();
+    let font = core::slice::from_raw_parts(record as *const u8, 0x1d).to_vec();
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_ADD_PAST_TRANSFER as u32)(this.addr(), record);
+    if this.past_transfers() == 0 {
+        return r; // out of memory: the box has already shown
+    }
+    let new = this.past_transfers().wrapping_add(n.wrapping_mul(0x25));
+    let written = core::slice::from_raw_parts(new as *const u8, 0x1d);
+    SCOREBOARD.record(r == new && this.past_transfer_count() == n.wrapping_add(1) && written == &font[..], || {
+        format!("add_past_transfer: count {} -> {}, returned {:x} (esperava {:x}), record {:x?} x {:x?}", n, this.past_transfer_count(), r, new, font, written)
+    });
+    r
+}
+
+/// Comparer for `add_work_permit`.
+pub(crate) unsafe extern "thiscall" fn compare_add_work_permit(this: u32, person: u32, nation: u32, year: u32, not_used: u32, sort: u32) {
+    let this = TransferManagerFields(this);
+    let n = this.work_permit_count();
+    let mut target = [0u8; 0xe];
+    target[0..4].copy_from_slice(&(read_usize(person) as u32).to_le_bytes());
+    target[8..10].copy_from_slice(&(year as u16).to_le_bytes());
+    target[0xa..0xe].copy_from_slice(&(read_usize(nation) as u32).to_le_bytes());
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32)>(IDX_ADD_WORK_PERMIT as u32)(this.addr(), person, nation, year, not_used, sort);
+    if this.work_permits() == 0 {
+        return; // out of memory: the box has already shown
+    }
+    let count = this.work_permit_count();
+    let mark = read_u8(this.person_flags().wrapping_add(read_usize(person).wrapping_mul(8)));
+    let ok = count == n.wrapping_add(1) && mark & 0x20 != 0 && vector_contains_record(this.work_permits(), count, 0xe, &target);
+    SCOREBOARD.record(ok, || format!("add_work_permit(person {}, nation {}, year {}): count {} -> {}, mark {:#x}", read_usize(person), read_usize(nation), year as u16, n, count, mark));
+}
+
+/// Comparer for `add_first_team_appearance_money`.
+pub(crate) unsafe extern "thiscall" fn compare_add_first_team_appearance_money(this: u32, record: u32) {
+    let this = TransferManagerFields(this);
+    let n = this.appearance_money_count();
+    let target = core::slice::from_raw_parts(record as *const u8, 0xd).to_vec();
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_ADD_FIRST_TEAM_APPEARANCE_MONEY as u32)(this.addr(), record);
+    if this.appearance_money() == 0 {
+        return; // out of memory: the box has already shown
+    }
+    let count = this.appearance_money_count();
+    let ok = count == n.wrapping_add(1) && vector_contains_record(this.appearance_money(), count, 0xd, &target);
+    SCOREBOARD.record(ok, || format!("add_first_team_appearance_money: count {} -> {}, record {:x?}", n, count, target));
+}
+
+/// Comparer for `get_fixture_rules_scope`.
+pub(crate) unsafe extern "thiscall" fn compare_get_fixture_rules_scope(this: u32, fixture: u32, kind: *mut u8, nation: *mut u32, continent: *mut u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut u8, *mut u32, *mut u32)>(IDX_GET_FIXTURE_RULES_SCOPE as u32);
+    let regions = [(kind as u32, 1), (nation as u32, 4), (continent as u32, 4)];
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side_light(&regions, || o(this, fixture, kind, nation, continent), || get_fixture_rules_scope(this, fixture, kind, nation, continent));
+    SCOREBOARD.record(igual, || format!("get_fixture_rules_scope({:x}) {:x?} x {:x?}", fixture, mo, mr));
+}
+
+/// Comparer for `get_ineligibility_code`.
+pub(crate) unsafe extern "thiscall" fn compare_get_ineligibility_code(this: u32, player: u32, fixture: u32) -> u8 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u8>(IDX_GET_INELIGIBILITY_CODE as u32);
+    if exe::awol_is_player_awol(read_usize(G_AWOL), player, 1) != 0 {
+        return o(this, player, fixture);
+    }
+    let r = o(this, player, fixture);
+    let n = get_ineligibility_code(this, player, fixture);
+    SCOREBOARD.record(r == n, || format!("get_ineligibility_code({:x}, {:x}) original={} rust={}", player, fixture, r, n));
+    r
+}
+
+/// Comparer for `write_deadline_news_text`.
+pub(crate) unsafe extern "thiscall" fn compare_write_deadline_news_text(this: u32, news: u32, full: u32, text: u32) -> u32 {
+    covered!("write_deadline_news_text");
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32) -> u32>(IDX_WRITE_DEADLINE_NEWS_TEXT as u32)(this, news, full, text)
+}
+
+/// Comparer for `can_end_loan`.
+pub(crate) unsafe extern "thiscall" fn compare_can_end_loan(this: u32, club: u32, player: u32, a: u32, b: u32, c: u32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32) -> u32>(IDX_CAN_END_LOAN as u32)(this, club, player, a, b, c);
+    if loan_transfer_rules(this, Club(club), Staff(player)).is_some() {
+        covered!("can_end_loan by the rules");
+        return r;
+    }
+    SCOREBOARD.record(r == 1, || format!("can_end_loan({:x}, {:x}) original={} rust=1", club, player, r));
+    r
+}
+
+/// Comparer for `transfer_manager_offer_needs_work_permit`.
+pub(crate) unsafe extern "thiscall" fn compare_transfer_manager_offer_needs_work_permit(this: u32, offer: u32) -> u32 {
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_TRANSFER_MANAGER_OFFER_NEEDS_WORK_PERMIT as u32);
+    let list = Llist((offer.exchange_players().addr() as u32) as u32);
+    let mut reg = vec![(G_CONTRACT_LOOKUP_RESULT, 4)];
+    if !list.is_null() {
+        reg.push((list.addr() + llist::CURSOR, 4));
+    }
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&reg, || o(this, offer.addr()), || transfer_manager_offer_needs_work_permit(this, offer.addr()));
+    SCOREBOARD.record(igual && r == n, || format!("transfer_manager_offer_needs_work_permit({:x}) original={} rust={} {:x?} x {:x?}", offer.addr(), r, n, mo, mr));
+    r
+}
+
+/// Comparer for `update_work_permits`.
+pub(crate) unsafe extern "thiscall" fn compare_update_work_permits(this: u32) {
+    let this = TransferManagerFields(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_UPDATE_WORK_PERMITS as u32);
+    let n = ((this.work_permit_count() as i32)).max(0) as u32;
+    let array = (this.work_permits() as u32) as u32;
+    let mut reg = vec![(this.addr() + transfer_manager_fields::WORK_PERMITS, 8), (array, n * 0xe)];
+    for k in 0..n {
+        let id = read_u32(array + k * 0xe);
+        if (id as i32) < 0 {
+            continue;
+        }
+        let person = Staff((staff_record_by_id(id)).addr());
+        reg.push((((this.person_flags() as u32) as u32).wrapping_add((read_u32(person.addr()) as u32).wrapping_mul(8)), 1));
+        reg.push((person.addr() + staff::SECOND_NATION, 4));
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(this.addr()), || update_work_permits(this.addr()));
+    SCOREBOARD.record(igual, || format!("update_work_permits {:x?} x {:x?}", mo, mr));
+}
+
+/// Comparer for `past_transfer_copy_construct`.
+pub(crate) unsafe extern "thiscall" fn compare_past_transfer_copy_construct(this: u32, source: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_PAST_TRANSFER_COPY_CONSTRUCT as u32);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&[(this as usize as u32, 0x25)], || o(this, source), || past_transfer_copy_construct(this, source));
+    SCOREBOARD.record(igual && r == n, || format!("past_transfer_copy_construct {:x?} x {:x?}", mo, mr));
+    r
+}
+
+/// Comparer for `future_transfer_assign`.
+pub(crate) unsafe extern "thiscall" fn compare_future_transfer_assign(this: u32, source: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_FUTURE_TRANSFER_ASSIGN as u32);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&[(this as usize as u32, 0xc)], || o(this, source), || future_transfer_assign(this, source));
+    SCOREBOARD.record(igual && r == n, || format!("future_transfer_assign {:x?} x {:x?}", mo, mr));
+    r
+}
+
+/// Comparer for `can_sign_player`.
+pub(crate) unsafe extern "thiscall" fn compare_can_sign_player(manager: u32, club: u32, a2: u32, player: u32, a4: u32, a5: u32, out: *mut u16) -> u32 {
+    let player = Staff(player);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32, *mut u16) -> u32>(IDX_CAN_SIGN_PLAYER as u32);
+    let mut regions = vec![];
+    if !out.is_null() {
+        regions.push((out as u32, 2));
+    }
+    if !player.is_null() {
+        regions.push((player.addr() + staff::NATION, 4));
+    }
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&regions, || o(manager, club, a2, player.addr(), a4, a5, out),
+        || can_sign_player(manager, club, a2, player.addr(), a4, a5, out));
+    SCOREBOARD.record(igual && r == n, || format!("can_sign_player(a5 {}) original={} rust={} {:x?} x {:x?}", a5, r, n, mo, mr));
+    r
+}
+
+/// Comparer for `get_exchange_offers_for_player`.
+pub(crate) unsafe extern "thiscall" fn compare_get_exchange_offers_for_player(manager: u32, player: u32, out: u32) -> u32 {
+    let manager = TransferManagerFields(manager);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_GET_EXCHANGE_OFFERS_FOR_PLAYER as u32);
+    if out != 0 {
+        // simplification: with an output list the original appends (allocates); original only
+        return o(manager.addr(), player, out);
+    }
+    let mut regions = vec![(G_CONTRACT_LOOKUP_RESULT, 4u32)];
+    if player != 0 && *(player as *const i32) < read_i32(G_STAFF_COUNT) {
+        let stored = read_usize(G_CONTRACT_LOOKUP_RESULT);
+        let p = transfer_manager_contract_club(player);
+        write_usize(G_CONTRACT_LOOKUP_RESULT, stored);
+        if p != 0 {
+            // the cursors of the swap lists of the club’s offers (those the routine may walk through)
+            let club = read_u32(p);
+            for i in 0..((manager.offer_capacity() as i32)).max(0) as u32 {
+                let offer = Offer(read_usize(read_usize(manager.addr()) + 4 * i));
+                if !offer.is_null() && (offer.buyer_club_id() as u32) == club && !offer.exchange_players().is_null() {
+                    regions.push((offer.exchange_players().addr() + llist::CURSOR, 4));
+                }
+            }
+        }
+    }
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&regions, || o(manager.addr(), player, out),
+        || get_exchange_offers_for_player(manager.addr(), player, out));
+    SCOREBOARD.record(igual && r == n, || format!("get_exchange_offers_for_player original={} rust={} {:x?} x {:x?}", r, n, mo, mr));
+    r
+}
+
+/// Comparer for `transfer_manager_close_offer_contract_offers`.
+pub(crate) unsafe extern "stdcall" fn compare_transfer_manager_close_offer_contract_offers(offer: u32) {
+    let offer = Offer(offer);
+    let o = original_fn::<unsafe extern "stdcall" fn(u32)>(IDX_TRANSFER_MANAGER_CLOSE_OFFER_CONTRACT_OFFERS as u32);
+    // the proposals that can close: those of the target’s id and of the swap ids (the club does not filter here)
+    let mut ids = vec![(offer.target_staff_id() as u32)];
+    let l = offer.exchange_players();
+    if !l.is_null() {
+        ids.extend(llist_data_values(l).iter().map(|&e| read_u32(e)));
+    }
+    let propostas = Llist(read_usize(read_usize(G_CONTRACT_MANAGER) + contract_manager_fields::CONTRACT_OFFERS));
+    let mut regions = vec![(G_CONTRACT_LOOKUP_RESULT, 4u32)];
+    if !l.is_null() {
+        regions.push((l.addr() + llist::CURSOR, 4));
+    }
+    if !propostas.is_null() {
+        regions.push((propostas.addr() + llist::CURSOR, 4));
+        for r in llist_data_values(propostas) {
+            if ids.contains(&*(r as *const u32)) {
+                regions.push((r + contract_offer::STATE, 1));
+            }
+        }
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&regions, || o(offer.addr()), || transfer_manager_close_offer_contract_offers(offer.addr()));
+    SCOREBOARD.record(igual, || format!("transfer_manager_close_offer_contract_offers(id {}) {:x?} x {:x?}", ids[0], mo, mr));
+}
+
+/// Comparer for `queue_free_transfer`.
+pub(crate) unsafe extern "thiscall" fn compare_queue_free_transfer(manager: u32, person: u32, reason: u8, compensation: u32) {
+    let manager = TransferManagerFields(manager);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u8, u32)>(IDX_QUEUE_FREE_TRANSFER as u32);
+    // simplification: the queue allocates a node (does not run twice): the copy only builds the record (0x4cf6d0 is
+    // pure query), the original queues it and the new tail node is checked
+    let mut record = None;
+    if !queue_free_transfer_with(manager, person, reason, compensation, &mut |_, r| record = Some(*r)) {
+        return o(manager.addr(), person, reason, compensation);
+    }
+    let l = Llist(manager.addr() + transfer_manager_fields::FREE_TRANSFER_QUEUE);
+    let before = read_u16(l.addr());
+    o(manager.addr(), person, reason, compensation);
+    let after = read_u16(l.addr());
+    let tail = l.tail();
+    let new = if tail == 0 { None } else { Some(*(read_usize(tail) as *const [u8; 9])) };
+    SCOREBOARD.record(after == before.wrapping_add(1) && new == record,
+        || format!("queue_free_transfer {} -> {} original={:x?} rust={:x?}", before, after, new, record));
+}
+
+/// Comparer for `get_exchange_negotiations_for_player`.
+pub(crate) unsafe extern "thiscall" fn compare_get_exchange_negotiations_for_player(manager: u32, person: u32, out: u32) -> i32 {
+    let manager = Staff(manager);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> i32>(IDX_GET_EXCHANGE_NEGOTIATIONS_FOR_PLAYER as u32);
+    if out != 0 {
+        // simplification: with an output list (only screen 0x47ec79) the original appends (allocates); original only
+        return o(manager.addr(), person, out);
+    }
+    let mut regions = vec![(G_CONTRACT_LOOKUP_RESULT, 4u32)];
+    if person != 0 && *(person as *const i32) < read_i32(G_STAFF_COUNT) {
+        let stored = read_usize(G_CONTRACT_LOOKUP_RESULT);
+        let p = transfer_manager_contract_club(person);
+        write_usize(G_CONTRACT_LOOKUP_RESULT, stored);
+        if p != 0 {
+            // the cursors of the swap lists of the club’s negotiations (the ones the routine may traverse)
+            let club = read_u32(p);
+            let negotiations = manager.common_name();
+            for i in 0..read_i32(manager.addr() + staff::DATE_OF_BIRTH).max(0) as u32 {
+                let neg = Offer(read_usize(negotiations + i * 4));
+                if !neg.is_null() && (neg.buyer_club_id() as u32) == club && !neg.exchange_players().is_null() {
+                    regions.push((neg.exchange_players().addr() + llist::CURSOR, 4));
+                }
+            }
+        }
+    }
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side_light(&regions, || o(manager.addr(), person, out),
+        || get_exchange_negotiations_for_player(manager.addr(), person, out));
+    SCOREBOARD.record(igual && r == n, || format!("get_exchange_negotiations_for_player original={} rust={} {:x?} x {:x?}", r, n, mo, mr));
+    r
+}
+
+/// Comparer for `get_offers_for_player`.
+pub(crate) unsafe extern "thiscall" fn compare_get_offers_for_player(this: u32, person: *const i32, list: u32, all: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *const i32, u32, u32) -> u32>(IDX_GET_OFFERS_FOR_PLAYER as u32);
+    // simplification: with `lista` the original allocates nodes (0x68d0d0) and cannot run twice; original only
+    if list != 0 || person.is_null() {
+        return o(this, person, list, all);
+    }
+    // the original only touches the list cursor of the offer found
+    let e = offer_for_player(TransferManagerFields(this), *person);
+    let l = if e == 0 { 0 } else { read_usize(e) };
+    let reg = if l == 0 { vec![] } else { vec![(l, 0xe)] };
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(this, person, list, all), || get_offers_for_player(this, person, list, all));
+    SCOREBOARD.record(igual && r == n, || format!("get_offers_for_player({}, all {}) original={} rust={} {:x?} x {:x?}", *person, all, r, n, mo, mr));
+    r
+}
+
+/// Comparer for `lista_de_pagamentos`.
+pub(crate) unsafe fn compare_payment_list(name: &str, k: u32, rust: unsafe extern "thiscall" fn(u32, *const i32), manager: u32, id: *const i32, list: u32, how_many: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *const i32)>(k);
+    let reg = payment_list_regions(TransferManagerFields(manager), id, list, how_many);
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(manager, id), || rust(manager, id));
+    SCOREBOARD.record(igual, || format!("{}({}) {:x?} x {:x?}", name, *id, mo, mr));
+}
+
+/// Comparer for `remove_next_sale_percentage`.
+pub(crate) unsafe extern "thiscall" fn compare_remove_next_sale_percentage(manager: u32, id: *const i32) {
+    compare_payment_list("remove_next_sale_percentage", 451, remove_next_sale_percentage, manager, id, 0x880, 0x888);
+}
+
+/// Comparer for `remove_first_team_appearance_money`.
+pub(crate) unsafe extern "thiscall" fn compare_remove_first_team_appearance_money(manager: u32, id: *const i32) {
+    compare_payment_list("remove_first_team_appearance_money", 452, remove_first_team_appearance_money, manager, id, 0x88c, 0x894);
+}
+
+/// Comparer for `remove_international_team_appearance_money`.
+pub(crate) unsafe extern "thiscall" fn compare_remove_international_team_appearance_money(manager: u32, id: *const i32) {
+    compare_payment_list("remove_international_team_appearance_money", 453, remove_international_team_appearance_money, manager, id, 0x898, 0x8a0);
+}
+
+/// Comparer for `get_agreed_contract_club`.
+pub(crate) unsafe extern "thiscall" fn compare_get_agreed_contract_club(manager: u32, id: *const i32, club: *mut u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *const i32, *mut u32) -> u32>(IDX_GET_AGREED_CONTRACT_CLUB as u32);
+    let mut reg = vec![(staff_flags_entry(TransferManagerFields(manager), id), 1)];
+    if !club.is_null() {
+        reg.push((club as u32, 4));
+    }
+    let (ro, rr, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(manager, id, club), || get_agreed_contract_club(manager, id, club));
+    SCOREBOARD.record(igual && ro == rr, || format!("get_agreed_contract_club({}) original={} rust={} {:x?} x {:x?}", *id, ro, rr, mo, mr));
+    ro
+}
+
+/// Comparer for `record_international_appearance`.
+pub(crate) unsafe extern "thiscall" fn compare_record_international_appearance(manager: u32, id: *const i32, number: i16) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *const i32, i16)>(IDX_RECORD_INTERNATIONAL_APPEARANCE as u32);
+    let reg = [(staff_flags_entry(TransferManagerFields(manager), id) + 3, 4)];
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(manager, id, number), || record_international_appearance(manager, id, number));
+    SCOREBOARD.record(igual, || format!("record_international_appearance({}, {}) {:x?} x {:x?}", *id, number, mo, mr));
+}
+
+/// Comparer for `set_agreed_contract_flag`.
+pub(crate) unsafe extern "thiscall" fn compare_set_agreed_contract_flag(manager: u32, id: *const i32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *const i32)>(IDX_SET_AGREED_CONTRACT_FLAG as u32);
+    let a = staff_flags_ptr(TransferManagerFields(manager), id) as u32;
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&[(a as usize as u32, 1)], || o(manager, id), || set_agreed_contract_flag(manager, id));
+    SCOREBOARD.record(igual, || format!("set_agreed_contract_flag({}) {:x?} x {:x?}", *id, mo, mr));
+}
+
+/// Comparer for `clear_agreed_contract_flag`.
+pub(crate) unsafe extern "thiscall" fn compare_clear_agreed_contract_flag(manager: u32, id: *const i32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *const i32)>(IDX_CLEAR_AGREED_CONTRACT_FLAG as u32);
+    let a = staff_flags_ptr(TransferManagerFields(manager), id) as u32;
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&[(a as usize as u32, 1)], || o(manager, id), || clear_agreed_contract_flag(manager, id));
+    SCOREBOARD.record(igual, || format!("clear_agreed_contract_flag({}) {:x?} x {:x?}", *id, mo, mr));
+}
+
+/// Comparer for `offer_slot`.
+pub(crate) unsafe extern "thiscall" fn compare_offer_slot(table: u32, k: i32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, i32) -> u32>(IDX_OFFER_SLOT as u32)(table, k);
+    let n = offer_slot(table, k);
+    SCOREBOARD.record(r == n, || format!("offer_slot({}) original={:#x} rust={:#x}", k, r, n));
+    r
+}
+
+/// Comparer for `get_selection_limit`.
+pub(crate) unsafe extern "thiscall" fn compare_get_selection_limit(this: u32, fixture: u32, out: *mut u8) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut u8)>(IDX_GET_SELECTION_LIMIT as u32);
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side_light(&[(out as u32 as usize as u32, 6)], || o(this, fixture, out), || get_selection_limit(this, fixture, out));
+    SCOREBOARD.record(igual, || format!("get_selection_limit({:x}) {:x?} x {:x?}", fixture, mo, mr));
+}
+
+/// Comparer for `find_work_permit`.
+pub(crate) unsafe extern "thiscall" fn compare_find_work_permit(this: u32, person: *const i32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, *const i32) -> u32>(IDX_FIND_WORK_PERMIT as u32)(this, person);
+    let n = find_work_permit(this, person);
+    SCOREBOARD.record(r == n, || format!("find_work_permit({:x}) original={:#x} rust={:#x}", person as u32, r, n));
+    r
+}
+
+/// Comparer for `fill_vacated_staff_job`.
+///
+/// The copy's choice first; with nobody, only the original routine.
+///
+/// With a person, original and copy side by side on the club (0x245 bytes) and on the person (0x6e), which is
+/// everything `database_add_staff_to_club` writes: it may refuse (home occupied, the human players' range; it happens with more leagues) or
+/// write to the national team (+0x24), and the person does not stay at +0x39.
+pub(crate) unsafe extern "stdcall" fn compare_fill_vacated_staff_job(club: u32, job: u32) {
+    let o = original_fn::<unsafe extern "stdcall" fn(u32, u32)>(IDX_FILL_VACATED_STAFF_JOB as u32);
+    let chosen = if club != 0 { job_sought_by_slot(job).and_then(|c| first_unemployed_staff(Club(club), c as u8)) } else { None };
+    let Some(p) = chosen else {
+        covered!("fill_vacated_staff_job nobody");
+        return o(club, job);
+    };
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&[(club as usize as u32, club::SIZE as usize as u32), (p as usize as u32, staff::SIZE as usize as u32)], || o(club, job),
+        || fill_vacated_staff_job(club, job));
+    if read_usize(p + staff::CLUB_JOB) != club {
+        covered!("fill_vacated_staff_job without joining the club");
+    }
+    SCOREBOARD.record(igual, || format!("fill_vacated_staff_job({:x}, {}) person {:x} {:x?} x {:x?}", club, job as u8, p, mo, mr));
+}
+
+/// Comparer for `person_in_transfer_list`.
+pub(crate) unsafe extern "thiscall" fn compare_person_in_transfer_list(t: u32, p: *const i32) -> u32 {
+    let t = TransferManagerFields(t);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, *const i32) -> u32>(IDX_PERSON_IN_TRANSFER_LIST as u32);
+    let reg = [(t.addr() + transfer_manager_fields::FREE_TRANSFER_QUEUE + 0xa, 4)];
+    let (r, v, igual, mo, mr) = crate::comparison::side_by_side_light(&reg, || o(t.addr(), p), || person_in_transfer_list(t.addr(), p));
+    SCOREBOARD.record(igual && r == v, || format!("person_in_transfer_list({:#x}, {:p}) original={} {:x?} rust={} {:x?}", t.addr(), p, r, mo, v, mr));
+    r
+}
+
+/// Comparer for `handle_player_rejected_terms`.
+pub(crate) unsafe extern "thiscall" fn compare_handle_player_rejected_terms(this: u32, person: u32, index: i32, silencioso: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, i32, u32)>(IDX_HANDLE_PLAYER_REJECTED_TERMS as u32)(this, person, index, silencioso)
+}
+
+/// Comparer for `hold_offers_at_window_close`.
+pub(crate) unsafe extern "thiscall" fn compare_hold_offers_at_window_close(this: u32, nation: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_HOLD_OFFERS_AT_WINDOW_CLOSE as u32)(this, nation)
+}
+
+/// Comparer for `schedule_offer`.
+pub(crate) unsafe extern "thiscall" fn compare_schedule_offer(this: u32, offer: u32, days: u32, slices: u32) -> u32 {
+    let this = TransferManagerFields(this);
+    let offer = Offer(offer);
+    let without_base = this.current_year() == 0;
+    let (data, fatia, balde) = vacancy_schedule_plan(this, days as u8, slices as u8);
+    let count = read_i16(balde);
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32) -> u32>(IDX_SCHEDULE_OFFER as u32)(this.addr(), offer.addr(), days, slices);
+    let written = core::slice::from_raw_parts((offer.addr() + offer::DUE_DATE) as *const u8, 8);
+    let base_ok = !without_base || core::slice::from_raw_parts((this.addr() + transfer_manager_fields::CURRENT_DATE) as *const u8, 8) == core::slice::from_raw_parts(G_CURRENT_DATE as *const u8, 8);
+    let ok = written == &data[..] && (offer.due_slice() as i8) == fatia && read_i16(balde) == count.wrapping_add(1) && base_ok;
+    SCOREBOARD.record(ok, || format!("schedule_offer(days {}, slices {}): date {:x?} (plan {:x?}), slice {} (plan {}), balde {:x} count {} -> {}, base {}",
+        days as u8 as i8, slices as u8 as i8, written, data, (offer.due_slice() as i8), fatia, balde, count, read_i16(balde), base_ok));
+    r
+}
+
+/// Comparer for `find_highest_offer_for_player`.
+pub(crate) unsafe extern "thiscall" fn compare_find_highest_offer_for_player(this: u32, player: *const u32, club: *const u32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, *const u32, *const u32) -> u32>(IDX_FIND_HIGHEST_OFFER_FOR_PLAYER as u32)(this, player, club);
+    let n = find_highest_offer_for_player(this, player, club);
+    SCOREBOARD.record(r == n, || format!("find_highest_offer_for_player({}, {}) original={:#x} rust={:#x}", *player, *club, r, n));
+    r
+}
+
+/// Comparer for `find_international_appearance_money`.
+pub(crate) unsafe extern "thiscall" fn compare_find_international_appearance_money(this: u32, p: u32) -> u32 {
+    let this = TransferManagerFields(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_FIND_INTERNATIONAL_APPEARANCE_MONEY as u32);
+    let m = this.person_flags().wrapping_add(read_usize(p).wrapping_mul(8));
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&[(m as usize as u32, 1)], || o(this.addr(), p), || find_international_appearance_money(this.addr(), p));
+    SCOREBOARD.record(igual && r == n, || format!("find_international_appearance_money(person {:x}) original={:x} rust={:x} {:x?} x {:x?}", p, r, n, mo, mr));
+    r
+}
+
+/// Comparer for `pay_appearance_money`.
+pub(crate) unsafe extern "thiscall" fn compare_pay_appearance_money(this: u32, player: u32, games: i32, kind: u32, arg: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, i32, u32, u32) -> u32>(IDX_PAY_APPEARANCE_MONEY as u32);
+    let c = Contract((get_contract(player)).addr());
+    let expected = if c.is_null() || friendly_club_by_id(c.club()) == Club(0) {
+        0
+    } else {
+        let r = appearance_bonus_record(TransferManagerFields(this), player, kind);
+        (r != 0 && read_u8(r + appearance_clause::GAMES) as i8 as i32 == games && games > 0) as u32
+    };
+    let r = o(this, player, games, kind, arg);
+    SCOREBOARD.record(r == expected, || format!("pay_appearance_money(player {:x}, games {}, kind {}) returned {}, esperava {}", read_usize(player), games, kind as u8, r, expected));
+    r
+}
+
+/// Comparer for `transfer_manager_get_loan_period`.
+pub(crate) unsafe extern "thiscall" fn compare_transfer_manager_get_loan_period(this: u32, club: u32, a2: u32, player: u32, start_month: *mut i8, start_year: *mut u16, month: *mut i8, year: *mut u16) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, *mut i8, *mut u16, *mut i8, *mut u16)>(IDX_TRANSFER_MANAGER_GET_LOAN_PERIOD as u32);
+    let mut reg = vec![(start_month as u32, 1u32), (start_year as u32, 2), (month as u32, 1), (year as u32, 2), (G_CONTRACT_LOOKUP_RESULT, 4)];
+    reg.extend(crate::rng::STATE_REGIONS);
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side_light(
+        &reg,
+        || o(this, club, a2, player, start_month, start_year, month, year),
+        || crate::rng::without_counting(|| transfer_manager_get_loan_period(this, club, a2, player, start_month, start_year, month, year)),
+    );
+    SCOREBOARD.record(igual, || format!("transfer_manager_get_loan_period({:#x}, {:#x}) {:x?} x {:x?}", club, player, mo, mr));
+}
+
+/// Comparer for `update_transfer_window_news`.
+pub(crate) unsafe extern "thiscall" fn compare_update_transfer_window_news(this: u32, today: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_UPDATE_TRANSFER_WINDOW_NEWS as u32)(this, today) // simplification: nothing of its own to check
+}
+
+/// Comparer for `note_terms_offered_to_main_player`.
+pub(crate) unsafe extern "thiscall" fn compare_note_terms_offered_to_main_player(manager: u32, k: i32) {
+    let manager = TransferManagerFields(manager);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, i32)>(IDX_NOTE_TERMS_OFFERED_TO_MAIN_PLAYER as u32);
+    if k < 0 || k >= (manager.offer_capacity() as i32) {
+        return o(manager.addr(), k);
+    }
+    let offer = Offer(*((*(manager.addr() as u32 as *const u32) as i32 + k as i32 * 4) as u32 as *const u32));
+    if offer.is_null() {
+        return o(manager.addr(), k);
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&[((offer.addr() + offer::STATUS) as usize as u32, 1)], || o(manager.addr(), k), || note_terms_offered_to_main_player(manager.addr(), k));
+    SCOREBOARD.record(igual, || format!("note_terms_offered_to_main_player({}) {:x?} x {:x?}", k, mo, mr));
+}

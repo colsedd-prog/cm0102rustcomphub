@@ -1,0 +1,312 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_rio",
+ "label": "Campeonato Carioca",
+ "about": {
+  "pt": "Dezesseis clubes em dois grupos de oito e dois turnos, cada um com o seu campeão. Na Taça Guanabara os clubes jogam dentro do grupo, em sete rodadas; na Taça Rio, contra os oito do outro grupo. Em cada turno, o 1º de um grupo pega o 2º do outro na semifinal, e a final é um jogo só, tudo no Maracanã e com pênaltis no empate. Os campeões dos dois turnos decidem o título em dois jogos. Se o mesmo clube ganha os dois, é campeão direto, como o Botafogo em 2010. Caem os dois últimos da soma dos turnos, e um empate em pontos na hora de saber quem cai é resolvido em dois jogos.",
+  "en": "Sixteen clubs in two groups of eight and two halves, each with its own winner. In the Taça Guanabara the clubs play inside the group, in seven rounds; in the Taça Rio, against the eight of the other group. In each half the 1st of one group meets the 2nd of the other in the semi-finals, and the final is one match, all at the Maracanã and with penalties after a draw. The winners of the two halves settle the title in two matches. If the same club wins both, it is the champion at once, as Botafogo in 2010. The last two of both halves together go down, and two clubs level on points at that cut play two matches for it.",
+  "model": "two_tournaments_final",
+  "regulation": "Campeonato Carioca 2010 (FERJ)",
+  "not_as_real": [
+   {
+    "pt": "Em 2010 três clubes empataram na hora de saber quem caía e jogaram todos entre si; aqui só jogam dois, os que a classificação da soma põe em volta do corte.",
+    "en": "In 2010 three clubs were level when deciding who went down and all played each other; here only two play, the ones the aggregate table puts either side of the cut-off."
+   },
+   {
+    "pt": "Não li o desempate da final entre os campeões dos turnos: aqui são pênaltis.",
+    "en": "I did not read the tie-breaker for the final between the winners of the rounds: here it is penalties."
+   },
+   {
+    "pt": "Os clubes fora das semifinais de cada turno jogavam dois torneios à parte, que não estão aqui.",
+    "en": "The clubs outside the semi-finals of each round played two separate tournaments, which are not here."
+   },
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 7 reservas e 3 trocas, o comum em 2010.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 7 substitutes and 3 substitutions, the norm in 2010."
+   },
+   {
+    "pt": "O dinheiro é o da base do jogo, de 2001: não achei o prêmio de 2010.",
+    "en": "The money is that of the game's database, from 2001: I did not find the 2010 prize money."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Rio de Janeiro State Championship",
+  "db_aliases": ["Campeonato Carioca", "Campeonato Carioca Série A", "Cariocão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": null, "format": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 11, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", {"by": "fewest_cards", "yellow": 1, "red": 1}, "lots"],
+  "promotion": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {
+  "division": "bra_reg_rio",
+  "clubs": 8,
+  "order": "drawn",
+  "label": 1055,
+  "labels": {"stage": "Taça Guanabara", "gender": "f", "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}]},
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "dates": {"start": "16/01", "end": "02/05"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "17/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "20/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "24/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "27/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "31/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "03/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 8, "places": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "labels": {"stage": "Taça Guanabara", "gender": "f"},
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "08/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "labels": {"stage": "Taça Guanabara", "gender": "f"},
+   "sides": ["stage:1:1", "stage:1:2"],
+   "rounds": [
+    {
+     "draw": {"date": "15/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 3,
+   "label": 1082,
+   "sides": [
+    "table:1", "stage:0:1", "table:2", "stage:0:2", "table:3", "stage:0:3", "table:4", "stage:0:4", "table:5", "stage:0:5", "table:6", "stage:0:6", "table:7",
+    "stage:0:7", "table:8", "stage:0:8"
+   ],
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "opponents": {"groups": 2},
+   "labels": {"stage": "Taça Rio", "gender": "f"},
+   "rounds": [
+    {
+     "date": "28/02",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {"date": "07/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "10/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {
+     "date": "14/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {"date": "21/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {
+     "date": "28/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {"date": "04/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [4, 5],
+   "phase": 3,
+   "count": 2,
+   "display_only": 1,
+   "decides": "final",
+   "label_base": 1051,
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 8
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 4,
+   "label": 0,
+   "labels": {"stage": "Taça Rio", "gender": "f"},
+   "sides": ["stage:3:group:1:1", "stage:3:group:2:2", "stage:3:group:2:1", "stage:3:group:1:2"],
+   "rounds": [
+    {
+     "draw": {"date": "05/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/04", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 5,
+   "label": 0,
+   "labels": {"stage": "Taça Rio", "gender": "f"},
+   "sides": ["stage:6:1", "stage:6:2"],
+   "rounds": [
+    {
+     "draw": {"date": "12/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 8,
+   "phase": 6,
+   "label": 0,
+   "decides": "places",
+   "sides": [
+    "table:1", "stage:0:1", "table:2", "stage:0:2", "table:3", "stage:0:3", "table:4", "stage:0:4", "table:5", "stage:0:5", "table:6", "stage:0:6", "table:7",
+    "stage:0:7", "table:8", "stage:0:8"
+   ],
+   "carry": "sum",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 7,
+   "label": 1106,
+   "decides": "relegation",
+   "within_points": 0,
+   "sides": ["stage:8:15", "stage:8:14"],
+   "rounds": [
+    {
+     "draw": {"date": "19/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/04", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 7,
+   "label": 0,
+   "decides": "title",
+   "skip_if_same_winner": true,
+   "sides": ["stage:2:1", "stage:7:1"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "19/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 675000, 250000]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_rio", {"db": "Brazilian Rio de Janeiro Lower Division"}]},
+ "records": null,
+ "modes_params": {"progress_codes": null},
+ "variants": [],
+ "presets": []
+}

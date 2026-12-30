@@ -1,0 +1,236 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_sudamericana",
+ "source": "CONMEBOL, 2010",
+ "engine": "data",
+ "about": {
+  "pt": "A segunda copa do continente, de agosto a dezembro, é um mata-mata de 39 clubes, todo em ida e volta. Na primeira fase jogam 16, dois de cada país menos Argentina e Brasil. Na segunda os oito brasileiros se enfrentam, o 1º com o 8º e o 2º com o 7º, os seis argentinos também, e os outros cruzam o norte com o sul do continente. O campeão do ano anterior só entra nas oitavas. No empate valem os gols fora, e depois os pênaltis; na final não há gol fora, e sim prorrogação. O campeão vai à Recopa e à Copa Suruga.",
+  "en": "The second cup of the continent, from August to December, is a knockout of 39 clubs, all of it in two legs. Sixteen play the first round, two of each country but Argentina and Brazil. In the second the eight Brazilians meet each other, the 1st with the 8th and the 2nd with the 7th, the six Argentines too, and the others cross the north with the south of the continent. The winner of the year before only comes in in the round of 16. Level, the away goals count, and then penalties; in the final there are no away goals but extra time. The winner goes to the Recopa and to the Suruga Bank Championship.",
+  "model": "continental_knockout",
+  "regulation": "Copa Sudamericana 2010",
+  "prize_real": {"pt": "Os valores de 2010 não foram achados: os daqui são estimados.", "en": "The 2010 amounts were not found: the ones here are estimated."},
+  "not_as_real": [
+   {
+    "pt": "Quem está na Libertadores do ano não joga esta: em 2010 alguns clubes, quase todos argentinos, jogaram as duas.",
+    "en": "Clubs in the Libertadores of the year do not play this one: in 2010 a few clubs, almost all Argentine, played both."
+   },
+   {
+    "pt": "Nas oitavas, os que passaram do lado argentino e brasileiro e o campeão anterior pegam os dos outros países; no regulamento a chave era sorteada antes.",
+    "en": "In the round of 16, those who came through from the Argentine and Brazilian side and the previous champion face those from the other countries; in the regulations the bracket was drawn beforehand."
+   },
+   {
+    "pt": "Clubes do mesmo país que chegavam às semifinais tinham de se enfrentar: aqui a chave não muda.",
+    "en": "Clubs from the same country that reached the semi-finals had to face each other: here the bracket does not change."
+   },
+   {
+    "pt": "Se o campeão anterior está na Libertadores, o lugar dele vai a outro clube.",
+    "en": "If the previous champion is in the Libertadores, its place goes to another club."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Copa Sudamericana",
+  "db_aliases": ["South American Copa Sudamericana", "CONMEBOL Sudamericana"],
+  "confederation": "conmebol",
+  "roles": [],
+  "tier": 2
+ },
+ "class": {"type": "cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 2},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "one_per_match",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "match_category": 7, "bench": 7, "subs": 3},
+ "table": {"clubs": 39, "prize_fund": 0},
+ "dates": {"setup": "15/07", "start": "03/08", "end": "08/12"},
+ "mark": true,
+ "entrants": [
+  {"from": "conmebol_sudamericana", "winner": true, "fallback": "conmebol_mercosur", "round": 2, "class": 1},
+  {"from": {"rank": [1, 1], "of": "conmebol"}, "repeat": "next_in_table", "fill_to": 1, "round": 2, "class": 1},
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Argentina", "Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..8",
+   "repeat": "next_in_table",
+   "count": 8,
+   "round": 2,
+   "class": "last_position",
+   "sort_by_class": "2..9"
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Bolivia", "Brazil", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..6",
+   "repeat": "next_in_table",
+   "count": 6,
+   "pots_of": 6,
+   "round": 2,
+   "class": 1
+  },
+  {
+   "from": {"rank": [1, 4], "of": "conmebol", "without": ["Argentina", "Brazil", "Colombia", "Ecuador", "Peru", "Venezuela"]},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "count": 4,
+   "pots_of": 4,
+   "round": 2,
+   "class": 1
+  },
+  {
+   "from": {"rank": [1, 4], "of": "conmebol", "without": ["Argentina", "Bolivia", "Brazil", "Chile", "Paraguay", "Uruguay"]},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "count": 4,
+   "pots_of": 4,
+   "round": 2,
+   "class": 1
+  },
+  {
+   "from": {"rank": [1, 4], "of": "conmebol", "without": ["Argentina", "Brazil", "Colombia", "Ecuador", "Peru", "Venezuela"]},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "count": 4,
+   "pots_of": 4,
+   "class": 1
+  },
+  {
+   "from": {"rank": [1, 4], "of": "conmebol", "without": ["Argentina", "Brazil", "Colombia", "Ecuador", "Peru", "Venezuela"]},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "count": 4,
+   "pots_of": 4,
+   "class": 1
+  },
+  {
+   "from": {"rank": [1, 4], "of": "conmebol", "without": ["Argentina", "Bolivia", "Brazil", "Chile", "Paraguay", "Uruguay"]},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "count": 4,
+   "pots_of": 4,
+   "class": 1
+  },
+  {
+   "from": {"rank": [1, 4], "of": "conmebol", "without": ["Argentina", "Bolivia", "Brazil", "Chile", "Paraguay", "Uruguay"]},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "count": 4,
+   "pots_of": 4,
+   "class": 1
+  }
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "23/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "04/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 512, 1],
+     "match_category": 7,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 15000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "importance": 14,
+   "tree": true,
+   "sides": [
+    "entrant:2", "entrant:9", "entrant:3", "entrant:8", "entrant:4", "entrant:7", "entrant:5", "entrant:6", "entrant:10", "entrant:11", "entrant:12",
+    "entrant:13", "entrant:14", "entrant:15", "table:1", "entrant:20", "table:5", "entrant:16", "table:2", "entrant:21", "table:6", "entrant:17", "table:3",
+    "entrant:22", "table:7", "entrant:18", "table:4", "entrant:23", "table:8", "entrant:19"
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "13/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "19/08", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 512, 1],
+     "match_category": 7,
+     "teams": [30, 15, 30, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 20000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "tree": true,
+   "seeds": [1, 16, 9, 8, 13, 4, 5, 12, 2, 15, 10, 7, 3, 14, 11, 6],
+   "pots": [
+    ["stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11", "stage:0:12", "stage:0:13", "stage:0:14", "stage:0:15"],
+    ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4", "stage:0:5", "stage:0:6", "stage:0:7", "entrant:1"]
+   ],
+   "apart": ["nation"],
+   "rounds": [
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "29/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 512, 1],
+     "match_category": 7,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, 40000, 0]
+    },
+    {
+     "draw": {"date": "22/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 512, 1],
+     "match_category": 8,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 80000, 0]
+    },
+    {
+     "draw": {"date": "12/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "17/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 1],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 160000, 0]
+    },
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "01/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 7],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 800000, 200000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "Copa Sudamericana", "short_name": "Copa Sudamericana", "gender": "f", "abbreviation": "SUD", "reputation": 14}
+}

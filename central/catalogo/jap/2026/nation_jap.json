@@ -1,0 +1,118 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "jap",
+ "about": {
+  "pt": "Em 2026/27 o Japão passou a jogar de agosto a junho, com uma parada no inverno. São três divisões de 20 clubes e a JFL abaixo delas, a Copa da Liga, a Copa do Imperador, que acaba no dia 1º de janeiro, e a Supercopa. Um clube inscreve quantos estrangeiros quiser e leva até cinco para cada jogo, quatro na J2 e na J3; os de países parceiros da liga não contam. O mercado abre de 29 de junho a 16 de setembro e de 1º de fevereiro a 3 de março. O quarto cartão amarelo na liga dá um jogo de suspensão, e nas copas o segundo.",
+  "en": "In 2026/27 Japan began to play from August to June, with a winter break. There are three divisions of 20 clubs and the JFL below them, the League Cup, the Emperor's Cup, which ends on 1 January, and the Super Cup. A club registers as many foreigners as it likes and takes up to five to a match, four in the J2 and the J3; those from the league's partner countries do not count. The market is open from 29 June to 16 September and from 1 February to 3 March. The fourth yellow card in the league brings a ban of one match, and in the cups the second.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "A liga tem outros países parceiros além dos seis do arquivo.", "en": "The league has other partner countries besides the six in the file."}
+  ]
+ },
+ "identity": {"db": "Japan", "continent": "asia"},
+ "roles": {"top_league": "jap_j1", "main_cup": "jap_emp_cup", "league_cup": "jap_j_cup", "super_cup": "jap_super"},
+ "season": {
+  "start": "01/08",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "06/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start_next_year": false,
+   "end_next_year": false,
+   "start": "01/08",
+   "start_weekday": "sat",
+   "end": "06/06",
+   "end_weekday": "sun",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 15,
+  "windows": [
+   {"open": "29/06", "close": "16/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "01/02", "close": "03/03", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": {"jap_j2": 4, "jap_j3": 4, "default": 5},
+  "non_eu_named": null,
+  "foreigners_signing": 50,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_counted": null,
+  "not_foreign": ["Thailand", "Vietnam", "Cambodia", "Singapore", "Indonesia", "Malaysia"]
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "japan_league",
+   "rule_set": 19,
+   "slot": "league",
+   "rules": {"league": 19, "cup": 20, "continental": 255},
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 4, "every": 4, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": {"by_offence": [{"from": -1, "value": 1}, {"from": 10, "value": 2}, {"from": 11, "value": 3}, {"from": 12, "value": 4}]},
+     "offence_ban": null
+    },
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "japan_cup",
+   "rule_set": 20,
+   "slot": "cup",
+   "rules": {"league": 19, "cup": 20, "continental": 255},
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 2, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": {"by_offence": [{"from": -1, "value": 1}, {"from": 10, "value": 2}, {"from": 11, "value": 3}, {"from": 12, "value": 4}]},
+     "offence_ban": null
+    },
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [],
+ "calendar_roles": {"christmas_allowed": true, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true}
+}

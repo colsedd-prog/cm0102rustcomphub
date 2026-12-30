@@ -1,0 +1,304 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_copa_america",
+ "label": "Copa América",
+ "engine": "data",
+ "identity": {
+  "db": "Copa America",
+  "db_aliases": ["CONMEBOL Copa América", "Copa América"],
+  "confederation": "conmebol",
+  "roles": ["international_finals", "international_tournament"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "about": {
+  "pt": "As dez seleções da América do Sul e duas convidadas, de quatro em quatro anos, em julho. São três grupos de 4, em turno único; passam as duas primeiras de cada um e as duas melhores terceiras. Daí em diante é jogo único, com prorrogação e pênaltis, e há disputa de terceiro lugar. A de 2011 é na Argentina, com México e Costa Rica de convidados; nas outras são as duas melhores da CONCACAF.",
+  "en": "The ten national teams of South America and two guests, every four years, in July. There are three groups of 4 who meet once; the first two of each and the two best thirds go on. From there on it is single matches, with extra time and penalties, and there is a match for the third place. The one of 2011 is in Argentina, with Mexico and Costa Rica as guests; in the others they are the two best of CONCACAF.",
+  "model": "finals_best_thirds",
+  "regulation": "Copa América 2011",
+  "not_as_real": [
+   {
+    "pt": "O banco tem 9 reservas, o máximo do jogo; na realidade são todos os inscritos.",
+    "en": "The bench has 9 substitutes, the game's maximum; in reality it is everyone registered."
+   },
+   {"pt": "Os potes do sorteio saem da reputação.", "en": "The draw pots come from reputation."},
+   {
+    "pt": "Duas empatadas em tudo que se enfrentam na última rodada decidiam nos pênaltis; aqui não.",
+    "en": "Two teams level on everything that met in the last round were decided on penalties; here they are not."
+   },
+   {
+    "pt": "As sedes são as das edições reais mais próximas, de 2004 a 2024; depois voltam na mesma ordem. A cada quatro anos desde 2011: a de 2016, extra, fica de fora.",
+    "en": "The hosts are those of the nearest real editions, from 2004 to 2024; after that they repeat in the same order. Every four years since 2011: the extra 2016 edition is left out."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 15},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 3,
+  "bits": 40
+ },
+ "table": {"clubs": 12, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2011}},
+ "dates": {"setup": "10/05"},
+ "hosts": {
+  "editions": [
+   {"year": 2003, "bids": [["Peru"]], "status": "fixed"},
+   {"year": 2007, "bids": [["Venezuela"]], "status": "fixed"},
+   {"year": 2011, "bids": [["Argentina"]], "status": "fixed"},
+   {"year": 2015, "bids": [["Chile"]], "status": "fixed"},
+   {"year": 2019, "bids": [["Brazil"]], "status": "fixed"},
+   {"year": 2023, "bids": [["United States"]], "status": "fixed"}
+  ]
+ },
+ "entrants": [
+  {"hosts": true, "in_front": true},
+  {"from": {"confederation": "conmebol"}, "order": "reputation"},
+  {"from_year": 2011, "until": 2011, "nations": ["Mexico", "Costa Rica"]},
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 12}
+ ],
+ "deal": [{"entries": [2, 12], "sort": "reputation"}, {"shuffle_each": 3}, {"pots": 3, "apart": ["confederation"], "most": {"conmebol": 4, "default": 1}}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 1],
+   "count": 3,
+   "size": 4,
+   "legs": 1,
+   "qualify": 2,
+   "best_thirds": 2,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "03/07", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 1, "tv": []},
+    {"date": "08/07", "year": 0, "weekday": "fri", "slot": "afternoon", "value": 1, "tv": []},
+    {"date": "12/07", "year": 0, "weekday": "tue", "slot": "afternoon", "value": 1, "tv": []}
+   ],
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "fri", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 64},
+     {"round": 1, "match": 0, "weekday": "wed", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 1, "match": 1, "weekday": "thu", "slot": "evening", "matches": 3, "value": 4096},
+     {"round": 2, "match": 0, "weekday": "sun", "slot": "evening", "matches": 3, "value": 128},
+     {"round": 2, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 256}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 128},
+     {"round": 0, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 256},
+     {"round": 1, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 1, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 64},
+     {"round": 2, "match": 0, "weekday": "wed", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 2, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 4096}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 512},
+     {"round": 0, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 1024},
+     {"round": 1, "match": 0, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 8192},
+     {"round": 1, "match": 1, "weekday": "fri", "slot": "evening", "matches": 3, "value": 16384},
+     {"round": 2, "match": 0, "weekday": "tue", "slot": "evening", "matches": 3, "value": 512},
+     {"round": 2, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 1024}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "decides": "title",
+   "tree": true,
+   "sides": ["table:1", "best:3:1", "table:2", "stage:1:2", "stage:0:1", "best:3:2", "stage:1:1", "stage:0:2"],
+   "rounds": [
+    {
+     "draw": {"date": "14/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "16/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 1,
+     "name": 120,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 64},
+      {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 128},
+      {"slot": 2, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 256},
+      {"slot": 3, "weekday": "sun", "time": "evening", "code": 3, "venue": 512},
+      {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "18/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "19/07", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 256},
+      {"slot": 1, "weekday": "wed", "time": "evening", "code": 3, "venue": 1024},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "21/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "21/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "23/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 256,
+     "name": 140,
+     "bits": [0, 515, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "variants": [
+    {
+     "from": 2007,
+     "until": 2007,
+     "rounds": [
+      {
+       "draw": {"date": "14/07", "year": 0, "weekday": "thu"},
+       "match": {"date": "16/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 1,
+       "name": 120,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 128},
+        {"slot": 2, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 256},
+        {"slot": 3, "weekday": "sun", "time": "evening", "code": 3, "venue": 512},
+        {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "18/07", "year": 0, "weekday": "mon"},
+       "match": {"date": "19/07", "year": 0, "weekday": "tue", "slot": "evening"},
+       "home": 1,
+       "name": 130,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 256},
+        {"slot": 1, "weekday": "wed", "time": "evening", "code": 3, "venue": 1024},
+        {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "21/07", "year": 0, "weekday": "thu"},
+       "match": {"date": "24/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "venue": {"stadium": "José Encarnación Romero", "aliases": ["José Pachencho Romero"], "town": "Maracaibo", "nation": "Venezuela", "capacity": 40800},
+       "name": 150,
+       "bits": [0, 515, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      },
+      {
+       "draw": {"date": "21/07", "year": 0, "weekday": "thu"},
+       "match": {"date": "23/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 256,
+       "name": 140,
+       "bits": [0, 515, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    {
+     "from": 2023,
+     "until": 2023,
+     "rounds": [
+      {
+       "draw": {"date": "14/07", "year": 0, "weekday": "thu"},
+       "match": {"date": "16/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 1,
+       "name": 120,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 128},
+        {"slot": 2, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 256},
+        {"slot": 3, "weekday": "sun", "time": "evening", "code": 3, "venue": 512},
+        {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "18/07", "year": 0, "weekday": "mon"},
+       "match": {"date": "19/07", "year": 0, "weekday": "tue", "slot": "evening"},
+       "home": 1,
+       "name": 130,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 256},
+        {"slot": 1, "weekday": "wed", "time": "evening", "code": 3, "venue": 1024},
+        {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "21/07", "year": 0, "weekday": "thu"},
+       "match": {"date": "24/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "venue": {"stadium": "Hard Rock Stadium", "town": "Miami", "nation": "United States", "capacity": 64767},
+       "name": 150,
+       "bits": [0, 515, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      },
+      {
+       "draw": {"date": "21/07", "year": 0, "weekday": "thu"},
+       "match": {"date": "23/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 256,
+       "name": 140,
+       "bits": [0, 515, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

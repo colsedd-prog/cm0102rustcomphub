@@ -1,0 +1,261 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "models",
+ "models": [
+  {
+   "id": "round_robin",
+   "name": {"pt": "Pontos corridos", "en": "Round robin"},
+   "about": {
+    "pt": "Todos contra todos, em um a quatro turnos. O primeiro da tabela é o campeão; os últimos caem.",
+    "en": "Everyone meets everyone, in one to four rounds. The first of the table is the champion; the last ones go down."
+   }
+  },
+  {
+   "id": "round_robin_playoffs",
+   "name": {"pt": "Pontos corridos com mata-mata do acesso ou da queda", "en": "Round robin with play-offs up or down"},
+   "about": {
+    "pt": "A tabela dá o campeão e as vagas diretas; outras vagas de subir, de cair ou nas copas europeias saem num mata-mata.",
+    "en": "The table gives the champion and the direct places; other places up, down or in Europe come from play-offs."
+   }
+  },
+  {
+   "id": "table_and_finals",
+   "name": {"pt": "Tabela e mata-mata pelo título", "en": "Table, then finals"},
+   "about": {
+    "pt": "Uma fase de pontos corridos, em um ou dois turnos, classifica para o mata-mata que dá o campeão.",
+    "en": "A round robin of one or two rounds gives the places in the knockout that decides the champion."
+   }
+  },
+  {
+   "id": "split_table",
+   "name": {"pt": "Tabela que se divide", "en": "Table that splits"},
+   "about": {
+    "pt": "Acabados os turnos, a tabela se divide em dois ou três grupos (título, meio, rebaixamento), e cada clube leva os pontos que tem.",
+    "en": "After the rounds, the table splits into two or three groups (title, middle, relegation), and each club keeps its points."
+   }
+  },
+  {
+   "id": "split_half_points",
+   "name": {"pt": "Tabela que se divide com metade dos pontos", "en": "Table that splits with half the points"},
+   "about": {
+    "pt": "Como a tabela que se divide, mas cada clube leva só a metade dos pontos.",
+    "en": "As the table that splits, but each club takes only half of its points."
+   }
+  },
+  {
+   "id": "two_champions",
+   "name": {"pt": "Apertura e Clausura", "en": "Two tournaments a year"},
+   "about": {
+    "pt": "Dois torneios por ano, cada um com o seu campeão. A soma dos dois decide quem cai e quem vai às copas.",
+    "en": "Two tournaments a year, each with its champion. The two added up decide who goes down and who goes to the cups."
+   }
+  },
+  {
+   "id": "two_tournaments_final",
+   "name": {"pt": "Apertura e Clausura com final", "en": "Two tournaments and a final"},
+   "about": {
+    "pt": "Os vencedores dos dois torneios do ano decidem o título, às vezes com o melhor da soma.",
+    "en": "The winners of the two tournaments of the year decide the title, sometimes with the best of the two added up."
+   }
+  },
+  {
+   "id": "groups_and_finals",
+   "name": {"pt": "Grupos e mata-mata", "en": "Groups, then a knockout"},
+   "about": {
+    "pt": "Os clubes jogam dentro do grupo; os melhores de cada um vão ao mata-mata.",
+    "en": "The clubs play inside their group; the best of each go to the knockout."
+   }
+  },
+  {
+   "id": "groups_then_groups",
+   "name": {"pt": "Duas fases de grupos", "en": "Two stages of groups"},
+   "about": {
+    "pt": "Uma primeira fase (tabela ou grupos), uma segunda em grupos menores e a final.",
+    "en": "A first stage (a table or groups), a second one in smaller groups and the final."
+   }
+  },
+  {
+   "id": "group_against_group",
+   "name": {"pt": "Um grupo contra o outro", "en": "One group against another"},
+   "about": {
+    "pt": "Cada clube só joga contra os dos outros grupos, e se classifica dentro do seu.",
+    "en": "Each club plays only the ones of the other groups, and is placed inside its own."
+   }
+  },
+  {
+   "id": "some_of_each_pot",
+   "name": {"pt": "Tantos adversários de cada pote", "en": "So many opponents of each pot"},
+   "about": {
+    "pt": "Uma tabela só, em que cada clube enfrenta um número certo de adversários de cada pote.",
+    "en": "One table, where each club meets a number of opponents of each pot."
+   }
+  },
+  {
+   "id": "parallel_divisions",
+   "name": {"pt": "Divisões paralelas", "en": "Parallel divisions"},
+   "about": {
+    "pt": "A divisão são vários grupos por região; sobem os primeiros, às vezes depois de um mata-mata entre eles.",
+    "en": "The division is several groups by region; the first ones go up, sometimes after play-offs among them."
+   }
+  },
+  {
+   "id": "conferences",
+   "name": {"pt": "Conferências", "en": "Conferences"},
+   "about": {
+    "pt": "Duas conferências, com jogos também entre elas, e os melhores de cada uma no mata-mata pelo título.",
+    "en": "Two conferences, with matches between them too, and the best of each in the knockout for the title."
+   }
+  },
+  {
+   "id": "cup_single",
+   "name": {"pt": "Copa em jogo único", "en": "Cup of single matches"},
+   "about": {
+    "pt": "Cada confronto é um jogo; no empate, prorrogação e pênaltis, ou só pênaltis.",
+    "en": "Each tie is one match; when level, extra time and penalties, or penalties alone."
+   }
+  },
+  {
+   "id": "cup_replays",
+   "name": {"pt": "Copa com jogo extra", "en": "Cup with replays"},
+   "about": {"pt": "O empate leva a outro jogo, no campo do adversário.", "en": "A draw leads to another match, at the other club's ground."}
+  },
+  {
+   "id": "cup_two_legs",
+   "name": {"pt": "Copa em ida e volta", "en": "Cup of two legs"},
+   "about": {
+    "pt": "Dois jogos por confronto, um em cada campo; a final pode ser um só.",
+    "en": "Two matches a tie, one at each ground; the final may be one alone."
+   }
+  },
+  {
+   "id": "cup_mixed",
+   "name": {"pt": "Copa com jogo único e ida e volta", "en": "Cup of single matches and two legs"},
+   "about": {
+    "pt": "As primeiras fases em jogo único e as últimas em ida e volta, ou o contrário.",
+    "en": "The first rounds in one match and the last ones in two legs, or the other way round."
+   }
+  },
+  {
+   "id": "cup_with_groups",
+   "name": {"pt": "Copa com fase de grupos", "en": "Cup with a group stage"},
+   "about": {"pt": "Grupos no começo e mata-mata até a final.", "en": "Groups at the start and a knockout to the final."}
+  },
+  {
+   "id": "cup_groups_in_the_middle",
+   "name": {"pt": "Copa com grupos no meio", "en": "Cup with groups in the middle"},
+   "about": {
+    "pt": "Rodadas eliminatórias, uma fase de grupos ou de liga, e de novo mata-mata.",
+    "en": "Knockout rounds, a stage of groups or a table, and a knockout again."
+   }
+  },
+  {
+   "id": "super_cup",
+   "name": {"pt": "Supercopa em jogo único", "en": "Super cup of one match"},
+   "about": {"pt": "O campeão da liga contra o da copa, num jogo.", "en": "The champion of the league against the winner of the cup, in one match."}
+  },
+  {
+   "id": "super_cup_two_legs",
+   "name": {"pt": "Supercopa em ida e volta", "en": "Super cup of two legs"},
+   "about": {"pt": "O campeão da liga contra o da copa, em dois jogos.", "en": "The champion of the league against the winner of the cup, in two matches."}
+  },
+  {
+   "id": "super_cup_four",
+   "name": {"pt": "Supercopa de quatro clubes", "en": "Super cup of four clubs"},
+   "about": {
+    "pt": "Campeões e vices em duas semifinais e uma final, em poucos dias.",
+    "en": "Champions and runners-up in two semi-finals and a final, in a few days."
+   }
+  },
+  {
+   "id": "continental_two_group_stages",
+   "name": {"pt": "Continental com duas fases de grupos", "en": "Continental cup with two group stages"},
+   "about": {
+    "pt": "Eliminatórias, 32 clubes em oito grupos, 16 em quatro, e das quartas à final.",
+    "en": "Qualifying rounds, 32 clubs in eight groups, 16 in four, and from the quarter-finals to the final."
+   }
+  },
+  {
+   "id": "continental_groups",
+   "name": {"pt": "Continental de grupos", "en": "Continental cup of groups"},
+   "about": {
+    "pt": "Eliminatórias, 32 clubes (ou 48) em grupos de quatro, e mata-mata das oitavas à final.",
+    "en": "Qualifying rounds, 32 clubs (or 48) in groups of four, and a knockout from the round of 16 to the final."
+   }
+  },
+  {
+   "id": "continental_league_phase",
+   "name": {"pt": "Continental com fase de liga", "en": "Continental cup with a league phase"},
+   "about": {
+    "pt": "Uma tabela só, em que cada clube enfrenta seis ou oito adversários sorteados dos potes; os primeiros vão às oitavas e os do meio jogam uma repescagem.",
+    "en": "One table, where each club meets six or eight opponents drawn from the pots; the first go to the round of 16 and the middle ones to a play-off."
+   }
+  },
+  {
+   "id": "continental_groups_of_five",
+   "name": {"pt": "Continental de grupos de cinco", "en": "Continental cup of groups of five"},
+   "about": {
+    "pt": "Grupos de cinco clubes em turno único, dois jogos em casa e dois fora; três passam.",
+    "en": "Groups of five clubs that meet once, two matches at home and two away; three go on."
+   }
+  },
+  {
+   "id": "continental_knockout",
+   "name": {"pt": "Continental em mata-mata", "en": "Continental knockout"},
+   "about": {"pt": "Mata-mata do começo ao fim, em ida e volta.", "en": "A knockout from start to end, in two legs."}
+  },
+  {
+   "id": "world_cup_of_clubs",
+   "name": {"pt": "Mundial de clubes", "en": "World cup of clubs"},
+   "about": {
+    "pt": "Os campeões dos continentes num torneio curto ou num jogo só.",
+    "en": "The champions of the continents in a short tournament or in one match."
+   }
+  },
+  {
+   "id": "finals_groups",
+   "name": {"pt": "Fase final de seleções", "en": "Finals of national teams"},
+   "about": {
+    "pt": "Grupos de quatro seleções no país-sede; os dois primeiros vão ao mata-mata.",
+    "en": "Groups of four national teams in the host country; the first two go to the knockout."
+   }
+  },
+  {
+   "id": "finals_best_thirds",
+   "name": {"pt": "Fase final com os melhores terceiros", "en": "Finals with the best third places"},
+   "about": {
+    "pt": "Seis ou doze grupos de quatro; passam os dois primeiros e os melhores terceiros.",
+    "en": "Six or twelve groups of four; the first two and the best third places go on."
+   }
+  },
+  {
+   "id": "qualifying_groups",
+   "name": {"pt": "Eliminatórias em grupos", "en": "Qualifying in groups"},
+   "about": {
+    "pt": "Grupos em ida e volta; os primeiros vão à fase final e outros, à repescagem.",
+    "en": "Groups that meet twice; the first ones go to the finals and others to the play-offs."
+   }
+  },
+  {
+   "id": "qualifying_table",
+   "name": {"pt": "Eliminatórias em tabela única", "en": "Qualifying in one table"},
+   "about": {"pt": "Todas as seleções numa tabela, em ida e volta.", "en": "All the national teams in one table, home and away."}
+  },
+  {
+   "id": "qualifying_stages",
+   "name": {"pt": "Eliminatórias em várias fases", "en": "Qualifying in several stages"},
+   "about": {
+    "pt": "Mata-mata das mais fracas, grupos, outra fase de grupos e repescagem.",
+    "en": "A knockout of the weakest, groups, another stage of groups and play-offs."
+   }
+  },
+  {
+   "id": "nations_league",
+   "name": {"pt": "Liga das Nações", "en": "Nations League"},
+   "about": {
+    "pt": "Seleções em níveis, com acesso e queda entre uma edição e outra; os primeiros do nível de cima decidem o título.",
+    "en": "National teams in levels, with promotion and relegation from one edition to the next; the first of the top level decide the title."
+   }
+  }
+ ]
+}

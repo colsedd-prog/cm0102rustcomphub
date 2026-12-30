@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ecu_super_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Ecuadorian Super Cup", "db_aliases": ["Supercopa Ecuador", "Supercopa de Ecuador"], "nation": "ecu", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "Ecuadorian Super Cup", "short_name": "Supercopa Ecuador", "abbreviation": "ESC", "reputation": 7},
+ "about": {
+  "pt": "O campeão da Serie A e o da Copa Ecuador do ano anterior se enfrentam num jogo, em campo neutro. Se foi o mesmo clube, entra o vice da copa. Empate vai direto aos pênaltis. Não tem data fixa: a de 2026 foi em maio.",
+  "en": "The champion of the Serie A and the winner of the Copa Ecuador of the year before meet in one match, on a neutral ground. If they are the same club, the runner-up of the cup takes part. A draw goes straight to penalties. It has no fixed date: that of 2026 was in May.",
+  "model": "super_cup",
+  "regulation": "Supercopa Ecuador 2026 (FEF).",
+  "not_as_real": [
+   {"pt": "A sede muda a cada ano: aqui é sempre a de 2026, em Quito.", "en": "The venue changes every year: here it is always the 2026 one, in Quito."},
+   {
+    "pt": "Na primeira temporada da carreira não há campeões: entram os dois clubes de maior reputação.",
+    "en": "In the first season of the career there are no champions: the two clubs of highest reputation enter."
+   },
+   {"pt": "Não achei os prêmios: o fundo é pequeno.", "en": "I did not find the prize money: the fund is small."}
+  ]
+ },
+ "class": {"type": "cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 35000},
+ "dates": {"start": "13/05", "end": "13/05"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "04/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "venue": {"stadium": "Gonzalo Pozo Ripalda", "aliases": ["Estadio Gonzalo Pozo Ripalda"], "town": "Quito", "capacity": 21689},
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ecu_serie_a", "winner": true},
+  {"from": "ecu_cup", "winner": true, "fallback": "ecu_serie_a"},
+  {"if_same_club": {"from": "ecu_cup", "runner_up": true}},
+  {"from": "ecu_serie_a", "order": "reputation", "fill_to": 2}
+ ]
+}

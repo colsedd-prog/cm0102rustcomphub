@@ -1,0 +1,396 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "gre_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "greek cup",
+  "nation": "gre",
+  "roles": [
+   "nation.main_cup"
+  ]
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 32,
+  "discipline_name": "greece",
+  "importance": 12,
+  "stages": 11,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 44,
+  "prize_fund": 600000
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "head_to_head",
+    "goal_difference",
+    "goals_for"
+   ],
+   "qualify": 2,
+   "match_category": 4,
+   "bits": 40,
+   "note": "one meeting, though there are 6 match days (gre_cup_set_up_rules)",
+   "label_base": 1001,
+   "progress_codes": {
+    "current": {
+     "1": 17,
+     "2": 17,
+     "3": 21,
+     "4": 30
+    },
+    "best": {
+     "3": 21,
+     "4": 30
+    },
+    "worst": {
+     "3": 21,
+     "4": 30
+    }
+   },
+   "rounds": [
+    {
+     "date": "11/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "18/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "22/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "25/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "29/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "08/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "count": 11,
+   "size": 4,
+   "stage": [
+    -1,
+    9
+   ]
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "16/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "15/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      12,
+      6,
+      12,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "16/12",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "13/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      10,
+      12
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "14/01",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "24/02",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "08/03",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "05/04",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "20/04",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "10/05",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "sides": [
+    "table:2",
+    "stage:0:2",
+    "stage:1:2",
+    "stage:2:2",
+    "stage:3:2",
+    "stage:4:2",
+    "stage:5:2",
+    "stage:6:2",
+    "stage:7:2",
+    "stage:8:2",
+    "stage:9:2",
+    "table:1",
+    "stage:0:1",
+    "stage:1:1",
+    "stage:2:1",
+    "stage:3:1",
+    "stage:4:1",
+    "stage:5:1",
+    "stage:6:1",
+    "stage:7:1",
+    "stage:8:1",
+    "stage:9:1"
+   ],
+   "note": "the original shuffles the 11 winners before the draw",
+   "first_round": "draw",
+   "stage": 10
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "db": "greek lower division"
+   },
+   "read": 100,
+   "count": 16,
+   "order": "reputation",
+   "shuffle_best": true
+  },
+  {
+   "from": "gre_second"
+  },
+  {
+   "from": "gre_prm"
+  }
+ ],
+ "deal": [
+  {
+   "pots": 11
+  }
+ ],
+ "exe": {
+  "vtable": "0x96b4b4",
+  "id": "0x9cf878",
+  "key": "KEY_CLUB_COMP_GREEK_CUP",
+  "constructor": "0x5e88a0",
+  "routines": {
+   "collect_entrants": "0x5e9a80",
+   "create_schedule": "0x5e8bf0",
+   "create_table": "0x5e9260",
+   "create_group_stage": "0x5e9650",
+   "constructor": "0x5e88a0",
+   "create_knockout_stage": "0x5e9850",
+   "set_up_rules": "0x5e9350",
+   "start_new_season": "0x5e93f0",
+   "set_predicted_positions": "0x5ea060",
+   "advance_stage": "0x5e95c0",
+   "load_extra_data": "0x5e9df0",
+   "save_extra_data": "0x5e9fb0",
+   "~GreCup": "0x5e8b10",
+   "scalar_deleting_destructor": "0x5e8af0",
+   "update_staff_records_for_status": "0x5e9ca0",
+   "set_club_progress": "0x5ea2d0",
+   "set_fixture_substitutes": "0x5ea3d0",
+   "build_fate_news_text": "0x5e9140"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "knockout_from_groups": "the 11 runners-up in order, then the 11 winners shuffled"
+ },
+ "status": [
+  "presets: option pack Greece restructuring (18 Greek third division clubs in the cup)",
+  "presets: option pack Greek Cup (the Greek Cup 2nd round over two legs)",
+  "presets: option pack Greek Cup fixtures reschedule (the Greek Cup's last rounds moved)",
+  "presets: option pack Greek Subs Increase (the Greek Cup: 9 named, 5 used)",
+  "presets: option pack All Tested 2023+ (the Greek Cup fixture bench 9 and 5)"
+ ]
+}

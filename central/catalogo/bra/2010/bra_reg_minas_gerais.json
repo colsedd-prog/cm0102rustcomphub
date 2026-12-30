@@ -1,0 +1,184 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_minas_gerais",
+ "label": "Campeonato Mineiro",
+ "about": {
+  "pt": "Doze clubes jogam uma vez entre si, em 11 rodadas, e os oito primeiros vão às quartas de final: 1º contra 8º, 2º contra 7º, 3º contra 6º e 4º contra 5º. Quartas, semifinais e final são em ida e volta, com o segundo jogo na casa de quem foi melhor na primeira fase. Na igualdade passa esse mesmo clube. Os dois últimos caem para o Módulo II.",
+  "en": "Twelve clubs meet once, in 11 rounds, and the first eight go to the quarter-finals: 1st against 8th, 2nd against 7th, 3rd against 6th and 4th against 5th. Quarter-finals, semi-finals and final have two legs, the second at the ground of the club that did better in the first stage. When level, that same club goes through. The last two go down to the Módulo II.",
+  "model": "table_and_finals",
+  "regulation": "Campeonato Mineiro 2010 (FMF)",
+  "not_as_real": [
+   {
+    "pt": "Não li o desempate do mata-mata: aqui passa quem foi melhor na primeira fase, como em São Paulo no mesmo ano.",
+    "en": "I did not read the knockout tie-breaker: here whoever did better in the first stage goes through, as in São Paulo in the same year."
+   },
+   {
+    "pt": "Não achei os critérios de desempate da tabela: são os de São Paulo no mesmo ano.",
+    "en": "I did not find the table's tie-breakers: they are those of São Paulo in the same year."
+   },
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 7 reservas e 3 trocas, o comum em 2010.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 7 substitutes and 3 substitutions, the norm in 2010."
+   },
+   {
+    "pt": "O dinheiro é o da base do jogo, de 2001: não achei o prêmio de 2010.",
+    "en": "The money is that of the game's database, from 2001: I did not find the 2010 prize money."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Minas Gerais State Championship",
+  "db_aliases": ["Campeonato Mineiro", "Campeonato Mineiro Módulo I"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": null, "format": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows"],
+  "promotion": {"direct": 8, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"division": "bra_reg_minas_gerais", "clubs": 12, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "24/01", "end": "02/05"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "24/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {
+    "date": "31/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "07/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "14/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "28/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "07/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {
+    "date": "14/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:8", "table:1", "table:7", "table:2", "table:6", "table:3", "table:5", "table:4"],
+   "seeds": [8, 1, 7, 2, 6, 3, 5, 4],
+   "rounds": [
+    {
+     "draw": {"date": "29/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "31/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "stage:0:4", "stage:0:2", "stage:0:3"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "05/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "19/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 350000, 100000]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_minas_gerais", {"db": "Brazilian Minas Gerais Lower Division"}]},
+ "records": {"qualified": [0, 120, 50]},
+ "modes_params": {
+  "progress_codes": {"best": {"2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1, "8": 1}, "worst": {"1": 5, "2": 5, "3": 5, "4": 5, "6": 5, "7": 5, "8": 5}}
+ },
+ "variants": [],
+ "presets": []
+}

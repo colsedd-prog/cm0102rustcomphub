@@ -1,0 +1,160 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_chal_cup",
+ "label": "Scottish Challenge Cup",
+ "about": {
+  "pt": "Quarenta times numa tabela só: os da League One, os da League Two, dez times B da Premiership e dez convidados da Highland e das Lowland Leagues, em quatro potes. Cada um faz seis jogos, dois contra cada um dos outros três potes, e os times B jogam sempre fora. Passam os 22 primeiros. Os dez da Championship entram na fase de 32, como cabeças de chave ao lado dos seis primeiros da tabela, e daí em diante tudo é em jogo único.",
+  "en": "Forty teams in one table: those of League One, those of League Two, ten B teams of the Premiership and ten guests from the Highland and the Lowland Leagues, in four pots. Each plays six matches, two against each of the other three pots, and the B teams are always away. The first 22 go through. The ten of the Championship come in at the round of 32, seeded with the first six of the table, and from there on every tie is a single match.",
+  "model": "some_of_each_pot",
+  "regulation": {"pt": "KDM Evolution Trophy, temporada 2026/27", "en": "KDM Evolution Trophy, 2026/27 season"},
+  "prize_real": {
+   "pt": "Campeão £150.000; vice £100.000; semifinal £75.000; quartas £50.000; oitavas £40.000; fase de 32 £30.000; eliminado na tabela £15.000 a £18.500",
+   "en": "Champion £150,000; runner-up £100,000; semi-final £75,000; quarter-final £50,000; round of 16 £40,000; round of 32 £30,000; eliminated in the table £15,000 to £18,500"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os dez times B são sempre os da edição de 2026/27, seja qual for a Premiership da temporada. Numa base sem eles, entram no lugar mais clubes da Highland e das Lowland Leagues, também sempre fora.",
+    "en": "The ten second teams are always those of the 2026/27 edition, whatever the season's Premiership. In a database without them, more clubs from the Highland and Lowland Leagues enter in their place, also always from outside."
+   },
+   {
+    "pt": "Os jogos da tabela são sorteados sem olhar a região dos clubes; no real são agrupados por região.",
+    "en": "The matches in the table are drawn without looking at the clubs' region; in reality they are grouped by region."
+   },
+   {
+    "pt": "O banco e as substituições desta copa não foram confirmados: são os da SPFL.",
+    "en": "The bench and substitutions of this cup were not confirmed: they are those of the SPFL."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Scottish League Challenge Cup", "db_aliases": ["Scottish Challenge Cup"], "nation": "sco", "roles": []},
+ "new_competition": {"name": "Scottish Challenge Cup", "short_name": "Challenge Cup", "abbreviation": "LCC"},
+ "class": {"type": "group_cup", "modes": {}},
+ "constructor": {"discipline": 25, "importance": 20, "stages": 1},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 50, "prize_fund": 200000},
+ "dates": {"start": "11/08", "end": "04/04"},
+ "generator": {"weekdays": ["tue", "wed"], "midweek": []},
+ "stages": [
+  {
+   "type": "groups",
+   "name": "league",
+   "stage": -1,
+   "count": 1,
+   "size": 40,
+   "legs": 1,
+   "games_per_club": 6,
+   "opponents": {"pots": 4, "matrix": [[0, 2, 2, 2], [2, 0, 2, 2], [2, 2, 0, 2], [2, 2, 2, 0]], "guests": 10},
+   "labels": {"stage": {"pt": "Fase de liga", "en": "League phase"}, "gender": "f"},
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "wins", "fewest_cards", "lots"],
+   "qualify": 22,
+   "match_category": 4,
+   "bits": 40,
+   "rounds": [
+    {"date": "11/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "25/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "08/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "22/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "sides": [
+    "entrant:41", "entrant:42", "entrant:43", "entrant:44", "entrant:45", "entrant:46", "entrant:47", "entrant:48", "entrant:49", "entrant:50", "table:1",
+    "table:2", "table:3", "table:4", "table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11", "table:12", "table:13", "table:14",
+    "table:15", "table:16", "table:17", "table:18", "table:19", "table:20", "table:21", "table:22"
+   ],
+   "seeds": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+   "first_round": "draw",
+   "prize_fund": 200000,
+   "rounds": [
+    {
+     "draw": {"date": "14/10", "year": 0, "weekday": "wed"},
+     "match": {"date": "03/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1025, 0],
+     "match_category": 4,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "12/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "09/02", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "28/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "sco_second"},
+  {"from": "sco_third"},
+  {"from": "sco_highland", "exclude": "b_teams", "order": "position", "count": 4},
+  {"from": ["sco_lowland", "sco_lowland_west"], "exclude": "b_teams", "order": "position", "count": 6},
+  {
+   "clubs": [
+    "Aberdeen B",
+    {"name": "Celtic B", "aliases": ["Glasgow Celtic B"]},
+    "Dundee B",
+    "Dundee United B",
+    {"name": "Heart of Midlothian B", "aliases": ["Hearts B"]},
+    "Hibernian B",
+    "Kilmarnock B",
+    "Motherwell B",
+    {"name": "Rangers B", "aliases": ["Glasgow Rangers B"]},
+    {"name": "St. Mirren B", "aliases": ["St Mirren B"]}
+   ]
+  },
+  {"from": ["sco_highland", "sco_lowland", "sco_lowland_west"], "exclude": "b_teams", "order": "position", "fill_to": 40},
+  {"from": "sco_first"}
+ ],
+ "variants": []
+}

@@ -1,0 +1,89 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "nir",
+ "label": "Irlanda do Norte",
+ "about": {
+  "pt": "As regras da Irlanda do Norte de 2026/27: a Premiership, a Championship com 16 clubes e a nova NCL Premier, as três com a tabela dividida no fim, a Copa da Irlanda, a Copa da Liga e a Charity Shield. As janelas de transferência são duas, no verão e em janeiro, e não há limite de estrangeiros. Já se joga aos domingos.",
+  "en": "The rules of Northern Ireland in 2026/27: the Premiership, the Championship with 16 clubs and the new NCL Premier, the three with a table that splits at the end, the Irish Cup, the League Cup and the Charity Shield. There are two transfer windows, in the summer and in January, and no limit of foreigners. Matches on Sundays are allowed now.",
+  "model": "split_table",
+  "regulation": {"pt": "Temporada 2026/27", "en": "Season 2026/27"},
+  "not_as_real": [{"pt": "Os cartões e as suspensões são os do jogo original.", "en": "Cards and suspensions are those of the original game."}]
+ },
+ "identity": {"db": "Northern Ireland", "continent": "europe"},
+ "roles": {"top_league": "nir_prm", "main_cup": "nir_cup", "league_cup": "nir_lge_cup", "super_cup": "nir_charity"},
+ "competitions": [{"id": "nir_prm"}, {"id": "nir_first"}, {"id": "nir_second"}, {"id": "nir_cup"}, {"id": "nir_lge_cup"}, {"id": "nir_charity"}],
+ "menu": ["nir_prm", "nir_first", "nir_second", "-", "nir_cup", "nir_lge_cup", "nir_charity"],
+ "season": {
+  "start": "01/08",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "15/05",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "01/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "15/05",
+   "end_next_year": false,
+   "end_weekday": "sat",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "15/06", "close": "01/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "01/01", "close": "01/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "month_plus_3_clamped",
+  "free_transfer": true,
+  "work_permit": "db_region_uk_and_ireland",
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "listed", "competitions": ["nir_cup", "nir_lge_cup", {"db": "Northern Irish Gold Cup"}], "code": 1},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_foreign": ["eng", "sco", "wel", "nir", "ire"],
+  "naturalisation": {"years": 5, "eu_too": false, "country_of": "club"}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "northern_ireland",
+   "rule_set": 36,
+   "scale": 5,
+   "slot": "league",
+   "rules": {"league": 36, "cup": 255, "continental": 1},
+   "mode": "points",
+   "params": {
+    "booking_points": 4,
+    "when": "highest_crossed",
+    "bans": [{"at": 20, "matches": 1}, {"at": 32, "matches": 2}, {"at": 42, "matches": 4}, {"at": 51, "matches": 6, "take_off": "all"}],
+    "then": null,
+    "amount": "at_ban",
+    "starts": {"from_today": "mon"},
+    "red": {"matches": 1, "offence_ban": null, "points": {"by_bookings": [0, 12, 0]}},
+    "reason_of_both": "count",
+    "new_season": "clear_points",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true}
+}

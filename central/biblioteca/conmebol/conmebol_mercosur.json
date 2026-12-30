@@ -1,0 +1,423 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_mercosur",
+ "source": "3.9.68",
+ "identity": {
+  "db": "South American Copa Mercosur",
+  "nation": null,
+  "confederation": "conmebol",
+  "roles": [
+   "mercosur"
+  ]
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {
+   "draw": "open"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 246,
+  "discipline": 2,
+  "importance": 15,
+  "stages": 5,
+  "discipline_body": "RbSouthAmerica"
+ },
+ "rules": {
+  "points_win": 3,
+  "subs": 3,
+  "legs": 2,
+  "club_type": 2,
+  "points_draw": 1,
+  "match_category": 7,
+  "promotion": {
+   "direct": 1,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "league_above": null,
+  "league_below": null,
+  "bench": 7,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "start": {
+   "date": "15/06",
+   "weekday": null
+  },
+  "bits": 40
+ },
+ "table": {
+  "clubs": 20,
+  "prize_fund": 2000000
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_south_american_club_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    3
+   ],
+   "count": 5,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 1,
+   "best_runners_up": 3,
+   "draw": "open",
+   "label_base": 1001,
+   "rounds": [
+    {
+     "date": "29/07",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "19/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "02/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "16/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "30/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "14/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 4,
+   "sides": [
+    "table:1",
+    "stage:0:1",
+    "stage:1:1",
+    "stage:2:1",
+    "stage:3:1",
+    "best:2:1",
+    "best:2:2",
+    "best:2:3"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {
+      "date": "15/10",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "28/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      4,
+      1
+     ],
+     "match_category": 8,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      3
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "05/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "11/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      4,
+      1
+     ],
+     "match_category": 8,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      3
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "19/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "02/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      8192,
+      8192,
+      3
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      2000000,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    {
+     "name": "River Plate"
+    },
+    {
+     "name": "Boca Juniors"
+    },
+    {
+     "name": "Independiente"
+    },
+    {
+     "name": "San Lorenzo de Almagro"
+    },
+    {
+     "name": "Vélez Sarsfield"
+    },
+    {
+     "name": "Cruzeiro Esporte Clube"
+    },
+    {
+     "name": "São Paulo Futebol Clube"
+    },
+    {
+     "name": "Sociedade Esportiva Palmeiras"
+    },
+    {
+     "name": "Sport Club Corinthians Paulista"
+    },
+    {
+     "name": "Clube de Regatas Flamengo",
+     "aliases": [
+      "Clube de Regatas do Flamengo"
+     ]
+    },
+    {
+     "name": "Rosario Central"
+    },
+    {
+     "name": "Clube de Regatas Vasco da Gama"
+    },
+    {
+     "name": "Club Social y Deportivo Colo Colo"
+    },
+    {
+     "name": "Univ.de Chile",
+     "aliases": [
+      "Univ. de Chile",
+      "Corporación de Fútbol de la Universidad de Chile",
+      "Club de Fútbol de la Universidad de Chile"
+     ]
+    },
+    {
+     "name": "Univ.Catolica",
+     "aliases": [
+      "Universidad Catolica",
+      "Club Deportivo Universidad Católica"
+     ]
+    },
+    {
+     "name": "Club Atlético Peñarol",
+     "aliases": [
+      "Penarol"
+     ]
+    },
+    {
+     "name": "Club Nacional de Fútbol",
+     "aliases": [
+      "Nacional Montevideo"
+     ]
+    },
+    {
+     "name": "Olimpia",
+     "aliases": [
+      "Club Olimpia"
+     ]
+    },
+    {
+     "name": "Cerro Porteño",
+     "aliases": [
+      "Club Cerro Porteño"
+     ]
+    },
+    {
+     "name": "Gremio Foot Ball Porto Alegre",
+     "aliases": [
+      "Grêmio Foot Ball Porto-Alegrense",
+      "Grêmio Foot-Ball Porto-Alegrense"
+     ]
+    }
+   ],
+   "source": "motor/comp/conmebol_seeding.rs"
+  }
+ ],
+ "dates": {
+  "setup": "15/06"
+ },
+ "deal": [
+  {
+   "shuffle": true
+  }
+ ],
+ "exe": {
+  "id": "0x9cf698",
+  "key": "KEY_CLUB_COMP_SOUTH_AMERICAN_COPA_MERCOSUR",
+  "class": "ConmebolMerc",
+  "constructor": "0x4c46c0",
+  "source_file": "motor/comp/eurocomp/conmebol_merc.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "update_for_date": "0x4c5c90",
+   "create_first_group_table": "0x4c4e60",
+   "create_group_stage": "0x4c51d0",
+   "create_schedule": "0x4c4930",
+   "select_invited_clubs": "0x4c5850",
+   "advance_stage": "0x4c5140",
+   "update_staff_records_for_status": "0x4c5960",
+   "create_quarter_final_stage": "0x4c53d0",
+   "set_predicted_positions": "0x4c5a90",
+   "start_new_season": "0x4c5040",
+   "ConmebolMerc": "0x4c46c0",
+   "set_up_rules": "0x4c4f50",
+   "~ConmebolMerc": "0x4c4870",
+   "scalar_deleting_destructor": "0x4c4850",
+   "build_fate_news_text": "0x4c4d40",
+   "set_club_progress": "0x4c5ee0"
+  },
+  "sources": [
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/conmebol_merc.rs",
+   "motor/comp/eurocomp/conmebol_merc.rs",
+   "motor/comp/eurocomp/conmebol_merc.rs",
+   "motor/comp/eurocomp/conmebol_merc.rs",
+   "motor/comp/eurocomp/conmebol_merc.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "conmebol_merc_knockout_dates",
+   "label": "saturn_v7 / pack_* (one-match final)",
+   "rule": "knockout_dates",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "presets: Saturn v3 \"Copa Sudamericana\" tie rules",
+  "presets: the patch values of conmebol_merc_knockout_dates"
+ ]
+}

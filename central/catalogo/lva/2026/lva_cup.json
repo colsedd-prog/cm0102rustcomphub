@@ -1,0 +1,118 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "lva_cup",
+ "engine": "data",
+ "identity": {"db": "Latvian Cup", "nation": "lva"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Mata-mata em jogo único com cerca de cinquenta clubes, disputado dentro do ano civil.",
+  "en": "Single-elimination knockout with about fifty clubs, played inside the calendar year.",
+  "model": "cup_single",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 30/03 a 14/11.", "en": "The dates were not found: here they run from 30/03 to 14/11."},
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Latvian Cup", "short_name": "Latvian Cup", "abbreviation": "LC", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 50, "prize_fund": 15000},
+ "dates": {"start": "30/03", "end": "14/11"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "26/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [36, 18, 36, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 14, 36],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "lva_first", "round": 2, "class": 4},
+  {"from": "lva_second", "order": "last_season", "count": 4, "round": 2, "class": 3},
+  {"from": "lva_second", "round": 1, "class": 3},
+  {"from": "lva_third", "round": 1, "class": 2},
+  {"from": {"nation": "lva", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 10, "round": 1, "class": 1}
+ ]
+}

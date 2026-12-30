@@ -1,0 +1,283 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_munster_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Irish Munster Senior Cup",
+  "nation": "ire",
+  "roles": []
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 16,
+  "discipline_name": "ireland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 20,
+  "prize_fund": 100000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "01/08",
+      "year": 0,
+      "weekday": "tue"
+     },
+     "match": {
+      "date": "23/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      16,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "25/08",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "18/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      20
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "20/10",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "17/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      4,
+      16
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "19/01",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "14/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "15/03",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "09/05",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "afternoon"
+     },
+     "home": 512,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "db": "Irish Munster Senior League"
+   },
+   "read": 40,
+   "count": 16,
+   "order": "reputation",
+   "shuffle_best": true
+  },
+  {
+   "from": [
+    "ire_prm",
+    "ire_first"
+   ],
+   "round": 3,
+   "clubs": [
+    {
+     "name": "Cobh Ramblers"
+    },
+    {
+     "name": "Cork City"
+    },
+    {
+     "name": "Limerick F.C.",
+     "aliases": [
+      "Limerick"
+     ]
+    },
+    {
+     "name": "Waterford United"
+    }
+   ]
+  }
+ ],
+ "exe": {
+  "vtable": "0x96bed4",
+  "id": "0x9cf9f0",
+  "key": "KEY_CLUB_COMP_IRISH_MUNSTER_SENIOR_CUP",
+  "constructor": "0x6387a0",
+  "routines": {
+   "create_round_table": "0x638a60",
+   "collect_entrants": "0x638e30",
+   "start_new_season": "0x6390d0",
+   "constructor": "0x6387a0",
+   "~IreMunsterCup": "0x638990",
+   "scalar_deleting_destructor": "0x638970"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack Ireland - Russia swap (the Munster Senior Cup from February to June)",
+  "presets: option pack Irish Munster Senior Cup fix (a Munster club found by the pack's name)",
+  "presets: option pack ReplaceLimerickWithTreaty (Treaty United in the Munster Senior Cup)",
+  "presets: option pack Irish Munster Senior Cup fix (Galway United FC in the place of Limerick F.C.)"
+ ]
+}

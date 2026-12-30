@@ -1,0 +1,115 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_pi_b",
+ "label": "Campeonato Piauiense Série B",
+ "about": {
+  "pt": "Segunda divisão do Piauí, de setembro a outubro. Seis clubes se enfrentam uma vez, em cinco rodadas, e os quatro primeiros vão às semifinais. Semifinais e final são em ida e volta, com o segundo jogo na casa do melhor colocado e pênaltis na igualdade. Os dois finalistas sobem, e ninguém cai.",
+  "en": "The second level in Piauí, from September to October. Six clubs meet once, in five rounds, and the first four go to the semi-finals. Semi-finals and final have two legs, the second at the ground of the better placed, with penalties when level. Both finalists go up, and nobody goes down.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Piauiense Série B 2026 (FFP), arts. 7 a 22",
+   "en": "Regulamento do Campeonato Piauiense Série B 2026 (FFP), arts. 7 to 22"
+  },
+  "not_as_real": [
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 11. As 5 trocas não foram lidas no regulamento.",
+    "en": "The bench has 9 substitutes, the game's maximum; the rule allows 11. The 5 substitutions were not read in the regulations."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Piauí Série B",
+  "db_aliases": ["Campeonato Piauiense Série B", "Campeonato Piauiense Segunda Divisão", "Brazilian Campeonato Piauiense Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_pi_piauiense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_pi_piauiense",
+  "league_below": null
+ },
+ "table": {"division": "bra_pi_b", "clubs": 6, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "05/09", "end": "17/10"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "27/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "30/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "05/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 6000, 3000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Piauí Série B", "short_name": "Piauí Série B", "abbreviation": "PI2", "reputation": 3}
+}

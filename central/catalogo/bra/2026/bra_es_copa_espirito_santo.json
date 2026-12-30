@@ -1,0 +1,117 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_es_copa_espirito_santo",
+ "label": "Copa Espírito Santo",
+ "about": {
+  "pt": "Copa dos clubes das duas divisões do Espírito Santo. Em 2026 nove clubes jogaram uma vez entre si, numa tabela só, com uma folga por rodada. Os quatro primeiros vão às semifinais, em ida e volta, com o segundo jogo na casa do mais bem colocado. A final é um jogo só, no estádio Kleber Andrade, em Cariacica. A igualdade vai aos pênaltis. O campeão ganha vaga na Série D, e o vice, numa copa regional.",
+  "en": "A cup of the clubs of the two divisions of Espírito Santo. In 2026 nine clubs met once, in one table, with one club resting in each round. The first four go to the semi-finals, over two legs, the second at the ground of the better placed. The final is one match, at the Kleber Andrade in Cariacica. A level tie goes to penalties. The winner gets a place in Série D, and the runner-up in a regional cup.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "Regulamento da Copa Espírito Santo 2026 (FES), arts. 4 a 45", "en": "Regulamento da Copa Espírito Santo 2026 (FES), arts. 4 to 45"},
+  "not_as_real": [
+   {
+    "pt": "Quem quer se inscreve; aqui entram os nove de maior reputação do estado fora das divisões nacionais.",
+    "en": "Anyone who wants can enter; here the nine highest-reputation clubs of the state outside the national divisions take part."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {"pt": "A copa não paga prêmio aqui: não achei nenhum valor.", "en": "The cup pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Espírito Santo", "db_aliases": ["Copa ES", "Copa Espírito Santo de Futebol", "Brazilian Copa Espirito Santo"], "nation": "bra", "roles": []},
+ "new_competition": {"name": "Copa Espírito Santo", "short_name": "Copa Espírito Santo", "abbreviation": "CES", "reputation": 4},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "needs": ["bra_es_b"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 2},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 9, "prize_fund": 0},
+ "dates": {"start": "11/04", "end": "01/07"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "entrants": [
+  {
+   "from": {"nation": "bra", "divisions": {"not": ["bra_nat_first", "bra_nat_second", "bra_nat_third", "bra_nat_fourth"]}},
+   "section": ["bra_es_capixaba", "bra_es_b"],
+   "order": "reputation",
+   "count": 9
+  },
+  {"from": {"nation": "bra"}, "section": ["bra_es_capixaba", "bra_es_b"], "order": "reputation", "fill_to": 9}
+ ],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 9,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 4,
+   "bits": 40,
+   "label": 1074,
+   "rounds": [
+    {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "08/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "22/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "venue": {
+      "stadium": "Kleber Andrade",
+      "aliases": ["Kléber Andrade", "Estádio Kleber Andrade", "Estádio Estadual Kleber José de Andrade"],
+      "town": "Cariacica",
+      "capacity": 21152
+     },
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

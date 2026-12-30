@@ -1,0 +1,194 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_supercopa",
+ "source": "CONMEBOL, 1997",
+ "engine": "data",
+ "about": {
+  "pt": "A copa dos clubes que já tinham ganhado a Libertadores, jogada de 1988 a 1997. Este arquivo é o da última edição, com 17 clubes. De junho a julho, Vasco, Peñarol e Nacional fazem um triangular em turno e returno, e passam dois. Os 16 formam quatro grupos de quatro, também em turno e returno, e só o primeiro de cada um vai às semifinais. Semifinais e final são em ida e volta, com pênaltis no empate, sem gol fora. No ano seguinte a Mercosul tomou o lugar dela.",
+  "en": "The cup of the clubs that had already won the Libertadores, played from 1988 to 1997. This file is of its last edition, with 17 clubs. From June to July, Vasco, Peñarol and Nacional play a group of three, home and away, and two go through. The 16 make four groups of four, home and away too, and only the first of each goes to the semi-finals. Semi-finals and final are two legs, with penalties when level and no away goals. In the next year the Mercosur took its place.",
+  "model": "continental_groups",
+  "regulation": "Supercopa Libertadores 1997",
+  "prize_real": {"pt": "Os valores não foram achados: os daqui são estimados.", "en": "The amounts were not found: the ones here are estimated."},
+  "not_as_real": [
+   {
+    "pt": "Quem ganha a Libertadores durante a carreira não entra: a lista é a de 1997, com o Vasco, campeão sul-americano de 1948.",
+    "en": "Whoever wins the Libertadores during the career does not enter: the list is that of 1997, with Vasco, South American champion of 1948."
+   },
+   {
+    "pt": "O último de cada grupo perderia o lugar na edição seguinte: aqui joga sempre.",
+    "en": "The last of each group would lose its place in the next edition: here it always plays."
+   },
+   {
+    "pt": "Os grupos são sorteados por potes, com um argentino e um brasileiro em cada um; os de 1997 eram outros, também com até dois do mesmo país.",
+    "en": "The groups are drawn by pots, with one Argentine and one Brazilian club in each; those of 1997 were different, with up to two from the same country as well."
+   },
+   {
+    "pt": "Quem decide em casa nas semifinais e na final é quem fez mais pontos: a regra não foi achada.",
+    "en": "Whoever decides at home in the semi-finals and the final is the one with more points: the rule was not found."
+   },
+   {
+    "pt": "O banco de cinco reservas e as três trocas são os da época, não do regulamento, que não foi lido.",
+    "en": "The bench of five substitutes and the three changes are those of the time, not from the regulations, which were not read."
+   }
+  ]
+ },
+ "identity": {
+  "db": "South American Super Cup",
+  "db_aliases": ["Supercopa Libertadores", "Supercopa Sudamericana"],
+  "confederation": "conmebol",
+  "roles": [],
+  "tier": 2
+ },
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 15, "stages": 5},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "one_per_match",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "match_category": 7, "bench": 5, "subs": 3},
+ "table": {"clubs": 17, "prize_fund": 0},
+ "dates": {"setup": "01/06", "start": "10/06", "end": "17/12"},
+ "entrants": [
+  {
+   "clubs": [
+    "Clube de Regatas Vasco da Gama",
+    {"name": "Club Atlético Peñarol", "aliases": ["Penarol"]},
+    {"name": "Club Nacional de Fútbol", "aliases": ["Nacional Montevideo"]}
+   ]
+  },
+  {"from": {"nation": ["Uruguay", "Brazil"]}, "order": "reputation", "fill_to": 3},
+  {"clubs": ["Boca Juniors", "River Plate", "Independiente", "Vélez Sarsfield", "Estudiantes de La Plata", "Racing Club"], "pots_of": 6},
+  {"from": {"nation": "Argentina"}, "order": "reputation", "fill_to": 9},
+  {
+   "clubs": [
+    "São Paulo Futebol Clube",
+    {"name": "Clube de Regatas do Flamengo", "aliases": ["Clube de Regatas Flamengo"]},
+    "Cruzeiro Esporte Clube",
+    "Santos Futebol Clube",
+    {"name": "Grêmio Foot-Ball Porto-Alegrense", "aliases": ["Grêmio Foot Ball Porto-Alegrense", "Gremio Foot Ball Porto Alegre"]}
+   ],
+   "pots_of": 5
+  },
+  {"from": {"nation": "Brazil"}, "order": "reputation", "fill_to": 14},
+  {"clubs": ["Club Social y Deportivo Colo Colo"]},
+  {"from": {"nation": "Chile"}, "order": "reputation", "fill_to": 15},
+  {"clubs": ["Club Olimpia"]},
+  {"from": {"nation": "Paraguay"}, "order": "reputation", "fill_to": 16},
+  {"clubs": [{"name": "Corporación Deportiva Club Atlético Nacional", "aliases": ["Atlético Nacional"]}]},
+  {"from": {"nation": "Colombia"}, "order": "reputation", "fill_to": 17}
+ ],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 3,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for"],
+   "match_category": 7,
+   "bits": 40,
+   "qualify": 2,
+   "labels": {"stage": {"pt": "Triangular", "en": "Preliminary group"}, "gender": "m"},
+   "rounds": [
+    {"date": "11/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "18/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "02/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 3],
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for"],
+   "match_category": 7,
+   "bits": 40,
+   "qualify": 1,
+   "label_base": 1055,
+   "label": 1052,
+   "prize_on_entry": 100000,
+   "sides": {
+    "drawn": [
+     ["entrant:4", "entrant:5", "entrant:6", "entrant:7"],
+     ["entrant:10", "entrant:11", "entrant:12", "entrant:13"],
+     ["entrant:8", "entrant:9", "entrant:14", "table:1"],
+     ["entrant:15", "entrant:16", "entrant:17", "table:2"]
+    ]
+   },
+   "rounds_by_group_half": [
+    [
+     {"date": "27/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "10/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "24/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "08/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "15/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "29/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+    ],
+    [
+     {"date": "28/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "11/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "25/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "09/10", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "16/10", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "30/10", "year": 0, "weekday": "thu", "slot": "evening", "tv": []}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "tree": true,
+   "sides": ["stage:0:1", "stage:1:1", "stage:2:1", "stage:3:1"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "31/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, 200000, 0]
+    },
+    {
+     "draw": {"date": "28/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "04/12", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 5],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 13],
+     "prizes": [0, 800000, 400000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "Supercopa Libertadores", "short_name": "Supercopa Libertadores", "gender": "f", "abbreviation": "SUP", "reputation": 14}
+}

@@ -1,0 +1,87 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_copa_verde",
+ "label": "Copa Verde",
+ "about": {
+  "pt": "Desde 2026 a Copa Verde é a decisão entre o campeão da Copa Norte e o da Copa Centro-Oeste, em junho, com um jogo na casa de cada um. Se os dois jogos terminam empatados na soma, os pênaltis decidem. No regulamento as duas copas regionais são as fases iniciais dela. Até 2025 era um mata-mata próprio de 24 clubes.",
+  "en": "Since 2026 the Copa Verde is the decider between the winner of the Copa Norte and the one of the Copa Centro-Oeste, in June, with a match at the ground of each. If the two matches end level, penalties decide. In the rules the two regional cups are its first stages. Until 2025 it was a knockout of its own with 24 clubs.",
+  "model": "super_cup_two_legs",
+  "regulation": {"pt": "Regulamento Específico da CBF para 2026, artigos 20 a 23.", "en": "CBF Specific Regulations for 2026, articles 20 to 23."},
+  "not_as_real": [
+   {
+    "pt": "A volta é na casa de quem somou mais pontos na copa regional; aqui o mando é sorteado: o jogo não compara campanhas de duas competições.",
+    "en": "The second leg is at the home of whoever won more points in the regional cup; here home advantage is drawn: the game does not compare records from two competitions."
+   },
+   {
+    "pt": "Os prêmios do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prize money in the file is an estimate on the game's scale (2001): the real amounts were not found."
+   },
+   {
+    "pt": "O tamanho do banco e o número de substituições são os da Série A: o regulamento desta não os diz.",
+    "en": "The size of the bench and the number of substitutions are those of the Série A: this competition's regulations do not state them."
+   },
+   {
+    "pt": "As datas de 2027 são as duas últimas das copas regionais no calendário da CBF: o regulamento de 2027 ainda não saiu.",
+    "en": "The 2027 dates are the last two of the regional cups in the CBF calendar: the 2027 regulations are not out yet."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Verde", "db_aliases": ["Green Cup"], "nation": "bra", "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 12, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"setup": "30/05", "start": "04/06", "end": "07/06"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "01/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/06", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 50000, 25000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_copa_norte", "winner": true, "count": 1, "fallback": ["bra_pa_paraense", "bra_am_amazonense"]},
+  {"from": "bra_copa_centro_oeste", "winner": true, "count": 1, "fallback": ["bra_reg_goias", "bra_mt_matogrossense"]}
+ ],
+ "new_competition": {"name": "Copa Verde", "short_name": "Copa Verde", "abbreviation": "CVE", "reputation": 9},
+ "variants": [
+  {
+   "from": 2027,
+   "until": 2027,
+   "dates": {"end": "13/06"},
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "31/05", "year": 0, "weekday": "mon"},
+       "match": {"date": "09/06", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 150,
+       "bits": [0, 0, 5],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 4],
+       "prizes": [0, 50000, 25000]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

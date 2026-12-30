@@ -1,0 +1,100 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ro_b",
+ "label": "Campeonato Rondoniense, 2ª divisão",
+ "about": {
+  "pt": "Segunda divisão de Rondônia, jogada desde 2005 com poucos clubes e um formato que muda de ano para ano. Aqui são quatro clubes, em turno e returno. Os dois primeiros decidem o título em ida e volta, com o segundo jogo na casa do melhor colocado e pênaltis na igualdade. O campeão sobe, e ninguém cai. Em 2027 a primeira divisão não rebaixa ninguém, e daí em diante também ninguém sobe, enquanto a federação não disser quantos clubes jogam em 2028.",
+  "en": "The second level in Rondônia, played since 2005 with few clubs and a format that changes from year to year. Here there are four clubs, home and away. The first two play for the title over two legs, the second at the ground of the better placed, with penalties when level. The champion goes up, and nobody goes down. In 2027 nobody goes down from the first division, and from then on nobody goes up either, until the federation says how many clubs play in 2028.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Rondoniense Série B 2026 (FFER), arts. 3 a 10: só dois clubes; o formato com quatro é uma estimativa",
+   "en": "Regulations of the 2026 Campeonato Rondoniense Série B (FFER), arts. 3 to 10: only two clubs; the format with four is an estimate"
+  },
+  "not_as_real": [
+   {
+    "pt": "O formato, as datas e o número de clubes são estimados: em 2026 o regulamento só tinha dois clubes, que jogaram em ida e volta, e os dois subiram.",
+    "en": "The format, the dates and the number of clubs are estimated: in 2026 the regulations had only two clubs, which played over two legs, and both went up."
+   },
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Rondônia Segunda Divisão",
+  "db_aliases": ["Campeonato Rondoniense Segunda Divisão", "Campeonato Rondoniense Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_ro_rondoniense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 10, "stages": 1, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "head_to_head", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_ro_rondoniense",
+  "league_below": null
+ },
+ "table": {"division": "bra_ro_b", "clubs": 4, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "15/08", "end": "03/10"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "title",
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": ["table:2", "table:1"],
+   "rounds": [
+    {
+     "draw": {"date": "20/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 3000, 1500]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Rondônia Segunda Divisão", "short_name": "Rondônia Segunda", "abbreviation": "RO2", "reputation": 2},
+ "variants": [{"from": 2027, "stages": {"0": {"places": {"direct": 0}}}}]
+}

@@ -1,0 +1,144 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_cc_cup",
+ "label": "Football League Cup",
+ "about": {
+  "pt": "Os 92 clubes das quatro primeiras divisões, em jogo único: o empate leva à prorrogação e aos pênaltis. Setenta clubes da Football League jogam a primeira rodada, sorteada dentro do norte e dentro do sul, com a metade mais bem colocada como cabeça de chave, e os dois mais bem colocados entre os que caíram da Premier League passam direto. A Premier League entra na segunda, e os clubes que jogam as copas europeias só na terceira. As semifinais são em ida e volta, e a final é no estádio nacional, em fevereiro.",
+  "en": "The 92 clubs of the top four divisions, in single matches: a draw goes to extra time and penalties. Seventy clubs of the Football League play the first round, drawn inside the north and inside the south, with the better placed half seeded, and the two best placed of the ones that came down from the Premier League have a bye. The Premier League comes in in the second, and the clubs in the European cups only in the third. The semi-finals are over two legs, and the final is at the national stadium, in February.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "Football League Cup, temporada 2010/11", "en": "Football League Cup, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "As cabeças de chave saem da colocação da temporada anterior por faixas; entre os clubes da faixa do meio decide o sorteio.",
+    "en": "The seeds come from the previous season's finishing positions, in bands; among the clubs in the middle band the draw decides."
+   },
+   {
+    "pt": "Com outro número de clubes nas copas europeias, muda o de folgas na primeira rodada; os que passam de oito entram na segunda.",
+    "en": "With a different number of clubs in the European cups, the number of byes in the first round changes; those beyond eight enter in the second."
+   },
+   {
+    "pt": "Se a soma das semifinais empata, há prorrogação, e nela o gol fora passa a contar, como no jogo original; o regulamento daquele ano não foi conferido neste ponto.",
+    "en": "If the aggregate of the semi-finals is tied, there is extra time, and in it away goals count, as in the original game; that year's regulations were not checked on this point."
+   },
+   {
+    "pt": "Os sete reservas e as três substituições não foram conferidos no regulamento daquela temporada.",
+    "en": "The seven substitutes and the three changes were not checked against that season's regulations."
+   }
+  ]
+ },
+ "optional": true,
+ "engine": "data",
+ "identity": {
+  "db": "English League Cup",
+  "db_aliases": ["English Football League Cup", "Football League Cup", "English EFL Cup", "EFL Cup"],
+  "nation": "eng",
+  "roles": ["nation.league_cup"]
+ },
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 92, "prize_fund": 1000000},
+ "dates": {"setup": "22/06", "start": "10/08", "end": "27/02"},
+ "generator": {"weekdays": ["wed"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "23/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "10/08", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [70, 35, 70, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "12/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [50, 25, 15, 70],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "sat"},
+     "match": {"date": "22/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 7, 85],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/09", "year": 0, "weekday": "sat"},
+     "match": {"date": "27/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/10", "year": 0, "weekday": "sat"},
+     "match": {"date": "01/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "12/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 16384, 16387],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "27/02", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["eng_first", "eng_second", "eng_third"], "came_from": "eng_conf"},
+  {"from": ["eng_first", "eng_second", "eng_third"], "came_from": "eng_third", "class": 1},
+  {"from": ["eng_first", "eng_second", "eng_third"], "came_from": "eng_second", "positions": "14..", "class": 2},
+  {"from": ["eng_first", "eng_second", "eng_third"], "came_from": "eng_second", "class": 3},
+  {"from": ["eng_first", "eng_second", "eng_third"], "came_from": "eng_first", "class": 4},
+  {"from": ["eng_first", "eng_second", "eng_third"], "order": "worst", "class": 5},
+  {"from": "eng_prm", "continental": {"not": "none"}, "order": "reputation", "count": 8, "round": 3},
+  {"from": "eng_prm", "round": 2}
+ ],
+ "variants": [],
+ "presets": []
+}

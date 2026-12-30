@@ -1,0 +1,90 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "van_league_cup",
+ "engine": "data",
+ "identity": {"db": "Vanuatu Champions Cup", "nation": "van"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "Torneio nacional de oito clubes das associações provinciais (grupos de Port Vila e Malekula, de quatro); os dois primeiros de cada grupo jogam semifinais e final em junho e julho. O campeão vai à Liga dos Campeões da OFC.",
+  "en": "National tournament of eight club sides from the provincial associations (Port Vila and Malekula groups of four); the top two of each group play semi-finals and a final in June and July. The winner goes to the OFC Champions League.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   }
+  ]
+ },
+ "new_competition": {"name": "Vanuatu Champions Cup", "short_name": "Vanuatu Champions Cup", "abbreviation": "VCC", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 8, "prize_fund": 2000},
+ "dates": {"start": "26/05", "end": "19/06"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 4,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "26/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "02/06", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/06", "year": 1, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 2000,
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "10/06", "year": 1, "weekday": "thu"},
+     "match": {"date": "16/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/06", "year": 1, "weekday": "thu"},
+     "match": {"date": "19/06", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "van_first", "class": 4}, {"from": "van_second", "order": "last_season", "count": 2, "class": 3}],
+ "deal": [{"sort": "reputation"}, {"pots": 2}]
+}

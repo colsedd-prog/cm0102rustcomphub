@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "dji_super",
+ "engine": "data",
+ "identity": {"db": "Djibouti Super Cup", "nation": "dji"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "Um jogo entre o campeão da liga e o campeão da copa.",
+  "en": "The champion of the league and the winner of the cup play one match.",
+  "model": "super_cup",
+  "regulation": "2025/26",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As regras são as da temporada 2025/26.", "en": "The rules are those of the 2025/26 season."},
+   {"pt": "Se um clube ganhou a liga e a copa, entra o vice da copa.", "en": "If a club won the league and the cup, the cup runner-up enters."},
+   {"pt": "O dia não foi achado: aqui é na semana antes da liga.", "en": "The day was not found: here it is the week before the league."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "Djibouti Super Cup", "short_name": "Djibouti Super Cup", "abbreviation": "DSC", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "31/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 400, 200]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "dji_first", "winner": true},
+  {"from": "dji_cup", "winner": true, "fallback": "dji_first"},
+  {"if_same_club": {"from": "dji_cup", "runner_up": true}},
+  {"from": "dji_first", "order": "position", "fill_to": 2}
+ ]
+}

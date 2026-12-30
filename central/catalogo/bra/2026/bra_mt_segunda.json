@@ -1,0 +1,142 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_mt_segunda",
+ "label": "Campeonato Mato-Grossense Segunda Divisão",
+ "about": {
+  "pt": "Segundo e último nível de Mato Grosso. Dez clubes em dois grupos regionais de cinco jogam uma vez dentro do grupo, com uma folga por rodada. O 1º de cada grupo vai direto à semifinal. O 2º recebe o 3º do outro grupo em jogo único, e quem vence pega o 1º desse outro grupo. Semifinais e final são em ida e volta, com pênaltis na igualdade. Os dois finalistas sobem, e ninguém cai.",
+  "en": "The second and last level in Mato Grosso. Ten clubs in two regional groups of five meet once inside the group, with one club resting in each round. The 1st of each group goes straight to the semi-finals. The 2nd receives the 3rd of the other group in a single match, and the winner meets the 1st of that other group. Semi-finals and final have two legs, with penalties when level. Both finalists go up, and nobody goes down.",
+  "model": "groups_and_finals",
+  "regulation": {
+   "pt": "Regulamento Específico do Campeonato Mato-Grossense 2ª Divisão 2026 (FMF), arts. 12 a 20",
+   "en": "Specific regulations of the 2026 Campeonato Mato-Grossense second division (FMF), arts. 12 to 20"
+  },
+  "not_as_real": [
+   {"pt": "Que os grupos são por região eu deduzi dos de 2026.", "en": "That the groups are by region I deduced from those of 2026."},
+   {
+    "pt": "O regulamento não diz quantos ficam no banco: aqui são 9, o máximo do jogo.",
+    "en": "The regulations do not say how many are on the bench: here there are 9, the game's maximum."
+   },
+   {"pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.", "en": "The championship pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Mato Grosso Segunda Divisão",
+  "db_aliases": ["Campeonato Mato-Grossense Segunda Divisão", "Campeonato Matogrossense Segunda Divisão", "Brazilian Campeonato Mato-Grossense Segunda Divisã"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Mato Grosso Segunda Divisão", "short_name": "Mato Grosso Segunda", "abbreviation": "MT2", "reputation": 4},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_mt_matogrossense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 10, "stages": 4, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_yellows", "fewest_reds", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 3, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_mt_matogrossense",
+  "league_below": null
+ },
+ "table": {
+  "division": "bra_mt_segunda",
+  "clubs": 5,
+  "order": "latitude",
+  "label": 1055,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "dates": {"start": "18/04", "end": "07/06"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 5, "places": {"direct": 0, "playoff_up": 3, "playoff_down": 0, "relegated": 0}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:2", "stage:0:3", "stage:0:2", "table:3"],
+   "rounds": [
+    {
+     "draw": {"date": "18/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:1:2", "table:1", "stage:1:1", "stage:0:1"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "21/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:2:1", "stage:2:2"],
+   "seeds": {"by": "campaign", "without": [1]},
+   "rounds": [
+    {
+     "draw": {"date": "01/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "03/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

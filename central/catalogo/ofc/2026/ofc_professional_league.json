@@ -1,0 +1,254 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ofc_professional_league",
+ "about": {
+  "pt": "Uma liga fechada de oito clubes de sete países, sem acesso nem queda: dois da Nova Zelândia e um da Austrália, de Fiji, da Papua-Nova Guiné, das Ilhas Salomão, do Taiti e de Vanuatu. Todos jogam contra todos duas vezes, 14 rodadas de 22 de janeiro a 8 de maio, em cinco circuitos por várias cidades. Os oito vão ao mata-mata de jogo único em Honiara: o 5º pega o 8º e o 6º pega o 7º. Os vencedores enfrentam o 4º e o 3º, e o 1º e o 2º esperam na semifinal. O campeão representa a Oceania na Copa Intercontinental do mesmo ano, e os quatro anos somados valem a vaga no Mundial de Clubes.",
+  "en": "A closed league of eight clubs of seven countries, with nobody up or down: two of New Zealand and one of Australia, Fiji, Papua New Guinea, the Solomon Islands, Tahiti and Vanuatu. Everyone meets everyone twice, 14 rounds from 22 January to 8 May, in five circuits over several cities. All eight go to a knockout of single matches in Honiara: the 5th meets the 8th and the 6th the 7th. The winners play the 4th and the 3rd, and the 1st and the 2nd wait in the semi-finals. The winner stands for Oceania in the Intercontinental Cup of the same year, and four years together give the place in the Club World Cup.",
+  "model": "table_and_finals",
+  "regulation": "2027",
+  "not_as_real": [
+   {
+    "pt": "Num circuito de duas cidades cada rodada é dividida entre elas; aqui é toda numa só, e no primeiro dia dela.",
+    "en": "In a two-city circuit each round is split between them; here it is all in one, and on its first day."
+   },
+   {
+    "pt": "O estádio do circuito de março, em Honiara e Christchurch, não foi anunciado: é o das finais. Do de abril, na Nova Zelândia, e do de maio, em Vanuatu e Fiji, nem as cidades: nesses cinco jogos o mandante joga em casa.",
+    "en": "The stadium of the March circuit, in Honiara and Christchurch, was not announced: it is that of the finals. For the April one, in New Zealand, and the May one, in Vanuatu and Fiji, not even the cities are known: in these five matches the home side plays at home."
+   },
+   {
+    "pt": "Uma base sem um destes estádios, como a do jogo original, põe no lugar dele um campo neutro do país-sede.",
+    "en": "A database without one of these stadiums, like that of the original game, puts a neutral ground of the host country in its place."
+   },
+   {
+    "pt": "O time do Auckland FC é outro, com poucos jogadores da A-League: aqui é o mesmo elenco, e numa carreira com a Austrália ele joga as duas.",
+    "en": "The Auckland FC team is different, with few A-League players: here it is the same squad, and in a career with Australia it plays in both."
+   },
+   {
+    "pt": "Numa base sem um dos oito clubes entra o de maior reputação do país dele.",
+    "en": "In a database without one of the eight clubs, the one with the highest reputation of its country enters."
+   },
+   {
+    "pt": "O limite de jogadores de fora da Oceania não é conferido, e os prêmios não foram encontrados.",
+    "en": "The limit on players from outside Oceania is not checked, and the prize money was not found."
+   },
+   {"pt": "O banco e as substituições não foram encontrados: 9 e 5.", "en": "The bench and substitutions were not found: 9 and 5."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "OFC Professional League", "db_aliases": ["OFC Pro League"], "nation": null, "confederation": "ofc", "tier": 1, "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 15, "stages": 3},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5, "match_category": 8, "promotion": {"direct": 2, "playoff_up": 6, "playoff_down": 0, "relegated": 0}},
+ "table": {"clubs": 8, "prize_fund": 0},
+ "mark": true,
+ "hosts": {"editions": [{"year": null, "bids": [["Solomon Islands"]], "status": "fixed", "decision": null}]},
+ "dates": {"setup": "02/01", "start": "22/01", "end": "06/06"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 8,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+   "match_category": 8,
+   "bits": 40,
+   "rounds": [
+    {
+     "date": "22/01",
+     "year": 0,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "PNG Football Stadium", "town": "Port Moresby", "nation": "Papua New Guinea", "capacity": 14800},
+     "tv": []
+    },
+    {
+     "date": "25/01",
+     "year": 0,
+     "weekday": "mon",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "Lakeside Stadium", "aliases": ["Bob Jane Stadium", "Bob Jane"], "town": "Melbourne", "capacity": 12000},
+     "tv": []
+    },
+    {
+     "date": "28/01",
+     "year": 0,
+     "weekday": "thu",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "PNG Football Stadium", "town": "Port Moresby", "nation": "Papua New Guinea", "capacity": 14800},
+     "tv": []
+    },
+    {
+     "date": "13/02",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "Ballarat Regional Soccer Facility", "aliases": ["Morshead Park", "Morshead Park Stadium"], "town": "Ballarat", "capacity": 8500},
+     "tv": []
+    },
+    {
+     "date": "16/02",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "Ballarat Regional Soccer Facility", "aliases": ["Morshead Park", "Morshead Park Stadium"], "town": "Ballarat", "capacity": 8500},
+     "tv": []
+    },
+    {
+     "date": "20/02",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "Ballarat Regional Soccer Facility", "aliases": ["Morshead Park", "Morshead Park Stadium"], "town": "Ballarat", "capacity": 8500},
+     "tv": []
+    },
+    {
+     "date": "06/03",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "Solomon Islands National Stadium", "aliases": ["National Stadium"], "town": "Honiara", "capacity": 10000},
+     "tv": []
+    },
+    {
+     "date": "09/03",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "Solomon Islands National Stadium", "aliases": ["National Stadium"], "town": "Honiara", "capacity": 10000},
+     "tv": []
+    },
+    {
+     "date": "12/03",
+     "year": 0,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0,
+     "venue": {"stadium": "Solomon Islands National Stadium", "aliases": ["National Stadium"], "town": "Honiara", "capacity": 10000},
+     "tv": []
+    },
+    {"date": "06/04", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "10/04", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "01/05", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "04/05", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/05", "year": 0, "weekday": "fri", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "tree": true,
+   "sides": ["table:5", "table:8", "table:6", "table:7"],
+   "rounds": [
+    {
+     "draw": {"date": "10/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/05", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 8,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Solomon Islands National Stadium", "aliases": ["National Stadium"], "town": "Honiara", "capacity": 10000}
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "tree": true,
+   "sides": ["table:4", "stage:0:1", "table:3", "stage:0:2"],
+   "rounds": [
+    {
+     "draw": {"date": "26/05", "year": 0, "weekday": "wed"},
+     "match": {"date": "29/05", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 8,
+     "name": 120,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Solomon Islands National Stadium", "aliases": ["National Stadium"], "town": "Honiara", "capacity": 10000}
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "tree": true,
+   "sides": ["table:1", "stage:1:1", "table:2", "stage:1:2"],
+   "rounds": [
+    {
+     "draw": {"date": "30/05", "year": 0, "weekday": "sun"},
+     "match": {"date": "02/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 8,
+     "name": 130,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Solomon Islands National Stadium", "aliases": ["National Stadium"], "town": "Honiara", "capacity": 10000}
+    },
+    {
+     "draw": {"date": "03/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/06", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Solomon Islands National Stadium", "aliases": ["National Stadium"], "town": "Honiara", "capacity": 10000}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    {"name": "Auckland FC", "guest": true},
+    "South Island United",
+    "Bula FC",
+    "PNG Hekari",
+    "Solomon Kings",
+    "Tahiti United",
+    "Vanuatu United",
+    {"name": "South Melbourne FC", "aliases": ["South Melbourne"], "guest": true}
+   ]
+  },
+  {"from": {"nation": "New Zealand"}, "order": "reputation", "max_per_nation": 2},
+  {"from": {"nation": "Fiji"}, "order": "reputation", "max_per_nation": 1},
+  {"from": {"nation": "Papua New Guinea"}, "order": "reputation", "max_per_nation": 1},
+  {"from": {"nation": "Solomon Islands"}, "order": "reputation", "max_per_nation": 1},
+  {"from": {"nation": "Tahiti"}, "order": "reputation", "max_per_nation": 1},
+  {"from": {"nation": "Vanuatu"}, "order": "reputation", "max_per_nation": 1},
+  {
+   "from": {"nation": ["New Zealand", "Fiji", "New Caledonia", "Tahiti", "Vanuatu", "Solomon Islands", "Papua New Guinea"]},
+   "order": "reputation",
+   "fill_to": 8
+  }
+ ],
+ "variants": [],
+ "new_competition": {"name": "OFC Professional League", "short_name": "OFC Pro League", "gender": "f", "abbreviation": "OPL", "reputation": 6}
+}

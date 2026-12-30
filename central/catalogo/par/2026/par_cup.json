@@ -1,0 +1,136 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "par_cup",
+ "engine": "data",
+ "about": {
+  "pt": "A copa junta 74 clubes: 46 das divisões de baixo e do interior, os 16 da Intermedia, que entram na segunda fase, e os 12 da primeira divisão, que entram na terceira. Tudo em jogo único, em campo escolhido pela federação, e o empate vai direto aos pênaltis. Até a terceira fase os clubes maiores não se enfrentam; das oitavas em diante a chave é fixa. Há jogo pelo terceiro lugar. O campeão vai à Libertadores, se for da primeira divisão, e à Supercopa.",
+  "en": "The cup brings together 74 clubs: 46 of the lower divisions and the interior, the 16 of the Intermedia, who come in in the second round, and the 12 of the first division, who come in in the third. Every tie is one match, on a ground the federation chooses, and a draw goes straight to penalties. Up to the third round the bigger clubs do not meet; from the round of 16 on the bracket is fixed. There is a match for the third place. The winner goes to the Libertadores, if of the first division, and to the Supercopa.",
+  "model": "cup_single",
+  "regulation": "Copa Paraguay 2026 (APF)",
+  "not_as_real": [
+   {
+    "pt": "A 1ª fase tem 22 jogos e dois clubes de folga, no lugar de 20 jogos e dois grupos de três: passam os mesmos 24.",
+    "en": "The 1st stage has 22 matches and two clubs with a bye, instead of 20 matches and two groups of three: the same 24 go through."
+   },
+   {
+    "pt": "Cerro Porteño e Olimpia não ficam por regra em metades opostas da chave.",
+    "en": "Cerro Porteño and Olimpia are not kept by rule in opposite halves of the bracket."
+   },
+   {"pt": "As semifinais foram adiantadas três dias, para uma quarta-feira.", "en": "The semi-finals were brought forward three days, to a Wednesday."},
+   {
+    "pt": "O dinheiro é estimado pelo de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {"db": "Copa Paraguay", "db_aliases": ["Paraguayan Cup"], "nation": "par", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {"match_category": 4, "club_type": 1, "bench": "nation", "subs": "nation"},
+ "table": {"clubs": 74, "prize_fund": 120000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "31/05", "year": 0, "weekday": "sun"},
+     "match": {"date": "17/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 10,
+     "bits": [0, 1025, 0],
+     "match_category": 4,
+     "teams": [44, 22, 44, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "12/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "21/07", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 40,
+     "name": 20,
+     "bits": [0, 1025, 0],
+     "match_category": 4,
+     "teams": [40, 20, 18, 44],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 30,
+     "bits": [0, 1025, 0],
+     "match_category": 4,
+     "teams": [32, 16, 12, 62],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 40,
+     "name": 40,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 120,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/11", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 40,
+     "name": 140,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "par", "divisions": {"not": ["par_primera", "par_intermedia"]}}, "order": "reputation", "count": 46},
+  {"from": "par_intermedia", "round": 2, "class": 1},
+  {"from": "par_primera", "round": 3, "class": 2}
+ ],
+ "new_competition": {"name": "Copa Paraguay", "short_name": "Copa Paraguay", "abbreviation": "CPA", "reputation": 9}
+}

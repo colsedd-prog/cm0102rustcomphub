@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "col",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Colombia"},
+ "about": {
+  "pt": "O futebol da Colômbia em 2026: a Primera A com 20 clubes e a Primera B com 16, cada uma com dois campeões por ano, a Copa Colombia com os 36 e a Superliga de janeiro. Cada clube inscreve até quatro estrangeiros, e desde 2026 os quatro podem jogar juntos. A cada cinco cartões amarelos na liga, o jogador fica fora de um jogo.",
+  "en": "Colombian football in 2026: the Primera A with 20 clubs and the Primera B with 16, each with two champions a year, the Copa Colombia with all 36 and the Superliga in January. Each club may register four foreigners, and since 2026 the four may play together. Every five yellow cards in the league keep a player out of one match.",
+  "regulation": {
+   "pt": "Regulamentos da Dimayor para 2026, pela imprensa e pelas enciclopédias; janelas de inscrição da FIFA para 2026.",
+   "en": "Dimayor regulations for 2026, from the press and encyclopaedias; FIFA registration windows for 2026."
+  },
+  "not_as_real": [
+   {
+    "pt": "Não se achou se a conta dos amarelos volta a zero entre os dois torneios: aqui ela é do ano inteiro.",
+    "en": "It was not found whether the yellow-card count goes back to zero between the two tournaments: here it covers the whole year."
+   },
+   {"pt": "A Primera C, amadora, não é jogada: em 2026 ela não dava acesso.", "en": "The amateur Primera C is not played: in 2026 it gave no promotion."}
+  ]
+ },
+ "roles": {"top_league": "col_primera_a", "main_cup": "col_cup", "league_cup": null, "super_cup": "col_super_cup"},
+ "competitions": [{"id": "col_primera_a"}, {"id": "col_primera_b"}, {"id": "col_cup"}, {"id": "col_super_cup"}],
+ "season": {"start": "15/01", "start_weekday": "thu", "end": "22/12", "end_weekday": "tue", "end_day": "08/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "22/12", "open_moves_to": null, "close": "06/03", "close_moves_to": null},
+   {"open": "13/07", "open_moves_to": null, "close": "10/08", "close_moves_to": null}
+  ],
+  "free_transfer": false
+ },
+ "squad": {"subs_named": 9, "subs_used": 5, "foreigners_squad": 4, "foreigners_named": 4, "non_eu_squad": null, "non_eu_named": null},
+ "discipline": [
+  {
+   "id": "national",
+   "mode": "per_yellows",
+   "scale": 10,
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ]
+}

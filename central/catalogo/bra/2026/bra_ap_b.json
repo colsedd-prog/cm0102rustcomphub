@@ -1,0 +1,136 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ap_b",
+ "label": "Campeonato Amapaense Série B",
+ "about": {
+  "pt": "Segunda divisão do Amapá, de maio a junho. Doze clubes em dois grupos de seis, mas cada um joga só contra os seis do outro grupo, em seis rodadas. Os dois primeiros de cada grupo fazem a semifinal entre si. Semifinais e final são em jogo único, com pênaltis no empate. Os dois finalistas sobem, e ninguém cai.",
+  "en": "The second level in Amapá, from May to June. Twelve clubs in two groups of six, but each plays only the six of the other group, in six rounds. The first two of each group meet in the semi-finals. Semi-finals and final are single matches, with penalties after a draw. Both finalists go up, and nobody goes down.",
+  "model": "group_against_group",
+  "regulation": {
+   "pt": "Regulamento do Amapazão Série B 2026 (FAF), arts. 8, 13 e 14",
+   "en": "Regulations of the 2026 Amapazão Série B (FAF), arts. 8, 13 and 14"
+  },
+  "not_as_real": [
+   {
+    "pt": "O confronto direto é o quarto desempate da regra, mas os clubes do mesmo grupo não se enfrentam: aqui ele ficou de fora. No mata-mata a regra não dá vantagem a ninguém; aqui o jogo é na casa do melhor colocado.",
+    "en": "Head to head is the fourth tie-breaker of the rule, but clubs of the same group do not meet: here it was left out. In the knockout the rule gives nobody an advantage; here the match is at the home of the better placed."
+   },
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12.", "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12."},
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Amapá Série B",
+  "db_aliases": ["Campeonato Amapaense Série B", "Campeonato Amapaense Segunda Divisão", "Brazilian Campeonato Amapaense Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_ap_amapaense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 4, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_ap_amapaense",
+  "league_below": null
+ },
+ "table": {
+  "division": "bra_ap_b",
+  "clubs": 12,
+  "opponents": {"groups": 2, "against": "other_groups", "sort": "reputation"},
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2,
+  "show": {"groups": "one"}
+ },
+ "dates": {"start": "04/05", "end": "26/06"},
+ "generator": {"weekdays": ["mon", "sat"], "midweek": ["tue", "thu"]},
+ "calendar": {
+  "rounds": [
+   {"date": "04/05", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+   {"date": "11/05", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+   {"date": "18/05", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+   {"date": "25/05", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+   {"date": "02/06", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "08/06", "year": 0, "weekday": "mon", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "count": 2,
+   "display_only": 1,
+   "label_base": 1055,
+   "places": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+   "bits": 8,
+   "phase": 0
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["group:1:1", "group:1:2", "group:2:1", "group:2:2"],
+   "rounds": [
+    {
+     "draw": {"date": "09/06", "year": 0, "weekday": "tue"},
+     "match": {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:2:1", "stage:2:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "21/06", "year": 0, "weekday": "sun"},
+     "match": {"date": "26/06", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 4000, 2000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Amapá Série B", "short_name": "Amapá Série B", "abbreviation": "AP2", "reputation": 2}
+}

@@ -1,0 +1,149 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "swe_first",
+ "label": "Superettan",
+ "about": {
+  "pt": "Dezesseis clubes jogam em casa e fora, 30 rodadas, de abril ao começo de novembro, com uma pausa em julho. Os dois primeiros sobem para a Allsvenskan. Desde 2026 o terceiro e o quarto se enfrentam em ida e volta, e o vencedor joga, também em dois jogos, contra o 14º da Allsvenskan. Os dois últimos caem para a Ettan, e o 13º e o 14º defendem o lugar contra os segundos dos dois grupos dela.",
+  "en": "Sixteen clubs play home and away, 30 rounds, from April to the beginning of November, with a break in July. The first two go up to the Allsvenskan. Since 2026 the third and the fourth meet over two legs, and the winner plays, also over two matches, against the 14th of the Allsvenskan. The last two go down to the Ettan, and the 13th and the 14th defend their places against the runners-up of its two groups.",
+  "model": "round_robin_playoffs",
+  "regulation": "Superettan 2026",
+  "not_as_real": [
+   {
+    "pt": "Sem as divisões de baixo na carreira, o 13º e o 14º ficam sem adversário e não caem.",
+    "en": "Without the lower divisions in the career, 13th and 14th are left with no opponent and are not relegated."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates."
+   },
+   {
+    "pt": "O banco de nove é o visto num jogo da Allsvenskan de 2023; o regulamento de hoje não foi lido.",
+    "en": "The bench of nine is the one seen in a 2023 Allsvenskan match; today's regulations were not read."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {
+  "db": "Swedish First Division",
+  "db_aliases": ["Superettan", "Swedish Superettan", "Swedish First Division North"],
+  "nation": "swe",
+  "roles": [],
+  "tier": 2
+ },
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 28, "importance": 20, "stages": 2},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 2, "playoff_up": 2, "playoff_down": 2, "relegated": 2},
+  "league_above": "swe_prm",
+  "league_below": "swe_second",
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "swe_first", "clubs": 16, "prize_share": null, "prize_mode": 2, "tv": 0},
+ "dates": {"start": "03/04", "end": "07/11"},
+ "generator": {
+  "weekdays": ["sat", "fri"],
+  "midweek": ["wed"],
+  "slot": "afternoon",
+  "breaks": [{"from": "19/06", "to": "21/06"}, {"from": "28/06", "to": "18/07"}],
+  "min_rest_days": 2,
+  "tv": []
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "03/04", "year": 0, "weekday": "fri", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:playoff_up:2", "table:playoff_up:1"],
+   "seeds": [2, 1],
+   "decides": "final",
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 1112,
+   "sides": ["stage:0:1", "swe_prm:playoff_down:1"],
+   "seeds": [2, 1],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "03/12", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": [],
+ "modes_params": null
+}

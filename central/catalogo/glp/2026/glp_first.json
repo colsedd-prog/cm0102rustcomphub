@@ -1,0 +1,106 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "glp_first",
+ "engine": "data",
+ "identity": {"db": "Guadeloupe First Division", "db_aliases": ["Guadeloupe Division of Honour (Régionale 1)"], "nation": "glp"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "14 clubes se enfrentam em turno e returno. Caem 2.",
+  "en": "14 clubs meet home and away. 2 go down.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {
+    "pt": "Os números não fecham com os da divisão de baixo (caem 3, sobem 2): aqui trocam de divisão 2.",
+    "en": "The numbers do not match those of the division below (3 go down, 2 come up): here 2 change division."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 12/09 a 22/05.", "en": "The dates were not found: here they run from 12/09 to 22/05."},
+   {
+    "pt": "Na regra a vitória vale 4, o empate 2 e a derrota 1: dá a mesma ordem que 3, 1 e 0.",
+    "en": "In the rule a win is worth 4, a draw 2 and a defeat 1: this gives the same order as 3, 1 and 0."
+   },
+   {
+    "pt": "Quantas vezes os clubes se enfrentam não foi achado em todas as fases: aqui vai o mais comum.",
+    "en": "How many times the clubs play each other was not found for every stage: here the most common is used."
+   }
+  ]
+ },
+ "new_competition": {"name": "Guadeloupe First Division", "short_name": "Guadeloupe First Division", "abbreviation": "GFD", "reputation": 3},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "glp_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "glp_first",
+  "clubs": 14,
+  "prize_share": 300,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [
+   {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+   {"places": {"cup": "concacaf_champions_cup"}, "name": {"pt": "Copa dos Campeões", "en": "Champions Cup"}, "mark": "CC", "color": "blue"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "12/09", "end": "22/05"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {"ladder": ["glp_first", "glp_second", {"db": "A Lower Division"}], "feeder": {"picks": 4, "b_teams": "never"}}
+}

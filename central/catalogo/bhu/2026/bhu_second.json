@@ -1,0 +1,65 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bhu_second",
+ "engine": "data",
+ "identity": {"db": "Bhutan Premier League Qualifiers", "nation": "bhu"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dez clubes com licença válida da BFF e da AFC jogam uma vez entre si em um só local no começo do ano; os dois primeiros entram na Premier League. É o nível abaixo da Premier League. Sobem 2.",
+  "en": "Ten clubs with a valid BFF and AFC licence play each other once at one venue early in the year; the first two join the Premier League. It is the level below the Premier League. 2 go up.",
+  "model": "round_robin",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Não se achou divisão de baixo nem rebaixamento: ninguém cai.", "en": "No lower division or relegation was found: nobody goes down."},
+   {"pt": "As datas não foram achadas: aqui vão de 02/05 a 24/11.", "en": "The dates were not found: here they run from 02/05 to 24/11."},
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Bhutan Premier League Qualifiers", "short_name": "Premier League Qualifiers", "abbreviation": "BPL", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "bhu_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "bhu_second", "clubs": 10, "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "02/05", "end": "24/11"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": []
+}

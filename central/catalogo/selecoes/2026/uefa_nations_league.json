@@ -1,0 +1,156 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_nations_league",
+ "label": "UEFA Nations League, league phase",
+ "engine": "data",
+ "identity": {"confederation": "uefa"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "As 54 seleções da Europa, menos a Rússia, em quatro ligas, da mais forte à mais fraca: A, B e C com quatro grupos de 4 e D com dois grupos de 3, em turno e returno de setembro a novembro. Os dois primeiros de cada grupo da Liga A vão às quartas de final. Os vencedores dos grupos de B e C sobem, como toda a Liga D, que acaba nesta edição; os dois piores quartos da A caem, e as outras vagas saem de confrontos em março. O mata-mata pelo título está em uefa_nations_league_finals, e os confrontos entre as ligas, em uefa_nations_league_playoffs. De 2028/29 em diante são três ligas de 18: essa é outra competição, uefa_nations_league_2028, que começa quando esta acaba.",
+  "en": "The 54 national teams of Europe, all but Russia, in four leagues from the strongest to the weakest: A, B and C of four groups of 4 and D of two groups of 3, home and away from September to November. The first two of each group of League A go to the quarter-finals. The winners of the groups of B and C go up, as the whole of League D, which ends with this edition; the two worst fourths of A go down, and the other places come from ties in March. The knockout for the title is in uefa_nations_league_finals, and the ties between the leagues in uefa_nations_league_playoffs. From 2028/29 on there are three leagues of 18: that is another competition, uefa_nations_league_2028, which begins when this one ends.",
+  "model": "nations_league",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os grupos são os do sorteio real. Sem as seleções dele na base (Kosovo, Montenegro e Gibraltar na de 2001), entram as mais bem conceituadas das que sobram.",
+    "en": "The groups are those of the real draw. Without its national teams in the database (Kosovo, Montenegro and Gibraltar in the 2001 one), the best-reputed of those left come in."
+   },
+   {
+    "pt": "O mata-mata e os confrontos de março são competições à parte porque as eliminatórias da Eurocopa, sorteadas em dezembro, precisam desta já acabada para saber quem joga em março.",
+    "en": "The knockout and the March ties are separate competitions because the European Championship qualifiers, drawn in December, need this one to be finished to know who plays in March."
+   },
+   {
+    "pt": "O formato de 2028 é outra competição porque o jogo não muda o número de grupos de um ano para o outro.",
+    "en": "The 2028 format is another competition because the game does not change the number of groups from one year to the next."
+   },
+   {
+    "pt": "O último desempate do regulamento, o ranking, não existe no jogo.",
+    "en": "The regulation's last tie-break, the ranking, does not exist in the game."
+   },
+   {
+    "pt": "Antes de 2026 (carreira que começa em 2001) vale o acesso de 2024/25: vencedores sobem, últimos caem, e os terceiros enfrentam os segundos da liga de baixo.",
+    "en": "Before 2026 (a career starting in 2001) the 2024/25 promotion applies: winners go up, last-placed teams go down, and the third-placed teams face the runners-up of the lower league."
+   }
+  ]
+ },
+ "new_competition": {"name": "UEFA Nations League League Phase", "short_name": "Nations League", "gender": "f", "abbreviation": "UNL", "reputation": 17},
+ "constructor": {"importance": 15},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "away_goals", "wins", "away_wins", "fewest_cards"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 5,
+  "bits": 40
+ },
+ "table": {"clubs": 54, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 2, "first": 2026}},
+ "dates": {"setup": "01/07"},
+ "entrants": [
+  {
+   "until": 2026,
+   "places": [
+    "table:1", "stage:0:1", "stage:1:1", "stage:2:1", "table:2", "stage:0:2", "stage:1:2", "stage:2:2", "uefa_nations_league_playoffs:1",
+    "uefa_nations_league_playoffs:2", "uefa_nations_league_playoffs:3", "uefa_nations_league_playoffs:4", "stage:3:1", "stage:4:1", "stage:5:1", "stage:6:1"
+   ]
+  },
+  {
+   "until": 2026,
+   "places": [
+    "table:4", "stage:0:4", "stage:1:4", "stage:2:4", "uefa_nations_league_playoffs:9", "uefa_nations_league_playoffs:10", "uefa_nations_league_playoffs:11",
+    "uefa_nations_league_playoffs:12", "uefa_nations_league_playoffs:5", "uefa_nations_league_playoffs:6", "uefa_nations_league_playoffs:7",
+    "uefa_nations_league_playoffs:8", "stage:7:1", "stage:8:1", "stage:9:1", "stage:10:1"
+   ]
+  },
+  {
+   "until": 2026,
+   "places": [
+    "stage:3:4", "stage:4:4", "stage:5:4", "stage:6:4", "uefa_nations_league_playoffs:13", "uefa_nations_league_playoffs:14", "uefa_nations_league_playoffs:15",
+    "uefa_nations_league_playoffs:16", "stage:7:3", "stage:8:3", "stage:9:3", "stage:10:3", "stage:11:1", "stage:12:1", "stage:7:4", "stage:8:4"
+   ]
+  },
+  {"until": 2026, "places": ["stage:9:4", "stage:10:4", "stage:11:2", "stage:12:2", "stage:11:3", "stage:12:3"]},
+  {
+   "from_year": 2026,
+   "until": 2026,
+   "from": {"confederation": "uefa"},
+   "nations": [
+    "France", "Germany", "Spain", "Portugal", "Italy", "Holland", "Netherlands", "Croatia", "Denmark", "Belgium", "Yugoslavia", "Serbia", "England", "Norway",
+    "Turkey", "Türkiye", "Greece", "Czech Republic", "Czechia", "Wales", "Scotland", "Hungary", "Israel", "Poland", "Switzerland", "Ukraine", "Austria",
+    "Bosnia-Herzegovina", "Bosnia and Herzegovina", "Slovenia", "Georgia", "Republic of Ireland", "Ireland", "Romania", "FYR of Macedonia", "North Macedonia",
+    "Northern Ireland", "Kosovo", "Sweden", "Albania", "Montenegro", "Kazakhstan", "Iceland", "Finland", "Armenia", "Slovakia", "Bulgaria", "Belarus", "Cyprus",
+    "Faroe Islands", "Estonia", "San Marino", "Latvia", "Moldova", "Luxembourg", "Gibraltar", "Azerbaijan", "Malta", "Lithuania", "Andorra", "Liechtenstein"
+   ]
+  },
+  {"from": {"confederation": "uefa"}, "order": "reputation", "exclude": [{"nations": ["Russia"]}], "until": 2027}
+ ],
+ "deal": [{"shuffle_each": 4}, {"pots": 4}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 12],
+   "count": 14,
+   "size": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3],
+   "legs": 2,
+   "qualify": 1,
+   "label_base": 1001,
+   "labels": {
+    "stage": {"pt": "Fase de liga", "en": "League phase"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Grupo A1", "en": "Group A1"},
+     {"pt": "Grupo A2", "en": "Group A2"},
+     {"pt": "Grupo A3", "en": "Group A3"},
+     {"pt": "Grupo A4", "en": "Group A4"},
+     {"pt": "Grupo B1", "en": "Group B1"},
+     {"pt": "Grupo B2", "en": "Group B2"},
+     {"pt": "Grupo B3", "en": "Group B3"},
+     {"pt": "Grupo B4", "en": "Group B4"},
+     {"pt": "Grupo C1", "en": "Group C1"},
+     {"pt": "Grupo C2", "en": "Group C2"},
+     {"pt": "Grupo C3", "en": "Group C3"},
+     {"pt": "Grupo C4", "en": "Group C4"},
+     {"pt": "Grupo D1", "en": "Group D1"},
+     {"pt": "Grupo D2", "en": "Group D2"}
+    ]
+   },
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "01/10", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 13,
+   "phase": 1,
+   "sides": ["table:3", "stage:0:3", "stage:1:3", "stage:2:3"],
+   "legs": 1,
+   "carry": "sum",
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "wins", "away_wins", "fewest_cards"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": {"pt": "Terceiros da Liga A", "en": "Third places of League A"}, "gender": "m"}
+  },
+  {
+   "type": "league",
+   "stage": 14,
+   "phase": 1,
+   "sides": ["table:4", "stage:0:4", "stage:1:4", "stage:2:4"],
+   "legs": 1,
+   "carry": "sum",
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "wins", "away_wins", "fewest_cards"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": {"pt": "Quartos da Liga A", "en": "Fourth places of League A"}, "gender": "m"}
+  }
+ ],
+ "variants": [{"from": 2026, "until": 2026, "deal": [{"pots": 4}]}]
+}

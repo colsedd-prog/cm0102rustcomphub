@@ -1,0 +1,111 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "usa_usl_cup",
+ "label": "USL Cup",
+ "engine": "data",
+ "source": "2026",
+ "about": {
+  "pt": "A copa das duas ligas da USL, com os 25 clubes da Championship e os 17 da League One, em sete grupos regionais de seis. Cada clube faz quatro jogos, dois em casa e dois fora, em quatro sábados de abril a julho, contra quatro dos cinco adversários do grupo. O empate vai aos pênaltis: dois pontos para quem vence neles e um para quem perde. O primeiro de cada grupo e o melhor segundo vão às quartas de final. Daí em diante é jogo único, e o empate vai direto aos pênaltis. A final é em outubro.",
+  "en": "The cup of the two USL leagues, with the 25 clubs of the Championship and the 17 of the League One, in seven regional groups of six. Each club plays four matches, two at home and two away, on four Saturdays from April to July, against four of the five others of its group. A draw goes to penalties: two points for who wins them and one for who loses. The first of each group and the best second place go to the quarter-finals. From then on it is one match, and a draw goes straight to penalties. The final is in October.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "2026 (USL, estrutura das competições)", "en": "2026 (USL, competition structure)"},
+  "not_as_real": [
+   {
+    "pt": "Os sete grupos têm seis clubes. Em 2026 a lista publicada tinha um grupo de cinco e um de sete.",
+    "en": "The seven groups have six clubs. In 2026 the published list had one group of five and one of seven."
+   },
+   {
+    "pt": "O primeiro desempate dentro do grupo é o do regulamento, os gols marcados. Os seguintes não foram achados: aqui são o saldo e as vitórias.",
+    "en": "The first tie-breaker within the group is the regulations' one, goals scored. The following ones were not found: here they are goal difference and wins."
+   },
+   {
+    "pt": "O melhor segundo sai pelos pontos e depois pelo saldo. No regulamento, depois dos pontos vêm os gols marcados.",
+    "en": "The best runner-up is picked by points and then by goal difference. In the regulations, after points come goals scored."
+   },
+   {"pt": "O prêmio não foi achado: aqui é um décimo do da US Open Cup.", "en": "The prize money was not found: here it is a tenth of the US Open Cup's."},
+   {
+    "pt": "O número de reservas e de substituições não foi achado: aqui são 9 e 5, os da MLS.",
+    "en": "The number of substitutes and substitutions was not found: here it is 9 and 5, the MLS ones."
+   }
+  ]
+ },
+ "identity": {"db": "American USL Cup", "db_aliases": ["USL Cup"], "nation": "usa", "roles": []},
+ "new_competition": {"name": "American USL Cup", "short_name": "USL Cup", "abbreviation": "USC", "reputation": 5},
+ "optional": true,
+ "class": {"type": "group_cup", "modes": {}},
+ "constructor": {"year": "start(0)", "discipline": 30, "importance": 12, "stages": 7},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1, "word_ab": 1, "points_shootout": 2},
+ "table": {"clubs": 42, "prize_fund": 0},
+ "dates": {"start": "25/04", "end": "04/10"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"], "slot": "evening", "midweek_slot": "evening", "draw_days": 6},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 5],
+   "count": 7,
+   "size": 6,
+   "legs": 1,
+   "games_per_club": 4,
+   "opponents": {"pots": 1},
+   "points_win": 3,
+   "points_draw": 1,
+   "match_rules": 1,
+   "tiebreaks": ["goals_for", "goal_difference", "wins"],
+   "qualify": 1,
+   "best_runners_up": 1,
+   "match_category": 4,
+   "label_base": 1001,
+   "rounds": [
+    {"date": "25/04", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "16/05", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "06/06", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "11/07", "year": 0, "weekday": "sat", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "prize_fund": 100000,
+   "rounds": [
+    {
+     "draw": {"date": "13/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "08/09", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/09", "year": 0, "weekday": "wed"},
+     "match": {"date": "04/10", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "usa_usl_championship"}, {"from": "usa_usl_league_one"}],
+ "deal": [{"sort": "longitude"}],
+ "variants": []
+}

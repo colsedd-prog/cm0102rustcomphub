@@ -1,0 +1,143 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_cup",
+ "label": "Copa da Itália",
+ "engine": "data",
+ "source": "2010/11",
+ "about": {
+  "pt": "A Copa da Itália de 2010/11 tinha 78 clubes: 27 da Lega Pro e nove da Série D começavam em agosto, os 22 da Série B entravam na segunda rodada, doze da Série A na terceira e os oito cabeças de chave nas oitavas de final. Era um jogo só, na casa do clube mais forte, com prorrogação e pênaltis. As semifinais eram em ida e volta, com gol fora, e a final um jogo só, no Estádio Olímpico de Roma. A Inter venceu o Palermo por 3 a 1.",
+  "en": "The Coppa Italia of 2010/11 had 78 clubs: 27 of the Lega Pro and nine of the Serie D began in August, the 22 of the Serie B entered in the second round, twelve of the Serie A in the third and the eight seeds in the round of 16. It was one match, at the ground of the stronger club, with extra time and penalties. The semi-finals had two legs, with away goals, and the final was one match, at the Stadio Olimpico in Rome. Inter beat Palermo 3-1.",
+  "model": "cup_mixed",
+  "regulation": "2010/11",
+  "not_as_real": [
+   {
+    "pt": "A chave não é fixa: cada rodada é sorteada, com os clubes mais fortes separados. No regulamento a chave toda era sorteada antes do começo.",
+    "en": "The bracket is not fixed: each round is drawn, with the stronger clubs kept apart. In the regulation the whole bracket was drawn before the start."
+   },
+   {
+    "pt": "Os nove clubes da Série D são sorteados entre os de maior reputação. No regulamento eram os melhores de cada grupo dela.",
+    "en": "The nine Série D clubs are drawn from those with the highest reputation. In the regulation they were the best of each of its groups."
+   },
+   {"pt": "O mando das semifinais é sorteado.", "en": "The home side in the semi-finals is drawn."}
+  ]
+ },
+ "identity": {"db": "Italian Cup", "nation": "ita", "roles": ["nation.main_cup"], "db_aliases": ["Italian T.I.M. Cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"year": "game", "discipline": 18, "importance": 12, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 78, "prize_fund": 800000},
+ "dates": {"start": "08/08", "end": "29/05"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "evening", "midweek_slot": "evening", "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "tue"},
+     "match": {"date": "08/08", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 1027, 0],
+     "match_category": 4,
+     "teams": [36, 18, 36, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/08", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 1027, 0],
+     "match_category": 4,
+     "teams": [40, 20, 22, 36],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/08", "year": 0, "weekday": "tue"},
+     "match": {"date": "27/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 12, 58],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "24/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [8, 1027, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 50,
+     "bits": [8, 1027, 0],
+     "match_category": 4,
+     "teams": [16, 8, 8, 70],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/01", "year": 1, "weekday": "fri"},
+     "match": {"date": "26/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 1027, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/01", "year": 1, "weekday": "fri"},
+     "match": {"date": "20/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1024, 3],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "Stadio Olimpico di Roma", "aliases": ["Olimpico (Rome)", "Stadio Olimpico", "Olimpico"]}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ita_cup", "winner": true, "round": 5, "class": 9},
+  {"from": "ita_ser_a", "came_from": "ita_ser_a", "order": "position", "fill_to": 2, "round": 5, "class": 8},
+  {"from": "ita_ser_a", "came_from": "ita_ser_a", "order": "position", "fill_to": 4, "round": 5, "class": 7},
+  {"from": "ita_ser_a", "came_from": "ita_ser_a", "order": "position", "fill_to": 8, "round": 5, "class": 6},
+  {"from": "ita_ser_a", "round": 3, "fill_to": 20, "class": 5},
+  {"from": "ita_ser_b", "came_from": "ita_ser_a", "round": 2, "class": 4},
+  {"from": "ita_ser_b", "round": 2, "fill_to": 42, "class": 3},
+  {"from": ["ita_ser_c1a", "ita_ser_c1b"], "order": "position", "fill_to": 66, "class": 2},
+  {"from": ["ita_ser_c2a", "ita_ser_c2b", "ita_ser_c2c"], "order": "position", "fill_to": 69, "class": 1},
+  {"from": {"nation": "ita", "outside_divisions": true}, "order": "reputation", "shuffle_best": true, "fill_to": 78}
+ ],
+ "variants": []
+}

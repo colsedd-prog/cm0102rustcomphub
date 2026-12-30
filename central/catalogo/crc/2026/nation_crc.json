@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "crc",
+ "playable": true,
+ "like": "arg",
+ "identity": {"db": "Costa Rica", "continent": "north_america"},
+ "about": {
+  "pt": "Temporada de julho a maio. Três divisões, de 10, 15 e 36 clubes. Também estão aqui: Copa da Costa Rica e Supercopa da Costa Rica.",
+  "en": "The season goes from July to May. Three divisions, of 10, 15 and 36 clubs. Also here: Costa Rican Cup and Costa Rican Super Cup.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As janelas de transferências são as usuais da confederação: as do país não foram procuradas.",
+    "en": "The transfer windows are the usual ones of the confederation: those of the country were not looked up."
+   },
+   {
+    "pt": "Os cartões são como na Argentina do jogo original, o país mais parecido na temporada.",
+    "en": "Cards are as in Argentina in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {
+    "pt": "As divisões pedem 61 clubes: numa base com menos clubes do país, as de baixo jogam com os que sobram, ou descansam.",
+    "en": "The divisions call for 61 clubs: in a database with fewer clubs from the country, the lower ones play with those left over, or rest."
+   },
+   {"pt": "O limite de estrangeiros não foi achado: aqui não há nenhum.", "en": "The limit on foreign players was not found: here there is none."}
+  ]
+ },
+ "roles": {"top_league": "crc_first", "main_cup": "crc_cup", "league_cup": null, "super_cup": "crc_super"},
+ "competitions": [{"id": "crc_first"}, {"id": "crc_second"}, {"id": "crc_third"}, {"id": "crc_cup"}, {"id": "crc_super"}],
+ "season": {"start": "11/07", "start_weekday": null, "end": "12/06", "end_weekday": null, "end_day": "20/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "07/09", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ }
+}

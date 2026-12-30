@@ -1,0 +1,31 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "pack",
+ "id": "loans_no_4_month_limit",
+ "label": "Empréstimos até o fim da temporada",
+ "source": "Opção `loans_no_4_month_limit` da caixa. Na Inglaterra e na Escócia, o empréstimo vai sempre até o fim da temporada, em qualquer idade.",
+ "inactive": [],
+ "files": [
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "eng",
+   "transfers": {
+    "loan_period": "next_month_to_season_end"
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "sco",
+   "transfers": {
+    "loan_period": {
+     "under_age": 100
+    }
+   }
+  }
+ ]
+}

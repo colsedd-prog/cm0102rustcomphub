@@ -1,0 +1,339 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "col_primera_b",
+ "engine": "data",
+ "identity": {
+  "db": "Colombian Second Division",
+  "db_aliases": ["Colombian Primera B", "Categoría Primera B", "Torneo BetPlay Dimayor", "Torneo DIMAYOR"],
+  "nation": "col"
+ },
+ "new_competition": {"name": "Colombian Second Division", "short_name": "Colombian Second", "abbreviation": "CPB", "reputation": 7},
+ "about": {
+  "pt": "Dois torneios por ano, cada um com o seu campeão. Os 16 clubes se enfrentam uma vez, em 15 rodadas; os oito primeiros vão a dois grupos de quatro, em turno e returno, e os líderes fazem a final em ida e volta. Sobem dois clubes. O campeão que fica entre os dois primeiros da soma do ano sobe direto, e se nenhum fica, os dois jogam a Gran Final por uma vaga. A outra sai do repechaje, também em ida e volta: o campeão que não subiu contra o melhor do ano que não foi campeão. Ninguém cai.",
+  "en": "Two tournaments a year, each with its own champion. The 16 clubs meet once, in 15 rounds; the first eight go to two groups of four, home and away, and the leaders play the final over two legs. Two clubs go up. A champion among the first two of the year goes straight up, and if neither is there, the two play the Gran Final for one place. The other one comes from the repechaje, also over two legs: the champion who did not go up against the best of the year who was no champion. Nobody goes down.",
+  "model": "two_champions",
+  "regulation": {"pt": "Regulamento do Torneo BetPlay Dimayor 2026.", "en": "Regulations of the Torneo BetPlay Dimayor 2026."},
+  "not_as_real": [
+   {
+    "pt": "A tabela do ano conta os dois torneios e os quadrangulares, mas não os jogos das duas finais.",
+    "en": "The year's table counts the two tournaments and the quadrangulars, but not the matches of the two finals."
+   },
+   {
+    "pt": "A posição final de cada clube na temporada é a da primeira fase do Apertura.",
+    "en": "The final position of each club in the season is its position in the first stage of the Apertura."
+   },
+   {
+    "pt": "A final do Finalización se decide na casa de quem fez mais pontos no ano, e não no torneio.",
+    "en": "The Finalización final is decided at the home of whoever made the most points in the year, not in the tournament."
+   },
+   {
+    "pt": "O 1º e o 2º abrem os grupos, e o sorteio dos outros separa 3º e 4º, 5º e 6º, 7º e 8º; no regulamento é livre.",
+    "en": "1st and 2nd open the groups, and the draw for the others keeps 3rd and 4th, 5th and 6th, 7th and 8th apart; under the regulations it is free."
+   },
+   {
+    "pt": "No quadrangular, empate em pontos na ponta daria a vaga ao cabeça de chave: aqui decide o saldo.",
+    "en": "In the quadrangular, a tie on points at the top would give the place to the seed: here goal difference decides."
+   },
+   {
+    "pt": "Não achei os prêmios de hoje: os valores são proporcionais aos do exemplo do Chile de 2002.",
+    "en": "I did not find today's prize money: the amounts are proportional to those of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "league"},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "away_goals", "goals_against", "away_goals_against", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "col_primera_a",
+  "league_below": null,
+  "bench": "nation",
+  "subs": "nation",
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "division": "col_primera_b",
+  "clubs": 16,
+  "prize_share": 18000,
+  "tv": 60000,
+  "prize_mode": 1,
+  "label": 1076,
+  "zones": {"direct": 8, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "dates": {"start": "25/01", "end": "13/12"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "breaks": [{"from": "01/04", "to": "05/04"}, {"from": "30/05", "to": "23/07"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "11/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "31/03", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "final",
+   "labels": {"stage": "Torneo Apertura", "gender": "m", "groups": ["Cuadrangular A"]},
+   "sides": {"drawn": [["table:1", "table:2"], ["table:3", "table:4"], ["table:5", "table:6"], ["table:7", "table:8"]]},
+   "legs": 2,
+   "rounds": [
+    {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "17/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "decides": "final",
+   "labels": {"stage": "Torneo Apertura", "gender": "m", "groups": ["Cuadrangular B"]},
+   "sides": {"drawn": [["table:1", "table:2"], ["table:3", "table:4"], ["table:5", "table:6"], ["table:7", "table:8"]]},
+   "legs": 2,
+   "rounds": [
+    {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "17/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 1076,
+   "decides": "title",
+   "seeds": "campaign",
+   "sides": ["stage:0:1", "stage:1:1"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "18/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/05", "year": 0, "weekday": "mon", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 4, 1],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 3,
+   "label": 0,
+   "labels": {"stage": "Torneo Finalización", "gender": "m"},
+   "sides": {"division": "col_primera_b"},
+   "legs": 1,
+   "rounds": [
+    {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 4,
+   "phase": 4,
+   "label": 0,
+   "decides": "final",
+   "labels": {"stage": "Torneo Finalización", "gender": "m", "groups": ["Cuadrangular A"]},
+   "sides": {"drawn": [["stage:3:1", "stage:3:2"], ["stage:3:3", "stage:3:4"], ["stage:3:5", "stage:3:6"], ["stage:3:7", "stage:3:8"]]},
+   "legs": 2,
+   "rounds": [
+    {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "19/11", "year": 0, "weekday": "thu", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 4,
+   "label": 0,
+   "decides": "final",
+   "labels": {"stage": "Torneo Finalización", "gender": "m", "groups": ["Cuadrangular B"]},
+   "sides": {"drawn": [["stage:3:1", "stage:3:2"], ["stage:3:3", "stage:3:4"], ["stage:3:5", "stage:3:6"], ["stage:3:7", "stage:3:8"]]},
+   "legs": 2,
+   "rounds": [
+    {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "19/11", "year": 0, "weekday": "thu", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 5,
+   "label": 0,
+   "labels": {"stage": "Torneo Finalización", "gender": "m"},
+   "decides": "title",
+   "seeds": "campaign",
+   "sides": ["stage:4:1", "stage:5:1"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "20/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "23/11", "year": 0, "weekday": "mon", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 4, 1],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 7,
+   "phase": 6,
+   "label": 0,
+   "labels": {"stage": {"pt": "Tabela do ano", "en": "Table of the year"}, "gender": "f"},
+   "sides": {"division": "col_primera_b"},
+   "carry": "sum"
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 6,
+   "label": 1113,
+   "labels": {"stage": "Gran Final", "gender": "f"},
+   "decides": "promotion",
+   "seeds": "campaign",
+   "skip_if_same_winner": true,
+   "sides": [
+    {
+     "from": "col_primera_b",
+     "places": ["stage:2:1", "stage:6:1"],
+     "exclude": [
+      {
+       "from": "col_primera_b",
+       "places": [
+        "stage:7:3", "stage:7:4", "stage:7:5", "stage:7:6", "stage:7:7", "stage:7:8", "stage:7:9", "stage:7:10", "stage:7:11", "stage:7:12", "stage:7:13",
+        "stage:7:14", "stage:7:15", "stage:7:16"
+       ]
+      }
+     ],
+     "max": 1
+    },
+    {
+     "from": "col_primera_b",
+     "places": ["stage:2:1", "stage:6:1"],
+     "if": {
+      "not": {
+       "from": "col_primera_b",
+       "places": ["stage:2:1", "stage:6:1"],
+       "exclude": [
+        {
+         "from": "col_primera_b",
+         "places": [
+          "stage:7:3", "stage:7:4", "stage:7:5", "stage:7:6", "stage:7:7", "stage:7:8", "stage:7:9", "stage:7:10", "stage:7:11", "stage:7:12", "stage:7:13",
+          "stage:7:14", "stage:7:15", "stage:7:16"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 360,
+     "bits": [8, 4, 1],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 7,
+   "label": 1114,
+   "labels": {"stage": "Repechaje", "gender": "m"},
+   "decides": "promotion",
+   "seeds": "campaign",
+   "skip_if_same_winner": true,
+   "progress_codes": {"own": {"1": 2, "2": 3}},
+   "sides": [
+    {"first_of": ["stage:2:1", "stage:6:1", "stage:7:1", "stage:7:2", "stage:7:3"], "without": ["stage:8:1"]},
+    {"from": null, "places": ["stage:7:1", "stage:7:2"], "exclude": [{"from": "col_primera_b", "places": ["stage:8:1", "stage:2:1", "stage:6:1"]}], "max": 1}
+   ],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "07/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 240,
+     "bits": [8, 4, 1],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

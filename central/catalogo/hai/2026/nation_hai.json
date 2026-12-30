@@ -1,0 +1,63 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "hai",
+ "playable": true,
+ "like": "arg",
+ "identity": {"db": "Haiti", "continent": "north_america"},
+ "about": {
+  "pt": "Temporada de setembro a maio. Uma divisão, de 42 clubes. Também estão aqui: Copa do Haiti e Supercopa do Haiti.",
+  "en": "The season goes from September to May. One division, of 42 clubs. Also here: Coupe d'Haiti and Haitian Super Cup.",
+  "regulation": "2025/26",
+  "not_as_real": [
+   {
+    "pt": "As janelas de transferências são as usuais da confederação: as do país não foram procuradas.",
+    "en": "The transfer windows are the usual ones of the confederation: those of the country were not looked up."
+   },
+   {
+    "pt": "Os cartões são como na Argentina do jogo original, o país mais parecido na temporada.",
+    "en": "Cards are as in Argentina in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {
+    "pt": "As divisões pedem 42 clubes: numa base com menos clubes do país, as de baixo jogam com os que sobram, ou descansam.",
+    "en": "The divisions need 42 clubs: in a database with fewer clubs from the country, the lower ones play with the ones left over, or rest."
+   },
+   {"pt": "O limite de estrangeiros não foi achado: aqui não há nenhum.", "en": "The limit on foreign players was not found: here there is none."},
+   {
+    "pt": "Segunda Divisão Haitiana (liga) não está aqui: não se achou quantos clubes tem.",
+    "en": "Haitian Second Division (league) is not here: how many clubs it has was not found."
+   }
+  ]
+ },
+ "roles": {"top_league": "hai_first", "main_cup": "hai_cup", "league_cup": null, "super_cup": "hai_super"},
+ "competitions": [{"id": "hai_first"}, {"id": "hai_cup"}, {"id": "hai_super"}],
+ "season": {"start": "28/08", "start_weekday": null, "end": "01/06", "end_weekday": null, "end_day": "20/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "07/09", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ }
+}

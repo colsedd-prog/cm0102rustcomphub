@@ -1,0 +1,700 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_copa_america",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Copa America",
+  "nation": null,
+  "confederation": "conmebol",
+  "roles": [
+   "international_finals",
+   "international_tournament"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "entrants": "hosts_plus_reputation",
+   "draw": "open"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 246,
+  "discipline": 0,
+  "importance": 15,
+  "stages": 3,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "points_win": 3,
+  "subs": 3,
+  "legs": 1,
+  "points_draw": 1,
+  "match_category": 10,
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "bench": 7,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "club_type": 4,
+  "bits": 40
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 2
+  },
+  "setup": "create_other_int_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    1
+   ],
+   "count": 3,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 2,
+   "best_thirds": 2,
+   "label_base": 1056,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "06/07",
+     "year": 0,
+     "weekday": "thu",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "10/07",
+     "year": 0,
+     "weekday": "mon",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "13/07",
+     "year": 0,
+     "weekday": "thu",
+     "slot": "afternoon",
+     "value": 1
+    }
+   ],
+   "group_matches": [
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "thu",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 256
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "fri",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "matches": 3,
+      "value": 256
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "mon",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "thu",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "thu",
+      "slot": "evening",
+      "matches": 3,
+      "value": 256
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "sat",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 256
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "tue",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "fri",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     }
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 2,
+   "rounds": [
+    {
+     "draw": {
+      "date": "15/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "16/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 1,
+     "name": 120,
+     "bits": [
+      0,
+      259,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "sun",
+       "time": "evening",
+       "code": 3,
+       "venue": 4
+      },
+      {
+       "slot": 1,
+       "weekday": "sun",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 64
+      },
+      {
+       "slot": 2,
+       "weekday": "mon",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 256
+      },
+      {
+       "slot": 3,
+       "weekday": "mon",
+       "time": "evening",
+       "code": 3,
+       "venue": 128
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "18/07",
+      "year": 0,
+      "weekday": "tue"
+     },
+     "match": {
+      "date": "19/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon"
+     },
+     "home": 1,
+     "name": 130,
+     "bits": [
+      0,
+      259,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "wed",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 64
+      },
+      {
+       "slot": 1,
+       "weekday": "wed",
+       "time": "evening",
+       "code": 3,
+       "venue": 4
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "20/07",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "23/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "20/07",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "22/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 128,
+     "name": 140,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "hosts": true
+  },
+  {
+   "continent": "South America"
+  },
+  {
+   "guests": {
+    "1999": "Japan",
+    "other_years": "Canada",
+    "always": "Mexico"
+   },
+   "source": "motor/comp/intercomp/goldcup.rs 0x5e0660"
+  },
+  {
+   "order": "reputation",
+   "count": 12
+  },
+  {
+   "year_2001": [
+    "Colombia",
+    "Brazil",
+    "Costa Rica",
+    "Chile",
+    "Mexico",
+    "Honduras",
+    "Ecuador",
+    "Peru",
+    "Uruguay",
+    "Venezuela",
+    "Paraguay",
+    "Bolivia"
+   ],
+   "source": "motor/comp/intercomp/goldcup.rs"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": 1999,
+    "bids": [
+     [
+      "Paraguay"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2001,
+    "bids": [
+     [
+      "Colombia"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2003,
+    "bids": [
+     [
+      "Peru"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2005,
+    "bids": [
+     [
+      "Venezuela"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2007,
+    "bids": [
+     [
+      "Argentina"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2009,
+    "bids": [
+     [
+      "Brazil"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   }
+  ]
+ },
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 2,
+    "first": 2001
+   }
+  },
+  "dates": {
+   "setup": "20/03"
+  },
+  "entrants": [
+   {
+    "nations": [
+     "Colombia",
+     "Brazil",
+     "Costa Rica",
+     "Chile",
+     "Mexico",
+     "Honduras",
+     "Ecuador",
+     "Peru",
+     "Uruguay",
+     "Venezuela",
+     "Paraguay",
+     "Bolivia"
+    ],
+    "until": 2001
+   },
+   {
+    "hosts": true,
+    "from_year": 2002
+   },
+   {
+    "from": {
+     "confederation": "conmebol"
+    },
+    "order": "reputation",
+    "from_year": 2002
+   },
+   {
+    "nations": [
+     "Mexico",
+     "Canada"
+    ],
+    "from_year": 2002
+   }
+  ],
+  "deal": [
+   {
+    "sort": "reputation"
+   },
+   {
+    "shuffle_each": 3
+   },
+   {
+    "pots": 3
+   }
+  ],
+  "variants": [
+   {
+    "until": 2001,
+    "deal": [
+     {
+      "pots": 3
+     }
+    ]
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf7a8",
+  "key": "KEY_CLUB_COMP_COPA_AMERICA",
+  "class": "GoldCup",
+  "constructor": "0x5e0660",
+  "source_file": "motor/comp/intercomp/goldcup.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "set_up_team_list": "0x5e1cd0",
+   "set_predicted_positions": "0x5e2340",
+   "start_new_season": "0x5e1530",
+   "update_for_date": "0x5e2120",
+   "create_group_table": "0x5e11e0",
+   "create_group_stage": "0x5e16b0",
+   "create_schedule": "0x5e0900",
+   "set_up_rules": "0x5e12d0",
+   "advance_stage": "0x5e1620",
+   "update_staff_records_for_status": "0x5e13b0",
+   "build_fate_news_text": "0x5e0f50",
+   "GoldCup": "0x5e0660",
+   "create_knockout_stage": "0x5e18a0",
+   "set_club_progress": "0x5e2500",
+   "~GoldCup": "0x5e0840",
+   "scalar_deleting_destructor": "0x5e0820"
+  },
+  "sources": [
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "copa_america_tiebreaks",
+   "label": "Copa America tiebreaks (Saturn v2, yearly packs)",
+   "patch": null
+  },
+  {
+   "name": "goldcup_field",
+   "label": "saturn_v5 / pack_2021..2026 (guest and Qatar), saturn_v8 (Australia)",
+   "rule": "field",
+   "patch": null
+  },
+  {
+   "name": "goldcup_dates",
+   "label": "pack_2020..2026",
+   "rule": "dates",
+   "patch": null
+  }
+ ],
+ "status": [
+  "presets: the patch values of copa_america_tiebreaks, goldcup_field, goldcup_dates"
+ ]
+}

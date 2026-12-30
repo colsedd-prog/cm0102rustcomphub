@@ -1,0 +1,267 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_nat_fourth",
+ "label": "Campeonato Brasileiro Série D",
+ "about": {
+  "pt": "A primeira Série D: 40 clubes em dez grupos regionais de quatro, com ida e volta. Passam dois de cada grupo. Duas fases de mata-mata deixam oito: os cinco que vencem a segunda e três dos que perdem. Os quatro que vencem as quartas sobem para a Série C. Todo confronto tem dois jogos, com gol fora de casa e pênaltis. Entram os quatro que caíram da Série C e os clubes que vêm dos campeonatos de cada estado.",
+  "en": "The first Série D: 40 clubs in ten regional groups of four, home and away. Two of each group go through. Two knockout rounds leave eight: the five winners of the second one and three of its losers. The four quarter-final winners go up to Série C. Every tie has two matches, with away goals and penalties. The four that came down from Série C come in and the clubs that come from the championship of each state.",
+  "model": "groups_and_finals",
+  "regulation": {
+   "pt": "Campeonato Brasileiro Série D de 2010 (o formato valeu em 2009 e 2010).",
+   "en": "Campeonato Brasileiro Série D 2010 (the format applied in 2009 and 2010)."
+  },
+  "not_as_real": [
+   {
+    "pt": "Nas quartas os cinco vencedores são postos em ordem pela campanha, e depois deles os três melhores eliminados; aqui essa ordem conta só os jogos dos grupos, sem os do mata-mata.",
+    "en": "In the quarter-finals the five winners are ranked by their record, followed by the three best losers; here that order counts only the group matches, not the knockout ones."
+   },
+   {
+    "pt": "Os critérios de desempate são os da Série A do mesmo ano: os desta não foram conferidos.",
+    "en": "The tie-breakers are those of the Série A of the same year: this competition's own were not checked."
+   },
+   {
+    "pt": "Os grupos são cortados pelo mapa, em faixas do sul ao norte e, dentro de cada uma, do oeste ao leste. Na realidade quem divide é a CBF.",
+    "en": "The groups are cut by the map, in bands from south to north and, within each band, from west to east. In reality the CBF does the dividing."
+   },
+   {
+    "pt": "A divisão das vagas por estado é aproximada: os estados do Norte, do Nordeste e do Centro-Oeste sem campeonato próprio no jogo original entram juntos.",
+    "en": "The split of places by state is approximate: the states of the North, Northeast and Centre-West with no championship of their own in the original game enter together."
+   },
+   {
+    "pt": "As rodadas foram distribuídas entre as datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread across the real start and end dates; the day of each one is not that of the official calendar."
+   },
+   {
+    "pt": "Não há prêmio em dinheiro, como no jogo original; o valor da época não foi encontrado.",
+    "en": "There is no prize money, as in the original game; the figure for the period was not found."
+   },
+   {
+    "pt": "O banco e as substituições são os do jogo original; os da época não foram conferidos.",
+    "en": "The bench and the substitutions are those of the original game; those of the time were not checked."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian National Fourth Division",
+  "db_aliases": ["Campeonato Brasileiro Série D", "Brazilian Série D", "Brasileirão Série D"],
+  "nation": "bra",
+  "roles": [],
+  "tier": 4
+ },
+ "class": {"type": "group_cup", "modes": {}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 20, "stages": 16},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1, "match_category": 4, "fixed_numbers": 0, "league_above": "bra_nat_third", "league_below": null},
+ "table": {
+  "division": "bra_nat_fourth",
+  "clubs": 40,
+  "prize_share": null,
+  "tv": null,
+  "prize_mode": 2,
+  "show": {"groups": "one", "per_page": 5},
+  "lines": [{"places": "direct", "name": {"pt": "Classificados", "en": "Through"}, "mark": "Q", "color": "green"}]
+ },
+ "dates": {"start": "18/07", "end": "22/08"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "min_rest_days": 2,
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 8],
+   "count": 10,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "18/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {
+     "date": "25/07",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "01/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "08/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "15/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {"date": "22/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 1,
+   "label": 0,
+   "sides": [
+    "stage:0:2", "table:1", "table:2", "stage:0:1", "stage:2:2", "stage:1:1", "stage:1:2", "stage:2:1", "stage:4:2", "stage:3:1", "stage:3:2", "stage:4:1",
+    "stage:6:2", "stage:5:1", "stage:5:2", "stage:6:1", "stage:8:2", "stage:7:1", "stage:7:2", "stage:8:1"
+   ],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 0, 1],
+     "match_category": 5,
+     "teams": [20, 10, 20, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:9:1", "stage:9:2", "stage:9:3", "stage:9:4", "stage:9:5", "stage:9:6", "stage:9:7", "stage:9:8", "stage:9:9", "stage:9:10"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "06/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 0, 1],
+     "match_category": 5,
+     "teams": [10, 5, 10, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 11,
+   "phase": 3,
+   "label": {"pt": "Vencedores da 2ª fase", "en": "Winners of the 2nd round"},
+   "carry": "sum",
+   "sides": ["stage:10:1", "stage:10:2", "stage:10:3", "stage:10:4", "stage:10:5"],
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"]
+  },
+  {
+   "type": "league",
+   "stage": 12,
+   "phase": 3,
+   "label": {"pt": "Eliminados da 2ª fase", "en": "Losers of the 2nd round"},
+   "carry": "sum",
+   "sides": ["stage:10:6", "stage:10:7", "stage:10:8", "stage:10:9", "stage:10:10"],
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"]
+  },
+  {
+   "type": "knockout",
+   "stage": 13,
+   "phase": 4,
+   "label": 0,
+   "sides": ["stage:12:3", "stage:11:1", "stage:12:2", "stage:11:2", "stage:12:1", "stage:11:3", "stage:11:5", "stage:11:4"],
+   "seeds": "campaign",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "20/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 1],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 14,
+   "phase": 5,
+   "label": 0,
+   "sides": ["stage:13:1", "stage:13:2", "stage:13:3", "stage:13:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "04/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 1],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 15,
+   "phase": 6,
+   "label": 0,
+   "sides": ["stage:14:1", "stage:14:2"],
+   "seeds": "campaign",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "25/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 1],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_nat_fourth", "came_from": "bra_nat_third"},
+  {"from": "bra_reg_sp", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_rio", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_minas_gerais", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_gaucho", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_parana", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_santa", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_bahia", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_pern", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_north", "by": "reserve_division", "order": "position", "count": 6},
+  {"from": "bra_reg_northeast", "by": "reserve_division", "order": "position", "count": 7},
+  {"from": "bra_reg_central", "by": "reserve_division", "order": "position", "count": 5},
+  {"from": {"nation": "bra", "outside_divisions": true}, "order": "reputation", "fill_to": 40}
+ ],
+ "deal": [{"sort": "latitude"}, {"entries": [1, 20], "sort": "longitude"}, {"entries": [21, 40], "sort": "longitude"}],
+ "new_competition": {"name": "Brazilian National Fourth Division", "short_name": "National Fourth Division", "abbreviation": "ND4", "reputation": 6}
+}

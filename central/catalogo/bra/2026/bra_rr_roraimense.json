@@ -1,0 +1,309 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_rr_roraimense",
+ "label": "Campeonato Roraimense",
+ "about": {
+  "pt": "Nove clubes se enfrentam uma vez, em nove rodadas, de janeiro a março, com um clube de folga em cada uma. Todos os jogos são no Canarinho, em Boa Vista. O confronto direto é o primeiro critério de desempate. Os quatro primeiros fazem as semifinais e a final, em jogo único, com pênaltis no empate. De 2027 em diante são sete clubes, em sete rodadas, com as semifinais em 27 de fevereiro e a final em 6 de março.",
+  "en": "Nine clubs meet once, in nine rounds, from January to March, with one club resting in each. All the matches are at the Canarinho, in Boa Vista. The head-to-head is the first tie-break. The first four play the semi-finals and the final, single matches, with penalties after a draw. From 2027 on there are seven clubs, in seven rounds, with the semi-finals on 27 February and the final on 6 March.",
+  "model": "table_and_finals",
+  "regulation": "Campeonato Roraimense 2026 (FRF)",
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Norte do jogo original, que não existe na realidade, para os clubes de Roraima.",
+    "en": "It takes the place of the original game's North Championship, which does not exist in reality, for the clubs of Roraima."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os sete roraimenses que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the seven Roraima clubs that it has play."
+   },
+   {
+    "pt": "A regra rebaixa o último para uma Série B que ainda não existe: aqui ninguém cai.",
+    "en": "The rule relegates the bottom club to a Série B that does not exist yet: here nobody goes down."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {
+    "pt": "A ordem do desempate é a da imprensa; outro texto põe as vitórias primeiro.",
+    "en": "The tie-breaker order is the press's; another text puts wins first."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Roraima State Championship",
+  "db_aliases": ["Campeonato Roraimense", "Campeonato Roraimense Série A", "Brazilian Campeonato Roraimense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["head_to_head", "wins", "goals_against", "goals_for", "fewest_reds", "fewest_yellows"],
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"division": "bra_rr_roraimense", "clubs": 9, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "24/01", "end": "01/04"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed", "tue"], "breaks": [{"from": "14/02", "to": "18/02"}]},
+ "calendar": {
+  "rounds": [
+   {
+    "date": "24/01",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   },
+   {
+    "date": "31/01",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   },
+   {
+    "date": "07/02",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   },
+   {
+    "date": "11/02",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   },
+   {
+    "date": "21/02",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   },
+   {
+    "date": "25/02",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   },
+   {
+    "date": "28/02",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   },
+   {
+    "date": "07/03",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   },
+   {
+    "date": "14/03",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [],
+    "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:4", "table:2", "table:3"],
+   "rounds": [
+    {
+     "draw": {"date": "15/03", "year": 0, "weekday": "sun"},
+     "match": {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556},
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "22/03", "year": 0, "weekday": "sun"},
+     "match": {"date": "01/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556},
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 10000, 5000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "Baré Esporte Clube", "Náutico Esporte Clube", "Atlético Roraima Clube", "Atlético Rio Negro Clube (RR)", "Grêmio Atlético Sampaio",
+    "Atlético Progresso Clube", "São Raimundo Esporte Clube (RR)"
+   ],
+   "if": {"not": {"from": {"nation": "bra"}, "section": "bra_rr_roraimense"}}
+  },
+  {
+   "from_year": 2027,
+   "until": 2027,
+   "clubs": [
+    "Associação Esportiva Real", "Atlético Roraima Clube", "Baré Esporte Clube", "Grêmio Atlético Sampaio", "Monte Roraima Futebol Clube",
+    "Náutico Futebol Clube", "São Raimundo Esporte Clube (RR)"
+   ]
+  }
+ ],
+ "records": {"qualified": [0, 130, 50]},
+ "new_competition": {"name": "Brazilian Roraima State Championship", "short_name": "Roraima State", "abbreviation": "RR1", "reputation": 3},
+ "variants": [
+  {
+   "from": 2027,
+   "dates": {"start": "16/01", "end": "06/03"},
+   "table": {"clubs": 7},
+   "calendar": {
+    "rounds": [
+     {
+      "date": "16/01",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": [],
+      "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+     },
+     {
+      "date": "23/01",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": [],
+      "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+     },
+     {
+      "date": "30/01",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": [],
+      "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+     },
+     {
+      "date": "03/02",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": [],
+      "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+     },
+     {
+      "date": "06/02",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": [],
+      "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+     },
+     {
+      "date": "13/02",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": [],
+      "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+     },
+     {
+      "date": "20/02",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": [],
+      "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556}
+     }
+    ]
+   },
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "24/02", "year": 0, "weekday": "wed"},
+       "match": {"date": "27/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 0,
+       "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556},
+       "name": 130,
+       "bits": [0, 1, 0],
+       "match_category": 8,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "03/03", "year": 0, "weekday": "wed"},
+       "match": {"date": "06/03", "year": 0, "weekday": "sat", "slot": "evening"},
+       "home": 0,
+       "venue": {"stadium": "Canarinho", "aliases": ["Flamarion Vasconcelos"], "town": "Boa Vista", "capacity": 4556},
+       "name": 150,
+       "bits": [16, 1, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 10000, 5000]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

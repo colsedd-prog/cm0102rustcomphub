@@ -1,0 +1,92 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_african_asian_pacific_cup",
+ "about": {
+  "pt": "É a primeira parte da Copa Intercontinental, em dois jogos únicos, cada um na casa de um dos campeões. Em agosto o campeão da Oceania visita o da Ásia, nos anos pares, ou o da África, nos ímpares. Em setembro o vencedor visita o outro dos dois. Quem ganha leva uma taça e a vaga na Copa Challenger, em dezembro. O empate leva à prorrogação e aos pênaltis.",
+  "en": "It is the first part of the Intercontinental Cup, in two single matches, each on the ground of one of the champions. In August the champion of Oceania visits the one of Asia, in even years, or of Africa, in odd ones. In September the winner visits the other of the two. The winner gets a trophy and the place in the Challenger Cup, in December. A draw goes to extra time and penalties.",
+  "model": "world_cup_of_clubs",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "O campeão da Oceania é o da OFC Pro League quando a carreira a tem; sem ela, o da OFC Champions League.",
+    "en": "The Oceania champion is the OFC Pro League champion when the career has that league; without it, the OFC Champions League champion."
+   },
+   {
+    "pt": "O continente que não tem campeão registrado manda o clube de maior reputação.",
+    "en": "A continent with no registered champion sends the club with the highest reputation."
+   },
+   {"pt": "O banco não foi encontrado: 9, o máximo do jogo.", "en": "The bench was not found: 9, the game's maximum."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "FIFA African-Asian-Pacific Cup", "nation": null, "confederation": "fifa", "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 15, "stages": 0},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "table": {"clubs": 3, "prize_fund": 0},
+ "dates": {"setup": "25/06", "start": "26/08", "end": "19/09"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "28/06", "year": 0, "weekday": "sun"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "19/09", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 1, 2],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "afc_champions_cup", "winner": true, "class": 1},
+  {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 1, "class": 1},
+  {"from": {"db": "OFC Professional League"}, "winner": true, "class": 0},
+  {"from": "ofc_club_championship", "winner": true, "fill_to": 2, "class": 0},
+  {"from": {"confederation": "ofc"}, "order": "reputation", "fill_to": 2, "class": 0},
+  {"from": {"db": "African Champions League", "db_aliases": ["CAF Champions League"]}, "winner": true, "round": 2, "class": 2},
+  {"from": {"confederation": "caf"}, "order": "reputation", "fill_to": 3, "round": 2, "class": 2}
+ ],
+ "variants": [
+  {
+   "when": "odd_year",
+   "entrants": [
+    {"from": {"db": "African Champions League", "db_aliases": ["CAF Champions League"]}, "winner": true, "class": 1},
+    {"from": {"confederation": "caf"}, "order": "reputation", "fill_to": 1, "class": 1},
+    {"from": {"db": "OFC Professional League"}, "winner": true, "class": 0},
+    {"from": "ofc_club_championship", "winner": true, "fill_to": 2, "class": 0},
+    {"from": {"confederation": "ofc"}, "order": "reputation", "fill_to": 2, "class": 0},
+    {"from": "afc_champions_cup", "winner": true, "round": 2, "class": 2},
+    {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 3, "round": 2, "class": 2}
+   ]
+  }
+ ],
+ "new_competition": {
+  "name": "FIFA African-Asian-Pacific Cup",
+  "short_name": "African-Asian-Pacific Cup",
+  "gender": "f",
+  "abbreviation": "AAP",
+  "reputation": 12
+ }
+}

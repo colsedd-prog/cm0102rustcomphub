@@ -1,0 +1,166 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "pol_cup",
+ "label": "Puchar Polski",
+ "about": {
+  "pt": "Setenta clubes em jogo único, com prorrogação e pênaltis. Os quatro últimos da I liga e os dezoito da II liga começam na fase preliminar, em agosto, em confrontos fixos pela posição na última temporada. Na primeira fase entram treze clubes da Ekstraklasa, os outros catorze da I liga e dezesseis campeões regionais; os cinco que jogam as copas da Europa só entram na segunda. O clube da divisão mais baixa joga sempre em casa. A final é em 2 de maio, no Estádio Nacional.",
+  "en": "Seventy clubs in single matches, with extra time and penalties. The last four of the I liga and the eighteen of the II liga begin in the preliminary round, in August, in ties fixed by the places of last season. Thirteen clubs of the Ekstraklasa, the other fourteen of the I liga and sixteen regional champions come in the first round; the five that play in the cups of Europe come only in the second. The club of the lower division is always at home. The final is on the 2nd of May, at the National Stadium.",
+  "model": "cup_single",
+  "regulation": {"pt": "PZPN, regulamento do Puchar Polski 2026/27", "en": "PZPN, regulation of the Puchar Polski 2026/27"},
+  "prize_real": {
+   "pt": "Em zlotys, 2026/27: campeão 5.000.000; finalista 1.000.000; semifinal 380.000; quartas 190.000; oitavas 90.000; segunda fase 45.000; primeira fase 15.000 (campeão regional 50.000)",
+   "en": "In zlotys, 2026/27: champion 5,000,000; finalist 1,000,000; semi-final 380,000; quarter-finals 190,000; round of 16 90,000; second round 45,000; first round 15,000 (regional champion 50,000)"
+  },
+  "not_as_real": [
+   {
+    "pt": "As copas regionais não são jogadas: entram dezesseis clubes de baixo, sorteados entre os 48 de maior reputação.",
+    "en": "The regional cups are not played: sixteen lower-division clubs enter, drawn from the 48 with the highest reputation."
+   },
+   {
+    "pt": "Onde o jogo põe menos de cinco clubes poloneses nas copas da Europa, os lugares da segunda fase se completam com os melhores da última liga.",
+    "en": "Where the game puts fewer than five Polish clubs in the European cups, the second-stage places are filled with the best of the last league."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Polish FA Cup", "db_aliases": ["Polish Cup", "Puchar Polski"], "nation": "pol", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 31, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 70, "prize_fund": 600000},
+ "dates": {"setup": "22/06", "start": "05/08", "end": "02/05"},
+ "generator": {
+  "weekdays": ["wed"],
+  "midweek": ["tue", "thu"],
+  "slot": "evening",
+  "breaks": ["fifa_dates", {"from": "05/12", "to": "28/02"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 230,
+     "bits": [16, 515, 0],
+     "match_category": 4,
+     "teams": [22, 11, 22, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "07/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [54, 27, 43, 22],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "17/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 5, 65],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "30/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "04/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "05/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [1, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "09/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "02/05", "year": 1, "weekday": null, "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 500000, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "pol"}, "continental": {"not": "none"}, "order": "position", "count": 5, "round": 3, "class": 1},
+  {"from": "pol_first", "last_season": true, "order": "position", "fill_to": 5, "round": 3, "class": 1},
+  {"from": "pol_first", "last_season": true, "fill_to": 18, "round": 2, "class": 1},
+  {"from": "pol_first", "fill_to": 18, "round": 2, "class": 1},
+  {"from": "pol_second", "last_season": true, "positions": "1..", "order": "position", "fill_to": 32, "round": 2, "class": 2},
+  {"from": "pol_second", "order": "reputation", "fill_to": 32, "round": 2, "class": 2},
+  {"from": "pol_second", "last_season": true, "positions": [15], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [18], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_second", "last_season": true, "positions": [16], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [17], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_second", "last_season": true, "positions": [17], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [16], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_second", "last_season": true, "positions": [18], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [15], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_third", "last_season": true, "positions": [1], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [14], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_third", "last_season": true, "positions": [2], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [13], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_third", "last_season": true, "positions": [3], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [12], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_third", "last_season": true, "positions": [4], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [11], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_third", "last_season": true, "positions": [5], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [10], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_third", "last_season": true, "positions": [6], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [9], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": "pol_third", "last_season": true, "positions": [7], "order": "reputation", "count": 1, "round": 1, "class": 1},
+  {"from": "pol_third", "last_season": true, "positions": [8], "order": "reputation", "count": 1, "round": 1, "class": 2},
+  {"from": ["pol_second", "pol_third"], "fill_to": 54, "round": 1, "class": 3},
+  {
+   "from": {"nation": "pol", "divisions": {"not": ["pol_first", "pol_second", "pol_third"]}},
+   "order": "reputation",
+   "shuffle_best": 16,
+   "fill_to": 70,
+   "round": 2,
+   "class": 4
+  }
+ ],
+ "variants": []
+}

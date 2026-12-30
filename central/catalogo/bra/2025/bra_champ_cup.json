@@ -1,0 +1,135 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_champ_cup",
+ "label": "Supercopa do Brasil",
+ "about": {
+  "pt": "Um jogo só entre o campeão da Série A e o da Copa do Brasil do ano anterior, em campo neutro: o de cada ano até 2027. Se o mesmo clube ganhou os dois, entra o vice da Série A. O empate vai direto aos pênaltis. A Supercopa existiu em 1990 e 1991 e voltou em 2020.",
+  "en": "One match between the champion of Série A and the winner of the Copa do Brasil of the year before, on neutral ground: the one of each year until 2027. If one club won both, the runner-up of Série A comes in. A draw goes straight to penalties. The Supercopa was played in 1990 and 1991 and came back in 2020.",
+  "model": "super_cup",
+  "regulation": {
+   "pt": "Edições de 2025 a 2027 (Mangueirão em 2025, Mané Garrincha em 2026, Mané Garrincha em 2027).",
+   "en": "Editions from 2025 to 2027 (Mangueirão in 2025, Mané Garrincha in 2026, Mané Garrincha in 2027)."
+  },
+  "not_as_real": [
+   {
+    "pt": "Ela usa a linha da antiga Copa dos Campeões do jogo de 2001, e nada mais dela.",
+    "en": "It uses the row of the old Champions Cup from the 2001 game, and nothing else from it."
+   },
+   {
+    "pt": "De 2028 em diante ela é num campo neutro qualquer do país: a CBF escolhe o estádio a cada ano.",
+    "en": "From 2028 onwards it is played at any neutral ground in the country: the CBF chooses the stadium each year."
+   },
+   {"pt": "Os prêmios do arquivo são os da Copa dos Campeões do jogo original.", "en": "The file's prize money is that of the original game's Champions Cup."},
+   {"pt": "O banco de verdade tem mais lugares; o jogo só aceita nove.", "en": "The real bench has more places; the game accepts only nine."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Champions Cup",
+  "db_aliases": ["Supercopa do Brasil", "Supercopa Rei", "Brazilian Super Cup"],
+  "nation": "bra",
+  "roles": ["nation.super_cup"]
+ },
+ "class": {"type": "super_cup", "modes": {"entrants": null, "draw": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 12, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/01", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 800000, 400000],
+     "venue": {"stadium": "Mangueirão", "aliases": ["Edgar Proença"], "town": "Belém"}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_nat_first", "winner": true},
+  {"from": "bra_nat_first", "order": "reputation", "fill_to": 1},
+  {"from": "bra_cup", "winner": true},
+  {"if_same_club": {"from": "bra_nat_first", "runner_up": true}},
+  {"from": "bra_nat_first", "order": "reputation", "fill_to": 2}
+ ],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "19/01", "year": 0, "weekday": "mon"},
+       "match": {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 40,
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 800000, 400000],
+       "venue": {"stadium": "Mané Garrincha", "aliases": ["Estádio Nacional Mané Garrincha", "Estádio Mané Garrincha"], "town": "Brasília", "capacity": 72788}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2027,
+   "until": 2027,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "19/01", "year": 0, "weekday": "tue"},
+       "match": {"date": "24/01", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 40,
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 800000, 400000],
+       "venue": {"stadium": "Mané Garrincha", "aliases": ["Estádio Nacional Mané Garrincha", "Estádio Mané Garrincha"], "town": "Brasília", "capacity": 72788}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2028,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "19/01", "year": 0, "weekday": "tue"},
+       "match": {"date": "24/01", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 40,
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 800000, 400000]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": [],
+ "needs": []
+}

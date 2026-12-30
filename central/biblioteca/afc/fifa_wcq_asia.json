@@ -1,0 +1,737 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_asia",
+ "source": "3.9.68",
+ "identity": {
+  "db": "World Cup Asian Qualifying Section",
+  "nation": null,
+  "confederation": "afc",
+  "roles": [
+   "world_cup_family",
+   "world_cup_qualifying_label"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "format": "format_by_exempt"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 251,
+  "discipline": 0,
+  "importance": 10,
+  "stages": 13,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "points_win": 3,
+  "legs": 2,
+  "points_draw": 1,
+  "match_category": 10,
+  "promotion": {
+   "direct": 1,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "club_type": 4,
+  "bench": 7,
+  "subs": 3,
+  "bits": 40,
+  "league_above": "fifa_wcq_concacaf",
+  "league_below": "fifa_wcq_oceania"
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 4
+  },
+  "setup": "create_world_cup_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "first_round",
+   "stage": [
+    -1,
+    8
+   ],
+   "label_base": 1022,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "30/04",
+     "year": 1,
+     "weekday": "mon",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "04/05",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/05",
+     "year": 1,
+     "weekday": "mon",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "11/05",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "18/05",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "25/05",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "name": "second_round",
+   "stage": [
+    9,
+    10
+   ],
+   "count": 2,
+   "label_base": 1022,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "17/08",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "24/08",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "31/08",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/09",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "14/09",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "21/09",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "28/09",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "05/10",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "12/10",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "19/10",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "type": "playoff",
+   "name": "runners_up",
+   "stage": 11,
+   "rounds": [
+    {
+     "draw": {
+      "date": "20/10",
+      "year": 1,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "26/10",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "playoff",
+   "name": "intercontinental",
+   "stage": 12,
+   "against": "fifa_wcq_europe",
+   "rounds": [
+    {
+     "draw": {
+      "date": "27/10",
+      "year": 1,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "11/11",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      4
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continent": "Asia",
+   "pool": 44,
+   "minus": [
+    "World Cup hosts",
+    "last World Cup winner"
+   ],
+   "source": "motor/comp/worldcup/wc_asia_league.rs 0x911bf0"
+  }
+ ],
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 4,
+    "first": 2000
+   }
+  },
+  "dates": {
+   "setup": "15/01"
+  },
+  "entrants": [
+   {
+    "from": {
+     "confederation": "afc"
+    },
+    "order": "reputation",
+    "exclude": [
+     {
+      "hosts": {
+       "of": "fifa_world_cup",
+       "years": 2
+      }
+     },
+     {
+      "from": "fifa_world_cup",
+      "winner": true
+     }
+    ],
+    "from_year": 2001
+   }
+  ],
+  "deal": [
+   {
+    "shuffle_each": 12
+   },
+   {
+    "pots": 12
+   }
+  ],
+  "stages": [
+   {
+    "type": "groups",
+    "name": "first_round",
+    "stage": [
+     -1,
+     10
+    ],
+    "count": 12,
+    "size": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3
+    ],
+    "legs": 2,
+    "qualify": 1,
+    "label_base": 1001,
+    "rounds": [
+     {
+      "tv": [],
+      "date": "30/04",
+      "year": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "04/05",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/05",
+      "year": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "11/05",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "18/05",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "25/05",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "type": "groups",
+    "name": "second_round",
+    "stage": [
+     11,
+     12
+    ],
+    "count": 2,
+    "size": 6,
+    "legs": 2,
+    "bits": 36,
+    "label_base": 1020,
+    "places": {
+     "direct": 2,
+     "playoff_up": 1
+    },
+    "sides": [
+     [
+      "table:1",
+      "stage:1:1",
+      "stage:3:1",
+      "stage:5:1",
+      "stage:7:1",
+      "stage:9:1"
+     ],
+     [
+      "stage:0:1",
+      "stage:2:1",
+      "stage:4:1",
+      "stage:6:1",
+      "stage:8:1",
+      "stage:10:1"
+     ]
+    ],
+    "rounds": [
+     {
+      "tv": [],
+      "date": "17/08",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "24/08",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "31/08",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/09",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "14/09",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "21/09",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "28/09",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "05/10",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "12/10",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "19/10",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "value": 0
+     }
+    ],
+    "variants": [
+     {
+      "when": "one_exempt",
+      "places": {
+       "direct": 1,
+       "playoff_up": 1
+      }
+     },
+     {
+      "when": "two_or_more_exempt",
+      "places": {
+       "direct": 1,
+       "playoff_up": 1
+      }
+     }
+    ]
+   },
+   {
+    "type": "knockout",
+    "name": "runners_up",
+    "stage": 13,
+    "decides": "promotion",
+    "sides": [
+     "stage:11:playoff_up:1",
+     "stage:12:playoff_up:1"
+    ],
+    "rounds": [
+     {
+      "draw": {
+       "date": "20/10",
+       "year": 1,
+       "weekday": "sat"
+      },
+      "match": {
+       "date": "26/10",
+       "year": 1,
+       "weekday": "fri",
+       "slot": "evening"
+      },
+      "home": 0,
+      "name": 160,
+      "bits": [
+       0,
+       3,
+       0
+      ],
+      "match_category": 10,
+      "teams": [
+       2,
+       1,
+       2,
+       0
+      ],
+      "pairing": [
+       0,
+       1,
+       0
+      ],
+      "prizes": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "first_round": "draw"
+   },
+   {
+    "type": "knockout",
+    "name": "intercontinental",
+    "stage": 14,
+    "decides": "promotion",
+    "sides": [
+     "stage:13:1",
+     "fifa_wcq_europe:best:2:1"
+    ],
+    "rounds": [
+     {
+      "draw": {
+       "date": "27/10",
+       "year": 1,
+       "weekday": "sat"
+      },
+      "match": {
+       "date": "11/11",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon"
+      },
+      "home": 0,
+      "name": 160,
+      "bits": [
+       0,
+       0,
+       3
+      ],
+      "match_category": 10,
+      "teams": [
+       2,
+       1,
+       2,
+       0
+      ],
+      "pairing": [
+       0,
+       2,
+       4
+      ],
+      "prizes": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "first_round": "draw"
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf774",
+  "key": "KEY_CLUB_COMP_WORLD_CUP_ASIAN_QUALIFYING_SECTION",
+  "class": "WcAsiaLeague",
+  "constructor": "0x911bf0",
+  "source_file": "motor/comp/worldcup/wc_asia_league.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "set_up_rules": "0x912eb0",
+   "start_new_season": "0x913360",
+   "update_for_date": "0x913140",
+   "build_entrant_list": "0x913f60",
+   "WcAsiaLeague": "0x911bf0",
+   "create_schedule": "0x911f00",
+   "get_first_round_group_size": "0x912db0",
+   "draw_first_round_groups": "0x912bd0",
+   "init_first_group_table": "0x912ad0",
+   "create_first_round_group": "0x913540",
+   "advance_stage": "0x913490",
+   "create_second_round_groups": "0x913740",
+   "create_third_round_tie": "0x913b60",
+   "create_playoff_tie": "0x913d50",
+   "set_predicted_positions": "0x9144d0",
+   "update_staff_records_for_status": "0x912500",
+   "build_fate_news_text": "0x912780",
+   "set_club_progress": "0x914730",
+   "load_extra_data": "0x914200",
+   "save_extra_data": "0x914410",
+   "~WcAsiaLeague": "0x911e10",
+   "scalar_deleting_destructor": "0x911df0",
+   "write_progress_text": "0x912f80"
+  },
+  "sources": [
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_europe_league.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "wc_asia_league_format",
+   "label": "pack_2023..2025 / saturn_v8",
+   "rule": "format",
+   "patch": null
+  },
+  {
+   "name": "wc_asia_league_rules",
+   "label": "start_year / saturn_v4",
+   "rule": "rules",
+   "patch": null
+  }
+ ],
+ "status": [
+  "presets: the patch values of wc_asia_league_format, wc_asia_league_rules"
+ ]
+}

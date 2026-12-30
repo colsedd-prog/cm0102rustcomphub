@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uru_super_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Uruguayan Super Cup", "db_aliases": ["Supercopa Uruguaya"], "nation": "uru", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "Uruguayan Super Cup", "short_name": "Supercopa Uruguaya", "abbreviation": "USC", "reputation": 7},
+ "about": {
+  "pt": "O campeão uruguaio e o campeão do Torneo Intermedio do ano anterior abrem a temporada num jogo no Estadio Centenario. Se foi o mesmo clube, entra o vice do Intermedio. No empate, prorrogação e pênaltis.",
+  "en": "The champion of Uruguay and the winner of the Torneo Intermedio of the year before open the season in one match at the Estadio Centenario. If they are the same club, the runner-up of the Intermedio takes part. A draw goes to extra time and penalties.",
+  "model": "super_cup",
+  "regulation": {"pt": "Regulamento da Supercopa Uruguaya 2026.", "en": "Regulations of the Supercopa Uruguaya 2026."},
+  "not_as_real": [
+   {"pt": "O estádio é escolhido a cada ano: aqui é sempre o de 2026.", "en": "The stadium is chosen each year: here it is always the 2026 one."},
+   {
+    "pt": "Na primeira temporada da carreira não há campeões: entram os dois clubes de maior reputação.",
+    "en": "In the first season of the career there are no champions: the two clubs of highest reputation enter."
+   },
+   {"pt": "Não achei os prêmios: o fundo é pequeno.", "en": "I did not find the prize money: the fund is small."}
+  ]
+ },
+ "class": {"type": "cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 40000},
+ "dates": {"setup": "05/01", "start": "01/02", "end": "01/02"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "10/01", "year": 0, "weekday": "sat"},
+     "match": {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": "national_stadium",
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "uru_premier", "winner": true},
+  {"from": "uru_premier", "places": ["uru_premier:stage:3:1"], "order": "reputation", "count": 1},
+  {"from": "uru_premier", "places": ["uru_premier:stage:3:2"], "order": "reputation", "count": 1},
+  {"from": "uru_premier", "runner_up": true},
+  {"from": "uru_premier", "order": "reputation", "fill_to": 2}
+ ]
+}

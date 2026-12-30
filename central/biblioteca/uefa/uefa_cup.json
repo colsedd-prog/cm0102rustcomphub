@@ -1,0 +1,633 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "UEFA Cup",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": [
+   "european_place",
+   "european_registration"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {
+   "draw": "open"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 179,
+  "discipline": 1,
+  "importance": 20,
+  "stages": 0,
+  "discipline_body": "RbEurope"
+ },
+ "rules": {
+  "club_type": 2,
+  "bench": 7,
+  "subs": 3
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 3000000
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_european_club_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "main",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "28/06",
+      "year": 0,
+      "weekday": "wed"
+     },
+     "match": {
+      "date": "06/07",
+      "year": 0,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 160,
+     "bits": [
+      0,
+      512,
+      3
+     ],
+     "match_category": 7,
+     "teams": null,
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ],
+     "only_if": "clubs of coefficient class 10 or more (uefa_cup::PRELIMINARY_CLUB_COUNT > 0)"
+    },
+    {
+     "draw": {
+      "date": "28/07",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "10/08",
+      "year": 0,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 220,
+     "bits": [
+      4,
+      0,
+      3
+     ],
+     "match_category": 7,
+     "teams": [
+      82,
+      41,
+      null,
+      null
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "25/08",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "14/09",
+      "year": 0,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      4,
+      1024,
+      3
+     ],
+     "match_category": 7,
+     "teams": [
+      96,
+      48,
+      55,
+      null
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ],
+     "sides": [
+      "uefa_intertoto_cup:1",
+      "uefa_intertoto_cup:2",
+      "uefa_intertoto_cup:3",
+      "uefa_champions_league:17",
+      "uefa_champions_league:18",
+      "uefa_champions_league:19",
+      "uefa_champions_league:20",
+      "uefa_champions_league:21",
+      "uefa_champions_league:22",
+      "uefa_champions_league:23",
+      "uefa_champions_league:24",
+      "uefa_champions_league:25",
+      "uefa_champions_league:26",
+      "uefa_champions_league:27",
+      "uefa_champions_league:28",
+      "uefa_champions_league:29",
+      "uefa_champions_league:30",
+      "uefa_champions_league:31",
+      "uefa_champions_league:32"
+     ]
+    },
+    {
+     "draw": {
+      "date": "29/09",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "19/10",
+      "year": 0,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      4,
+      0,
+      3
+     ],
+     "match_category": 7,
+     "teams": [
+      48,
+      24,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "03/11",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "23/11",
+      "year": 0,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 8,
+     "teams": [
+      32,
+      16,
+      8,
+      null
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ],
+     "sides": [
+      "uefa_champions_league:stage:0:3",
+      "uefa_champions_league:stage:1:3",
+      "uefa_champions_league:stage:2:3",
+      "uefa_champions_league:stage:3:3",
+      "uefa_champions_league:stage:4:3",
+      "uefa_champions_league:stage:5:3",
+      "uefa_champions_league:stage:6:3",
+      "uefa_champions_league:stage:7:3"
+     ]
+    },
+    {
+     "draw": {
+      "date": "08/12",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "01/03",
+      "year": 1,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 40,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 8,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "09/03",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "15/03",
+      "year": 1,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 8,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "23/03",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "05/04",
+      "year": 1,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 8,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "20/04",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "16/05",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      1500000,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continental": "uefa_cup",
+   "entry": "2..",
+   "class": "entry",
+   "sort_by_class": "all"
+  },
+  {
+   "continental": "uefa_cup",
+   "entry": 1,
+   "round": 3,
+   "class": 1
+  },
+  {
+   "from": {
+    "rank": [
+     31,
+     60
+    ],
+    "of": "uefa"
+   },
+   "repeat": "next_in_table",
+   "class": 3,
+   "fill_to": 118
+  },
+  {
+   "from": "uefa_cup",
+   "winner": true,
+   "round": "first_round",
+   "nation_loses_one": true,
+   "source": "motor/comp/uefa_seeding.rs 0x904580"
+  },
+  {
+   "by_nation_rank": [
+    {
+     "ranks": [
+      1,
+      6
+     ],
+     "first_round": 3,
+     "qualifying": 0
+    },
+    {
+     "ranks": [
+      7,
+      8
+     ],
+     "first_round": 4,
+     "qualifying": 0
+    },
+    {
+     "ranks": [
+      9,
+      15
+     ],
+     "first_round": 1,
+     "qualifying": 1
+    },
+    {
+     "ranks": [
+      16,
+      17
+     ],
+     "first_round": 1,
+     "qualifying": 2
+    },
+    {
+     "ranks": [
+      18,
+      21
+     ],
+     "first_round": 0,
+     "qualifying": 3
+    },
+    {
+     "ranks": [
+      22,
+      48
+     ],
+     "first_round": 0,
+     "qualifying": 2
+    },
+    {
+     "ranks": [
+      49,
+      null
+     ],
+     "first_round": 0,
+     "qualifying": 1
+    }
+   ],
+   "order": [
+    "nation.main_cup winner (runner-up if in the Champions League; else the stored semi-final losers, not Spain or Belgium)",
+    "nation.league_cup winner",
+    "league table"
+   ],
+   "source": "motor/comp/uefa_seeding.rs 0x904580"
+  },
+  {
+   "fair_play": {
+    "places": 3,
+    "round": "qualifying",
+    "2001": [
+     "Finland",
+     "Slovakia",
+     "Belarus"
+    ],
+    "other_years": "three drawn at random, never Italy"
+   },
+   "source": "motor/comp/uefa_seeding.rs"
+  },
+  {
+   "from": "uefa_champions_league",
+   "losers_of": "qualifying_3",
+   "count": 16,
+   "round": "first_round",
+   "source": "motor/comp/eurocomp/european_cup.rs 0x585290"
+  },
+  {
+   "from": "uefa_champions_league",
+   "positions_in_groups": [
+    3
+   ],
+   "stage": "first_group_stage",
+   "count": 8,
+   "round": "second_round",
+   "source": "motor/comp/eurocomp/european_cup.rs 0x585ab0"
+  },
+  {
+   "from": "uefa_intertoto_cup",
+   "winner": true,
+   "count": 3,
+   "round": "first_round",
+   "note": "[inference]"
+  },
+  {
+   "fill": "clubs of nations with coefficient < 2000",
+   "cut": "excess",
+   "total": 118
+  }
+ ],
+ "entrants_rules": {
+  "mode": "uefa_seeding",
+  "see": "uefa_champions_league"
+ },
+ "mark": true,
+ "coefficient": true,
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": null,
+    "bids": [
+     [
+      "Denmark"
+     ]
+    ],
+    "status": "fixed",
+    "decision": null
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf6f0",
+  "key": "KEY_CLUB_COMP_UEFA_CUP",
+  "class": "UefaCup",
+  "constructor": "0x9022e0",
+  "source_file": "motor/comp/eurocomp/uefa_cup.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_round_table": "0x9025c0",
+   "update_staff_records_for_status": "0x9030e0",
+   "start_new_season": "0x902ee0",
+   "set_up_rounds": "0x9030b0",
+   "collect_club_list": "0x903120",
+   "UefaCup": "0x9022e0",
+   "load_extra_data": "0x903300",
+   "save_extra_data": "0x903340",
+   "~UefaCup": "0x9024f0",
+   "scalar_deleting_destructor": "0x9024d0"
+  },
+  "sources": [
+   "motor/comp/eurocomp/intertoto_cup.rs",
+   "motor/comp/eurocomp/intertoto_cup.rs",
+   "motor/comp/eurocomp/uefa_cup.rs",
+   "motor/comp/eurocomp/uefa_cup.rs",
+   "motor/comp/eurocomp/uefa_cup.rs",
+   "motor/comp/eurocomp/uefa_cup.rs",
+   "motor/comp/eurocomp/uefa_cup.rs",
+   "motor/comp/eurocomp/uefa_cup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "uefa_cup_rounds",
+   "label": "pack_2020..2026 (gol de ouro), pack_2021",
+   "rule": "rounds",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "stages: the counts of the preliminary round depend on the clubs entered (uefa_cup_rounds(b))",
+  "presets: the patch values of uefa_cup_rounds"
+ ]
+}

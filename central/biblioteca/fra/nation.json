@@ -1,0 +1,270 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "fra",
+ "source": "3.9.68",
+ "identity": {
+  "db": "France",
+  "key": "KEY_NATION_FRANCE",
+  "key_text": "FRANCE",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "fra_first",
+  "main_cup": "fra_cup",
+  "league_cup": "fra_lge_cup",
+  "super_cup": "fra_super"
+ },
+ "competitions": [
+  {
+   "id": "fra_first"
+  },
+  {
+   "id": "fra_second"
+  },
+  {
+   "id": "fra_third"
+  },
+  {
+   "id": "fra_cup"
+  },
+  {
+   "id": "fra_lge_cup"
+  },
+  {
+   "id": "fra_super"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 6
+ },
+ "season": {
+  "start": "09/08",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "24/05",
+  "end_weekday": "sat",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "09/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "24/05",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 9,
+  "windows": [
+   {
+    "open": "30/05",
+    "open_moves_to": "sun",
+    "close": "31/08",
+    "close_moves_to": "thu"
+   },
+   {
+    "open": "01/09",
+    "open_moves_to": "fri",
+    "close": "20/12",
+    "close_moves_to": "fri"
+   },
+   {
+    "open": "21/12",
+    "open_moves_to": "sat",
+    "close": "10/01",
+    "close_moves_to": "fri"
+   }
+  ],
+  "loans": {
+   "mode": "window_only",
+   "refusal": 9
+  },
+  "loan_end": "window_only",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": {
+   "window": 2,
+   "max_purchases": 1,
+   "purchase_refusal": 16,
+   "max_free": 1,
+   "free_refusal": 15
+  }
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 30,
+  "foreigners_named": null,
+  "non_eu_named": {
+   "fra_first": 5,
+   "default": 3
+  },
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": 5,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 5,
+  "subs_used": 3,
+  "subs_source": "fra_first"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "france",
+   "rule_set": 12,
+   "scale": 5,
+   "slot": "league",
+   "rules": {
+    "league": 12,
+    "cup": 255,
+    "continental": 1
+   },
+   "mode": "match_window",
+   "params": {
+    "window": 10,
+    "booked": 3,
+    "matches": 1,
+    "starts": {
+     "next": "thu"
+    },
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": {
+       "next": "thu"
+      }
+     },
+     "starts": 0
+    },
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96eb94",
+    "constructor": "0x7ddcc0",
+    "source": "ruling_body/rb_france.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": false,
+  "friendlies_at_neutral_venue": true
+ },
+ "key_row": 16,
+ "exe": {
+  "key": "0x9cf300",
+  "create": "0x833ff0",
+  "create_fn": "create_french_comps",
+  "create_spec": "FRENCH_COMPS",
+  "setup_row": "0x3352",
+  "transfer_rules": "0x5c1570",
+  "transfer_rules_slot": 9
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/09",
+       "open_moves_to": null,
+       "close": "31/12",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "01/02",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "loans_increase",
+   "label": "Loans: more (Saturn)",
+   "patch": {
+    "transfers": {
+     "loan_end": "any_time"
+    }
+   }
+  },
+  {
+   "name": "loans_update",
+   "label": "Loans: update",
+   "patch": {
+    "transfers": {
+     "loan_end": "any_time"
+    }
+   }
+  },
+  {
+   "name": "subs_seven",
+   "label": "Subs: 7 named",
+   "targets": [
+    "fra_first"
+   ],
+   "patch": {
+    "rules": {
+     "bench": 7
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

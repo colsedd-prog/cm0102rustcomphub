@@ -1,0 +1,149 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_cc_cup",
+ "label": "EFL Cup",
+ "about": {
+  "pt": "Os 92 clubes das quatro primeiras divisões, em jogo único: o empate vai direto aos pênaltis. As duas primeiras rodadas são sorteadas dentro do norte e dentro do sul do país. Quem joga as copas europeias só entra na terceira rodada, e o resto da Premier League na segunda. Quando os europeus são nove ou mais, sobram clubes na primeira rodada, e há uma preliminar com os dois que subiram da National League e os piores da League Two. As semifinais são em ida e volta, e a final é no estádio nacional, em março.",
+  "en": "The 92 clubs of the top four divisions, in single matches: a draw goes straight to penalties. The first two rounds are drawn inside the north and inside the south of the country. The clubs in the European cups come in only in the third round, and the rest of the Premier League in the second. With nine or more in Europe there are too many clubs for the first round, and a preliminary round takes the two that came up from the National League and the worst placed of League Two. The semi-finals are over two legs, and the final is at the national stadium, in March.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "EFL Cup, temporada 2026/27", "en": "EFL Cup, 2026/27 season"},
+  "prize_real": {"pt": "Campeão £100.000, vice £50.000", "en": "Champion £100,000, runner-up £50,000"},
+  "not_as_real": [
+   {
+    "pt": "A terceira rodada ocupa duas semanas de setembro, para os clubes europeus; aqui é uma.",
+    "en": "The third round takes up two weeks in September, for the European clubs; here it is one."
+   },
+   {
+    "pt": "Se a soma das semifinais empata, há prorrogação e pênaltis, sem gol fora; o regulamento de 2026/27 não foi conferido neste ponto.",
+    "en": "If the aggregate of the semi-finals is tied, there is extra time and penalties, no away goals; the 2026/27 regulations were not checked on this point."
+   }
+  ]
+ },
+ "optional": true,
+ "engine": "data",
+ "identity": {
+  "db": "English League Cup",
+  "db_aliases": ["English EFL Cup", "EFL Cup", "English Football League Cup", "Football League Cup"],
+  "nation": "eng",
+  "roles": ["nation.league_cup"]
+ },
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 92, "prize_fund": 1000000},
+ "dates": {"setup": "22/06", "start": "01/08", "end": "21/03"},
+ "generator": {"weekdays": ["wed"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "23/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 230,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [70, 35, 68, 4],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "12/08", "year": 0, "weekday": "wed"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [46, 23, 11, 72],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "27/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [32, 16, 9, 83],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "16/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "13/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 3],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "eng_third", "came_from": "eng_conf"},
+  {"from": "eng_third", "came_from": "eng_third", "order": "worst"},
+  {"from": "eng_third"},
+  {"from": "eng_second", "order": "last_season"},
+  {"from": "eng_first", "came_from": {"not": "eng_prm"}, "order": "last_season"},
+  {"from": "eng_first", "order": "worst"},
+  {"from": "eng_prm", "continental": "none", "round": 3},
+  {"from": "eng_prm", "round": 4}
+ ],
+ "variants": [],
+ "presets": []
+}

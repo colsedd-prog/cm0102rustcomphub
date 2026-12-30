@@ -1,0 +1,135 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nir_charity",
+ "source": "3.9.68",
+ "identity": {
+  "db": "northern irish charity shield",
+  "nation": "nir",
+  "roles": [
+   "nation.super_cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 36,
+  "discipline_name": "northern_ireland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 3,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "05/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      512,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "nir_cup",
+   "winner": true
+  },
+  {
+   "from": "nir_prm",
+   "winner": true
+  },
+  {
+   "if_same_club": {
+    "from": "nir_cup",
+    "runner_up": true,
+    "in_front": true
+   }
+  }
+ ],
+ "exe": {
+  "vtable": "0x96da24",
+  "id": "0x9cf8bc",
+  "key": "KEY_CLUB_COMP_NORTHERN_IRISH_CHARITY_SHIELD",
+  "constructor": "0x789df0",
+  "routines": {
+   "create_round_table": "0x78a0a0",
+   "select_teams": "0x78a1e0",
+   "start_new_season": "0x78a410",
+   "constructor": "0x789df0",
+   "~NirCharity": "0x789fd0",
+   "scalar_deleting_destructor": "0x789fb0"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "pack_northern_irish_charity_shield",
+   "label": "option pack Northern Irish Charity Shield",
+   "note": "the Northern Irish Charity Shield tie rules 0x201",
+   "patch": {
+    "stages": [
+     {
+      "rounds": [
+       {
+        "bits": [
+         0,
+         513,
+         0
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "status": "complete"
+}

@@ -1,0 +1,381 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ofc_club_championship",
+ "about": {
+  "pt": "Um clube de cada um dos 11 países da Oceania. Os quatro países menores jogam em fevereiro um quadrangular em turno único por uma vaga. Os oito que ficam formam dois grupos de quatro, também em turno único e num país só: em 2027, Fiji, de 29 de agosto a 11 de setembro. Os dois primeiros de cada grupo fazem a semifinal, e a final é em jogo único, com prorrogação e pênaltis. Desde 2026 é a segunda competição do continente: os clubes da OFC Pro League não jogam esta, e o campeão não vai mais à Copa Intercontinental nem ao Mundial.",
+  "en": "One club of each of the 11 countries of Oceania. In February the four smallest countries play a group of single matches for one place. The eight that remain make two groups of four, also of single matches and in one country: in 2027, Fiji, from 29 August to 11 September. The first two of each group play the semi-finals, and the final is a single match, with extra time and penalties. Since 2026 it is the second competition of the continent: the clubs of the OFC Pro League are not in it, and the winner no longer goes to the Intercontinental Cup or to the Club World Cup.",
+  "model": "cup_with_groups",
+  "regulation": "2027",
+  "not_as_real": [
+   {
+    "pt": "Os desempates não foram encontrados: são o confronto direto, o saldo e os gols.",
+    "en": "The tie-breakers were not found: they are head-to-head, goal difference and goals."
+   },
+   {
+    "pt": "A semifinal e a final de 2027 são como as de 2026, e os dias dos jogos são suposição: a notícia do sorteio só traz os grupos e o período, de 29/08 a 11/09.",
+    "en": "The 2027 semi-final and final are like those of 2026, and the match days are an assumption: the draw announcement gives only the groups and the period, 29/08 to 11/09."
+   },
+   {
+    "pt": "Os grupos são sempre os do sorteio de 2027. Qual dos dois estádios de Fiji recebe a semifinal e a final não foi anunciado: é o de Lautoka.",
+    "en": "The groups are always those of the 2027 draw. Which of the two Fiji stadiums hosts the semi-final and the final was not announced: it is the one in Lautoka."
+   },
+   {
+    "pt": "Uma base sem um destes estádios, como a do jogo original, põe no lugar dele um campo neutro do país-sede.",
+    "en": "A database without one of these stadiums, like that of the original game, puts a neutral ground of the host country in its place."
+   },
+   {
+    "pt": "As sedes são sempre Tonga e Fiji; as de 2028 em diante não são conhecidas.",
+    "en": "The hosts are always Tonga and Fiji; those from 2028 onwards are not known."
+   },
+   {
+    "pt": "O clube de cada país é o mais bem colocado da liga que não está na OFC Pro League ou, se a carreira não a joga, o de maior reputação.",
+    "en": "The club of each country is the best placed of the league that is not in the OFC Pro League or, when the career does not play it, the one of highest reputation."
+   },
+   {"pt": "O banco e as substituições não foram encontrados: 9 e 5.", "en": "The bench and substitutions were not found: 9 and 5."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Oceania Club Championship",
+  "db_aliases": ["Oceania Champions Cup", "OFC Champions League", "OFC Men's Champions League"],
+  "nation": null,
+  "confederation": "ofc",
+  "tier": 2,
+  "roles": ["continent.main_cup"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "constructor": {"year": "game", "discipline": 35, "importance": 15, "stages": 3},
+ "rules": {
+  "club_type": 2,
+  "bench": 9,
+  "subs": 5,
+  "match_category": 8,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "start": null
+ },
+ "table": {"clubs": 11, "prize_fund": 0},
+ "mark": true,
+ "hosts": {"editions": [{"year": null, "bids": [["Fiji"]], "status": "fixed", "decision": null}]},
+ "dates": {"setup": "10/01", "start": "06/02", "end": "11/09"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 4,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+   "qualify": 1,
+   "match_category": 8,
+   "bits": 40,
+   "label": 1141,
+   "rounds": [
+    {
+     "date": "06/02",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "evening",
+     "value": 8,
+     "venue": {"stadium": "Teufaiva Sport Stadium", "aliases": ["Teufaiva Stadium"], "town": "Nuku'alofa"},
+     "tv": []
+    },
+    {
+     "date": "09/02",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "value": 8,
+     "venue": {"stadium": "Teufaiva Sport Stadium", "aliases": ["Teufaiva Stadium"], "town": "Nuku'alofa"},
+     "tv": []
+    },
+    {
+     "date": "12/02",
+     "year": 0,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 8,
+     "venue": {"stadium": "Teufaiva Sport Stadium", "aliases": ["Teufaiva Stadium"], "town": "Nuku'alofa"},
+     "tv": []
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "count": 2,
+   "size": 4,
+   "legs": 1,
+   "sides": [["entrant:6", "entrant:7", "entrant:9", "table:1"], ["entrant:5", "entrant:8", "entrant:10", "entrant:11"]],
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+   "qualify": 2,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 1,
+   "label_base": 1055,
+   "rounds_by_group": [
+    [
+     {
+      "date": "29/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "evening",
+      "value": 8,
+      "venue": {"stadium": "4R Govind Park", "aliases": ["Govind Park"], "town": "Ba"},
+      "tv": []
+     },
+     {
+      "date": "01/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 8,
+      "venue": {"stadium": "4R Govind Park", "aliases": ["Govind Park"], "town": "Ba"},
+      "tv": []
+     },
+     {
+      "date": "04/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "evening",
+      "value": 8,
+      "venue": {"stadium": "4R Govind Park", "aliases": ["Govind Park"], "town": "Ba"},
+      "tv": []
+     }
+    ],
+    [
+     {"date": "29/08", "year": 0, "weekday": "sun", "slot": "evening", "value": 8, "venue": {"stadium": "Churchill Park", "town": "Lautoka"}, "tv": []},
+     {"date": "01/09", "year": 0, "weekday": "wed", "slot": "evening", "value": 8, "venue": {"stadium": "Churchill Park", "town": "Lautoka"}, "tv": []},
+     {"date": "04/09", "year": 0, "weekday": "sat", "slot": "evening", "value": 8, "venue": {"stadium": "Churchill Park", "town": "Lautoka"}, "tv": []}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "tree": true,
+   "sides": ["stage:0:1", "stage:1:2", "stage:1:1", "stage:0:2"],
+   "rounds": [
+    {
+     "draw": {"date": "05/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "08/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 8,
+     "name": 130,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Churchill Park", "town": "Lautoka"}
+    },
+    {
+     "draw": {"date": "09/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "11/09", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Churchill Park", "town": "Lautoka"}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"db": "American Samoa First Division"}, "last_season": true, "order": "position", "max_per_nation": 1},
+  {"from": {"nation": "American Samoa"}, "order": "reputation", "max_per_nation": 1},
+  {"from": {"db": "Cook Islands First Division", "db_aliases": ["Cook Islands Round Cup"]}, "last_season": true, "order": "position", "max_per_nation": 1},
+  {"from": {"nation": "Cook Islands"}, "order": "reputation", "max_per_nation": 1},
+  {"from": {"db": "Samoa First Division", "db_aliases": ["Samoa National League"]}, "last_season": true, "order": "position", "max_per_nation": 1},
+  {"from": {"nation": "Samoa"}, "order": "reputation", "max_per_nation": 1},
+  {"from": {"db": "Tonga First Division", "db_aliases": ["Tonga Major League"]}, "last_season": true, "order": "position", "max_per_nation": 1},
+  {"from": {"nation": "Tonga"}, "order": "reputation", "max_per_nation": 1},
+  {"from": {"nation": ["American Samoa", "Cook Islands", "Samoa", "Tonga"]}, "order": "reputation", "fill_to": 4},
+  {
+   "from": {"db": "New Zealand First Division", "db_aliases": ["New Zealand National League"]},
+   "last_season": true,
+   "order": "position",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"nation": "New Zealand"},
+   "order": "reputation",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"db": "Fiji Premier League"},
+   "last_season": true,
+   "order": "position",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"nation": "Fiji"},
+   "order": "reputation",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"db": "New Caledonia First Division", "db_aliases": ["New Caledonia Super Ligue"]},
+   "last_season": true,
+   "order": "position",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"nation": "New Caledonia"},
+   "order": "reputation",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"db": "Tahiti First Division", "db_aliases": ["Tahiti Ligue 1"]},
+   "last_season": true,
+   "order": "position",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"nation": "Tahiti"},
+   "order": "reputation",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"db": "Vanuatu Super League"},
+   "last_season": true,
+   "order": "position",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"nation": "Vanuatu"},
+   "order": "reputation",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"db": "Solomon Islands First Division", "db_aliases": ["Solomon Islands S-League"]},
+   "last_season": true,
+   "order": "position",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"nation": "Solomon Islands"},
+   "order": "reputation",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"db": "Papua New Guinea First Division", "db_aliases": ["Papua New Guinea Premier Soccer League"]},
+   "last_season": true,
+   "order": "position",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"nation": "Papua New Guinea"},
+   "order": "reputation",
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   },
+   "max_per_nation": 1
+  },
+  {
+   "from": {"nation": ["New Zealand", "Fiji", "New Caledonia", "Tahiti", "Vanuatu", "Solomon Islands", "Papua New Guinea"]},
+   "order": "reputation",
+   "fill_to": 11,
+   "exclude": {
+    "clubs": [
+     "Auckland FC", "South Island United", "Bula FC", "PNG Hekari", "Solomon Kings", "Tahiti United", "Vanuatu United", "Wellington Phoenix FC Reserves",
+     "Auckland FC Reserves"
+    ]
+   }
+  }
+ ],
+ "deal": null,
+ "variants": [],
+ "presets": [],
+ "new_competition": {"name": "OFC Men's Champions League", "short_name": "OFC Champions League", "gender": "f", "abbreviation": "OCL", "reputation": 5}
+}

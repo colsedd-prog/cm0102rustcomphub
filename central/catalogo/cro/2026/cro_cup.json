@@ -1,0 +1,133 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cro_cup",
+ "label": "Hrvatski kup",
+ "about": {
+  "pt": "Quarenta e oito clubes em jogo único, com prorrogação e pênaltis em todas as fases. Trinta e dois vêm das copas regionais e começam na fase preliminar, em agosto. Os dezesseis melhores pelo que fizeram na Copa nos últimos cinco anos entram na fase seguinte. De novembro a fevereiro não há jogos. A final é no fim de maio, num estádio escolhido pela federação.",
+  "en": "Forty-eight clubs in single matches, with extra time and penalties in every round. Thirty-two come from the regional cups and begin in the preliminary round, in August. The sixteen best by what they did in the Cup in the last five years come in the next round. There are no matches from November to February. The final is at the end of May, at a ground the federation chooses.",
+  "model": "cup_single",
+  "regulation": "HNS, propozicije SuperSport HNK 2026/27",
+  "prize_real": {
+   "pt": "Em euros, 2026/27: campeão 20.000; vice 10.000; semifinal 6.000; quartas 3.000; oitavas 2.500; segunda fase 2.000; fase preliminar 1.500",
+   "en": "In euros, 2026/27: champion 20,000; runner-up 10,000; semi-final 6,000; quarter-finals 3,000; round of 16 2,500; second stage 2,000; preliminary stage 1,500"
+  },
+  "not_as_real": [
+   {
+    "pt": "O jogo não guarda o que cada clube fez na Copa em cinco anos: entram na segunda fase os dez da HNL e os seis melhores da Prva NL.",
+    "en": "The game does not keep what each club did in the Cup over five years: the ten HNL clubs and the six best of the Prva NL enter in the second stage."
+   },
+   {
+    "pt": "Na segunda fase e nas oitavas o regulamento cruza os números desse coeficiente, o primeiro com o último; aqui os dezesseis que entram depois enfrentam, por sorteio, os que vêm da fase preliminar.",
+    "en": "In the second stage and the round of 16 the regulations pair the numbers of that coefficient, the first with the last; here the sixteen that enter later face, by draw, those coming from the preliminary stage."
+   },
+   {
+    "pt": "As copas regionais não são jogadas: as 32 vagas delas ficam com os outros dez da Prva NL, os dezesseis da Druga NL e seis sorteados das divisões de baixo.",
+    "en": "The regional cups are not played: their 32 places go to the other ten of the Prva NL, the sixteen of the Druga NL and six clubs drawn from the lower divisions."
+   },
+   {"pt": "O regulamento deixa doze no banco; o jogo aceita nove.", "en": "The regulations allow twelve on the bench; the game accepts nine."},
+   {
+    "pt": "A regra do mando não foi achada: na segunda fase recebe o clube que vem da preliminar, como nos jogos de 2026, e nas outras é o sorteio que diz.",
+    "en": "The home advantage rule was not found: in the second stage the club coming from the preliminary stage hosts, as in the 2026 matches, and in the others the draw decides."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "croatian cup", "db_aliases": ["Croatian Football Cup", "Hrvatski kup"], "nation": "cro", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 33, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 48, "prize_fund": 100000},
+ "dates": {"start": "22/08", "end": "29/05"},
+ "generator": {"weekdays": ["wed"], "midweek": ["tue"], "slot": "evening", "breaks": ["fifa_dates", {"from": "01/11", "to": "28/02"}], "min_rest_days": 2},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 230,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [16, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 16, 32],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "21/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "cro_a1", "round": 2, "class": 4},
+  {"from": "cro_a2a", "order": "last_season", "fill_to": 16, "round": 2, "class": 3},
+  {"from": "cro_a2a", "fill_to": 26, "round": 1, "class": 2},
+  {"from": "cro_2_nl", "fill_to": 42, "round": 1, "class": 1},
+  {
+   "from": {"nation": "cro", "divisions": {"not": ["cro_a1", "cro_a2a", "cro_2_nl"]}},
+   "order": "reputation",
+   "shuffle_best": 8,
+   "fill_to": 48,
+   "round": 1,
+   "class": 0
+  }
+ ],
+ "variants": []
+}

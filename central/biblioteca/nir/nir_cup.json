@@ -1,0 +1,292 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nir_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "northern irish cup",
+  "nation": "nir",
+  "roles": [
+   "nation.main_cup"
+  ],
+  "db_aliases": [
+   "irish cup"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 36,
+  "discipline_name": "northern_ireland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 3,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 32,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "10/12",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "20/01",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 50,
+     "bits": [
+      8,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      32,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      4
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "21/01",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "17/02",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 60,
+     "bits": [
+      8,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      250
+     ]
+    },
+    {
+     "draw": {
+      "date": "18/02",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "10/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      8,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      1500
+     ]
+    },
+    {
+     "draw": {
+      "date": "11/03",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "07/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 1,
+     "name": 130,
+     "bits": [
+      0,
+      256,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      3000
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "fri",
+       "time": "evening",
+       "code": 1,
+       "venue": 64
+      },
+      {
+       "slot": 1,
+       "weekday": "sat",
+       "time": "afternoon",
+       "code": 1,
+       "venue": 128
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "08/04",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "05/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      2,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      10000,
+      5500
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "db": "northern ireland lower division",
+    "db_aliases": [
+     "irish league lower division",
+     "northern irish league lower division"
+    ]
+   },
+   "read": 30,
+   "count": 12,
+   "order": "reputation",
+   "shuffle_best": true,
+   "class": 2
+  },
+  {
+   "from": [
+    "nir_prm",
+    "nir_first"
+   ],
+   "class": 1
+  }
+ ],
+ "exe": {
+  "vtable": "0x96dac4",
+  "id": "0x9cf8c0",
+  "key": "KEY_CLUB_COMP_NORTHERN_IRISH_CUP",
+  "constructor": "0x78a5b0",
+  "routines": {
+   "create_round_table": "0x78a870",
+   "collect_entrants": "0x78ac90",
+   "start_new_season": "0x78ae30",
+   "constructor": "0x78a5b0",
+   "~NirCup": "0x78a7a0",
+   "scalar_deleting_destructor": "0x78a780",
+   "set_up_rounds": "0x78afe0"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "fixed prizes per round"
+ },
+ "status": [
+  "presets: option pack Northern Irish Cup (the Irish Cup without replays)"
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "irn_cup",
+ "engine": "data",
+ "identity": {"db": "Iranian Knockout Cup", "db_aliases": ["Iranian Cup"], "nation": "irn"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Copa eliminatória com 82 clubes da Pro League (todos os 18), da Azadegan League, da segunda divisão e das ligas provinciais, a partir de 29 de novembro de 2026. Tinha sido cancelada pelo calendário apertado e voltou depois do adiamento da Copa da Ásia. O vencedor joga a AFC Champions League Two.",
+  "en": "Knockout cup with 82 clubs from the Pro League (all 18), the Azadegan League, the second division and the provincial leagues, starting 29 November 2026. It had been cancelled because of the crowded calendar and was put back after the Asian Cup was postponed. The winner plays the AFC Champions League Two.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "O último dia não foi achado: aqui é 05/06.", "en": "The last day was not found: here it is 5 June."},
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Iranian Knockout Cup", "short_name": "Iranian Knockout Cup", "abbreviation": "IKC", "reputation": 9},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 82, "prize_fund": 100000},
+ "dates": {"start": "29/11", "end": "05/06"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [36, 18, 36, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "30/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 46, 36],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "21/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "27/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "24/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "05/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "05/06", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "irn_first", "round": 2, "class": 3},
+  {"from": "irn_second", "round": 2, "class": 2},
+  {"from": {"nation": "irn", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 12, "round": 2, "class": 1},
+  {"from": {"nation": "irn", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 36, "round": 1, "class": 1}
+ ]
+}

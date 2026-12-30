@@ -1,0 +1,86 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nzl_second",
+ "engine": "data",
+ "identity": {"db": "New Zealand Regional Leagues", "nation": "nzl"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Ligas regionais abaixo da Liga Nacional, três grupos. Sobem 3. Caem 3.",
+  "en": "Regional leagues below the National League, three groups. 3 go up. 3 go down.",
+  "model": "parallel_divisions",
+  "regulation": "2027",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "As regras são as da temporada 2027.", "en": "The rules are those of the 2027 season."},
+   {"pt": "Quantos clubes caem não foi achado: aqui cai um de cada grupo.", "en": "How many clubs go down was not found: here one from each group goes down."},
+   {
+    "pt": "Quantos clubes trocam com a divisão de cima não foi achado: aqui são 3.",
+    "en": "How many clubs swap with the upper division was not found: here there are 3."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 28/02 a 31/10.", "en": "The dates were not found: here they run from 28/02 to 31/10."},
+   {
+    "pt": "Os grupos saem do mapa, pela latitude dos estádios: os de verdade são os da federação.",
+    "en": "The groups come from the map, by the latitude of the stadiums: the real ones are the federation's."
+   },
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "New Zealand Regional Leagues", "short_name": "Zealand Regional Leagues", "abbreviation": "NZR", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": "nzl_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "nzl_second", "clubs": 10, "clubs_per": "group", "label": 1000, "order": "latitude", "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "28/02", "end": "31/10"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 10, "label": 1001, "legs": 2, "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 1}},
+  {"type": "league", "stage": 1, "phase": 0, "size": 10, "label": 1002, "legs": 2, "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 1}}
+ ],
+ "entrants": []
+}

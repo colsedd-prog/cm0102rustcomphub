@@ -1,0 +1,341 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_c_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Italian Serie C Cup",
+  "nation": "ita",
+  "roles": []
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {
+   "regroup": "longitude"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 18,
+  "discipline_name": "italy_cup",
+  "importance": 12,
+  "stages": 16,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 90,
+  "prize_fund": 300000
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "head_to_head",
+    "goal_difference",
+    "goals_for"
+   ],
+   "qualify": 1,
+   "match_category": 4,
+   "bits": 40,
+   "note": "90 clubs in regional groups ordered by longitude",
+   "rounds": [
+    {
+     "date": "12/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "19/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "22/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "26/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "29/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "count": 16,
+   "size": null,
+   "stage": [
+    -1,
+    14
+   ]
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "30/08",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "11/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      32,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "26/10",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "01/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "09/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "15/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "30/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "11/04",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "26/04",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "09/05",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": 15
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": "ita",
+    "divisions": [
+     "ita_ser_c1a",
+     "ita_ser_c1b",
+     "ita_ser_c2a",
+     "ita_ser_c2b",
+     "ita_ser_c2c"
+    ]
+   }
+  }
+ ],
+ "exe": {
+  "vtable": null,
+  "id": "0x9cf720",
+  "key": "KEY_CLUB_COMP_ITALIAN_SERIE_C_CUP",
+  "constructor": "0x63cc40",
+  "routines": {
+   "create_schedule": "0x63cf90",
+   "select_entrants": "0x63dfe0",
+   "set_up_rules": "0x63d6e0",
+   "start_new_season": "0x63d780",
+   "set_predicted_positions": "0x63e580",
+   "update_staff_records_for_status": "0x63e270",
+   "constructor": "0x63cc40",
+   "load_extra_data": "0x63e3c0",
+   "~ItaCCup": "0x63ceb0",
+   "scalar_deleting_destructor": "0x63ce90",
+   "build_fate_news_text": "0x63d4c0",
+   "set_club_progress": "0x63e7f0"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "subs_italy_9_5",
+   "label": "Subs: 9+5 Italy",
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  }
+ ],
+ "notes": {
+  "note": "of the first 80, the ones who came from Serie B, or from C1 in 3rd to 5th place, change places with the 81st on; then the first 80 are shuffled, sorted by longitude and each ten shuffled (regional groups)"
+ },
+ "status": [
+  "groups: sizes (regional, by longitude)",
+  "presets: option pack Italian Serie C Cup (the Serie C Cup early rounds in one leg)"
+ ]
+}

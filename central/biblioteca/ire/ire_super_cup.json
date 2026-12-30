@@ -1,0 +1,126 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_super_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Irish Super Cup",
+  "nation": "ire",
+  "roles": []
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 16,
+  "discipline_name": "ireland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 5,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 4,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "league",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "head_to_head",
+    "goal_difference",
+    "goals_for",
+    "wins"
+   ],
+   "qualify": 0,
+   "match_category": 2,
+   "bits": 3,
+   "rounds": [
+    {
+     "date": "27/06",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "29/06",
+     "year": 0,
+     "weekday": "fri",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "01/07",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    }
+   ],
+   "count": 1,
+   "size": 4,
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "continental": "uefa_champions_league"
+  },
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "continental": "uefa_cup"
+  },
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "continental": "uefa_intertoto_cup"
+  },
+  {
+   "from": "ire_prm",
+   "fill_to": 4
+  }
+ ],
+ "exe": {
+  "vtable": "0x96c0c8",
+  "id": "0x9cf844",
+  "key": "KEY_CLUB_COMP_IRISH_SUPER_CUP",
+  "constructor": "0x63acd0",
+  "routines": {
+   "constructor": "0x63acd0",
+   "set_up_rules": "0x63b4c0",
+   "create_schedule": "0x63af60",
+   "create_table": "0x63b0c0",
+   "update_for_date": "0x63b300",
+   "start_new_season": "0x63b550",
+   "~IreSuperCup": "0x63aea0",
+   "scalar_deleting_destructor": "0x63ae80"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "built when the UEFA seeding reaches the year"
+ },
+ "status": "complete",
+ "dates": {
+  "setup": "22/06"
+ }
+}

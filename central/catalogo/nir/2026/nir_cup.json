@@ -1,0 +1,172 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nir_cup",
+ "label": "Irish Cup",
+ "about": {
+  "pt": "A Copa da Irlanda, da Irlanda do Norte: 126 clubes em jogos únicos, com prorrogação e pênaltis. Os clubes das ligas regionais começam em agosto, e os doze da NCL Premier entram na segunda rodada. Quatro chegam à sexta, em janeiro, onde entram os 28 da Premiership e da Championship; quem é regional joga na casa do clube das ligas principais. As semifinais são em campo neutro, e a final, no estádio nacional.",
+  "en": "The Irish Cup, of Northern Ireland: 126 clubs in single matches, with extra time and penalties. The clubs of the regional leagues start in August, and the twelve of the NCL Premier come in at the second round. Four of them reach the sixth, in January, where the 28 of the Premiership and the Championship come in; a regional club plays at the ground of the senior one. The semi-finals are on neutral ground, and the final at the national stadium.",
+  "model": "cup_single",
+  "regulation": {"pt": "Irish Cup, temporada 2026/27", "en": "Irish Cup, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "O número de clubes de cada rodada sai da conta dos 126 participantes: 18 clubes das ligas regionais passam direto à segunda rodada.",
+    "en": "The number of clubs in each round comes from the count of the 126 participants: 18 clubs from the regional leagues go straight to the second round."
+   },
+   {
+    "pt": "Os clubes das ligas regionais são os mais conhecidos de fora das três divisões.",
+    "en": "The clubs from the regional leagues are the best-known ones from outside the three divisions."
+   },
+   {"pt": "A sexta substituição da prorrogação não existe no jogo.", "en": "The sixth substitution in extra time does not exist in the game."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Northern Irish Cup", "db_aliases": ["Irish Cup"], "nation": "nir", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 36, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 126, "prize_fund": 0},
+ "dates": {"start": "08/08", "end": "01/05"},
+ "generator": {"weekdays": ["sat", "fri"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [68, 34, 68, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 30, 68],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "14/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "26/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "23/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "07/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 60,
+     "bits": [8, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 28, 98],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "11/01", "year": 1, "weekday": "mon"},
+     "match": {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 70,
+     "bits": [8, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 250]
+    },
+    {
+     "draw": {"date": "15/02", "year": 1, "weekday": "mon"},
+     "match": {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 1500]
+    },
+    {
+     "draw": {"date": "15/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 3000],
+     "match_days": [
+      {"slot": 0, "weekday": "fri", "time": "evening", "code": 1, "venue": 64},
+      {"slot": 1, "weekday": "sat", "time": "afternoon", "code": 1, "venue": 128}
+     ]
+    },
+    {
+     "draw": {"date": "05/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 10000, 5500]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["nir_prm", "nir_first"], "class": 2, "round": 6},
+  {"from": "nir_second", "class": 1, "round": 2},
+  {
+   "from": {"nation": "nir", "divisions": {"not": ["nir_prm", "nir_first", "nir_second", "ire_prm", "ire_first"]}},
+   "order": "reputation",
+   "count": 18,
+   "class": 1,
+   "round": 2
+  },
+  {
+   "from": {"nation": "nir", "divisions": {"not": ["nir_prm", "nir_first", "nir_second", "ire_prm", "ire_first"]}},
+   "order": "reputation",
+   "count": 68,
+   "class": 1
+  }
+ ],
+ "variants": []
+}

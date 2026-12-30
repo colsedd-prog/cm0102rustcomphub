@@ -1,0 +1,125 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ukr_cup",
+ "engine": "data",
+ "identity": {"db": "Ukrainian Cup", "nation": "ukr"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Sessenta e nove clubes (25 amadores). Todas as fases são em jogo único, decididas nos pênaltis após empate (sem prorrogação), exceto a final. Uma rodada de qualificação com 18 clubes regionais, a de 64 com os demais, e os quatro clubes da Europa entram nas 32 avos. A final é em 19 de maio de 2027.",
+  "en": "Sixty-nine clubs (25 of them amateurs). Every round is one match, decided by penalties after a draw (no extra time), except the final. A qualification round of 18 regional clubs, round of 64 with the other entrants, and the four clubs in Europe enter in the round of 32. The final is on 19 May 2027.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Ukrainian Cup", "short_name": "Ukrainian Cup", "abbreviation": "UC", "reputation": 9},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 69, "prize_fund": 100000},
+ "dates": {"start": "08/08", "end": "22/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "15/12", "to": "15/02"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "02/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [18, 9, 18, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [56, 28, 47, 18],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 4, 65],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/03", "year": 1, "weekday": "thu"},
+     "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "14/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ukr_first", "order": "last_season", "count": 4, "round": 3, "class": 4},
+  {"from": "ukr_first", "round": 2, "class": 4},
+  {"from": "ukr_second", "round": 2, "class": 3},
+  {"from": "ukr_third", "round": 2, "class": 2},
+  {"from": {"nation": "ukr", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 1, "round": 2, "class": 1},
+  {"from": {"nation": "ukr", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 18, "round": 1, "class": 1}
+ ]
+}

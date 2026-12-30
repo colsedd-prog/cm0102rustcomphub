@@ -1,0 +1,121 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "alg_second",
+ "engine": "data",
+ "identity": {"db": "Algerian Second Division", "db_aliases": ["Algerian Second League", "Algerian Ligue 2"], "nation": "alg"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "32 clubes em 2 grupos se enfrentam em turno e returno. Sobem 3. Caem 2.",
+  "en": "32 clubs in 2 groups meet home and away. 3 go up. 2 go down.",
+  "model": "parallel_divisions",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {
+    "pt": "As vagas que não se dividem entre os grupos são de quem vence um mata-mata: a regra não foi achada.",
+    "en": "The places that are not split among the groups go to the winner of a knockout: the rule was not found."
+   },
+   {"pt": "Quantos clubes caem não foi achado: aqui cai um de cada grupo.", "en": "How many clubs go down was not found: here one from each group goes down."},
+   {"pt": "As datas não foram achadas: aqui vão de 03/09 a 29/05.", "en": "The dates were not found: here they run from 03/09 to 29/05."},
+   {
+    "pt": "Os grupos são sorteados a cada temporada: não se achou como são montados.",
+    "en": "The groups are drawn every season: how they are made up was not found."
+   },
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Algerian Second Division", "short_name": "Algerian Second Division", "abbreviation": "ASD", "reputation": 6},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 1},
+  "league_above": "alg_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "alg_second", "clubs": 16, "clubs_per": "group", "label": 1000, "order": "drawn", "prize_share": 750, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "03/09", "end": "29/05"},
+ "generator": {"weekdays": ["fri", "sat"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "13/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "08/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "07/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "21/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 16, "label": 1001, "legs": 2, "places": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 1}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["stage:0:2", "table:2"],
+   "seeds": [2, 1],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "05/06", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 170,
+     "bits": [16, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "02/06", "end": "08/06"},
+   "generator": {"weekdays": ["fri", "sat", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

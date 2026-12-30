@@ -1,0 +1,171 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ofc_nations_cup",
+ "label": "OFC Nations Cup",
+ "engine": "data",
+ "identity": {
+  "db": "oceania nations cup",
+  "db_aliases": ["OFC Nations Cup", "OFC Men's Nations Cup"],
+  "confederation": "ofc",
+  "roles": ["international_finals", "international_tournament"]
+ },
+ "about": {
+  "pt": "Oito seleções da Oceania jogam a cada quatro anos, em julho, no país-sede. São dois grupos de quatro, em turno único, e as duas primeiras de cada um vão às semifinais. Há disputa de terceiro lugar e final, e todo empate no mata-mata vai a prorrogação e pênaltis. Sete entram pelo ranking, e a outra é a vencedora da eliminatória das quatro piores. A competição não vale para a Copa do Mundo.",
+  "en": "Eight national teams of Oceania play every four years, in July, in the host country. There are two groups of four, who meet once, and the first two of each go to the semi-finals. There are a match for the third place and a final, and a knockout match that ends level goes to extra time and penalties. Seven enter by the ranking, and the other is the winner of the qualifiers of the four lowest. The competition gives no place in the World Cup.",
+  "model": "finals_groups",
+  "regulation": {"pt": "2024, com as datas marcadas para 2028", "en": "2024, with the dates set for 2028"},
+  "not_as_real": [
+   {
+    "pt": "O formato e a sede de 2028 ainda não foram publicados: o formato é o de 2024, e a sede é sorteada entre três países.",
+    "en": "The format and host of 2028 have not yet been published: the format is that of 2024, and the host is drawn from three countries."
+   },
+   {
+    "pt": "Em 2024 uma das oito desistiu, e um grupo ficou com três; aqui são sempre oito.",
+    "en": "In 2024 one of the eight withdrew, and one group had three; here there are always eight."
+   },
+   {
+    "pt": "A sede de 2020 é a da edição cancelada, e a de 2008, que foi jogada em ida e volta, é a do campeão.",
+    "en": "The 2020 host is that of the cancelled edition, and the 2008 one, which was played over two legs, is the champion's."
+   },
+   {
+    "pt": "Todos os jogos são no estádio nacional da sede, como em 2012 e 2016; em 2024 cada grupo foi num país.",
+    "en": "All matches are at the host's national stadium, as in 2012 and 2016; in 2024 each group was in one country."
+   }
+  ]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 15, "stages": 2},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 9,
+  "subs": 5,
+  "legs": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null,
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "table": {"clubs": 8, "prize_fund": 0, "show": {"groups": "one"}},
+ "calendar": {"cycle": {"every": 4, "first": 2028}},
+ "dates": {"setup": "10/04"},
+ "hosts": {
+  "mode": "bid_table",
+  "editions": [
+   {"year": 2004, "bids": [["Australia"]], "status": "fixed", "decision": null},
+   {"year": 2008, "bids": [["New Zealand"]], "status": "fixed", "decision": null},
+   {"year": 2012, "bids": [["Solomon Islands"]], "status": "fixed", "decision": null},
+   {"year": 2016, "bids": [["Papua New Guinea"]], "status": "fixed", "decision": null},
+   {"year": 2020, "bids": [["New Zealand"]], "status": "fixed", "decision": null},
+   {"year": 2024, "bids": [["Fiji", "Vanuatu"]], "status": "fixed", "decision": null},
+   {"year": 2028, "bids": [["New Zealand"], ["Papua New Guinea"], ["Solomon Islands"]], "status": "closed", "decision": "20/09"}
+  ],
+  "bidding": null,
+  "decision_jitter_days": null,
+  "source": null
+ },
+ "entrants": [
+  {"hosts": true, "from": {"confederation": "ofc"}},
+  {"from": {"confederation": "ofc"}, "order": "reputation", "exclude": [{"places": ["ofc_nations_cup_qualifying:1"]}], "fill_to": 7},
+  {"places": ["ofc_nations_cup_qualifying:1"]},
+  {"from": {"confederation": "ofc"}, "order": "reputation"}
+ ],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 2}, {"pots": 2}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "phase": 0,
+   "count": 2,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1056,
+   "labels": {
+    "stage": {"pt": "Fase de grupos", "en": "Group stage"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}]
+   },
+   "legs": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 1, "match": 0, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 1, "match": 1, "weekday": "thu", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 2, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 4}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 1, "match": 0, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 1, "match": 1, "weekday": "fri", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 2, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4}
+    ]
+   ],
+   "rounds": [
+    {"date": "04/07", "year": 0, "weekday": "tue", "slot": "evening", "value": 1, "tv": []},
+    {"date": "07/07", "year": 0, "weekday": "fri", "slot": "evening", "value": 1, "tv": []},
+    {"date": "10/07", "year": 0, "weekday": "mon", "slot": "evening", "value": 1, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Fase final", "en": "Finals"}, "gender": "f"},
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "11/07", "year": 0, "weekday": "tue"},
+     "match": {"date": "13/07", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "thu", "time": "afternoon", "code": 3, "venue": 4},
+      {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "14/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "16/07", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "14/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "16/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 140,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": []
+}

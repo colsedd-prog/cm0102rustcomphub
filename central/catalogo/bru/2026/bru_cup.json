@@ -1,0 +1,100 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bru_cup",
+ "engine": "data",
+ "identity": {"db": "Brunei FA Cup", "nation": "bru"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "Os dois primeiros de cada grupo vão a um mata-mata de ida e volta, com disputa do terceiro lugar.",
+  "en": "The top two of each group go to a home-and-away knockout, with a third-place match.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   }
+  ]
+ },
+ "new_competition": {"name": "Brunei FA Cup", "short_name": "Brunei FA Cup", "abbreviation": "BFC", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 12, "prize_fund": 2000},
+ "dates": {"start": "14/02", "end": "08/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 3,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "17/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "17/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 2000,
+   "sides": ["table:1", "stage:2:2", "stage:2:1", "table:2", "stage:0:1", "stage:1:2", "stage:1:1", "stage:0:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 4, 7],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "21/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 516, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "bru_first", "order": "last_season", "count": 12, "class": 2}],
+ "deal": [{"sort": "reputation"}, {"pots": 4}]
+}

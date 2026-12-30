@@ -1,0 +1,86 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "smr_cup",
+ "engine": "data",
+ "identity": {"db": "San Marino Cup", "nation": "smr"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Quinze dos dezesseis clubes da liga entram num mata-mata; as oitavas são em dois jogos a partir de 6 de setembro de 2026 (voltas em 28 de outubro). A final é em jogo único, em maio. O campeão ganha vaga na Conference League.",
+  "en": "Fifteen of the sixteen league clubs enter a knockout cup; the round of 16 is played in two legs from 6 September 2026 (second legs 28 October). The final is one match, in May. The winner gets a Conference League place.",
+  "model": "cup_mixed",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "Quantos jogos tem cada confronto não foi achado: aqui, jogo único.", "en": "How many matches each tie has was not found: here, a single match."},
+   {"pt": "O último dia não foi achado: aqui é 29/05.", "en": "The last day was not found: here it is 29/05."}
+  ]
+ },
+ "new_competition": {"name": "San Marino Cup", "short_name": "San Marino Cup", "abbreviation": "SMC", "reputation": 2},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 15, "prize_fund": 5000},
+ "dates": {"start": "06/09", "end": "29/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "23/12", "to": "03/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 4, 7],
+     "match_category": 4,
+     "teams": [14, 7, 14, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 1, 14],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/03", "year": 1, "weekday": "thu"},
+     "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "smr_first", "order": "last_season", "count": 1, "round": 2, "class": 2},
+  {"from": "smr_first", "order": "last_season", "count": 14, "round": 1, "class": 2}
+ ]
+}

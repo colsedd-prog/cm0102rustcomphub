@@ -1,0 +1,72 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ban_second",
+ "engine": "data",
+ "identity": {"db": "Bangladesh Championship League", "nation": "ban"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dez clubes, ida e volta. Os números são os da última. Dois desceram.",
+  "en": "Ten clubs, home and away. The numbers are those of last season. 2 go up. 2 go down.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {
+    "pt": "Os números não fecham com os da divisão de cima (caem 2, sobem 3): aqui trocam de divisão 2.",
+    "en": "The numbers do not match those of the upper division (2 go down, 3 come up): here 2 change division."
+   }
+  ]
+ },
+ "new_competition": {"name": "Bangladesh Championship League", "short_name": "Championship League", "abbreviation": "BCL", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "ban_first",
+  "league_below": "ban_third",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "ban_second", "clubs": 10, "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "25/01", "end": "06/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": []
+}

@@ -1,0 +1,190 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_second_b",
+ "label": "Segunda Divisão",
+ "source": "2010/11",
+ "engine": "data",
+ "about": {
+  "pt": "Quarenta e oito clubes em três zonas de dezesseis, Norte, Centro e Sul, jogam em casa e fora dentro da zona: 30 rodadas. Os três vencedores jogam entre si, em casa e fora: o primeiro é o campeão e sobe para a Liga de Honra com o segundo. Caem para a Terceira Divisão os quatro últimos da zona Norte e os cinco últimos de cada uma das outras duas.",
+  "en": "Forty-eight clubs in three zones of sixteen, North, Centre and South, play home and away inside the zone: 30 rounds. The three winners play each other, home and away: the first is the champion and goes up to the Liga de Honra with the second. The last four of the North and the last five of each of the other two zones go down to the Terceira Divisão.",
+  "model": "groups_then_groups",
+  "regulation": "FPF, Segunda Divisão 2010/11",
+  "not_as_real": [
+   {
+    "pt": "As rodadas foram distribuídas dentro das datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread within the real start and end dates; the day of each one is not the one in the official calendar."
+   },
+   {
+    "pt": "As zonas são refeitas a cada temporada pela posição dos estádios no mapa, de norte a sul; na realidade quem divide é a federação.",
+    "en": "The zones are redrawn each season by the position of the stadiums on the map, from north to south; in reality it is the federation that divides them."
+   },
+   {
+    "pt": "As datas do grupo dos três vencedores, de 15/05 a 12/06, são uma escolha: as reais não foram achadas.",
+    "en": "The dates of the group of the three winners, from 15/05 to 12/06, are a choice: the real ones were not found."
+   },
+   {
+    "pt": "Na realidade o número de rebaixados de cada zona mudava de um ano para o outro; aqui é sempre o de 2010/11.",
+    "en": "In reality the number of relegated clubs in each zone changed from one year to the next; here it is always that of 2010/11."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Portuguese Second Division B",
+  "db_aliases": ["Segunda Divisão", "Portuguese Segunda Divisão", "Portuguese Second Division B North"],
+  "nation": "por",
+  "tier": 3,
+  "roles": []
+ },
+ "class": {"type": "league"},
+ "constructor": {"discipline": 23, "importance": 20, "stages": 6, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "por_second",
+  "league_below": "por_campeonato",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 16,
+  "clubs_per": "group",
+  "division": "por_second_b",
+  "section": {"db": "Portuguese Second Division B North"},
+  "label": 1107,
+  "prize_share": null,
+  "tv": 0
+ },
+ "dates": {"start": "12/09", "end": "08/05"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "breaks": [{"from": "20/12", "to": "02/01"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1111, "sides": {"division": "por_second_b", "section": {"db": "Portuguese Second Division B Central"}}},
+  {"type": "league", "stage": 1, "phase": 0, "label": 1110, "sides": {"division": "por_second_b", "section": {"db": "Portuguese Second Division B South"}}},
+  {
+   "type": "league",
+   "name": "last_group",
+   "role": "promotion_group",
+   "stage": 2,
+   "phase": 1,
+   "label": 1080,
+   "decides": "places",
+   "legs": 2,
+   "sides": ["table:1", "stage:0:1", "stage:1:1"],
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "15/05", "end": "12/06"},
+   "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "min_rest_days": 2},
+   "rounds": [
+    {"date": "15/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "29/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "05/06", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "12/06", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "name": "north",
+   "role": "classification_group",
+   "stage": 3,
+   "phase": 1,
+   "label": 1100,
+   "labels": {"stage": {"pt": "Zona Norte, final", "en": "North Zone, final table"}, "gender": "f"},
+   "decides": "places",
+   "carry": "sum",
+   "sides": [
+    "table:2", "table:3", "table:4", "table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11", "table:12", "table:13", "table:14",
+    "table:15", "table:16"
+   ],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 4}
+  },
+  {
+   "type": "league",
+   "name": "central",
+   "role": "classification_group",
+   "stage": 4,
+   "phase": 1,
+   "label": 1100,
+   "labels": {"stage": {"pt": "Zona Centro, final", "en": "Central Zone, final table"}, "gender": "f"},
+   "decides": "places",
+   "carry": "sum",
+   "sides": [
+    "stage:0:2", "stage:0:3", "stage:0:4", "stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11", "stage:0:12",
+    "stage:0:13", "stage:0:14", "stage:0:15", "stage:0:16"
+   ],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 5}
+  },
+  {
+   "type": "league",
+   "name": "south",
+   "role": "classification_group",
+   "stage": 5,
+   "phase": 1,
+   "label": 1100,
+   "labels": {"stage": {"pt": "Zona Sul, final", "en": "South Zone, final table"}, "gender": "f"},
+   "decides": "places",
+   "carry": "sum",
+   "sides": [
+    "stage:1:2", "stage:1:3", "stage:1:4", "stage:1:5", "stage:1:6", "stage:1:7", "stage:1:8", "stage:1:9", "stage:1:10", "stage:1:11", "stage:1:12",
+    "stage:1:13", "stage:1:14", "stage:1:15", "stage:1:16"
+   ],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 5}
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "at_start": [
+   {
+    "from": [{"db": "Portuguese Second Division B South"}, {"db": "Portuguese Second Division B Central"}, {"db": "Portuguese Second Division B North"}],
+    "to": "por_second_b",
+    "section": "from"
+   }
+  ]
+ },
+ "variants": [],
+ "presets": []
+}

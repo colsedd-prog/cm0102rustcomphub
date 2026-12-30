@@ -1,0 +1,74 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mdv_cup",
+ "engine": "data",
+ "identity": {"db": "Maldives FA Cup", "nation": "mdv"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Mata-mata de jogo único com oito clubes (os sete primeiros da liga e um estreante), disputado em uma semana de abril; voltou em 2026 depois de três anos (o New Radiant ganhou).",
+  "en": "Single-leg knockout of eight clubs (the top seven of the league and one newcomer), played in a week in April; held in 2026 after three years without it (New Radiant won).",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   }
+  ]
+ },
+ "new_competition": {"name": "Maldives FA Cup", "short_name": "Maldives FA Cup", "abbreviation": "MFC", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 8, "prize_fund": 2000},
+ "dates": {"start": "28/03", "end": "10/04"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "28/03", "year": 1, "weekday": "sun"},
+     "match": {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/04", "year": 1, "weekday": "sun"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "mdv_first", "order": "last_season", "count": 8, "class": 2}]
+}

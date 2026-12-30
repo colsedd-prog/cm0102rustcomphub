@@ -1,0 +1,143 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_sp_a3",
+ "label": "Campeonato Paulista Série A3",
+ "about": {
+  "pt": "Terceiro nível de São Paulo. Dezesseis clubes jogam uma vez entre si, em 15 rodadas, e os oito primeiros vão às quartas de final. Quartas, semifinais e final são em ida e volta, com o segundo jogo na casa de quem tem a melhor campanha, e na semifinal o melhor dos quatro pega o pior. A igualdade vai aos pênaltis. Os dois finalistas sobem para a Série A2, e os dois últimos caem para a Série A4.",
+  "en": "The third level in São Paulo. Sixteen clubs meet once, in 15 rounds, and the first eight go to the quarter-finals. Quarter-finals, semi-finals and final have two legs, the second at the ground of the club with the better record, and in the semi-finals the best of the four meets the worst. A level tie goes to penalties. Both finalists go up to Série A2, and the last two go down to Série A4.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento Específico do Paulistão A3 2026 (FPF), arts. 4 a 14 e 51",
+   "en": "Specific regulations of the 2026 Paulistão A3 (FPF), arts. 4 to 14 and 51"
+  },
+  "not_as_real": [
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o jogo paga na primeira divisão do estado.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the game pays in the state's top division."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian São Paulo Série A3",
+  "db_aliases": ["Campeonato Paulista Série A3", "Paulista Série A3", "Paulistão A3", "Brazilian Campeonato Paulista Série A3"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian São Paulo Série A3", "short_name": "São Paulo Série A3", "abbreviation": "SP3", "reputation": 7},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_sp_a2"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 12, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 8, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_sp_a2",
+  "league_below": "bra_sp_a4"
+ },
+ "table": {"division": "bra_sp_a3", "clubs": 16, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "23/01", "end": "26/04"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "24/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "22/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:8", "table:1", "table:7", "table:2", "table:6", "table:3", "table:5", "table:4"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "23/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "06/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "16/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "19/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 30000, 12000]
+    }
+   ]
+  }
+ ]
+}

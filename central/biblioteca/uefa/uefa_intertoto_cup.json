@@ -1,0 +1,362 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_intertoto_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Inter-toto Cup",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": [
+   "intertoto",
+   "european_registration"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {
+   "draw": "open"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 182,
+  "discipline": 1,
+  "importance": 20,
+  "stages": 0,
+  "discipline_body": "RbEurope"
+ },
+ "rules": {
+  "club_type": 2,
+  "bench": 7,
+  "subs": 3
+ },
+ "table": {
+  "clubs": 60,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_european_club_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "main",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "25/06",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "26/06",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      4,
+      7
+     ],
+     "match_category": 7,
+     "teams": [
+      40,
+      20,
+      40,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      4
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "01/07",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "03/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 7,
+     "teams": [
+      32,
+      16,
+      12,
+      40
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "11/07",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "17/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 7,
+     "teams": [
+      24,
+      12,
+      8,
+      52
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "25/07",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "28/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 8,
+     "teams": [
+      12,
+      6,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "05/08",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "10/08",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 8,
+     "teams": [
+      6,
+      3,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continental": "uefa_intertoto_cup",
+   "class": "entry",
+   "sort_by_class": "all"
+  },
+  {
+   "by_nation": {
+    "zero": [
+     "Moldova",
+     "San Marino",
+     "Andorra",
+     "Bosnia-Herzegovina",
+     "Liechtenstein"
+    ],
+    "one": [
+     "Scotland"
+    ],
+    "england": {
+     "places": 1,
+     "unless_year": 2001
+    },
+    "year_2001": {
+     "France": 4,
+     "Germany": 3,
+     "Italy": 1,
+     "Portugal": 0,
+     "Norway": 0,
+     "Spain": 0,
+     "Russia": 0
+    },
+    "others_by_rank": [
+     {
+      "first": 16,
+      "places": 2
+     },
+     {
+      "next": 27,
+      "places": 1
+     },
+     {
+      "rest": 0
+     }
+    ]
+   },
+   "source": "motor/comp/uefa_seeding.rs 0x903cc0"
+  },
+  {
+   "rounds_by_nation_order": {
+    "1": "1st to 8th nation",
+    "2": "9th to 12th",
+    "3": "the rest",
+    "second_club": "one round later"
+   },
+   "total": 60,
+   "source": "motor/comp/uefa_seeding.rs 0x904e30"
+  },
+  {
+   "england": "the volunteer (asked on day 100 to the human managers of the top league) or the first club without a place",
+   "from": {
+    "role": "nation.top_league",
+    "nation": "England"
+   },
+   "source": "motor/comp/uefa_seeding.rs 0x903890"
+  }
+ ],
+ "entrants_rules": {
+  "mode": "uefa_seeding",
+  "see": "uefa_champions_league"
+ },
+ "mark": true,
+ "coefficient": true,
+ "exe": {
+  "id": "0x9cf6f8",
+  "key": "KEY_CLUB_COMP_INTER_TOTO_CUP",
+  "class": "IntertotoCup",
+  "constructor": "0x632fb0",
+  "source_file": "motor/comp/eurocomp/intertoto_cup.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_round_table": "0x633300",
+   "collect_entrants": "0x6336c0",
+   "collect_club_list": "0x633f70",
+   "update_for_date": "0x633d40",
+   "update_staff_records_for_status": "0x633c10",
+   "start_new_season": "0x633920",
+   "process_fixture": "0x633290",
+   "IntertotoCup": "0x632fb0",
+   "load_extra_data": "0x633eb0",
+   "save_extra_data": "0x633f50",
+   "build_fate_news_text": "0x633af0",
+   "~IntertotoCup": "0x6331c0",
+   "scalar_deleting_destructor": "0x6331a0"
+  },
+  "sources": [
+   "motor/comp/eurocomp/intertoto_cup.rs",
+   "motor/comp/eurocomp/intertoto_cup.rs",
+   "motor/comp/eurocomp/intertoto_cup.rs",
+   "motor/comp/eurocomp/intertoto_cup.rs",
+   "motor/comp/eurocomp/intertoto_cup.rs",
+   "motor/comp/eurocomp/intertoto_cup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "intertoto_cup_rounds",
+   "label": "saturn_v2 / saturn_v4 / saturn_v8 / pack_*",
+   "rule": "rounds",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "presets: the patch values of intertoto_cup_rounds"
+ ]
+}

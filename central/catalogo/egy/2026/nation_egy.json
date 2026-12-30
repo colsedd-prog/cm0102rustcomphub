@@ -1,0 +1,72 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "egy",
+ "about": {
+  "pt": "O Egito joga de agosto a junho. A primeira divisão tem duas fases e quatro rebaixados, até a liga voltar a 18 clubes. Há a Copa do Egito, a Copa da Liga em grupos e a Supercopa de quatro clubes. Cada clube tem até cinco estrangeiros. O mercado abre de 21 de junho a 15 de agosto e de 1º de janeiro a 18 de fevereiro. O terceiro cartão amarelo na mesma competição dá um jogo de suspensão.",
+  "en": "Egypt plays from August to June. The top division has two phases and four clubs go down, until the league is back to 18 clubs. There are the Egypt Cup, the League Cup with groups and a Super Cup of four clubs. A club has up to five foreigners. The market is open from 21 June to 15 August and from 1 January to 18 February. The third yellow card in the same competition brings a ban of one match.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "A suspensão pelo vermelho segue a tabela de faltas do jogo: a tabela egípcia não foi encontrada.",
+    "en": "The suspension for a red card follows the game's table of fouls: the Egyptian table was not found."
+   },
+   {
+    "pt": "O fechamento da janela de verão (15/08) é o dos clubes da primeira divisão; para as de baixo é dois dias antes.",
+    "en": "The closing of the summer window (15/08) is that of the first division clubs; for the lower ones it is two days earlier."
+   }
+  ]
+ },
+ "playable": true,
+ "like": "kor",
+ "identity": {"db": "Egypt", "continent": "africa"},
+ "roles": {"top_league": "egy_first", "main_cup": "egy_cup", "league_cup": "egy_league_cup", "super_cup": "egy_super_cup"},
+ "competitions": [{"id": "egy_first"}, {"id": "egy_second"}, {"id": "egy_cup"}, {"id": "egy_league_cup"}, {"id": "egy_super_cup"}],
+ "season": {"start": "21/08", "start_weekday": "fri", "end": "12/06", "end_weekday": "sat", "end_day": "20/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "21/06", "open_moves_to": null, "close": "15/08", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "18/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": 5,
+  "non_eu_squad": null,
+  "foreigners_named": 5,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": false,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": []
+}

@@ -1,0 +1,94 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ire",
+ "label": "Irlanda",
+ "about": {
+  "pt": "As regras da Irlanda de 2026, com a temporada dentro do ano: a League of Ireland de fevereiro a outubro, a National League criada em 2026, a FAI Cup e a Copa do Presidente. As janelas de transferência são de dezembro a fevereiro e em julho, e não há limite de estrangeiros. As copas do jogo original que acabaram, a da liga e as regionais, ficam desligadas.",
+  "en": "The rules of Ireland in 2026, with the season inside the year: the League of Ireland from February to October, the National League created in 2026, the FAI Cup and the President's Cup. The transfer windows are from December to February and in July, and there is no limit of foreigners. The cups of the original game that are gone, the one of the league and the regional ones, are turned off.",
+  "model": "round_robin",
+  "regulation": {"pt": "Temporada 2026", "en": "2026 season"},
+  "not_as_real": [
+   {"pt": "Os cartões e as suspensões são os do jogo original.", "en": "Cards and suspensions are those of the original game."},
+   {"pt": "Os empréstimos seguem a regra do jogo original.", "en": "Loans follow the rule of the original game."}
+  ]
+ },
+ "identity": {"db": "Republic of Ireland", "continent": "europe"},
+ "roles": {"top_league": "ire_prm", "main_cup": "ire_chal_cup", "league_cup": null, "super_cup": "ire_pres_cup"},
+ "competitions": [{"id": "ire_prm"}, {"id": "ire_first"}, {"id": "ire_national"}, {"id": "ire_chal_cup"}, {"id": "ire_pres_cup"}],
+ "menu": ["ire_prm", "ire_first", "ire_national", "-", "ire_chal_cup", "ire_pres_cup"],
+ "season": {
+  "start": "30/01",
+  "start_weekday": "fri",
+  "start_year": {"base": "start_date", "offset": 0},
+  "end": "06/12",
+  "end_weekday": "sun",
+  "end_year": {"base": "start_date", "offset": 0},
+  "end_day": "27/12",
+  "season_year": {"base": "start_date", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "30/01",
+   "start_next_year": true,
+   "start_weekday": "fri",
+   "end": "06/12",
+   "end_next_year": true,
+   "end_weekday": "sun",
+   "end_day": "27/12"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "01/12", "open_moves_to": null, "close": "22/02", "close_moves_to": null},
+   {"open": "01/07", "open_moves_to": null, "close": "31/07", "close_moves_to": null}
+  ],
+  "loans": {"mode": "ireland", "per_season": 5, "season_reset": "20/06", "same_division": false},
+  "loan_end": "window_only",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": "db_region_uk_and_ireland",
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "listed", "competitions": ["ire_lge_cup", "ire_chal_cup", "ire_super_cup"], "code": 1},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_foreign": ["eng", "sco", "wel", "nir", "ire"],
+  "naturalisation": {"years": 5, "eu_too": false, "country_of": "club"}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "ireland",
+   "rule_set": 16,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 16, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 5, "matches": 1}, {"at": 8, "matches": 1}, {"at": 11, "matches": 2}],
+    "then": {"from": 14, "every": 3, "matches": 3},
+    "clean_matches": {"matches": 5, "take_off": 1},
+    "amount": "at_ban",
+    "starts": 14,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": {"matches": 1}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [6], "registration_deadline_days": 14, "reserve_fixtures": true}
+}

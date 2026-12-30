@@ -1,0 +1,536 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_first",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Scottish First Division",
+  "db_aliases": [],
+  "nation": "sco",
+  "key": "KEY_CLUB_COMP_SCOTTISH_FIRST_DIVISION",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "stages": "promotion_playoff"
+  }
+ },
+ "constructor": {
+  "discipline": 24,
+  "importance": 20,
+  "stages": 0,
+  "year": "game"
+ },
+ "rules": {
+  "legs": 4,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "promotion": {
+   "direct": 1,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 2
+  },
+  "league_above": "sco_prm",
+  "league_below": "sco_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 5,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 10,
+  "division": "sco_first",
+  "prize_share": 25000,
+  "tv": 0,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "07/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "14/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "21/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "23/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "30/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ],
+  "christmas": {
+   "reference": 18,
+   "adjust": 15,
+   "cases": {
+    "0": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "1": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "2": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "3": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "4": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "5": [
+     {
+      "date": "27/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "6": [
+     {
+      "date": "28/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "7": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "default": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   }
+  },
+  "after_christmas": [
+   {
+    "date": "03/01",
+    "year": 1,
+    "weekday": "mon",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "08/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "05/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "01/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "clubs": 3,
+   "club_list": "promotion_playoff_group",
+   "legs": 1,
+   "competition": "parent",
+   "rounds": [
+    {
+     "date": "27/05",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [],
+     "value": 40
+    },
+    {
+     "date": "31/05",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": [],
+     "value": 40
+    },
+    {
+     "date": "04/06",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [],
+     "value": 40
+    }
+   ],
+   "round_count": 3,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 5,
+   "tiebreaks": [
+    "goal_difference",
+    "goals_for",
+    "head_to_head"
+   ],
+   "places": {
+    "direct": 2,
+    "playoff_up": 0,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "year": "parent",
+   "stage_index": 0,
+   "label": 160,
+   "importance": 20,
+   "club_sides": 1,
+   "match_rules": 0,
+   "bits": 34,
+   "games_per_club": -1,
+   "prize_fund": 0,
+   "prize_mode": 2,
+   "league_above": null,
+   "league_below": null,
+   "bench": "parent",
+   "subs": "parent",
+   "only_year": 1999,
+   "stage": 0,
+   "made": false,
+   "variants": [
+    {
+     "until": 1999,
+     "made": true
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "exe": {
+  "vtable": "0x96f4b4",
+  "id": "0x9cf5e0",
+  "key": "KEY_CLUB_COMP_SCOTTISH_FIRST_DIVISION",
+  "constructor": "0x7edfc0",
+  "entry_year": "EntryYear::Current(0)",
+  "extra_division": false,
+  "calendar": "0x7ee2e0",
+  "table": "0x7eed30",
+  "rules": "0x7eee50",
+  "turnover": "0x7eef00",
+  "source": "0xa7ade4",
+  "routines": {
+   "set_club_progress": "0x7ef100",
+   "advance_stage": "0x7ef270",
+   "create_playoff_group": "0x7ef340",
+   "update_staff_records_for_status": "0x7ef5d0",
+   "build_fate_news_text": "0x7ef7c0"
+  }
+ },
+ "variants": [
+  {
+   "from": 1999,
+   "rules": {
+    "promotion": {
+     "playoff_up": 2,
+     "relegated": 0
+    }
+   },
+   "constructor": {
+    "stages": 1
+   }
+  },
+  {
+   "from": 2000,
+   "rules": {
+    "promotion": {
+     "playoff_up": 0,
+     "relegated": 2
+    }
+   },
+   "constructor": {
+    "stages": 0
+   }
+  }
+ ],
+ "presets": [
+  {
+   "name": "saturn_v3_scottish_playoffs",
+   "label": "Saturn v3 / yearly packs: Scottish playoffs",
+   "patch": {
+    "rules": {
+     "promotion": {
+      "playoff_up": 2,
+      "relegated": 2
+     }
+    }
+   },
+   "targets": [
+    "sco_first"
+   ]
+  }
+ ],
+ "status": "complete"
+}

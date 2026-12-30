@@ -1,0 +1,717 @@
+use super::*;
+
+/// Describes one round of the 0x41-byte table.
+///
+/// It holds the date (day, month 0..11, years to add to the league year +0x40, the weekday the date is moved to), the
+/// code of byte +4 ([inference] the half of the season) and the TV slots in order (weekday, half, how many matches; the
+/// list ends with −1).
+pub(crate) type EngFirstScheduleRound = (i8, i8, i8, i8, i8, &'static [(i8, i8, i8)]);
+
+/// Sets the dates and match slots of rounds `primeira`.. of table `t`, in the original routine's order.
+///
+/// For each round, the date (`league_round_set_date`: push 0; push year; push code; push week; push years; push month; push day; push
+/// i; push t; add esp -> cdecl: value 0) and the slots (`store_round_match`: push 0; push c; push b; push a; push j; push i; push
+/// t; add esp -> cdecl, value 0).
+pub(crate) unsafe fn eng_first_set_league_rounds(t: u32, year: u32, first: i32, table: &[EngFirstScheduleRound]) {
+    for (k, &(day, mes, anos, semana, code, faixas)) in table.iter().enumerate() {
+        let i = first + k as i32;
+        exe::league_round_set_date(t, i, day as i32, mes as i32, anos as i32, semana as i32, code as i32, year, 0);
+        for (j, &(a, b, c)) in faixas.iter().enumerate() {
+            exe::league_round_set_match_slot(t, i, j as i32, a as i32, b as i32, c as i32, 0);
+        }
+    }
+}
+
+/// The main stage with the Christmas rounds.
+///
+/// The opening rounds in sequence; then the date of 1 December of the year (Date::Date `exe::date_date_549f70`: push −1; push year;
+/// push 0xb; push 1; lea ecx, local -> thiscall, ret 0x10) and the case chosen by the day of the reference round (+0,
+/// word; a round of `casos` moved to the weekday): k = (round day − date day + 1, in 16 bits) − `ajuste`; from 0 to 6
+/// it picks the Christmas rounds; outside that, the error box for line `linha` and those of the default case (the
+/// eighth); then the closing rounds.
+pub(crate) struct EngFirstChristmasSchedule {
+    pub(crate) comeco: &'static [EngFirstScheduleRound],
+    pub(crate) reference: u32,
+    pub(crate) adjust: i32,
+    pub(crate) cases: [&'static [EngFirstScheduleRound]; 8],
+    pub(crate) end: &'static [EngFirstScheduleRound],
+    pub(crate) row: u32,
+}
+
+/// Sets the rounds around Christmas: start rounds, the middle block chosen by the weekday of the reference date, and
+/// end rounds.
+pub(crate) unsafe fn eng_first_set_christmas_rounds(t: u32, year: u32, n: &EngFirstChristmasSchedule, file: u32) {
+    eng_first_set_league_rounds(t, year, 0, n.comeco);
+    let mut d = [0u16; 4];
+    exe::date_date_549f70(&mut d, 1, 0xb, year, 0xffff_ffff);
+    let day = read_u16(t + n.reference * 0x41);
+    let k = (day.wrapping_sub(d[0]).wrapping_add(1) as i16 as i32).wrapping_sub(n.adjust);
+    let case = if k as u32 > 6 {
+        show_error_at(file, n.row);
+        7
+    } else {
+        k as u32
+    };
+    let middle = n.cases[case as usize];
+    eng_first_set_league_rounds(t, year, n.comeco.len() as i32, middle);
+    eng_first_set_league_rounds(t, year, (n.comeco.len() + middle.len()) as i32, n.end);
+}
+
+/// a primeira divisão inglesa: as rodadas antes do Natal
+pub(crate) const FIRST_DIVISION_START: [EngFirstScheduleRound; 23] = [
+    (12, 7, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 0: 12/ago
+    (19, 7, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 1: 19/ago
+    (26, 7, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 2: 26/ago
+    (28, 7, 0, 0, 2, &[(-1, -1, -1)]), // 3: 28/ago
+    (2, 8, 0, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 4: 2/set
+    (9, 8, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 5: 9/set
+    (13, 8, 0, 2, 2, &[(-1, -1, -1)]), // 6: 13/set
+    (16, 8, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 7: 16/set
+    (23, 8, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 8: 23/set
+    (30, 8, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 9: 30/set
+    (7, 9, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 10: 7/out
+    (14, 9, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 11: 14/out
+    (17, 9, 0, 1, 2, &[(2, 2, 2), (2, 2, 2), (-1, -1, -1)]), // 12: 17/out
+    (21, 9, 0, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 13: 21/out
+    (24, 9, 0, 1, 2, &[(2, 2, 2), (2, 2, 2), (-1, -1, -1)]), // 14: 24/out
+    (28, 9, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 15: 28/out
+    (4, 10, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 16: 4/nov
+    (11, 10, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 17: 11/nov
+    (18, 10, 0, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 18: 18/nov
+    (25, 10, 0, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 19: 25/nov
+    (2, 11, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 20: 2/dez
+    (9, 11, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 21: 9/dez
+    (16, 11, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 22: 16/dez
+];
+
+/// as rodadas do Natal quando a rodada 22 (a de referência) cai em 13/dez
+pub(crate) const FIRST_DIVISION_CHRISTMAS_0: [EngFirstScheduleRound; 4] = [
+    (20, 11, 0, -1, 1, &[(-1, -1, -1)]), // 23: 20/dez
+    (27, 11, 0, -1, 1, &[(-1, -1, -1)]), // 24: 27/dez
+    (30, 11, 0, -1, 2, &[(-1, -1, -1)]), // 25: 30/dez
+    (3, 0, 1, -1, 1, &[(-1, -1, -1)]), // 26: 3/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 22 (a de referência) cai em 14/dez
+pub(crate) const FIRST_DIVISION_CHRISTMAS_ROUNDS_1: [EngFirstScheduleRound; 4] = [
+    (21, 11, 0, -1, 1, &[(-1, -1, -1)]), // 23: 21/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 24: 26/dez
+    (28, 11, 0, -1, 1, &[(-1, -1, -1)]), // 25: 28/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 26: 1/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 22 (a de referência) cai em 15/dez
+pub(crate) const DIVISION_ONE_CHRISTMAS_ROUNDS_2: [EngFirstScheduleRound; 4] = [
+    (22, 11, 0, -1, 1, &[(-1, -1, -1)]), // 23: 22/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 24: 26/dez
+    (29, 11, 0, -1, 1, &[(-1, -1, -1)]), // 25: 29/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 26: 1/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 22 (a de referência) cai em 16/dez
+pub(crate) const FIRST_DIVISION_CHRISTMAS_3: [EngFirstScheduleRound; 4] = [
+    (23, 11, 0, -1, 1, &[(-1, -1, -1)]), // 23: 23/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 24: 26/dez
+    (30, 11, 0, -1, 1, &[(-1, -1, -1)]), // 25: 30/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 26: 1/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 22 (a de referência) cai em 17/dez
+pub(crate) const FIRST_DIVISION_CHRISTMAS_ROUNDS_4: [EngFirstScheduleRound; 4] = [
+    (21, 11, 0, -1, 2, &[(-1, -1, -1)]), // 23: 21/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 24: 26/dez
+    (31, 11, 0, -1, 1, &[(-1, -1, -1)]), // 25: 31/dez
+    (4, 0, 1, -1, 2, &[(-1, -1, -1)]), // 26: 4/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 22 (a de referência) cai em 18/dez
+pub(crate) const DIVISION_ONE_CHRISTMAS_ROUNDS_5: [EngFirstScheduleRound; 4] = [
+    (22, 11, 0, -1, 2, &[(-1, -1, -1)]), // 23: 22/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 24: 26/dez
+    (28, 11, 0, -1, 2, &[(-1, -1, -1)]), // 25: 28/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 26: 1/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 22 (a de referência) cai em 19/dez
+pub(crate) const FIRST_DIVISION_CHRISTMAS_6: [EngFirstScheduleRound; 4] = [
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 23: 26/dez
+    (28, 11, 0, -1, 2, &[(-1, -1, -1)]), // 24: 28/dez
+    (2, 0, 1, -1, 1, &[(-1, -1, -1)]), // 25: 2/jan (+1 ano)
+    (5, 0, 1, -1, 2, &[(-1, -1, -1)]), // 26: 5/jan (+1 ano)
+];
+
+/// as rodadas do Natal no caso padrão (a rodada 22 fora de 13 a 19/dez: a caixa)
+pub(crate) const FIRST_DIVISION_CHRISTMAS_ROUNDS_DEFAULT: [EngFirstScheduleRound; 4] = [
+    (26, 11, 0, 5, 1, &[(-1, -1, -1)]), // 23: 26/dez
+    (28, 11, 0, 0, 2, &[(-1, -1, -1)]), // 24: 28/dez
+    (2, 0, 1, -1, 1, &[(-1, -1, -1)]), // 25: 2/jan (+1 ano)
+    (5, 0, 1, -1, 2, &[(-1, -1, -1)]), // 26: 5/jan (+1 ano)
+];
+
+/// a primeira divisão inglesa: as rodadas depois do Natal
+pub(crate) const FIRST_DIVISION_LATE_ROUNDS: [EngFirstScheduleRound; 19] = [
+    (13, 0, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 27: 13/jan (+1 ano)
+    (20, 0, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 28: 20/jan (+1 ano)
+    (3, 1, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 29: 3/fev (+1 ano)
+    (10, 1, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 30: 10/fev (+1 ano)
+    (17, 1, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 31: 17/fev (+1 ano)
+    (20, 1, 1, 1, 2, &[(2, 2, 2), (-1, -1, -1)]), // 32: 20/fev (+1 ano)
+    (24, 1, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 33: 24/fev (+1 ano)
+    (3, 2, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 34: 3/mar (+1 ano)
+    (7, 2, 1, 2, 2, &[(-1, -1, -1)]), // 35: 7/mar (+1 ano)
+    (10, 2, 1, 5, 1, &[(-1, -1, -1)]), // 36: 10/mar (+1 ano)
+    (17, 2, 1, 1, 2, &[(2, 2, 2), (2, 2, 2), (-1, -1, -1)]), // 37: 17/mar (+1 ano)
+    (24, 2, 1, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 38: 24/mar (+1 ano)
+    (31, 2, 1, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 39: 31/mar (+1 ano)
+    (7, 3, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 40: 7/abr (+1 ano)
+    (14, 3, 1, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 41: 14/abr (+1 ano)
+    (16, 3, 1, 0, 2, &[(-1, -1, -1)]), // 42: 16/abr (+1 ano)
+    (21, 3, 1, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 43: 21/abr (+1 ano)
+    (28, 3, 1, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 44: 28/abr (+1 ano)
+    (6, 4, 1, 6, 1, &[(-1, -1, -1)]), // 45: 6/mai (+1 ano)
+];
+
+/// a Premiership: as rodadas antes do Natal
+pub(crate) const PREMIERSHIP_EARLY_ROUNDS: [EngFirstScheduleRound; 18] = [
+    (19, 7, 0, 5, 1, &[(-1, -1, -1)]), // 0: 19/ago
+    (23, 7, 0, 2, 2, &[(1, 2, 2), (-1, -1, -1)]), // 1: 23/ago
+    (26, 7, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 2: 26/ago
+    (6, 8, 0, 2, 2, &[(1, 2, 2), (-1, -1, -1)]), // 3: 6/set
+    (9, 8, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 4: 9/set
+    (16, 8, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 5: 16/set
+    (23, 8, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 6: 23/set
+    (30, 8, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 7: 30/set
+    (13, 9, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 8: 13/out
+    (21, 9, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 9: 21/out
+    (28, 9, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 10: 28/out
+    (4, 10, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 11: 4/nov
+    (11, 10, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 12: 11/nov
+    (18, 10, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 13: 18/nov
+    (25, 10, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 14: 25/nov
+    (2, 11, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 15: 2/dez
+    (9, 11, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 16: 9/dez
+    (16, 11, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 17: 16/dez
+];
+
+/// as rodadas do Natal quando a rodada 17 (a de referência) cai em 13/dez
+pub(crate) const PREMIERSHIP_CHRISTMAS_ROUNDS_0: [EngFirstScheduleRound; 4] = [
+    (20, 11, 0, -1, 1, &[(-1, -1, -1)]), // 18: 20/dez
+    (27, 11, 0, -1, 1, &[(-1, -1, -1)]), // 19: 27/dez
+    (30, 11, 0, -1, 2, &[(-1, -1, -1)]), // 20: 30/dez
+    (3, 0, 1, -1, 1, &[(-1, -1, -1)]), // 21: 3/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 17 (a de referência) cai em 14/dez
+pub(crate) const PREMIERSHIP_CHRISTMAS_ROUNDS_1: [EngFirstScheduleRound; 4] = [
+    (21, 11, 0, -1, 1, &[(-1, -1, -1)]), // 18: 21/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 19: 26/dez
+    (28, 11, 0, -1, 1, &[(-1, -1, -1)]), // 20: 28/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 21: 1/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 17 (a de referência) cai em 15/dez
+pub(crate) const PREMIERSHIP_CHRISTMAS_2: [EngFirstScheduleRound; 4] = [
+    (22, 11, 0, -1, 1, &[(-1, -1, -1)]), // 18: 22/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 19: 26/dez
+    (29, 11, 0, -1, 1, &[(-1, -1, -1)]), // 20: 29/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 21: 1/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 17 (a de referência) cai em 16/dez
+pub(crate) const PREMIERSHIP_CHRISTMAS_ROUNDS_3: [EngFirstScheduleRound; 4] = [
+    (23, 11, 0, -1, 1, &[(-1, -1, -1)]), // 18: 23/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 19: 26/dez
+    (30, 11, 0, -1, 1, &[(-1, -1, -1)]), // 20: 30/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 21: 1/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 17 (a de referência) cai em 17/dez
+pub(crate) const PREMIERSHIP_CHRISTMAS_ROUNDS_4: [EngFirstScheduleRound; 4] = [
+    (21, 11, 0, -1, 2, &[(-1, -1, -1)]), // 18: 21/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 19: 26/dez
+    (31, 11, 0, -1, 1, &[(-1, -1, -1)]), // 20: 31/dez
+    (4, 0, 1, -1, 2, &[(-1, -1, -1)]), // 21: 4/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 17 (a de referência) cai em 18/dez
+pub(crate) const PREMIERSHIP_CHRISTMAS_5: [EngFirstScheduleRound; 4] = [
+    (22, 11, 0, -1, 2, &[(-1, -1, -1)]), // 18: 22/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 19: 26/dez
+    (28, 11, 0, -1, 2, &[(-1, -1, -1)]), // 20: 28/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 21: 1/jan (+1 ano)
+];
+
+/// as rodadas do Natal quando a rodada 17 (a de referência) cai em 19/dez
+pub(crate) const PREMIERSHIP_CHRISTMAS_ROUNDS_6: [EngFirstScheduleRound; 4] = [
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 18: 26/dez
+    (28, 11, 0, -1, 2, &[(-1, -1, -1)]), // 19: 28/dez
+    (2, 0, 1, -1, 1, &[(-1, -1, -1)]), // 20: 2/jan (+1 ano)
+    (5, 0, 1, -1, 2, &[(-1, -1, -1)]), // 21: 5/jan (+1 ano)
+];
+
+/// as rodadas do Natal no caso padrão (a rodada 17 fora de 13 a 19/dez: a caixa)
+pub(crate) const PREMIERSHIP_CHRISTMAS_ROUNDS_DEFAULT: [EngFirstScheduleRound; 4] = [
+    (26, 11, 0, 5, 1, &[(-1, -1, -1)]), // 18: 26/dez
+    (28, 11, 0, 0, 2, &[(-1, -1, -1)]), // 19: 28/dez
+    (2, 0, 1, -1, 1, &[(-1, -1, -1)]), // 20: 2/jan (+1 ano)
+    (5, 0, 1, -1, 2, &[(-1, -1, -1)]), // 21: 5/jan (+1 ano)
+];
+
+/// a Premiership: as rodadas depois do Natal
+pub(crate) const PREMIERSHIP_LATE_ROUNDS: [EngFirstScheduleRound; 16] = [
+    (13, 0, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 22: 13/jan (+1 ano)
+    (20, 0, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 23: 20/jan (+1 ano)
+    (31, 0, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 24: 31/jan (+1 ano)
+    (3, 1, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 25: 3/fev (+1 ano)
+    (10, 1, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 26: 10/fev (+1 ano)
+    (24, 1, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 27: 24/fev (+1 ano)
+    (3, 2, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 28: 3/mar (+1 ano)
+    (17, 2, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 29: 17/mar (+1 ano)
+    (31, 2, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 30: 31/mar (+1 ano)
+    (7, 3, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 31: 7/abr (+1 ano)
+    (14, 3, 1, 5, 1, &[(-1, -1, -1)]), // 32: 14/abr (+1 ano)
+    (18, 3, 1, 2, 2, &[(-1, -1, -1)]), // 33: 18/abr (+1 ano)
+    (21, 3, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 34: 21/abr (+1 ano)
+    (28, 3, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 35: 28/abr (+1 ano)
+    (5, 4, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 36: 5/mai (+1 ano)
+    (20, 4, 1, 6, 1, &[(-1, -1, -1)]), // 37: 20/mai (+1 ano)
+];
+
+pub(crate) const DIVISION_ONE_CHRISTMAS: EngFirstChristmasSchedule = EngFirstChristmasSchedule { comeco: &FIRST_DIVISION_START, reference: 22, adjust: 13, cases: [&FIRST_DIVISION_CHRISTMAS_0, &FIRST_DIVISION_CHRISTMAS_ROUNDS_1, &DIVISION_ONE_CHRISTMAS_ROUNDS_2, &FIRST_DIVISION_CHRISTMAS_3, &FIRST_DIVISION_CHRISTMAS_ROUNDS_4, &DIVISION_ONE_CHRISTMAS_ROUNDS_5, &FIRST_DIVISION_CHRISTMAS_6, &FIRST_DIVISION_CHRISTMAS_ROUNDS_DEFAULT], end: &FIRST_DIVISION_LATE_ROUNDS, row: 0x17c };
+pub(crate) const DIVISION_ONE_PLAYOFF_0: EngCcCupCupRound = cql10r((7, 4, 1, 0), (0xc, 4, 1, 5, 1, 0), 0x82, (0, 0x204, 3), 5, (4, 2, 4, 0), (0, 2, 4), (0, 0, 0));
+pub(crate) const FIRST_DIVISION_PLAYOFF_1: EngCcCupCupRound = cql10r((0x11, 4, 1, 3), (0x1c, 4, 1, 0, 2, 4), 0x96, (0, 3, 0), 5, (2, 1, 0, 0), (0, 1, 0), (0, 0, 0));
+pub(crate) const PREMIERSHIP_CHRISTMAS: EngFirstChristmasSchedule = EngFirstChristmasSchedule { comeco: &PREMIERSHIP_EARLY_ROUNDS, reference: 17, adjust: 13, cases: [&PREMIERSHIP_CHRISTMAS_ROUNDS_0, &PREMIERSHIP_CHRISTMAS_ROUNDS_1, &PREMIERSHIP_CHRISTMAS_2, &PREMIERSHIP_CHRISTMAS_ROUNDS_3, &PREMIERSHIP_CHRISTMAS_ROUNDS_4, &PREMIERSHIP_CHRISTMAS_5, &PREMIERSHIP_CHRISTMAS_ROUNDS_6, &PREMIERSHIP_CHRISTMAS_ROUNDS_DEFAULT], end: &PREMIERSHIP_LATE_ROUNDS, row: 0x173 };
+
+/// the Division One schedule: the same 46 dates as Division Two, with TV slots (usually one or two matches on day 6 or
+/// 4, slot 1 or 2); the same Christmas by the day of the 16 December round. The promotion play-offs (stage 0):
+/// two-legged semi-finals (4 clubs, draw on 7 May, first leg on 12, 4 days apart) and a one-off final on 28 (weekday 0,
+/// slot 2) May [inference: venue 4 is the neutral ground]
+/// Original: `EngFirst::create_schedule` (0x571980, eng_first.cpp, thiscall, ret 0x10).
+pub(crate) unsafe extern "thiscall" fn eng_first_create_schedule(this: u32, stage: u32, rounds: *mut i16, extra: *mut i16, league: *mut i32) -> u32 {
+    let this = League(this);
+    match stage as u8 {
+        0xff => {
+            if !league.is_null() {
+                *league = 1;
+            }
+            *rounds = 46;
+            *extra = 0;
+            let t = exe::crt_malloc(0xbae);
+            if t == 0 {
+                show_error_at(0x9c4374, 0xae);
+                return 0;
+            }
+            covered!("cqp_5 english first division calendar");
+            let year = (this.year() as u16) as u32;
+            // Packs: Saturn v8 "English Football Championship fixture reschedule" (every yearly pack; also in
+            // Saturn v8 "English competitions fixtures reschedule"): the 46 rounds fixed, no Christmas cases.
+            if opt_packs::pack_on(opt_packs::S8 | opt_packs::YEARS) {
+                fixed!("option pack English Football Championship fixture reschedule", "the Championship's new dates");
+                // Packs: 2020 "English Fixtures Update" (every yearly pack): round 22 on weekday 2.
+                let table = if opt_packs::pack_on(opt_packs::YEARS) { &FIRST_DIVISION_PACKS } else { &FIRST_DIVISION_SATURN_V8 };
+                eng_first_set_league_rounds(t, year, 0, table);
+                return t;
+            }
+            eng_first_set_christmas_rounds(t, year, &DIVISION_ONE_CHRISTMAS, 0x9c4374);
+            t
+        }
+        0 => {
+            if !league.is_null() {
+                *league = 0;
+            }
+            *rounds = 2;
+            *extra = 0xa0;
+            let t = exe::crt_malloc(0xd0);
+            if t == 0 {
+                show_error_at(0x9c4374, 0x1ed);
+                return 0;
+            }
+            covered!("cqp_5 english first division play-offs");
+            let year = this.year() as i32 as u32;
+            eng_cc_cup_write_cup_round(t, 0, &DIVISION_ONE_PLAYOFF_0, year);
+            let mut fin = FIRST_DIVISION_PLAYOFF_1;
+            if opt_packs::pack_on(opt_packs::S8 | opt_packs::YEARS) {
+                fin.game.4 = 1; // the same patch: the final in time slice 1, not 2
+            }
+            eng_cc_cup_write_cup_round(t, 1, &fin, year);
+            t
+        }
+        _ => 0,
+    }
+}
+
+/// Club of row k of the league table (+0xb1, 0x3b bytes).
+pub(crate) unsafe fn eng_first_league_row_club(league: League, k: u32) -> u32 {
+    read_usize(league.table() + k * league_table_row::SIZE)
+}
+
+/// Creates the play-off stage of the three divisions from 4 table rows: club list, round table, Cup_Stage in the first
+/// stage slot, then Cup::set_up_round.
+///
+/// This is the body of `eng_first_create_playoff_stage`, `eng_second_create_play_off_stage` and `eng_third_create_play_off_stage`, which differ only in the lines, the source file and the stage's
+/// +0x3a.
+///
+/// The list of `+0xbf` clubs (malloc `exe::crt_malloc` of 4 × the signed byte; when out of memory: the error box
+/// `linha_sem_lista` and nothing else) takes the clubs of the 4 table `linhas`, in this order (the brackets: 0 × 1 and
+/// 2 × 3). Virtual +0x3c (create_round_table: thiscall(this, stage 0, &rodadas, &extra, null), ret 0x10) builds the
+/// round table; the new stage (operator new `exe::crt_operator_new` of 0xb2 bytes; Cup_Stage::Cup_Stage `construct_cup_stage`, thiscall with 15
+/// arguments, ret 0x3c: the league, the count, the list, the rounds, +4, the round table, the word +0x40, 0, 1, `a10`
+/// (or the virtual's extra), 0x14, 0, 0, 0, 0) goes into the first stage slot ([+0xc]); the list and the round table
+/// are freed (free `exe::crt_free`).
+///
+/// Without a stage: the error box `linha_sem_fase`; otherwise Cup::set_up_round (`set_up_round`, thiscall(stage, 0), ret 4).
+///
+/// The original routine's SEH frame only covers the constructor (no destructor).
+pub(crate) unsafe fn create_playoff_stage(this: League, rows: [u32; 4], file: u32, row_without_list: u32, row_without_stage: u32, a10: Option<u32>, name: &'static str) {
+    let n = this.promotion_playoff_count() as i8 as i32;
+    let list = exe::crt_malloc((n << 2) as u32);
+    if list == 0 {
+        return show_error_at(file, row_without_list);
+    }
+    for (k, &l) in rows.iter().enumerate() {
+        write_usize(list + ((4 * k) as u32), eng_first_league_row_club(this, l));
+    }
+    covered!(name);
+    let (mut rodadas, mut extra) = (0i16, 0i16);
+    let t = stage_rounds(this.addr(), 0, &mut rodadas, &mut extra, core::ptr::null_mut());
+    let p = exe::crt_operator_new(0xb2);
+    // simplification: the original pushes the count, the rounds and the word +0x40 in integer registers with garbage in the high 16 bits
+    // high; the constructor only reads the words ([esp+0x230], [esp+0x238], [esp+0x244] and [esp+0x250] with mov ax/dx).
+    let stage = if p != 0 {
+        let construct: unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32, u32) -> u32 =
+            core::mem::transmute(FN_CUP_STAGE_CUP_STAGE as usize);
+        let a10 = a10.unwrap_or(extra as u16 as u32);
+        construct(p, this.addr(), n as u16 as u32, list, rodadas as u16 as u32, this.competition().addr(), t, this.year() as u16 as u32, 0, 1, a10, 0x14, 0, 0, 0, 0)
+    } else {
+        0
+    };
+    write_usize(this.stages(), stage);
+    exe::crt_free(list);
+    exe::crt_free(t);
+    let stage = read_usize(this.stages());
+    if stage == 0 {
+        return show_error_at(file, row_without_stage);
+    }
+    exe::cup_set_up_round(stage, 0);
+}
+
+/// builds the play-off stage with the 6th, 3rd, 5th and 4th of the table (ties 6th v 3rd and 5th v 4th), the round
+/// table from virtual `comp_vtable::CREATE_SCHEDULE` and +0x3a = 0xa0; puts the stage in the first slot (`.stages()`)
+/// and sets up the round (`exe::cup_set_up_round`); out of memory, the error box (lines 0x2f0 and 0x306)
+/// Original: `EngFirst::create_playoff_stage` (0x573080, eng_first.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn eng_first_create_playoff_stage(this: u32) {
+    create_playoff_stage(League(this), [5, 2, 4, 3], 0x9c4374, 0x2f0, 0x306, Some(0xa0), "cpz_1 mata-mata da first"); // cpz1: 6º × 3º e 5º × 4º da First
+}
+
+/// The comparer of the three play-off stage routines: runs only the original and checks the stage, the count and the 4
+/// clubs (as a set).
+///
+/// The original allocates the list, the round table and the stage and builds the round (only it runs). The plan, made
+/// beforehand: the clubs of the 4 rows. Afterwards, the stage of the first slot must exist, with +0x3e = the count
+/// (+0xbf), +4 = the league's +4, and the first 4 clubs of its list (+0xa7, 6 bytes) equal to those of the plan (as a
+/// set: the round draw `set_up_round` may reorder the ties).
+pub(crate) unsafe fn compare_playoff_stage(name: &str, this: League, rows: [u32; 4], original: impl FnOnce()) {
+    let mut plan: [u32; 4] = [0; 4];
+    for (k, &l) in rows.iter().enumerate() {
+        plan[k] = eng_first_league_row_club(this, l);
+    }
+    let n = this.promotion_playoff_count() as i8 as i16;
+    original();
+    let stage = Cup(read_usize(this.stages()));
+    if stage.is_null() {
+        SCOREBOARD.record(false, || format!("{}({:#x}) without stage", name, this.addr()));
+        return;
+    }
+    let list = stage.team_table();
+    let mut found: [u32; 4] = [0; 4];
+    for (k, a) in found.iter_mut().enumerate() {
+        *a = read_usize(list + ((6 * k) as u32));
+    }
+    let (mut x, mut y) = (plan, found);
+    x.sort_unstable();
+    y.sort_unstable();
+    let same = x == y && stage.team_count() == n && read_usize(stage.addr() + 4) == this.competition().addr();
+    SCOREBOARD.record(same, || format!("{}({:#x}) plan={:x?} stage={:#x} list={:x?} +0x3e={} n={}", name, this.addr(), plan, stage.addr(), found, stage.team_count(), n));
+}
+
+/// at the last stage (`.current_stage()` >= `.stage_count()` - 1) the error box (line 0x2ce); otherwise
+/// `.current_stage()` + 1 and, on reaching 0, the play-offs (`eng_first_create_playoff_stage`)
+/// Original: `EngFirst::advance_stage` (0x572ff0, eng_first.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn eng_first_advance_stage(this: u32) {
+    advance_league_stage(League(this), 0x9c4374, 0x2ce, 0x573080, "cpz_3 mata-mata da first")
+}
+
+/// the First Division: discipline 9, no minimum ground, the league and 1 stage (the promotion play-off)
+/// Original: `EngFirst::EngFirst` (0x571680, eng_first.cpp, thiscall, ret 8).
+pub(crate) unsafe extern "thiscall" fn construct_eng_first(this: u32, year: u32, record: u32) -> u32 {
+    let r = construct_english_division(League(this), year, record, &FIRST_DIVISION);
+    // Packs: 2020 "ShefWeds Minus 6 Points" (the 2020 pack) and 2021 "Derby County Minus 21 Points - Reading Minus 6
+    // points" (the 2021 pack): on a new game (the current day 0) in the season of the pack's year, the row of the club
+    // (by its name) starts with the points (+0x19) and the away points (+0x35) taken off. The patches walk the rows
+    // until they find the club (with no end); the copy stops at the table's end.
+    // Packs: 2021 "Derby County Minus 21 Points - Reading Minus 6 points".
+    let deductions: &[(&[u8], i16)] = match (League(this).year() as u16, read_u16(G_CURRENT_DATE)) {
+        (2020, 0) if opt_packs::pack_on(opt_packs::Y2020) => &[(b"Sheffield Wednesday", -6)],
+        (2021, 0) if opt_packs::pack_on(opt_packs::Y2021) => &[(b"Derby County", -21), (b"Reading FC", -6)],
+        _ => &[],
+    };
+    let table = League(this).table();
+    if !deductions.is_empty() && table != 0 {
+        for k in 0..League(this).club_count().max(0) as u32 {
+            let row = table + k * league_table_row::SIZE;
+            let club = read_usize(row + league_table_row::CLUB);
+            for &(name, points) in deductions {
+                if club != 0 && c_string_is(club + 4, name) {
+                    fixed!("option pack points deduction", "{} starts on {} points", String::from_utf8_lossy(name), points);
+                    write_i16(row + league_table_row::POINTS, points);
+                    write_i16(row + league_table_row::AWAY_POINTS, points);
+                }
+            }
+        }
+    }
+    r
+}
+
+/// Sets up the rules of the English First Division (24 clubs): the top 2 go up directly, 3rd to 6th go to the promotion
+/// play-offs, the bottom 3 go down to the Second; 5 substitutes and 3 substitutions; 2 rounds, 3 points.
+///
+/// `EngFirst::set_up_rules()`: the common rules, 2 promoted directly (`+0xbe`), 4 to the promotion play-off (`+0xbf`,
+/// 3rd to 6th), no relegation play-off (`+0xc0`), 3 relegated (`+0xc1`), the Premier above (`+0x1c` =
+/// `KEY_CLUB_COMP_ENGLISH_PREMIER_DIVISION`) and the Second below (`+0x20` = `KEY_CLUB_COMP_ENGLISH_SECOND_DIVISION`),
+/// 5 substitutes on the bench (`+0x49`) and 3 substitutions (`+0x4a`).
+/// Original: `EngFirst::set_up_rules` (0x572d90, eng_first.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn eng_first_set_up_rules(this: u32) -> u32 {
+    covered!("cqi_4 first division rules");
+    eng_prm_apply_league_rules(League(this), &eng_prm_first_division_rules())
+}
+
+/// the First has 24 clubs; prize fund of 70,000 per place; TV pays by the division the club came from: 5,877,777 to
+/// those relegated from the Premier and 4,099,999 to those already in the First and those promoted from the Second
+/// (1,000,000 to all up to 1999)
+/// Original: `EngFirst::create_table` (0x572bf0, eng_first.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn eng_first_create_table(this: u32) -> u32 {
+    eng_prm_fill_league_table(League(this), 0x18, 0x9c4374, 0x22d, KEY_CLUB_COMP_ENGLISH_FIRST_DIVISION, 0x11170, || {
+        if is_after_1999() {
+            eng_prm_pay_tv_rights(this, 0x59b011, comp_record_of(KEY_CLUB_COMP_ENGLISH_PREMIER_DIVISION)); // cqi5: the TV money of those relegated from the Premier
+            eng_prm_pay_tv_rights(this, 0x3e8fa0, read_usize(this + 4));
+            eng_prm_pay_tv_rights(this, 0x3e8fa0, comp_record_of(KEY_CLUB_COMP_ENGLISH_SECOND_DIVISION));
+        } else {
+            eng_prm_pay_tv_rights(this, 0xf4240, 0);
+        }
+    })
+}
+
+/// writes stage, best and worst in the club stats entry (`.set_current_position()`, `.set_best_position()`,
+/// `.set_worst_position()`): in the league, best 3 to 6 becomes 3 and worst 3 to 6 becomes 6; in the play-offs (stage
+/// 0), 1, 2 and 3 become 3, 4 and 5
+/// Original: `EngFirst::set_club_progress` (0x573260, eng_first.cpp, thiscall, ret 0x14).
+pub(crate) unsafe extern "thiscall" fn eng_first_set_club_progress(this: u32, club: u32, stage: u32, current: u32, best: u32, worst: u32) {
+    set_club_stage_status(this, club, stage as u8, current as u8, best as u8, worst as u8, 3, 6)
+}
+
+/// The season turnover of the English First Division: the season archived in the statistics, the table, the round dates and the stages
+/// cleared, the year moved on by one and the rules, the table, the fixtures and the order rebuilt; then the predicted
+/// positions, the board expectations and the referee renewal.
+///
+/// The league turnover template of Brazil's Series B (`bra_nat_second_start_new_season`, checked instruction by
+/// instruction): `league::SEASON_CLOSED` = 0, then `rebuild_season`: the table freed (League::free_table
+/// `exe::league_free_table`, thiscall(this, 0), ret 4); `.round_dates()` freed (`exe::crt_free`) and zeroed; with
+/// statistics, Comp_Stats::archive_season_and_reset (`exe::comp_stats_archive_season_and_reset`, thiscall(stats, 1),
+/// ret 4); with a current stage ≥ 0, the stages 0..=`.current_stage()` destroyed (virtual 0 with 1; the stage array
+/// itself is kept); the year up by one and `league::CURRENT_STAGE` = −1. Then, each with its own box (eng_first.cpp, lines 0x29e, 0x2a5,
+/// 0x2ab and 0x2b2) when it returns 0: the rules (virtual `comp_vtable::SET_UP_RULES`), the table (EngFirst::create_table at 0x572bf0, thiscall, ret 0),
+/// the fixtures (League::create_fixtures `exe::league_create_fixtures`) and the order (League::sort_table
+/// `exe::league_sort_table`, thiscall(this, 0), ret 4); then the predicted positions (virtual
+/// `comp_vtable::SET_PREDICTED_POSITIONS`), the board expectations (League::set_club_season_expectations) and the
+/// referee renewal (OfficialsManager::renew_officials `exe::officialsmanager_renew_officials`,
+/// thiscall([`G_OFFICIALS_MANAGER`], `.competition()`), ret 4), whose eax it returns. After a box the copy returns 0
+/// (the original returns the box's eax; the turnover's caller does not read it).
+/// Original: `EngFirst::start_new_season` (0x572e30, eng_first.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn eng_first_start_new_season(this: u32) -> u32 {
+    let this = League(this);
+    this.set_season_closed(0);
+    if !rebuild_season(this, 0x572bf0, 0x9c4374, [0x29e, 0x2a5, 0x2ab, 0x2b2], 1) { // mwf6: the turnover of the English First Division
+        return 0;
+    }
+    covered!("mwf_6 English First Division rollover");
+    set_expectations_and_renew_officials(this)
+}
+
+/// Comparer for `eng_first_start_new_season`: only the original runs (it frees and rebuilds the league); the year must go up by one.
+pub(crate) unsafe extern "thiscall" fn compare_eng_first_start_new_season(this: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32) -> u32>(IDX_ENG_FIRST_START_NEW_SEASON as u32);
+    compare_state_league_new_season("eng_first_start_new_season", League(this), || o(this))
+}
+
+/// Destroys the English First Division (`drop_group_cup` without an entrant list).
+/// Original: `EngFirst::~EngFirst` (0x5718c0, eng_first.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn drop_eng_first(this: u32) {
+    drop_group_cup(this, 0x969c68, false);
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_drop_eng_first(this: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_DROP_ENG_FIRST as u32)(this)
+}
+
+/// The scalar deleting destructor of the English First Division: `EngFirst::~EngFirst` and, with bit 0 of `flags`, the object (`delete_through`).
+/// Original: `EngFirst::scalar_deleting_destructor` (0x5718a0, eng_first.cpp, thiscall, ret 4).
+pub(crate) unsafe extern "thiscall" fn delete_eng_first(this: u32, flags: u32) -> u32 {
+    delete_through(this, flags, 0x5718c0)
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_delete_eng_first(this: u32, flags: u32) -> u32 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_DELETE_ENG_FIRST as u32)(this, flags)
+}
+
+/// Packs: Saturn v8 "English Football Championship fixture reschedule": the 46 rounds, fixed (no Christmas cases).
+pub(crate) const FIRST_DIVISION_SATURN_V8: [EngFirstScheduleRound; 46] = [
+    (5, 7, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 0: 5/ago
+    (12, 7, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 1: 12/ago
+    (19, 7, 0, 5, 1, &[(4, 2, 2), (5, 0, 2), (-1, -1, -1)]), // 2: 19/ago
+    (23, 7, 0, 2, 2, &[(-1, -1, -1)]), // 3: 23/ago
+    (26, 7, 0, 5, 1, &[(5, 0, 2), (-1, -1, -1)]), // 4: 26/ago
+    (9, 8, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 5: 9/set
+    (16, 8, 0, 5, 1, &[(-1, -1, -1)]), // 6: 16/set
+    (23, 8, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 7: 23/set
+    (30, 8, 0, 5, 1, &[(4, 2, 2), (5, 0, 2), (-1, -1, -1)]), // 8: 30/set
+    (4, 9, 0, 2, 2, &[(1, 2, 2), (1, 2, 2), (-1, -1, -1)]), // 9: 4/out
+    (14, 9, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 10: 14/out
+    (21, 9, 0, 5, 1, &[(5, 0, 2), (-1, -1, -1)]), // 11: 21/out
+    (25, 9, 0, 2, 2, &[(1, 2, 2), (1, 2, 2), (-1, -1, -1)]), // 12: 25/out
+    (28, 9, 0, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 13: 28/out
+    (4, 10, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (-1, -1, -1)]), // 14: 4/nov
+    (18, 10, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 15: 18/nov
+    (26, 10, 0, 5, 1, &[(5, 0, 2), (-1, -1, -1)]), // 16: 26/nov
+    (29, 10, 0, 2, 2, &[(1, 2, 2), (1, 2, 2), (-1, -1, -1)]), // 17: 29/nov
+    (2, 11, 0, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 18: 2/dez
+    (9, 11, 0, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 19: 9/dez
+    (13, 11, 0, 2, 2, &[(1, 2, 2), (-1, -1, -1)]), // 20: 13/dez
+    (16, 11, 0, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 21: 16/dez
+    (23, 11, 0, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 22: 23/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 23: 26/dez
+    (28, 11, 0, -1, 1, &[(-1, -1, -1)]), // 24: 28/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 25: 1/jan (+1)
+    (13, 0, 1, 5, 1, &[(-1, -1, -1)]), // 26: 13/jan (+1)
+    (20, 0, 1, 5, 1, &[(4, 2, 2), (5, 0, 2), (-1, -1, -1)]), // 27: 20/jan (+1)
+    (27, 0, 1, 5, 1, &[(4, 2, 2), (5, 0, 2), (-1, -1, -1)]), // 28: 27/jan (+1)
+    (3, 1, 1, 5, 1, &[(4, 2, 2), (6, 1, 2), (-1, -1, -1)]), // 29: 3/fev (+1)
+    (10, 1, 1, 5, 1, &[(4, 2, 2), (5, 0, 2), (-1, -1, -1)]), // 30: 10/fev (+1)
+    (14, 1, 1, 2, 2, &[(1, 2, 2), (1, 2, 2), (-1, -1, -1)]), // 31: 14/fev (+1)
+    (17, 1, 1, 5, 1, &[(5, 0, 2), (-1, -1, -1)]), // 32: 17/fev (+1)
+    (24, 1, 1, 5, 1, &[(4, 2, 2), (5, 0, 2), (-1, -1, -1)]), // 33: 24/fev (+1)
+    (28, 1, 1, 2, 2, &[(1, 2, 2), (1, 2, 2), (-1, -1, -1)]), // 34: 28/fev (+1)
+    (3, 2, 1, 5, 1, &[(-1, -1, -1)]), // 35: 3/mar (+1)
+    (10, 2, 1, 5, 1, &[(-1, -1, -1)]), // 36: 10/mar (+1)
+    (17, 2, 1, 5, 1, &[(4, 2, 2), (5, 0, 2), (-1, -1, -1)]), // 37: 17/mar (+1)
+    (21, 2, 1, 2, 2, &[(1, 2, 2), (-1, -1, -1)]), // 38: 21/mar (+1)
+    (31, 2, 1, 5, 1, &[(5, 0, 2), (-1, -1, -1)]), // 39: 31/mar (+1)
+    (7, 3, 1, 5, 1, &[(4, 2, 2), (5, 0, 2), (-1, -1, -1)]), // 40: 7/abr (+1)
+    (13, 3, 1, 4, 2, &[(4, 2, 2), (-1, -1, -1)]), // 41: 13/abr (+1)
+    (16, 3, 1, 0, 2, &[(-1, -1, -1)]), // 42: 16/abr (+1)
+    (21, 3, 1, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 43: 21/abr (+1)
+    (28, 3, 1, 5, 1, &[(4, 2, 2), (-1, -1, -1)]), // 44: 28/abr (+1)
+    (5, 4, 1, 5, 0, &[(-1, -1, -1)]), // 45: 5/mai (+1)
+];
+
+/// Packs: Saturn v8 "English Premier League fixture reschedule": the 38 rounds, fixed (no Christmas cases).
+pub(crate) const PREMIERSHIP_SATURN_V8: [EngFirstScheduleRound; 38] = [
+    (12, 7, 0, 5, 1, &[(-1, -1, -1)]), // 0: 12/ago
+    (19, 7, 0, 5, 1, &[(6, 2, 2), (-1, -1, -1)]), // 1: 19/ago
+    (26, 7, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 2: 26/ago
+    (9, 8, 0, 5, 1, &[(6, 2, 2), (-1, -1, -1)]), // 3: 9/set
+    (16, 8, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 4: 16/set
+    (23, 8, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 5: 23/set
+    (30, 8, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 6: 30/set
+    (14, 9, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]), // 7: 14/out
+    (21, 9, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 8: 21/out
+    (28, 9, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 9: 28/out
+    (4, 10, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 10: 4/nov
+    (18, 10, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 11: 18/nov
+    (25, 10, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 12: 25/nov
+    (2, 11, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (5, 0, 2), (-1, -1, -1)]), // 13: 2/dez
+    (6, 11, 0, 2, 2, &[(1, 2, 2), (1, 2, 2), (1, 2, 2), (-1, -1, -1)]), // 14: 6/dez
+    (9, 11, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 15: 9/dez
+    (16, 11, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 16: 16/dez
+    (23, 11, 0, 5, 1, &[(6, 1, 2), (6, 1, 2), (5, 1, 2), (-1, -1, -1)]), // 17: 23/dez
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]), // 18: 26/dez
+    (28, 11, 0, -1, 1, &[(-1, -1, -1)]), // 19: 28/dez
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]), // 20: 1/jan (+1)
+    (13, 0, 1, 5, 2, &[(-1, -1, -1)]), // 21: 13/jan (+1)
+    (20, 0, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (5, 0, 2), (-1, -1, -1)]), // 22: 20/jan (+1)
+    (24, 0, 1, 2, 2, &[(1, 2, 2), (1, 2, 2), (1, 2, 2), (-1, -1, -1)]), // 23: 24/jan (+1)
+    (3, 1, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 24: 3/fev (+1)
+    (10, 1, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 25: 10/fev (+1)
+    (24, 1, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 26: 24/fev (+1)
+    (3, 2, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 27: 3/mar (+1)
+    (10, 2, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 28: 10/mar (+1)
+    (17, 2, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 29: 17/mar (+1)
+    (31, 2, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 30: 31/mar (+1)
+    (7, 3, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 31: 7/abr (+1)
+    (14, 3, 1, 5, 1, &[(-1, -1, -1)]), // 32: 14/abr (+1)
+    (21, 3, 1, 5, 1, &[(-1, -1, -1)]), // 33: 21/abr (+1)
+    (28, 3, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 34: 28/abr (+1)
+    (5, 4, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 35: 5/mai (+1)
+    (12, 4, 1, 5, 1, &[(6, 1, 2), (6, 1, 2), (0, 2, 2), (-1, -1, -1)]), // 36: 12/mai (+1)
+    (20, 4, 1, 6, 1, &[(-1, -1, -1)]), // 37: 20/mai (+1)
+];
+
+/// Packs: 2020 "English Fixtures Update" (every yearly pack, written after the Saturn v8 English reschedules it
+/// gathers): the Premier League's 38 rounds as the yearly packs leave them (the Saturn v8 dates with the patch's tweaks:
+/// the TV slots, the November and January rounds moved, round 17 on weekday 2), read by emulating the packs' routine.
+pub(crate) const PREMIERSHIP_PACKS: [EngFirstScheduleRound; 38] = [
+    (12, 7, 0, 5, 1, &[(-1, -1, -1)]),
+    (19, 7, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]),
+    (26, 7, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (9, 8, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]),
+    (16, 8, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (23, 8, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (30, 8, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (14, 9, 0, 5, 1, &[(6, 1, 2), (-1, -1, -1)]),
+    (21, 9, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (28, 9, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (4, 10, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (18, 10, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (25, 10, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (29, 10, 0, 2, 2, &[(2, 0, 2), (2, 1, 2), (2, 2, 2), (-1, -1, -1)]),
+    (2, 11, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (9, 11, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (16, 11, 0, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (23, 11, 0, 2, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (26, 11, 0, -1, 1, &[(-1, -1, -1)]),
+    (28, 11, 0, -1, 1, &[(-1, -1, -1)]),
+    (1, 0, 1, -1, 1, &[(-1, -1, -1)]),
+    (13, 0, 1, 5, 2, &[(-1, -1, -1)]),
+    (20, 0, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (24, 0, 1, 2, 2, &[(2, 0, 2), (2, 1, 2), (2, 2, 2), (-1, -1, -1)]),
+    (3, 1, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (10, 1, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (17, 1, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (24, 1, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (3, 2, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (10, 2, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (17, 2, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (31, 2, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (7, 3, 1, 5, 1, &[(-1, -1, -1)]),
+    (14, 3, 1, 5, 1, &[(-1, -1, -1)]),
+    (21, 3, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (28, 3, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (5, 4, 1, 5, 1, &[(5, 0, 2), (5, 2, 2), (6, 1, 2), (-1, -1, -1)]),
+    (13, 4, 1, 6, 1, &[(-1, -1, -1)]),
+];
+
+/// `PREMIERSHIP_PACKS` with 2021 "fairedinkum_MiscellaneousPatch" 6B (the 2021 pack): round 17 back on weekday 5.
+pub(crate) const PREMIERSHIP_PACK_2021: [EngFirstScheduleRound; 38] = {
+    let mut t = PREMIERSHIP_PACKS;
+    t[17].3 = 5;
+    t
+};
+
+/// A Saturn v8 English league table with 2020 "English Fixtures Update" (every yearly pack): the round of 23 December on
+/// weekday 2, not 5.
+pub(crate) const fn efu_23_december(mut t: [EngFirstScheduleRound; 46], k: u32) -> [EngFirstScheduleRound; 46] {
+    t[k as usize].3 = 2;
+    t
+}
+
+/// The Championship with 2020 "English Fixtures Update" (every yearly pack).
+pub(crate) const FIRST_DIVISION_PACKS: [EngFirstScheduleRound; 46] = efu_23_december(FIRST_DIVISION_SATURN_V8, 22);

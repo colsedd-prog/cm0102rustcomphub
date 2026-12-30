@@ -1,0 +1,144 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "chi_copa",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Chilean Cup", "db_aliases": ["Copa Chile"], "nation": "chi", "roles": ["nation.main_cup"]},
+ "new_competition": {"name": "Chilean Cup", "short_name": "Copa Chile", "abbreviation": "CCH", "reputation": 9},
+ "about": {
+  "pt": "A Copa Chile do bicentenário teve 76 times, das duas divisões profissionais à várzea. As quatro primeiras fases são em ida e volta: duas prévias, com clubes da quarta divisão, e duas com todos os outros, sorteadas de modo que os profissionais enfrentem primeiro os amadores. Das oitavas à final é jogo único, na casa do clube da divisão mais baixa. Todo empate vai aos pênaltis.",
+  "en": "The Copa Chile of the bicentenary had 76 teams, from the two professional divisions to the village sides. The first four rounds have two legs: two preliminary ones, with clubs of the fourth level, and two with all the others, drawn so that the professionals first meet the amateurs. From the round of 16 to the final there is one match, at the ground of the club of the lower division. Every tie that ends level goes to penalties.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "Bases da Copa Chile Bicentenario 2010 (ANFP).", "en": "Regulations of the Copa Chile Bicentenario 2010 (ANFP)."},
+  "not_as_real": [
+   {
+    "pt": "Nas fases de ida e volta contavam só os pontos dos dois jogos, sem o saldo: aqui conta o saldo.",
+    "en": "In the two-leg stages only the points from the two matches counted, without goal difference: here goal difference counts."
+   },
+   {
+    "pt": "Os 44 times de fora das duas divisões são os de maior reputação; em 2010 havia duas seleções locais entre eles.",
+    "en": "The 44 teams from outside the two divisions are those of highest reputation; in 2010 there were two local select sides among them."
+   },
+   {
+    "pt": "Com menos de 76 clubes do país na base, as fases prévias encolhem ou somem.",
+    "en": "With fewer than 76 clubs from the country in the database, the preliminary stages shrink or disappear."
+   },
+   {
+    "pt": "A sede da final muda a cada ano: aqui é sempre a de 2010, em Coquimbo.",
+    "en": "The venue of the final changes every year: here it is always that of 2010, in Coquimbo."
+   },
+   {"pt": "Não achei os prêmios: o fundo é o do exemplo do Chile de 2002.", "en": "I did not find the prize money: the fund is that of the Chile 2002 example."}
+  ]
+ },
+ "class": {"type": "cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 76, "prize_fund": 200000},
+ "dates": {"start": "27/03", "end": "08/12"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/03", "year": 0, "weekday": "sat"},
+     "match": {"date": "27/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 200,
+     "bits": [0, 4, 1],
+     "match_category": 4,
+     "teams": [14, 7, 14, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/04", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 210,
+     "bits": [0, 4, 1],
+     "match_category": 4,
+     "teams": [10, 5, 3, 14],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/05", "year": 0, "weekday": "fri"},
+     "match": {"date": "16/05", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1028, 1],
+     "match_category": 4,
+     "teams": [64, 32, 59, 17],
+     "pairing": [0, 2, 6],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 4, 1],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "26/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "08/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/10", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "12/10", "year": 0, "weekday": "tue"},
+     "match": {"date": "27/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [1, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "tue"},
+     "match": {"date": "08/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "venue": {"stadium": "Francisco Sánchez Rumoroso", "aliases": ["Municipal Francisco Sánchez Rumoroso"], "town": "Coquimbo", "capacity": 15809},
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "chi_primera", "round": 3, "class": 1},
+  {"from": "chi_primera_b", "round": 3, "class": 1},
+  {"from": {"nation": "chi", "outside_divisions": true}, "order": "reputation", "count": 27, "round": 3},
+  {"from": {"nation": "chi", "outside_divisions": true}, "order": "reputation", "count": 3, "round": 2},
+  {"from": {"nation": "chi", "outside_divisions": true}, "order": "reputation", "count": 14}
+ ]
+}

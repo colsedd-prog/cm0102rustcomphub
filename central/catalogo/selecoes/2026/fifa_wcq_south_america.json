@@ -1,0 +1,118 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_south_america",
+ "label": "World Cup qualifying, South America",
+ "engine": "data",
+ "identity": {
+  "db": "World Cup South American Qualifying Section",
+  "db_aliases": ["World Cup South American Qualifying", "FIFA World Cup Qualifying - CONMEBOL"],
+  "confederation": "conmebol",
+  "roles": ["world_cup_family"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "about": {
+  "pt": "Uma tabela só, todos contra todos em ida e volta, ao longo de três anos. Com as dez seleções são 18 rodadas: as seis primeiras vão à Copa, e a sétima e a oitava, à repescagem entre confederações. Para 2030 a Argentina, o Uruguai e o Paraguai, que recebem os jogos do centenário, já estão dentro: as outras sete jogam 14 rodadas, de setembro de 2027 a setembro de 2029, por três vagas diretas e duas na repescagem. Uma sede sul-americana não joga e fica com uma das vagas diretas.",
+  "en": "One table, everyone against everyone home and away, over three years. With the ten teams there are 18 rounds: the first six go to the World Cup, and the seventh and the eighth to the play-offs between confederations. For 2030 Argentina, Uruguay and Paraguay, who have the matches of the centenary, are in already: the other seven play 14 rounds, from September 2027 to September 2029, for three direct places and two in the play-offs. A South American host does not play and takes one of the direct places.",
+  "model": "qualifying_table",
+  "regulation": {"pt": "Copa de 2030, com o formato de 2026", "en": "2030 World Cup, with the 2026 format"},
+  "not_as_real": [
+   {
+    "pt": "O formato para 2030 não foi publicado, nem se as três sedes do centenário jogam: aqui elas não jogam, como o Brasil em 2014.",
+    "en": "The format for 2030 has not been published, nor whether the three centenary hosts play: here they do not play, like Brazil in 2014."
+   },
+   {
+    "pt": "As datas são as dos períodos da FIFA; o calendário da disputa não foi publicado.",
+    "en": "The dates are those of the FIFA windows; the calendar of the competition has not been published."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "head_to_head_away_goals", "fewest_cards", "lots"],
+  "promotion": {"direct": 6, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 5,
+  "bits": 36
+ },
+ "table": {"clubs": 10, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2027}},
+ "dates": {"setup": "01/07"},
+ "entrants": [
+  {"until": 2026, "from": {"confederation": "conmebol"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}]},
+  {
+   "from_year": 2027,
+   "until": 2027,
+   "from": {"confederation": "conmebol"},
+   "order": "reputation",
+   "exclude": [{"nations": ["Argentina", "Uruguay", "Paraguay"]}]
+  },
+  {"from_year": 2028, "from": {"confederation": "conmebol"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}]}
+ ],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 10,
+   "legs": 2,
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "28/09", "year": 0, "weekday": "mon", "slot": "evening", "value": 0, "tv": []},
+    {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "24/09", "year": 1, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "28/09", "year": 1, "weekday": "mon", "slot": "evening", "value": 0, "tv": []},
+    {"date": "02/10", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "06/10", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/11", "year": 1, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "17/11", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "25/03", "year": 2, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "30/03", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "10/06", "year": 2, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "15/06", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "24/09", "year": 2, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "29/09", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []}
+   ]
+  }
+ ],
+ "variants": [
+  {"when": "one_exempt", "rules": {"promotion": {"direct": 5}}},
+  {"when": "two_or_more_exempt", "rules": {"promotion": {"direct": 4}}},
+  {
+   "from": 2027,
+   "until": 2027,
+   "rules": {"promotion": {"direct": 3}},
+   "table": {"clubs": 7},
+   "stages": {
+    "0": {
+     "size": 7,
+     "rounds": [
+      {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+      {"date": "28/09", "year": 0, "weekday": "mon", "slot": "evening", "value": 0, "tv": []},
+      {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+      {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+      {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+      {"date": "17/11", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+      {"date": "24/09", "year": 1, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+      {"date": "29/09", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+      {"date": "12/11", "year": 1, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+      {"date": "17/11", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+      {"date": "25/03", "year": 2, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+      {"date": "30/03", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+      {"date": "24/09", "year": 2, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+      {"date": "29/09", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []}
+     ]
+    }
+   }
+  }
+ ]
+}

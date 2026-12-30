@@ -1,0 +1,106 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nir_lge_cup",
+ "label": "Northern Irish League Cup",
+ "about": {
+  "pt": "A Copa da Liga da Irlanda do Norte, em jogos únicos com prorrogação e pênaltis, entre os 28 clubes da Premiership e da Championship. Na primeira rodada, em outubro, os mais bem colocados não se enfrentam. As quartas de final são em dezembro, as semifinais em janeiro, e a final é num domingo de março, em campo neutro.",
+  "en": "The League Cup of Northern Ireland, in single matches with extra time and penalties, among the 28 clubs of the Premiership and the Championship. In the first round, in October, the better placed do not meet. The quarter-finals are in December, the semi-finals in January, and the final is on a Sunday in March, on neutral ground.",
+  "model": "cup_single",
+  "regulation": {"pt": "NIFL League Cup, temporada 2026/27", "en": "NIFL League Cup, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "O número de participantes e as primeiras rodadas de 2026/27 não foram confirmados: aqui jogam os 28 clubes da liga, e os quatro primeiros da Premiership passam direto à segunda rodada.",
+    "en": "The number of participants and the first rounds of 2026/27 were not confirmed: here the 28 league clubs play, and the top four of the Premiership go straight to the second round."
+   },
+   {
+    "pt": "Só as quartas de final, em 15 de dezembro, têm data certa; as outras são as semanas de 2025/26.",
+    "en": "Only the quarter-finals, on 15 December, have a firm date; the others are the weeks of 2025/26."
+   },
+   {
+    "pt": "O banco e as substituições de 2026/27 não foram confirmados: sete no banco e cinco substituições, como na Copa da Irlanda.",
+    "en": "The bench and substitutions for 2026/27 were not confirmed: seven on the bench and five substitutions, as in the Irish Cup."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Northern Irish League Cup", "nation": "nir", "roles": ["nation.league_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 36, "importance": 12, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 28, "prize_fund": 100000},
+ "dates": {"start": "06/10", "end": "14/03"},
+ "generator": {"weekdays": ["tue", "wed"], "midweek": [], "draw_days": 14},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "21/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [24, 12, 24, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "03/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 4, 24],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "15/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "12/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "nir_prm", "order": "position", "count": 4, "class": 2, "round": 2},
+  {"from": "nir_prm", "class": 2},
+  {"from": "nir_first", "order": "position", "count": 4, "class": 2},
+  {"from": "nir_first", "class": 1}
+ ],
+ "variants": []
+}

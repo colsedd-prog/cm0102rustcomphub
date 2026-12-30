@@ -1,0 +1,92 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mdv_first",
+ "engine": "data",
+ "identity": {"db": "Maldives Premier League", "nation": "mdv"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dez clubes jogam em ida e volta, 90 jogos no total, de 10 de setembro de 2026 a 31 de março de 2027. Cai o último.",
+  "en": "Ten clubs play home and away, 90 matches in all, from 10 September 2026 to 31 March 2027. The last one goes down.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [{"pt": "Quantos clubes caem não foi achado: aqui cai um.", "en": "How many clubs go down was not found: here one goes down."}]
+ },
+ "new_competition": {"name": "Maldives Premier League", "short_name": "Maldives Premier League", "abbreviation": "MPL", "reputation": 3},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": null,
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "mdv_first",
+  "clubs": 10,
+  "prize_share": 300,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [
+   {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+   {
+    "places": {"cup": "afc_champions_cup"},
+    "name": {"pt": "Liga dos Campeões da Ásia", "en": "AFC Champions League"},
+    "mark": {"pt": "LC", "en": "CL"},
+    "color": "blue"
+   },
+   {
+    "places": {"cup": "afc_cup_winners_cup"},
+    "name": {"pt": "Liga dos Campeões 2", "en": "Champions League Two"},
+    "mark": {"pt": "L2", "en": "CL2"},
+    "color": "orange"
+   },
+   {"places": {"cup": "afc_challenge_league"}, "name": "Challenge League", "mark": "CH", "color": "green"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "10/09", "end": "31/03"},
+ "generator": {
+  "weekdays": ["fri", "sat"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "06/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "08/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {"ladder": ["mdv_first", {"db": "A Lower Division"}], "feeder": {"picks": 4, "b_teams": "never"}}
+}

@@ -1,0 +1,547 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ofc_club_championship",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Oceania Club Championship",
+  "nation": null,
+  "confederation": "ofc",
+  "roles": [
+   "continent.main_cup"
+  ],
+  "db_aliases": [
+   "Oceania Champions Cup"
+  ]
+ },
+ "class": {
+  "type": "continental",
+  "modes": {
+   "entrants": "region_pairs",
+   "draw": "open"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 246,
+  "discipline": 35,
+  "importance": 15,
+  "stages": 2,
+  "discipline_body": "RbOceania"
+ },
+ "rules": {
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "points_win": 3,
+  "bench": 3,
+  "subs": 3,
+  "legs": 1,
+  "points_draw": 1,
+  "match_category": 8,
+  "bits": 40,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "head_to_head"
+  ],
+  "start": {
+   "date": "20/08",
+   "weekday": "sat"
+  },
+  "club_type": 2
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 2,
+   "first": 2001
+  },
+  "setup": "create_asian_club_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    0
+   ],
+   "count": 2,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 2,
+   "label_base": 1056,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "10/01",
+     "year": 1,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "12/01",
+     "year": 1,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "14/01",
+     "year": 1,
+     "weekday": "tue",
+     "slot": "evening",
+     "value": 1
+    }
+   ],
+   "group_matches": [
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "fri",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "sat",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "mon",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     }
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "16/01",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "17/01",
+      "year": 1,
+      "weekday": "fri",
+      "slot": "evening"
+     },
+     "home": 64,
+     "name": 130,
+     "bits": [
+      0,
+      643,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "18/01",
+      "year": 1,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "19/01",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "18/01",
+      "year": 1,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "19/01",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 64,
+     "name": 140,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "pairs": [
+    [
+     {
+      "from": {
+       "db": "australian national soccer league"
+      },
+      "winner": true
+     },
+     {
+      "best_of": "New Zealand"
+     }
+    ],
+    [
+     {
+      "best_of": "Fiji"
+     },
+     {
+      "best_of": "Tahiti"
+     }
+    ],
+    [
+     {
+      "region": "Melanesia",
+      "count": 2,
+      "different_nations": true
+     }
+    ],
+    [
+     {
+      "region": "Polynesia",
+      "count": 2,
+      "different_nations": true
+     }
+    ]
+   ],
+   "source": "motor/comp/eurocomp/oceania_club_champ.rs"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": null,
+    "bids": [
+     [
+      "Australia"
+     ]
+    ],
+    "status": "fixed",
+    "decision": null
+   }
+  ]
+ },
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 2,
+    "first": 2001
+   }
+  },
+  "dates": {
+   "setup": "20/08"
+  },
+  "entrants": [
+   {
+    "from": {
+     "db": "australian national soccer league"
+    },
+    "winner": true
+   },
+   {
+    "from": {
+     "nation": "New Zealand"
+    },
+    "order": "reputation",
+    "count": 1
+   },
+   {
+    "from": {
+     "nation": "Fiji"
+    },
+    "order": "reputation",
+    "count": 1
+   },
+   {
+    "from": {
+     "nation": "Tahiti"
+    },
+    "order": "reputation",
+    "count": 1
+   },
+   {
+    "from": {
+     "nation": [
+      "New Caledonia",
+      "Papua New Guinea",
+      "Solomon Islands",
+      "Vanuatu"
+     ]
+    },
+    "order": "reputation",
+    "max_per_nation": 1,
+    "count": 2
+   },
+   {
+    "from": {
+     "nation": [
+      "American Samoa",
+      "Cook Islands",
+      "Samoa",
+      "Tonga"
+     ]
+    },
+    "order": "reputation",
+    "max_per_nation": 1,
+    "count": 2
+   }
+  ],
+  "deal": [
+   {
+    "shuffle_each": 2
+   },
+   {
+    "pots": 2
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf7cc",
+  "key": "KEY_CLUB_COMP_OCEANIA_CLUB_CHAMPIONSHIP",
+  "class": "OceaniaClubChamp",
+  "constructor": "0x796fd0",
+  "source_file": "motor/comp/eurocomp/oceania_club_champ.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "update_for_date": "0x797b40",
+   "create_group_a_table": "0x7978c0",
+   "create_group_b_stage": "0x797e80",
+   "select_qualified_clubs": "0x798220",
+   "advance_stage": "0x797df0",
+   "create_knockout_stage": "0x798050",
+   "create_schedule": "0x797230",
+   "set_up_rules": "0x7979b0",
+   "start_new_season": "0x797d60",
+   "update_staff_records_for_status": "0x797a90",
+   "set_predicted_positions": "0x798640",
+   "build_fate_news_text": "0x7976b0",
+   "set_club_progress": "0x7987a0",
+   "OceaniaClubChamp": "0x796fd0",
+   "~OceaniaClubChamp": "0x797170",
+   "scalar_deleting_destructor": "0x797150"
+  },
+  "sources": [
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/oceania_club_champ.rs",
+   "motor/comp/eurocomp/oceania_club_champ.rs",
+   "motor/comp/eurocomp/oceania_club_champ.rs",
+   "motor/comp/eurocomp/oceania_club_champ.rs",
+   "motor/comp/eurocomp/oceania_club_champ.rs",
+   "motor/comp/eurocomp/oceania_club_champ.rs",
+   "motor/comp/eurocomp/oceania_club_champ.rs",
+   "motor/comp/eurocomp/oceania_club_champ.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "ofc_tapani",
+   "label": "Oceania OFC Tapani Patch (2021 packs): 9 named",
+   "patch": {
+    "rules": {
+     "bench": 9
+    }
+   }
+  },
+  {
+   "name": "oceania_club_champ_format",
+   "label": "pack_2020 / pack_2021..2026 (OFC Tapani)",
+   "rule": "format",
+   "patch": null
+  },
+  {
+   "name": "oceania_club_champ_rules",
+   "label": "pack_2021..2026 (9 on the bench)",
+   "rule": "rules",
+   "patch": null
+  },
+  {
+   "name": "oceania_club_champ_dates",
+   "label": "pack_2021..2026",
+   "rule": "dates",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "presets: the patch values of oceania_club_champ_format, oceania_club_champ_rules, oceania_club_champ_dates"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "gre",
+ "label": "Grécia",
+ "about": {
+  "pt": "As duas divisões nacionais da Grécia, a Copa e a Supercopa. A temporada vai de meados de agosto ao fim de maio, com uma pausa curta no fim do ano. Há duas janelas de transferência: de 1º de julho a 15 de setembro e de 2 de janeiro a 5 de fevereiro. Um clube tem no máximo seis jogadores de fora da União Europeia; relaciona cinco deles num jogo, e três na segunda divisão. Os times B não jogam a Copa e nunca ficam na divisão do time principal.",
+  "en": "The two national divisions of Greece, the Cup and the Super Cup. The season goes from the middle of August to the end of May, with a short break at the end of the year. There are two transfer windows: from the 1st of July to the 15th of September and from the 2nd of January to the 5th of February. A club has at most six players from outside the European Union; it names five of them for a match, and three in the second division. The B teams do not play the Cup and are never in the division of their first team.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "A Páscoa ortodoxa muda de dia a cada ano; aqui fica sempre livre o fim de semana dela em 2027, de 30 de abril a 3 de maio.",
+    "en": "Orthodox Easter changes day every year; here the weekend of the 2027 one is always kept free, from 30 April to 3 May."
+   },
+   {"pt": "Os cartões e as suspensões são os do jogo original.", "en": "Cards and suspensions are those of the original game."},
+   {
+    "pt": "Em 2026/27 os times B da segunda divisão são os do PAOK, do Asteras e do Olympiacos; o do AEK está no par para quando subir.",
+    "en": "In 2026/27 the B teams in the second division are those of PAOK, Asteras and Olympiacos; AEK's is in the pairing for when it is promoted."
+   }
+  ]
+ },
+ "identity": {"db": "Greece", "continent": "europe"},
+ "roles": {"top_league": "gre_prm", "main_cup": "gre_cup", "league_cup": null, "super_cup": "gre_super"},
+ "competitions": [{"id": "gre_prm"}, {"id": "gre_second"}, {"id": "gre_cup"}, {"id": "gre_super"}],
+ "menu": ["gre_prm", "gre_second", "-", "gre_cup", "gre_super"],
+ "season": {
+  "start": "11/08",
+  "start_weekday": "tue",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "23/05",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "11/08",
+   "start_next_year": false,
+   "start_weekday": "tue",
+   "end": "23/05",
+   "end_next_year": false,
+   "end_weekday": "sun",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "close": "15/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "02/01", "close": "05/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": 6,
+  "foreigners_named": null,
+  "non_eu_named": {"gre_second": 3, "default": 5},
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_foreign": null,
+  "naturalisation": {"years": 7}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "greece",
+   "rule_set": 32,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 32, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1, "more": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": {"matches": 1}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}, {"from": "30/04", "to": "03/05"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "b_teams": {
+  "pairs": [
+   [
+    {"name": "Olympiakos Piraeus", "aliases": ["Olympiacos", "Olympiacos FC"]},
+    {"name": "Olympiakos Piraeus B", "aliases": ["Olympiacos B", "Olympiacos FC B"]}
+   ],
+   [
+    {"name": "PAOK Salonika", "aliases": ["PAOK", "PAOK Thessaloniki", "PAOK FC"]},
+    {"name": "PAOK Salonika B", "aliases": ["PAOK B", "PAOK Thessaloniki B", "PAOK FC B"]}
+   ],
+   [{"name": "Asteras Tripolis", "aliases": ["Asteras AKTOR"]}, {"name": "Asteras Tripolis B", "aliases": ["Asteras AKTOR B"]}],
+   [{"name": "AEK Athens", "aliases": ["AEK", "AEK FC"]}, {"name": "AEK Athens B", "aliases": ["AEK B", "AEK FC B"]}]
+  ],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": false
+ }
+}

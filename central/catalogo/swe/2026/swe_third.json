@@ -1,0 +1,240 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "swe_third",
+ "label": "Division 2",
+ "about": {
+  "pt": "Oitenta e quatro clubes em seis séries de catorze, da Norrland, no norte, à Götaland, no sul, jogam em casa e fora: 26 rodadas, do fim de março a outubro. O primeiro de cada série sobe para a Ettan. Os seis segundos vão a dois grupos de três, em turno único, e o vencedor de cada grupo enfrenta o 13º de um dos grupos da Ettan. Os dois últimos de cada série caem para a Division 3, e o 12º defende o lugar contra um clube de lá.",
+  "en": "Eighty-four clubs in six series of fourteen, from Norrland, in the north, to Götaland, in the south, play home and away: 26 rounds, from the end of March to October. The first of each series goes up to the Ettan. The six runners-up go to two groups of three, which meet once, and the winner of each group plays the 13th of one of the groups of the Ettan. The last two of each series go down to the Division 3, and the 12th defends its place against a club from there.",
+  "model": "parallel_divisions",
+  "regulation": "Division 2 2026",
+  "not_as_real": [
+   {
+    "pt": "A série da Norrland de verdade se divide: na primavera, dois grupos de sete; no outono, oito clubes pelo acesso e seis contra a queda, com os pontos mantidos. Aqui ela é igual às outras.",
+    "en": "The real Norrland series is split: in spring, two groups of seven; in autumn, eight clubs for promotion and six against relegation, with points kept. Here it is the same as the others."
+   },
+   {
+    "pt": "As séries são refeitas a cada temporada pela latitude dos estádios; de verdade quem divide é a federação.",
+    "en": "The series are redone every season by the latitude of the stadiums; in reality the federation divides them."
+   },
+   {
+    "pt": "O jogo guarda como campeão da divisão o primeiro da série do norte; na realidade cada série tem o seu.",
+    "en": "The game keeps the winner of the northern series as division champion; in reality each series has its own."
+   },
+   {
+    "pt": "A Division 3 não é jogada: os doze clubes dela na repescagem são sorteados entre os 24 de maior reputação, e os que sobem, entre os 36.",
+    "en": "Division 3 is not played: its twelve clubs in the play-off are drawn from the 24 of highest reputation, and those who go up, from the 36."
+   },
+   {
+    "pt": "A repescagem do 12º é jogada de 24 de outubro a 14 de novembro, duas semanas depois da de 2026, porque aqui ela só começa com as séries acabadas.",
+    "en": "The play-off for 12th is played from 24 October to 14 November, two weeks after that of 2026, because here it only starts once the series are finished."
+   },
+   {
+    "pt": "Os desempates são os das divisões de cima: os da Division 2 não foram achados.",
+    "en": "The tie-breakers are those of the top divisions: those of Division 2 were not found."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates."
+   },
+   {
+    "pt": "O banco de nove é o visto num jogo da Allsvenskan de 2023; o regulamento de hoje não foi lido.",
+    "en": "The bench of nine is the one seen in a 2023 Allsvenskan match; today's regulations were not read."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {"db": "Swedish Third Division", "db_aliases": ["Swedish Division 2"], "nation": "swe", "roles": [], "tier": 4},
+ "new_competition": {"name": "Swedish Third Division", "short_name": "Third Division", "abbreviation": "D3", "reputation": 4},
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 28, "importance": 20, "stages": 9},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 1, "relegated": 2},
+  "league_above": "swe_second",
+  "league_below": null,
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "swe_third",
+  "clubs": 14,
+  "clubs_per": "section",
+  "section": {"db": "Swedish Third Division Middle Norrland"},
+  "prize_share": null,
+  "prize_mode": 2,
+  "tv": 0,
+  "labels": {
+   "groups": [
+    "Norrland",
+    {"pt": "Svealand Norte", "en": "North Svealand"},
+    {"pt": "Svealand Sul", "en": "South Svealand"},
+    {"pt": "Götaland Norte", "en": "North Götaland"},
+    {"pt": "Götaland Oeste", "en": "West Götaland"},
+    {"pt": "Götaland Sul", "en": "South Götaland"}
+   ]
+  }
+ },
+ "dates": {"start": "28/03", "end": "17/10"},
+ "generator": {
+  "weekdays": ["sat"],
+  "midweek": ["wed"],
+  "slot": "afternoon",
+  "breaks": [{"from": "19/06", "to": "21/06"}, {"from": "28/06", "to": "24/07"}],
+  "min_rest_days": 2,
+  "tv": []
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "sides": {"division": "swe_third", "section": {"db": "Swedish Third Division North Svealand"}}},
+  {"type": "league", "stage": 1, "phase": 0, "sides": {"division": "swe_third", "section": {"db": "Swedish Third Division East Svealand"}}},
+  {"type": "league", "stage": 2, "phase": 0, "sides": {"division": "swe_third", "section": {"db": "Swedish Third Division Northeast Gotaland"}}},
+  {"type": "league", "stage": 3, "phase": 0, "sides": {"division": "swe_third", "section": {"db": "Swedish Third Division Northwest Gotaland"}}},
+  {"type": "league", "stage": 4, "phase": 0, "sides": {"division": "swe_third", "section": {"db": "Swedish Third Division South Gotaland"}}},
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 1,
+   "sides": ["table:playoff_up:1", "stage:0:playoff_up:1", "stage:1:playoff_up:1"],
+   "label": 1101,
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "24/10", "end": "07/11"},
+   "generator": {"weekdays": ["sat"], "midweek": [], "slot": "afternoon", "breaks": [], "min_rest_days": 2},
+   "rounds": [
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 6,
+   "phase": 1,
+   "sides": ["stage:2:playoff_up:1", "stage:3:playoff_up:1", "stage:4:playoff_up:1"],
+   "label": 1102,
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "24/10", "end": "07/11"},
+   "generator": {"weekdays": ["sat"], "midweek": [], "slot": "afternoon", "breaks": [], "min_rest_days": 2},
+   "rounds": [
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 1,
+   "label": 1106,
+   "sides": [
+    {
+     "from": {"nation": "swe", "divisions": [{"db": "Swedish Lower Division", "db_aliases": ["A Lower Division"]}]},
+     "order": "reputation",
+     "shuffle_best": 24,
+     "count": 12
+    },
+    "table:playoff_down:1",
+    "stage:0:playoff_down:1",
+    "stage:1:playoff_down:1",
+    "stage:2:playoff_down:1",
+    "stage:3:playoff_down:1",
+    "stage:4:playoff_down:1"
+   ],
+   "seeds": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1],
+   "decides": "relegation",
+   "rounds": [
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [12, 6, 12, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1028, 7],
+     "match_category": 5,
+     "teams": [12, 6, 6, 12],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 2,
+   "after": [5, 6],
+   "label": 1080,
+   "sides": ["stage:5:1", "swe_second:playoff_down:1", "stage:6:1", "swe_second:playoff_down:2"],
+   "seeds": [2, 1, 2, 1],
+   "decides": "promotion",
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 1028, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 6],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

@@ -1,0 +1,672 @@
+use super::*;
+
+/// Initialises the referee object (engine, official, strictness word +8): 5000 without an official; otherwise the first
+/// of 7750, 7250, 6750, 6250, 5750 for which the official's current ability (+0x1e) beats random(350, 300, 250, 200,
+/// 150), or 5250.
+pub(crate) unsafe extern "thiscall" fn init_strictness(this: u32, engine: u32, referee: u32) {
+    let referee = Official(referee);
+    write_u32(this, engine);
+    write_u32(this + 4, referee.addr() as u32);
+    let v = (this + 8) as *mut u16;
+    if referee.is_null() {
+        *v = 0x1388;
+        return;
+    }
+    for (n, value) in [(0x15e, 0x1e46u16), (0x12c, 0x1c52), (0xfa, 0x1a5e), (0xc8, 0x186a), (0x96, 0x1676)] {
+        let r = random(n);
+        if referee.current_ability() as i32 > r {
+            *v = value;
+            return;
+        }
+    }
+    *v = 0x1482;
+}
+
+/// does the recorded move continue? the ball crossing the move's line ends it (clears)
+/// Original: `move_counts` (0x6bab90, thiscall, `al`).
+pub(crate) unsafe extern "thiscall" fn move_counts(this: u32) -> u8 {
+    let this = Engine(this);
+    let p = this.pending_play_offender();
+    if this.pending_play_kind() == pending_play::NONE || p.is_null() {
+        return 0;
+    }
+    let l = p.side();
+    let owner = this.ball_holder();
+    if owner.is_null() || owner.side() as i32 != (l == 0) as i32 {
+        return 1;
+    }
+    let (y, row) = (this.ball_y(), this.pending_play_y());
+    if (y > row && l == 1) || (y < row && l == 0) {
+        clear_move(this.addr());
+        return 0;
+    }
+    1
+}
+
+/// Referee decision on whether an incident on player `j` becomes a call: none while a foul is pending or for a
+/// goalkeeper in his box; the referee may let it go (random(refereeing +0x28 + 15) == 0, strictness -250), and in the
+/// box 3 times in 4; otherwise strictness +175 and, by `codigo` (0x25: 19 in 20; others 1 in 155 when engine `engine::BALL_HEIGHT` >
+/// 1), writes 4 to `tipo` and random(player +0x14) + 1 to `valor` and returns 1; else 0.
+pub(crate) unsafe extern "thiscall" fn decide_foul(this: u32, j: u32, code: u16, kind: *mut u8, value: *mut u8) -> u8 {
+    let j = MatchPlayer(j);
+    let engine = Engine(read_usize(this));
+    if exe::cm3_match_engine_is_foul_pending(engine) != 0 {
+        return 0;
+    }
+    if exe::cm3_match_engine_get_player_position(engine, j) & 1 != 0 && (exe::match_player_is_in_penalty_area(j, side_of_player(j) as u8) as u32) as u8 != 0 {
+        return 0;
+    }
+    let person = read_usize(this + 4);
+    let v = (this + 8) as *mut u16;
+    if person != 0 && random(read_i8(person + official::REFEREEING) as i32 + 0xf) == 0 {
+        *v = (*v).wrapping_add(0xff06);
+        return 0;
+    }
+    if (exe::match_player_is_in_penalty_area(j, side_of_player(j) as u8) as u32) as u8 != 0 && random(4) != 0 {
+        return 0;
+    }
+    *v = (*v).wrapping_add(0xaf);
+    let mark = if code == 0x25 { random(0x14) != 0 } else { random(0x9b) == 0 && engine.ball_height() > 1 };
+    if !mark {
+        return 0;
+    }
+    let r = random((j.fouls() as i8) as u8 as i32);
+    *value = (r as u8).wrapping_add(1);
+    *kind = 4;
+    1
+}
+
+/// Yellow card: the first stores x at +0x25 (type 2, weight 2.0); the second at +0x26 (type 3, weight 3.5).
+pub(crate) unsafe fn give_yellow_card(j: MatchPlayer, kind: *mut u8, x: i8, weight: *mut f32) {
+    let n = (j.addr() + match_player::YELLOW_CARDS) as *mut u8;
+    if *n != 0 {
+        *n = (*n).wrapping_add(1);
+        *kind = 3;
+        *weight = 3.5;
+        j.set_second_card_code(x);
+    } else {
+        *n = 1;
+        *kind = 2;
+        *weight = 2.0;
+        j.set_first_card_code(x);
+    }
+}
+
+/// Reduces the player's disposition for a card, scaled by the engine value 0x8ed0 / 11 when above 45 [inference].
+pub(crate) unsafe fn apply_card_penalty(engine: Engine, j: MatchPlayer) {
+    let q = (engine.clock() as i32 / 11) as i16;
+    let base = if q > 0x2d { read_f32(rdata::F32_45) as f64 / q as f64 } else { read_f32(rdata::F32_1) as f64 };
+    let d = (j.addr() + match_player::MATCH_RATING) as *mut i16;
+    *d = (*d).wrapping_add(ftol(base * read_f32(rdata::F32_NEG_225) as f64) as i16);
+}
+
+/// Increments the side's foul counter in the engine (0xf5c9 + 54 × side).
+pub(crate) unsafe fn count_foul(engine: Engine, j: MatchPlayer) {
+    let c = (engine.addr() as i32 + (engine::SIDE_FOUL_TALLY as i32) + 54 * side_of_player(j) as i32) as u32 as *mut u8;
+    *c = (*c).wrapping_add(1);
+}
+
+/// Calls the match player is_in_penalty_area check for the player.
+pub(crate) unsafe fn is_in_penalty_area(j: MatchPlayer) -> bool {
+    (exe::match_player_is_in_penalty_area(j, side_of_player(j) as u8) as u32) as u8 != 0
+}
+
+/// The referee's punishment for a foul by player `j`: counts the foul; for a type 1 foul, either a straight red (type
+/// 4, -1000 disposition), a yellow card by severity against random draws, or only -25; with `flag` (or for the
+/// goalkeeper) a draw out of 3000 gives a red above 475 (-750, type 6) or a yellow (-375) above 50 or inside the box.
+/// Writes the card type to `tipo` and the weight to `peso`.
+pub(crate) unsafe extern "thiscall" fn punish_foul(this: u32, j: u32, kind: *mut u8, x: i8, severity: i8, flag: u8, weight: *mut f32) {
+    let j = MatchPlayer(j);
+    *weight = 1.5;
+    let engine = Engine(read_usize(this));
+    count_foul(engine, j);
+    j.set_fouls((j.fouls()).wrapping_add(1));
+    if *kind != 1 || engine.shootout_state() != shootout::NONE {
+        return;
+    }
+    let d = (j.addr() + match_player::MATCH_RATING) as *mut i16;
+    if flag == 0 && exe::cm3_match_engine_get_player_position(engine, j) & 1 == 0 {
+        if severity as i32 > random(0xf) + 9 {
+            *d = (*d).wrapping_add(-1000);
+            *kind = 4;
+            *weight = 5.0;
+        } else if severity as i32 > random(5) + 3 {
+            apply_card_penalty(engine, j);
+            give_yellow_card(j, kind, x, weight);
+        } else {
+            *d = (*d).wrapping_add(-25);
+        }
+        return;
+    }
+    let r = random(0xbb8) as i16;
+    if r > 0x1db {
+        *d = (*d).wrapping_add(-750);
+        *kind = 6;
+        *weight = 5.0;
+        write_u8(j.addr() + if j.yellow_cards() != 0 { 0x26 } else { 0x25 }, 9);
+        return;
+    }
+    if r <= 0x32 && !is_in_penalty_area(j) {
+        return;
+    }
+    *d = (*d).wrapping_add(-375);
+    give_yellow_card(j, kind, x, weight);
+}
+
+/// Referee: decides the punishment for a move of type `*tipo` by player `j` on `outro` (like `punish_foul`): off-pitch
+/// player weight 10; type 7 weight 1.25; with `flag`, a red (type 5) if random(3000) > 375, else a yellow (above 50 or
+/// in the box); without `flag`, a red by `severidade` (with `expulsar`, flag +0x16), a yellow against random(6), or
+/// disposition -25. Counts the foul on the player (+0x14) and the fouled count on `outro` (+0x15).
+pub(crate) unsafe extern "thiscall" fn punish_move(this: u32, j: u32, other: u32, kind: *mut u8, x: i8, severity: i8, flag: u8, weight: *mut f32, send_off: u8) {
+    let other = MatchPlayer(other);
+    let j = MatchPlayer(j);
+    *weight = 1.5;
+    if j.position() < 0 {
+        *weight = 10.0;
+        return;
+    }
+    let engine = Engine(read_usize(this));
+    let d = (j.addr() + match_player::MATCH_RATING) as *mut i16;
+    match *kind {
+        7 => {
+            *weight = 1.25;
+            count_foul(engine, j);
+        }
+        1 if engine.shootout_state() == shootout::NONE => {
+            count_foul(engine, j);
+            if flag != 0 {
+                let r = random(0xbb8) as i16;
+                if r > 0x177 {
+                    *d = (*d).wrapping_add(-750);
+                    *kind = 5;
+                    *weight = 5.0;
+                    write_u8(j.addr() + if j.yellow_cards() != 0 { 0x26 } else { 0x25 }, 9);
+                } else if r > 0x32 || is_in_penalty_area(j) {
+                    apply_card_penalty(engine, j);
+                    give_yellow_card(j, kind, x, weight);
+                }
+            } else if severity as i32 > random(0xf) + 7 {
+                *d = (*d).wrapping_add(-1000);
+                *kind = 4;
+                *weight = 5.0;
+                write_i8(j.addr() + if j.yellow_cards() != 0 { 0x26 } else { 0x25 }, x);
+                if send_off != 0 {
+                    j.set_sent_off(1);
+                }
+            } else if severity as i32 > random(6) {
+                apply_card_penalty(engine, j);
+                give_yellow_card(j, kind, x, weight);
+            } else {
+                *d = (*d).wrapping_add(-25);
+            }
+        }
+        _ => return,
+    }
+    j.set_fouls((j.fouls()).wrapping_add(1));
+    other.set_fouls_suffered(other.fouls_suffered().wrapping_add(1));
+}
+
+/// Referee: looks for an attacker of side `lado_b` caught offside on a ball to row `y` (passing row `linha`). Returns
+/// the player (adjusting the referee's value at +8) or 0; nothing if a foul is pending or `y` is not past the line and
+/// the last defensive line; the referee may let it go by a roll on his person; per player, rolls against his +0x107
+/// depending on how far past the line he is.
+pub(crate) unsafe extern "thiscall" fn look_for_offside(this: u32, side_b: i8, row: i8, y: i8, passador: u32) -> u32 {
+    let engine = Engine(read_usize(this));
+    if exe::cm3_match_engine_is_foul_pending(engine) != 0 {
+        return 0;
+    }
+    let (l0, l1) = ((engine.offside_line() as i8), engine.offside_line_side1());
+    match side_b {
+        0 if !(y > row && y >= l0) => return 0,
+        1 if !(y < row && y <= l1) => return 0,
+        _ => {}
+    }
+    if passador != 0 {
+        if exe::cm3_match_engine_count_players_ahead_of_row(engine, row, side_b, 0) == 0 {
+            return 0;
+        }
+    }
+    let v = (this + 8) as *mut i16;
+    let person = read_usize(this + 4);
+    if person != 0 && random(read_i8(person + official::RUNNING_LINE) as i32 + 0x19) == 0 {
+        *v = (*v).wrapping_add(-75);
+        return 0;
+    }
+    for k in 0..20 {
+        let p = MatchPlayer(engine.player(side_b, k).addr());
+        if p.position() < 0 || p.addr() == passador {
+            continue;
+        }
+        if passador != 0 {
+            if (exe::match_player_is_in_penalty_area(passador, (side_b == 0) as u8) as u32) as u8 == 0 {
+                continue;
+            }
+            let dist = match_player_distance_to_cell(p.addr(), 4, y);
+            if ((random(4) + 1) as f64) < dist as f64 || dist.is_nan() {
+                continue;
+            }
+        }
+        let (py, a) = (p.cell_y() as i32, p.moment_movement() as i32);
+        let (linha_d, sinal, perto) = match side_b {
+            0 => (l0 as i32, 1, -25i16),
+            1 => (l1 as i32, -1, -15i16),
+            _ => continue,
+        };
+        if py == linha_d - 2 * sinal && random(6 * a + 500) == 0 {
+            *v = (*v).wrapping_add(perto);
+            return p.addr();
+        }
+        if py == linha_d - sinal && random(ftol((a as f64) * (a as f64) * (a as f64) + read_f64(rdata::F64_25))) == 0 {
+            *v = (*v).wrapping_add(-15);
+            return p.addr();
+        }
+        if py == linha_d && random(3) != 0 && a < random(0x12) {
+            *v = (*v).wrapping_add(15);
+            return p.addr();
+        }
+        if (py - linha_d) * sinal > 0 && a < random(0x64) {
+            return p.addr();
+        }
+    }
+    0
+}
+
+/// Forwards to the match engine's referee (this + 0xf5b2) the search for an offside player of side `lado_b` relative to
+/// the line, row `y` and the passer. Returns the offside player or 0.
+pub(crate) unsafe extern "thiscall" fn engine_look_for_offside(this: u32, side_b: i8, row: i8, y: i8, passador: u32) -> u32 {
+    let this = Engine(this);
+    exe::match_official_find_offside_player(this.addr() + engine::REFEREE, side_b, row, y, passador)
+}
+
+/// Writes the card code in the player's record: +0x25 when the card total is 1 (or ≤ 1), else +0x26 when non-zero.
+pub(crate) unsafe fn record_card_code(j: MatchPlayer, code: u8, ate_um: bool) {
+    let t = j.red_cards() as i32 + j.yellow_cards() as i32;
+    if t == 1 || (ate_um && t <= 1) {
+        j.set_first_card_code((code) as i8);
+    } else if t != 0 {
+        j.set_second_card_code((code) as i8);
+    }
+}
+
+/// Referee: decides the card for a move of severity `gravidade` (1..6) by player `j`: random(foul count +0x14) adjusted
+/// by the referee's attribute (+0x25) and the severity; a possible second yellow; a red (disposition -1000, `*tipo` =
+/// 4) against random(15) + 7; else a yellow (`*tipo` 2 or 3) against random(3 x yellows + 5) + 2, or just type 9 (no
+/// card). Records the card code on the player.
+pub(crate) unsafe extern "thiscall" fn card_by_severity(this: u32, j: u32, kind: *mut u8, severity: u8, flag: u8) {
+    let j = MatchPlayer(j);
+    let mut rating = random((j.fouls() as i8) as u8 as i32) as u8;
+    let person = read_usize(this + 4);
+    if person != 0 {
+        let a = read_i8(person + official::DISCIPLINE);
+        rating = rating.wrapping_add(if a > 18 { 2 } else if a > 12 { 1 } else if a > 6 { 0 } else if a > 2 { 0xff } else { 0xfe });
+    }
+    let (soma, code) = match severity {
+        1 | 6 => (4, 5),
+        2 => (10, 8),
+        3 => (7, 1),
+        4 | 5 => (100, 12),
+        _ => (0, j.addr() as u8),
+    };
+    rating = rating.wrapping_add(soma);
+    if j.yellow_cards() != 0 && (severity == 1 || severity == 6) && random(read_i8(person + official::ALLOWING_FLOW) as i32) != 0 {
+        *kind = 9;
+        return;
+    }
+    let active = j.position() >= 0 && flag == 0;
+    if severity != 1 && rating as i8 as i32 > random(0xf) + 7 {
+        if active {
+            let d = (j.addr() + match_player::MATCH_RATING) as *mut i16;
+            *d = (*d).wrapping_add(-1000);
+            *kind = 4;
+            let t = j.red_cards() as i32 + j.yellow_cards() as i32;
+            write_u8(j.addr() + if t == 0 { 0x25 } else { 0x26 }, code);
+        } else if code == 12 || code == 8 {
+            record_card_code(j, code, true);
+        }
+        return;
+    }
+    let r = random(3 * j.yellow_cards() as i32 + 5);
+    if rating as i8 as i32 > r + 2 {
+        if !active {
+            return;
+        }
+        apply_card_penalty(Engine(read_usize(this)), j);
+        let n = (j.addr() + match_player::YELLOW_CARDS) as *mut u8;
+        if *n != 0 {
+            *n = (*n).wrapping_add(1);
+            *kind = 3;
+        } else {
+            *n = 1;
+            *kind = 2;
+        }
+        record_card_code(j, code, false);
+    } else if active {
+        *kind = 9;
+    }
+}
+
+/// Forwards to the match referee's card decision (referee object at engine + 0xf5b2) for player `j` with severity
+/// `gravidade` and `flag`, writing the card type into `tipo`.
+pub(crate) unsafe extern "thiscall" fn engine_card_by_severity(this: u32, j: u32, kind: *mut u8, severity: u8, flag: u8) {
+    let this = Engine(this);
+    exe::match_official_decide_card(this.addr() + engine::REFEREE, j, kind, severity, flag)
+}
+
+/// Referee: judges foul type `tipo` by player `j` on `outro`. Returns 1 or 7 (card given; 0 = nothing) and writes the
+/// card (4, 5, 7, 10, 11), the severity and the `vantagem` (advantage played) flag. `this`: +0 engine, +4 referee (or
+/// 0), +8 patience; the strictness factor depends on the referee's attributes, the side's mode, the advantage and the
+/// score difference, clamped to 0.1..10; severity rises with the player's foul count and falls with the minute.
+#[allow(clippy::too_many_arguments)]
+pub(crate) unsafe extern "thiscall" fn foul_decision(
+    this: u32,
+    j: u32,
+    other: u32,
+    kind: i8,
+    who: i8,
+    card: *mut u8,
+    grav: *mut i8,
+    advantage: *mut u8,
+) -> u8 {
+    let j = MatchPlayer(j);
+    let other = MatchPlayer(other);
+    *grav = 0;
+    let mut res = 0u8;
+    let m = Engine(*(this as *const u32));
+    if m.is_null() {
+        return 0;
+    }
+    if exe::cm3_match_engine_is_foul_pending(m) != 0 {
+        return 0;
+    }
+    let paciencia = (this + 8) as *mut u16;
+    let arb = *((this + 4) as *const u32);
+    if arb != 0 && random(read_i8(arb + official::REFEREEING) as i32 + 0xf) == 0 {
+        *paciencia = (*paciencia).wrapping_add(0xff06);
+        return 0;
+    }
+    let minute = (m.clock() as i32 / 11) as i8;
+    *paciencia = (*paciencia).wrapping_add(0xaf);
+    let dura = |t: i8| t == 0x2a || t == 0xc || t == 0x15;
+    if arb != 0 && dura(kind) && ((exe::match_player_is_in_penalty_area(j, (0) as u8) as u32) as u8) == 0 && ((exe::match_player_is_in_penalty_area(j, (1) as u8) as u32) as u8) == 0 && random(50 - read_i8(arb + official::ALLOWING_FLOW) as i32) == 0 {
+        *paciencia = (*paciencia).wrapping_add(0x19);
+        return 0;
+    }
+    if (((exe::match_player_is_in_penalty_area(j, (0) as u8) as u32) as u8) != 0 || ((exe::match_player_is_in_penalty_area(j, (1) as u8) as u32) as u8) != 0) && (dura(kind) || kind == 0x2e) && random(3) != 0 {
+        return 0;
+    }
+    // advantage: (20, or 5 in the band of its own side) x (+0x5c of `outro`’s profile)^1.5 / (1 or 3)
+    let a = if ((exe::match_player_is_in_penalty_area(j, (j.side()) as u8) as u32) as u8) != 0 { 5.0 } else { 20.0 };
+    let b = other.staff().sportsmanship() as f64;
+    let div = if other.last_fouled_by() != j.addr() { 1.0 } else { 3.0 };
+    *advantage = (random(ftol(a * game_pow(b, read_f64(rdata::F64_1_5)) / div)) == 0) as u8;
+    let word = |p: u32, d: i16| *((p + match_player::MATCH_TEMPER) as *mut i16) = (*((p + match_player::MATCH_TEMPER) as *const i16)).wrapping_add(d);
+    if *advantage != 0 {
+        word(other.addr(), -4);
+    }
+    let mut factor = 1.0f64;
+    let mut rigor = 0i8;
+    if arb != 0 {
+        let sev = read_i8(arb + official::DISCIPLINE);
+        factor = if sev > 10 { sev as f64 * read_f64(rdata::F64_0_1) } else { (sev as i32 - 10) as f64 * read_f64(rdata::F64_0_05) + read_f64(rdata::F64_1) };
+        let side_j = j.side();
+        let mode = *((m.addr() as i32 + side_j as i32 + (engine::SIDE_PITCH_HANDICAP as i32)) as u32 as *const i8) as f64;
+        factor += mode / (read_i8(arb + official::PRESSURE) as f64 * read_f64(rdata::F64_0_5) + read_f64(rdata::F64_3));
+        if j.yellow_cards() != 0 {
+            let x = random(21 - sev as i32);
+            *grav = (*grav).wrapping_add((x / -5) as i8);
+        }
+        if *advantage != 0 {
+            let y = random(read_i8(arb + official::REFEREEING) as i32);
+            factor *= read_f64(rdata::F64_1_5) - y as f64 * read_f64(rdata::F64_0_05);
+        }
+        rigor = match sev {
+            20 => 2,
+            18..=i8::MAX => 1,
+            10..=19 => 0,
+            5..=9 => -1,
+            _ => (sev > 2) as i8 - 3,
+        };
+        let scoreboard = *((m.addr() + engine::SIDE_FOUL_TALLY + 54 * side_j as u32) as *const u8) as i32;
+        if scoreboard > read_i8(arb + official::PRESSURE) as i32 + 5 {
+            *paciencia = (*paciencia).wrapping_add(0xff6a);
+            rigor = rigor.wrapping_add(1);
+            let z = random(4);
+            factor *= (read_f64(rdata::F64_6) - z as f64) * read_f64(rdata::F64_0_1) + read_f64(rdata::F64_1);
+        }
+    }
+    let fixture = Fixture(m.r#match());
+    if !fixture.is_null() {
+        let comp = fixture.competition().addr();
+        let friendly = *(G_FRIENDLY as *const u32);
+        if comp != 0 && friendly != 0 {
+            if exe::friendly_is_friendly_competition(friendly, comp) != 0 {
+                rigor = rigor.wrapping_sub(1);
+            }
+        }
+    }
+    if read_f64(rdata::F64_0_1) > factor {
+        factor = 0.1;
+    } else if read_f64(rdata::F64_10) < factor || factor.is_nan() {
+        factor = 10.0;
+    }
+    let dureza = j.fouls() as i32;
+    let add = |v: i32| *grav = (*grav).wrapping_add(v as i8);
+    let by_minute = |limit: i8| {
+        if minute < limit {
+            *grav = random(*grav as i32) as i8;
+        }
+    };
+    // final adjustment from `outro`’s record (+0x5c): 1 -> `um`; >= 6 -> +1 below 10; otherwise `senao`
+    let by_sheet = |um: i32, senao: i32| {
+        if *advantage != 0 && !other.is_null() {
+            let c = other.staff().sportsmanship();
+            if c == 1 {
+                *grav = (*grav).wrapping_add(um as i8);
+            } else if c >= 6 {
+                if c < 10 {
+                    *grav = (*grav).wrapping_add(1);
+                }
+            } else {
+                *grav = (*grav).wrapping_add(senao as i8);
+            }
+        }
+    };
+    let ceiling = |v: f64, k: f64| if v > k { v } else { k };
+    match kind {
+        0x2a => {
+            word(j.addr(), -4);
+            if random(ftol(factor * read_f64(rdata::F64_6))) != 0 {
+                res = 1;
+                add(random(dureza) + 4);
+                *card = 4;
+                by_minute(10);
+            }
+        }
+        0x2b => {
+            word(j.addr(), -3);
+            if random(ftol(factor * read_f64(rdata::F64_14))) != 0 {
+                res = 7;
+                add(random(dureza) + 3);
+                *card = 4;
+                by_minute(15);
+            }
+        }
+        0x2c => {
+            let v = ceiling(factor * read_f64(rdata::F64_10), read_f64(rdata::F64_50));
+            word(j.addr(), -12);
+            if random(ftol(v)) != 0 {
+                res = 1;
+                add(random(dureza + 20) + rigor as i32 + 9);
+                *card = 10;
+                by_sheet(3, 2);
+            }
+        }
+        0x2d => {
+            word(j.addr(), -4);
+            if random(ftol(factor * read_f64(rdata::F64_20))) != 0 {
+                if ((exe::match_player_is_in_penalty_area(j, (j.side()) as u8) as u32) as u8) == 0 || random(0x12) == 0 {
+                    res = 1;
+                    add(random(dureza) + rigor as i32 + 4);
+                    *card = 7;
+                }
+                by_minute(6);
+            }
+        }
+        0x2e => {
+            word(j.addr(), -1);
+            let r = random(ftol(factor * read_f64(rdata::F64_6)));
+            if r != 0 || (!other.is_null() && player_table(other.addr()) == 1 && random(100) != 0) {
+                res = 1;
+                add(random(dureza) + rigor as i32 + 1);
+                *card = 4;
+                by_minute(10);
+            }
+        }
+        0x2f | 0x60 => {
+            let (v, d) = if kind == 0x2f {
+                (ceiling(factor * read_f64(rdata::F64_10), read_f64(rdata::F64_100)), -9)
+            } else {
+                (factor * read_f64(rdata::F64_20), -25)
+            };
+            word(j.addr(), d);
+            if random(ftol(v)) != 0 {
+                res = 1;
+                let y = random(if kind == 0x2f { dureza } else { dureza + 20 });
+                add(y + rigor as i32 + 9);
+                *card = 5;
+                by_sheet(5, 3);
+            }
+        }
+        0x5f => {
+            word(j.addr(), -12);
+            if random(ftol(factor * read_f64(rdata::F64_10))) != 0 {
+                res = 1;
+                add(random(dureza + 7) + rigor as i32 + 3);
+                *card = 5;
+            }
+        }
+        0x61 => {
+            word(j.addr(), -25);
+            if random(ftol(factor + factor)) != 0 {
+                res = 1;
+                add(random(dureza) + rigor as i32 + 20);
+                *card = 5;
+            }
+        }
+        0x30 | 0x31 | 0x32 => {
+            let (k, d, extra, mais) = match kind {
+                0x30 => (0x968878, -100, 0, 20),
+                0x31 => (0x968908, -200, 10, 20),
+                _ => (0x968908, -60, 0, 18),
+            };
+            word(j.addr(), d);
+            if random(ftol(factor * read_f64(k))) != 0 {
+                res = 1;
+                add(random(dureza + extra) + rigor as i32 + mais);
+                *card = 11;
+            }
+        }
+        0x13 | 0x21 | 0x22 => {
+            let follows = random(ftol(read_f64(rdata::F64_75) / factor)) == 0
+                || (who == 0x6c && random(if *advantage != 0 { 2 } else { 6 }) == 0);
+            if follows && (((exe::match_player_is_in_penalty_area(j, (j.side()) as u8) as u32) as u8) == 0 || random(ftol(read_f64(rdata::F64_18) / factor)) == 0) {
+                res = 1;
+                let a = random(dureza);
+                let b = random(5);
+                add(a + b + rigor as i32);
+                *card = 7;
+                by_sheet(5, 3);
+            }
+        }
+        0x23 | 0x0c | 0x24 => {
+            if random(ftol(read_f64(rdata::F64_150) / factor)) == 0 {
+                res = if kind == 0x0c { 7 } else { 1 };
+                add(random(dureza) + 1);
+                *card = 4;
+                if kind == 0x24 {
+                    by_sheet(3, 2);
+                }
+            }
+        }
+        0x15 | 0x38 => {
+            let r = random(ftol(read_f64(rdata::F64_150) / factor));
+            if r == 0 || (!other.is_null() && player_table(other.addr()) == 1 && random(5) == 0) {
+                res = 1;
+                add(random(dureza) + 1);
+                *card = 4;
+                by_minute(15);
+            }
+        }
+        0x29 => {
+            if random(ftol(read_f64(rdata::F64_100) / factor)) == 0 {
+                res = 1;
+                add(random(dureza) + 2);
+                *card = 7;
+                by_minute(10);
+            }
+        }
+        0x01 => {
+            if random(ftol(read_f64(rdata::F64_10000) / factor)) == 0 {
+                res = 1;
+                add(random(dureza) + 1);
+                *card = 4;
+                by_minute(10);
+            }
+        }
+        _ => {}
+    }
+    if exe::is_undisputed_action_code(m, kind) != 0 {
+        exe::match_player_scale_anger(other, (*grav as f64 * read_f64(rdata::F64_0_2) + read_f64(rdata::F64_1)) as f32);
+        if exe::match_player_passes_anger_check(other, 1, 0) != 0 {
+            other.set_anger((((other.anger() as u8)).wrapping_add(1)) as i8);
+            if exe::match_player_passes_anger_check(other, 1, 0) != 0 {
+                other.set_last_fouled_by(j.addr());
+            }
+        }
+    }
+    res
+}
+
+/// the referee constructor (zeroes +0 and +4)
+/// Original: `construct_referee` (0x6e9460, match_official.cpp, thiscall).
+pub(crate) unsafe extern "thiscall" fn construct_referee(a: u32) -> u32 {
+    write_u32(a, 0);
+    write_u32(a + 4, 0);
+    a
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_look_for_offside(this: u32, l: i8, row: i8, y: i8, passador: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, i8, i8, i8, u32) -> u32>(IDX_LOOK_FOR_OFFSIDE as u32);
+    let engine = Engine(read_usize(this));
+    let mut reg = vec![(this + 8, 2), (engine.addr() + engine::PENDING_PLAY_KIND, 16)];
+    reg.extend(crate::rng::STATE_REGIONS);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(this, l, row, y, passador), || crate::rng::without_counting(|| look_for_offside(this, l, row, y, passador)));
+    SCOREBOARD.record(igual && r == n, || format!("look_for_offside({}, {}, {}, {}) original={:#x} {:x?} rust={:#x} {:x?}", l, row, y, passador != 0, r, mo, n, mr));
+    r
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_engine_look_for_offside(this: u32, l: i8, row: i8, y: i8, passador: u32) -> u32 {
+    let this = Engine(this);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, i8, i8, i8, u32) -> u32>(IDX_ENGINE_LOOK_FOR_OFFSIDE as u32);
+    let mut reg = vec![(this.addr() + engine::REFEREE + 8, 2), (this.addr() + engine::PENDING_PLAY_KIND, 16)];
+    reg.extend(crate::rng::STATE_REGIONS);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(this.addr(), l, row, y, passador), || crate::rng::without_counting(|| engine_look_for_offside(this.addr(), l, row, y, passador)));
+    SCOREBOARD.record(igual && r == n, || format!("engine_look_for_offside original={:#x} {:x?} rust={:#x} {:x?}", r, mo, n, mr));
+    r
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_card_by_severity(this: u32, j: u32, kind: *mut u8, g: u8, flag: u8) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut u8, u8, u8)>(IDX_CARD_BY_SEVERITY as u32);
+    let mut reg = vec![(j, 0x40), (kind as u32, 1)];
+    reg.extend(crate::rng::STATE_REGIONS);
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(this, j, kind, g, flag), || crate::rng::without_counting(|| card_by_severity(this, j, kind, g, flag)));
+    SCOREBOARD.record(igual, || format!("card_by_severity(g {}, flag {}) original={:x?} rust={:x?}", g, flag, mo, mr));
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_engine_card_by_severity(this: u32, j: u32, kind: *mut u8, g: u8, flag: u8) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut u8, u8, u8)>(IDX_ENGINE_CARD_BY_SEVERITY as u32);
+    let mut reg = vec![(j, 0x40), (kind as u32, 1)];
+    reg.extend(crate::rng::STATE_REGIONS);
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(this, j, kind, g, flag), || crate::rng::without_counting(|| engine_card_by_severity(this, j, kind, g, flag)));
+    SCOREBOARD.record(igual, || format!("engine_card_by_severity original={:x?} rust={:x?}", mo, mr));
+}

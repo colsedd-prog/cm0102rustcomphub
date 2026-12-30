@@ -1,0 +1,58 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fro_super",
+ "engine": "data",
+ "identity": {"db": "Faroese Super Cup", "nation": "fro"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "O campeão da liga e o da copa jogam uma partida.",
+  "en": "The champion of the league and the winner of the cup play one match.",
+  "model": "super_cup",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "Se um clube ganhou a liga e a copa, entra o vice da copa.", "en": "If a club won the league and the cup, the cup runner-up enters."},
+   {"pt": "O dia não foi achado: aqui é na semana antes da liga.", "en": "The day was not found: here it is the week before the league."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "Faroese Super Cup", "short_name": "Faroese Super Cup", "abbreviation": "FSC", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 1000, 500]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "fro_first", "winner": true},
+  {"from": "fro_cup", "winner": true, "fallback": "fro_first"},
+  {"if_same_club": {"from": "fro_cup", "runner_up": true}},
+  {"from": "fro_first", "order": "position", "fill_to": 2}
+ ]
+}

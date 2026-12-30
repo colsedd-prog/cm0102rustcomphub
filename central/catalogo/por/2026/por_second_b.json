@@ -1,0 +1,221 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_second_b",
+ "label": "Liga 3",
+ "source": "2026/27",
+ "engine": "data",
+ "about": {
+  "pt": "Vinte clubes em duas séries de dez, Norte e Sul, jogam em casa e fora até janeiro. Os quatro primeiros de cada série formam um grupo de oito, que começa do zero: os dois primeiros sobem, o primeiro é o campeão, e o terceiro enfrenta o 16º da Segunda Liga por mais uma vaga. Os seis últimos de cada série jogam entre si pela permanência e já começam com alguns pontos, que dependem da posição e da pontuação na primeira fase. Os dois últimos de cada um desses grupos caem para o Campeonato de Portugal.",
+  "en": "Twenty clubs in two series of ten, North and South, play home and away until January. The first four of each series form a group of eight, which starts from zero: the first two go up, the first is the champion, and the third meets the 16th of the Segunda Liga for one more place. The last six of each series play each other to stay up and begin with some points, which depend on their place and their points in the first stage. The last two of each of these groups go down to the Campeonato de Portugal.",
+  "model": "groups_then_groups",
+  "regulation": {"pt": "FPF, Liga 3 2026/27 (a segunda fase como em 2025/26)", "en": "FPF, Liga 3 2026/27 (second stage as in 2025/26)"},
+  "not_as_real": [
+   {
+    "pt": "As rodadas foram distribuídas dentro das datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread within the real start and end dates; the day of each one is not the one in the official calendar."
+   },
+   {
+    "pt": "As séries são refeitas a cada temporada pela posição dos estádios no mapa, de norte a sul; na realidade quem divide é a federação, e os clubes das ilhas têm lugar próprio.",
+    "en": "The series are redrawn each season by the position of the stadiums on the map, from north to south; in reality it is the federation that divides them, and the island clubs have their own place."
+   },
+   {
+    "pt": "A segunda fase é a de 2025/26: o regulamento de 2026/27 não pôde ser lido. As datas dela, de fevereiro a maio, são uma escolha.",
+    "en": "The second stage is that of 2025/26: the 2026/27 regulations could not be read. Its dates, from February to May, are a choice."
+   },
+   {
+    "pt": "O banco de 9 reservas e as 5 substituições são os das ligas de cima; os da Liga 3 não foram achados.",
+    "en": "The bench of 9 substitutes and the 5 substitutions are those of the top leagues; those of Liga 3 were not found."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Portuguese Second Division B",
+  "db_aliases": ["Liga 3", "Portuguese Liga 3", "Portuguese Second Division B North"],
+  "nation": "por",
+  "tier": 3,
+  "roles": []
+ },
+ "new_competition": {"name": "Liga 3", "short_name": "Liga 3", "abbreviation": "L3"},
+ "class": {"type": "league"},
+ "constructor": {"discipline": 23, "importance": 20, "stages": 5, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "wins", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "por_second",
+  "league_below": "por_campeonato",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 10,
+  "clubs_per": "group",
+  "division": "por_second_b",
+  "section": {"db": "Portuguese Second Division B North"},
+  "label": 1107,
+  "prize_share": null,
+  "tv": 0
+ },
+ "dates": {"start": "09/08", "end": "24/01"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "breaks": [{"from": "22/12", "to": "02/01"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1110, "sides": {"division": "por_second_b", "section": {"db": "Portuguese Second Division B South"}}},
+  {
+   "type": "league",
+   "name": "second_round",
+   "role": "promotion_group",
+   "stage": 1,
+   "phase": 1,
+   "label": 1080,
+   "decides": "places",
+   "legs": 2,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+   "places": {"direct": 2, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "07/02", "end": "16/05"},
+   "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "min_rest_days": 2},
+   "rounds": [
+    {"date": "07/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "14/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "name": "second_round",
+   "role": "relegation_playout",
+   "stage": 2,
+   "phase": 1,
+   "label": 1100,
+   "decides": "places",
+   "legs": 2,
+   "sides": ["table:5", "table:6", "table:7", "table:8", "table:9", "table:10"],
+   "starting_points": {
+    "places": [6, 5, 4, 3, 2, 1],
+    "by_points": [{"from": 10, "points": 0}, {"from": 15, "points": 1}, {"from": 20, "points": 2}, {"from": 25, "points": 3}, {"from": 30, "points": 4}]
+   },
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "dates": {"start": "14/02", "end": "09/05"},
+   "generator": {"weekdays": ["sun", "sat"], "midweek": [], "min_rest_days": 2},
+   "rounds": [
+    {"date": "14/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "name": "second_round",
+   "role": "relegation_playout",
+   "stage": 3,
+   "phase": 1,
+   "label": 1100,
+   "decides": "places",
+   "legs": 2,
+   "sides": ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10"],
+   "starting_points": {
+    "places": [6, 5, 4, 3, 2, 1],
+    "by_points": [{"from": 10, "points": 0}, {"from": 15, "points": 1}, {"from": 20, "points": 2}, {"from": 25, "points": 3}, {"from": 30, "points": 4}]
+   },
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "dates": {"start": "14/02", "end": "09/05"},
+   "generator": {"weekdays": ["sun", "sat"], "midweek": [], "min_rest_days": 2},
+   "rounds": [
+    {"date": "14/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 4,
+   "phase": 2,
+   "label": 1112,
+   "decides": "promotion",
+   "sides": ["stage:1:playoff_up:1", "por_second:playoff_down:1"],
+   "rounds": [
+    {
+     "name": 160,
+     "draw": {"date": "18/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 8],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "at_start": [
+   {
+    "from": [{"db": "Portuguese Second Division B South"}, {"db": "Portuguese Second Division B Central"}, {"db": "Portuguese Second Division B North"}],
+    "to": "por_second_b",
+    "section": "from"
+   }
+  ]
+ },
+ "variants": [],
+ "presets": []
+}

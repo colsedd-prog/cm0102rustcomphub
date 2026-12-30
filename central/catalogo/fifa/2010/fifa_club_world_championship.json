@@ -1,0 +1,200 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_club_world_championship",
+ "about": {
+  "pt": "O Mundial anual de sete clubes, em dezembro, num país só: em 2010, nos Emirados Árabes. O campeão da Oceania e o clube do país-sede abrem o torneio. O vencedor e os campeões da Ásia, da África e da Concacaf jogam as quartas de final, por sorteio. Os da Europa e da América do Sul entram na semifinal, em lados opostos. São jogos únicos, com prorrogação e pênaltis; o quinto e o terceiro lugar vão direto para os pênaltis.",
+  "en": "The yearly World Cup of seven clubs, in December, in a single country: in 2010, the United Arab Emirates. The champion of Oceania and the club of the host country open it. The winner and the champions of Asia, Africa and CONCACAF play the quarter-finals, drawn. The ones of Europe and South America come in at the semi-finals, on opposite sides. All are single matches, with extra time and penalties; the matches for the fifth and the third place go straight to penalties.",
+  "model": "world_cup_of_clubs",
+  "regulation": "2010",
+  "prize_real": {
+   "pt": "Dólares, 2008: campeão 5.000.000; vice 4.000.000; terceiro 2.500.000; quarto 2.000.000; quinto 1.500.000; sexto 1.000.000; sétimo 500.000",
+   "en": "Dollars, 2008: champion 5,000,000; runner-up 4,000,000; third 2,500,000; fourth 2,000,000; fifth 1,500,000; sixth 1,000,000; seventh 500,000"
+  },
+  "not_as_real": [
+   {
+    "pt": "A sede é sempre Abu Dhabi, a de 2009 e 2010; de verdade ela muda a cada dois anos.",
+    "en": "The host is always Abu Dhabi, as in 2009 and 2010; in reality it changes every two years."
+   },
+   {
+    "pt": "O clube da sede é o de maior reputação ainda de fora, e não o campeão da liga.",
+    "en": "The host club is the one with the highest reputation still outside, not the league champion."
+   },
+   {
+    "pt": "O continente que não tem campeão registrado manda o clube de maior reputação.",
+    "en": "A continent with no registered champion sends the club with the highest reputation."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "FIFA Club World Championship",
+  "db_aliases": ["FIFA Club World Cup"],
+  "nation": null,
+  "confederation": "fifa",
+  "roles": ["world.club_championship", "club_world_cup"]
+ },
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "game", "discipline": "own", "discipline_body": null, "importance": 15, "stages": 3},
+ "rules": {"club_type": 2, "bench": 7, "subs": 3, "match_category": 23, "promotion": null},
+ "table": {"clubs": 7, "prize_fund": 0},
+ "hosts": {"editions": [{"year": null, "bids": [["United Arab Emirates"]], "status": "fixed", "decision": null}]},
+ "dates": {"setup": "01/12", "start": "08/12", "end": "18/12"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "03/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "08/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 8,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 23,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 75000],
+     "venue": {"stadium": "Mohammed bin Zayed Stadium", "aliases": ["Mohammed bin Zayed", "Al-Jazeera Club"], "town": "Abu Dhabi", "capacity": 42056}
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "pots": [["table:1", "entrant:3", "entrant:4", "entrant:5"]],
+   "rounds": [
+    {
+     "draw": {"date": "09/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "11/12", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 1,
+     "name": 120,
+     "bits": [0, 259, 0],
+     "match_category": 23,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "fri",
+       "time": "evening",
+       "code": 3,
+       "venue": {"stadium": "Mohammed bin Zayed Stadium", "aliases": ["Mohammed bin Zayed", "Al-Jazeera Club"], "town": "Abu Dhabi", "capacity": 42056}
+      },
+      {
+       "slot": 1,
+       "weekday": "sat",
+       "time": "evening",
+       "code": 3,
+       "venue": {"stadium": "Zayed Sports City Stadium", "aliases": ["Zayed Sports City"], "town": "Abu Dhabi", "capacity": 50000}
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Disputa do 5º lugar", "en": "Fifth place"}, "gender": "f"},
+   "sides": ["stage:0:3", "stage:0:4"],
+   "rounds": [
+    {
+     "draw": {"date": "12/12", "year": 0, "weekday": "sun"},
+     "match": {"date": "15/12", "year": 0, "weekday": "wed", "slot": "afternoon"},
+     "home": 8,
+     "name": 160,
+     "bits": [0, 1, 0],
+     "match_category": 23,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 225000, 150000],
+     "venue": {"stadium": "Zayed Sports City Stadium", "aliases": ["Zayed Sports City"], "town": "Abu Dhabi", "capacity": 50000}
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "pots": [["entrant:6", "entrant:7"], ["stage:0:1", "stage:0:2"]],
+   "rounds": [
+    {
+     "draw": {"date": "12/12", "year": 0, "weekday": "sun"},
+     "match": {"date": "15/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 23,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "tue",
+       "time": "evening",
+       "code": 3,
+       "venue": {"stadium": "Mohammed bin Zayed Stadium", "aliases": ["Mohammed bin Zayed", "Al-Jazeera Club"], "town": "Abu Dhabi", "capacity": 42056}
+      },
+      {
+       "slot": 1,
+       "weekday": "wed",
+       "time": "evening",
+       "code": 3,
+       "venue": {"stadium": "Zayed Sports City Stadium", "aliases": ["Zayed Sports City"], "town": "Abu Dhabi", "capacity": 50000}
+      }
+     ]
+    },
+    {
+     "draw": {"date": "16/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/12", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 23,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 750000, 600000],
+     "venue": {"stadium": "Zayed Sports City Stadium", "aliases": ["Zayed Sports City"], "town": "Abu Dhabi", "capacity": 50000}
+    },
+    {
+     "draw": {"date": "16/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 8,
+     "name": 140,
+     "bits": [0, 1, 0],
+     "match_category": 23,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 375000, 300000],
+     "venue": {"stadium": "Zayed Sports City Stadium", "aliases": ["Zayed Sports City"], "town": "Abu Dhabi", "capacity": 50000}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"hosts": true, "order": "reputation", "count": 1},
+  {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 1},
+  {"from": "ofc_club_championship", "winner": true},
+  {"from": {"confederation": "ofc"}, "order": "reputation", "fill_to": 2},
+  {"from": "afc_champions_cup", "winner": true, "round": 2},
+  {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 3, "round": 2},
+  {"from": {"db": "African Champions League", "db_aliases": ["CAF Champions League"]}, "winner": true, "round": 2},
+  {"from": {"confederation": "caf"}, "order": "reputation", "fill_to": 4, "round": 2},
+  {"from": "concacaf_champions_cup", "winner": true, "round": 2},
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 5, "round": 2},
+  {"from": "uefa_champions_league", "winner": true, "round": 2},
+  {"from": {"confederation": "uefa"}, "order": "reputation", "fill_to": 6, "round": 2},
+  {"from": "conmebol_libertadores", "winner": true, "round": 2},
+  {"from": {"confederation": "conmebol"}, "order": "reputation", "fill_to": 7, "round": 2}
+ ],
+ "deal": null,
+ "variants": [],
+ "presets": [],
+ "new_competition": {"name": "FIFA Club World Cup", "short_name": "Club World Cup", "gender": "f", "abbreviation": "CWC", "reputation": 18}
+}

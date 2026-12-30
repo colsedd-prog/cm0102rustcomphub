@@ -1,0 +1,127 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_rj_copa_rio",
+ "label": "Copa Rio",
+ "about": {
+  "pt": "Copa dos clubes do Rio de Janeiro, toda em mata-mata de ida e volta, com pênaltis na igualdade. Começam os oito primeiros da Série A2 do ano anterior, cada um contra um clube da B1 ou da B2. Na segunda fase entram oito clubes da Série A, os que não estão nas duas primeiras divisões do país, cada um contra um dos que passaram. O primeiro jogo é sempre na casa do clube da divisão mais baixa. Há disputa de terceiro lugar, porque os três primeiros dividem as vagas na Copa do Brasil, na Série D e na Copa Sul-Sudeste.",
+  "en": "A cup of the clubs of Rio de Janeiro, all of it in ties of two legs, with penalties when level. The first eight of last year's Série A2 begin it, each against a club of B1 or B2. Eight clubs of Série A come in at the second round, the ones outside the two first divisions of the country, each against one that went through. The first match is always at the ground of the club of the lower division. There is a match for third place, because the first three share the places in the Copa do Brasil, Série D and the Copa Sul-Sudeste.",
+  "model": "cup_two_legs",
+  "regulation": {"pt": "Regulamento da Copa Rio 2026 (FERJ), arts. 4 a 34", "en": "Regulamento da Copa Rio 2026 (FERJ), arts. 4 to 34"},
+  "not_as_real": [
+   {
+    "pt": "O chaveamento inteiro é conhecido desde o começo; aqui cada fase tem o seu sorteio.",
+    "en": "The whole bracket is known from the start; here each stage has its own draw."
+   },
+   {
+    "pt": "Das quartas em diante, entre clubes da mesma divisão, o pior do ano anterior recebe o primeiro jogo; aqui é por sorteio.",
+    "en": "From the quarter-finals on, between clubs of the same division, the worse club of the previous year hosts the first match; here it is decided by draw."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o campeonato do estado paga no jogo.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the state championship pays in the game."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Rio", "db_aliases": ["Copa Rio de Futebol", "Copa Rio de Profissionais"], "nation": "bra", "roles": []},
+ "new_competition": {"name": "Copa Rio", "short_name": "Copa Rio", "abbreviation": "CRJ", "reputation": 7},
+ "class": {"type": "cup"},
+ "optional": true,
+ "needs": ["bra_reg_rio", "bra_rj_a2", "bra_rj_b1", "bra_rj_b2"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 24, "prize_fund": 0},
+ "dates": {"start": "17/06", "end": "26/09"},
+ "entrants": [
+  {"from": "bra_rj_a2", "by": "reserve_division", "last_season": true, "order": "position", "count": 8, "class": 2},
+  {"from": "bra_rj_b1", "by": "reserve_division", "last_season": true, "order": "position", "count": 4, "class": 3},
+  {"from": "bra_rj_b2", "by": "reserve_division", "last_season": true, "order": "position", "count": 4, "class": 4},
+  {
+   "from": {"nation": "bra", "divisions": {"not": ["bra_nat_first", "bra_nat_second"]}},
+   "section": "bra_reg_rio",
+   "order": "reputation",
+   "count": 8,
+   "round": 2,
+   "class": 1
+  }
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "label": 0,
+   "rounds": [
+    {
+     "draw": {"date": "10/06", "year": 0, "weekday": "wed"},
+     "match": {"date": "17/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 1024, 5],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 1024, 5],
+     "match_category": 4,
+     "teams": [16, 8, 8, 16],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "27/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "17/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "wipe_bookings": true,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "07/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 50000, 25000]
+    },
+    {
+     "draw": {"date": "07/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 140,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

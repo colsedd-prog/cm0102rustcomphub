@@ -1,0 +1,174 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "col_primera_b",
+ "engine": "data",
+ "identity": {"db": "Colombian Second Division", "db_aliases": ["Colombian Primera B", "Categoría Primera B", "Torneo Postobón"], "nation": "col"},
+ "new_competition": {"name": "Colombian Second Division", "short_name": "Colombian Second", "abbreviation": "CPB", "reputation": 7},
+ "about": {
+  "pt": "Um torneio só no ano. Os 18 clubes se enfrentam em turno e returno, e os oito primeiros vão a dois grupos de quatro: um com o 1º, o 3º, o 5º e o 7º, outro com o 2º, o 4º, o 6º e o 8º. Os líderes fazem a final em ida e volta, e o campeão sobe. O vice joga a promoção, também em ida e volta, com o penúltimo da Primera A. Ninguém cai.",
+  "en": "One tournament in the year. The 18 clubs play each other home and away, and the first eight go to two groups of four: one with the 1st, the 3rd, the 5th and the 7th, the other with the 2nd, the 4th, the 6th and the 8th. The leaders play the final over two legs, and the champion goes up. The runner-up plays the promotion tie, also over two legs, against the last but one of the Primera A. Nobody goes down.",
+  "model": "groups_then_groups",
+  "regulation": {"pt": "Regulamento do Torneo Postobón 2010 (Dimayor).", "en": "Regulations of the Torneo Postobón 2010 (Dimayor)."},
+  "not_as_real": [
+   {
+    "pt": "As duas rodadas de clássicos regionais, que repetiam um jogo de cada clube, não são jogadas.",
+    "en": "The two rounds of regional derbies, which repeated one match of each club, are not played."
+   },
+   {
+    "pt": "Não achei os prêmios de 2010: os valores são proporcionais aos do exemplo do Chile de 2002.",
+    "en": "I did not find the 2010 prize money: the amounts are proportional to those of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "league"},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "away_goals", "away_goals_against", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "col_primera_a",
+  "league_below": null,
+  "bench": "nation",
+  "subs": "nation",
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "division": "col_primera_b",
+  "clubs": 18,
+  "prize_share": 18000,
+  "tv": 60000,
+  "prize_mode": 1,
+  "zones": {"direct": 8, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "dates": {"start": "06/02", "end": "15/12"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"], "breaks": [{"from": "07/03", "to": "19/03"}, {"from": "07/06", "to": "16/07"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "06/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "05/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1036,
+   "decides": "final",
+   "sides": ["table:1", "table:3", "table:5", "table:7"],
+   "legs": 2,
+   "rounds": [
+    {"date": "06/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "13/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1037,
+   "decides": "final",
+   "sides": ["table:2", "table:4", "table:6", "table:8"],
+   "legs": 2,
+   "rounds": [
+    {"date": "06/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "13/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 150,
+   "decides": "title",
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": ["stage:0:1", "stage:1:1"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "29/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 4, 1],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 1112,
+   "decides": "promotion",
+   "sides": ["col_primera_a:playoff_down:1", "stage:2:2"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "09/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "11/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 1],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

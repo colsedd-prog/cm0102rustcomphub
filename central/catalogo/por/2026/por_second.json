@@ -1,0 +1,137 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_second",
+ "label": "Segunda Liga",
+ "source": "2026/27",
+ "engine": "data",
+ "about": {
+  "pt": "Dezoito clubes jogam todos contra todos, em casa e fora, em 34 rodadas. Os dois primeiros sobem, e o terceiro disputa outra vaga em dois jogos com o 16º da Primeira Liga. Os dois últimos caem para a Liga 3, e o 16º defende o lugar contra o terceiro do grupo de subida dela. Times B podem jogar a divisão e até ser campeões, mas não sobem: a vaga passa ao clube seguinte.",
+  "en": "Eighteen clubs all play each other, home and away, in 34 rounds. The first two go up, and the third plays two matches with the 16th of the Primeira Liga for another place. The last two go down to Liga 3, and the 16th defends its place against the third of the promotion group there. B teams may play in the division and even be champions, but they do not go up: the place passes to the next club.",
+  "model": "round_robin_playoffs",
+  "regulation": {"pt": "Liga Portugal 2, temporada 2026/27", "en": "Liga Portugal 2, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; no regulamento são 12.",
+    "en": "The bench has 9 substitutes, the most the game accepts; in the regulations it is 12."
+   },
+   {
+    "pt": "As rodadas foram distribuídas dentro das datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread within the real start and end dates; the day of each one is not the one in the official calendar."
+   },
+   {
+    "pt": "O primeiro jogo da disputa com o 16º da Primeira Liga é na casa do clube da Segunda; as fontes divergem sobre isso.",
+    "en": "The first leg of the play-off against the 16th of the Primeira Liga is at the home of the Segunda club; the sources disagree on this."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Portuguese Second Division",
+  "db_aliases": ["Portuguese Second League", "Segunda Liga", "Liga Portugal 2", "Portuguese Segunda Liga"],
+  "nation": "por",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {"type": "league"},
+ "constructor": {"discipline": 23, "importance": 20, "stages": 1, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "wins", "goals_for"],
+  "promotion": {"direct": 2, "playoff_up": 1, "playoff_down": 1, "relegated": 2},
+  "league_above": "por_prm",
+  "league_below": {"id": "por_second_b", "if": "lower_divisions_loaded"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "round_count": 34
+ },
+ "table": {"clubs": 18, "division": "por_second", "b_teams": "barred", "prize_share": 50000, "tv": 0, "prize_mode": 1},
+ "dates": {"start": "08/08", "end": "16/05"},
+ "generator": {
+  "weekdays": ["sun", "sat"],
+  "midweek": ["wed"],
+  "breaks": [
+   {"from": "24/12", "to": "26/12"},
+   "fifa_dates",
+   {"from": "07/10", "to": "08/10"},
+   {"from": "18/11", "to": "19/11"},
+   {"from": "31/03", "to": "01/04"}
+  ],
+  "min_rest_days": 2,
+  "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "20/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "27/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/01", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "17/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "24/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "31/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "07/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "14/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "decides": "promotion",
+   "sides": ["table:playoff_up:1", "por_prm:playoff_down:1"],
+   "rounds": [
+    {
+     "name": 160,
+     "draw": {"date": "18/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 8],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": [],
+ "presets": []
+}

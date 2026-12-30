@@ -1,0 +1,370 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ita",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Italy",
+  "key": "KEY_NATION_ITALY",
+  "key_text": "ITALY",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "ita_ser_a",
+  "main_cup": "ita_cup",
+  "league_cup": null,
+  "super_cup": "ita_super"
+ },
+ "competitions": [
+  {
+   "id": "ita_ser_a"
+  },
+  {
+   "id": "ita_ser_b"
+  },
+  {
+   "id": "ita_ser_c1a"
+  },
+  {
+   "id": "ita_ser_c1b"
+  },
+  {
+   "id": "ita_ser_c2a",
+   "extra_division": true
+  },
+  {
+   "id": "ita_ser_c2b",
+   "extra_division": true
+  },
+  {
+   "id": "ita_ser_c2c",
+   "extra_division": true
+  },
+  {
+   "id": "ita_cup"
+  },
+  {
+   "id": "ita_c_cup"
+  },
+  {
+   "id": "ita_super"
+  },
+  {
+   "id": "ita_c1_super"
+  }
+ ],
+ "competition_count": {
+  "mode": "extra_division",
+  "without": 8,
+  "with": 11,
+  "guard": "nation_flag"
+ },
+ "season": {
+  "start": "06/09",
+  "start_weekday": "sun",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "08/06",
+  "end_weekday": "sun",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "25/08",
+   "start_next_year": false,
+   "start_weekday": "sun",
+   "end": "08/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 14,
+  "windows": [
+   {
+    "open": "01/07",
+    "open_moves_to": null,
+    "close": "27/10",
+    "close_moves_to": "fri"
+   },
+   {
+    "open": "02/01",
+    "open_moves_to": null,
+    "close": "31/01",
+    "close_moves_to": null
+   },
+   {
+    "open": "01/07",
+    "open_moves_to": null,
+    "close": "30/04",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "italy",
+   "windows": [
+    1,
+    2
+   ],
+   "serie_c_max_on_loan": 4
+  },
+  "loan_end": {
+   "mode": "june_or_windows",
+   "windows": [
+    1,
+    2
+   ]
+  },
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": {
+   "window": 3,
+   "free_only": true
+  }
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 40,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": {
+   "age": 21,
+   "over": {
+    "ita_ser_a": 4,
+    "ita_ser_b": 4,
+    "default": 5
+   },
+   "read_by_engine": false
+  },
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "not_counted": {
+   "non_eu": [
+    "everyone"
+   ]
+  },
+  "extra_slots": null,
+  "not_foreign": [
+   "Ukraine"
+  ],
+  "naturalisation": {
+   "years": 10,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "ita_ser_a"
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "italy_league",
+   "rule_set": 17,
+   "scale": 8,
+   "slot": "league",
+   "rules": {
+    "league": 17,
+    "cup": 18,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [
+     {
+      "at": 4,
+      "matches": 1
+     },
+     {
+      "at": 7,
+      "matches": 1
+     }
+    ],
+    "then": {
+     "from": 9,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": {
+       "next": "thu"
+      },
+      "from_offence": 10
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ec94",
+    "constructor": "0x7dfd70",
+    "source": "ruling_body/rb_italy_league.rs"
+   }
+  },
+  {
+   "id": "cup",
+   "name": "italy_cup",
+   "rule_set": 18,
+   "scale": 8,
+   "slot": "cup",
+   "rules": {
+    "league": 17,
+    "cup": 18,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 2,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": {
+       "next": "thu"
+      },
+      "from_offence": 10
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ec74",
+    "constructor": "0x7df960",
+    "source": "ruling_body/rb_italy_cup.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 20,
+  "reserve_fixtures": true,
+  "friendlies_at_neutral_venue": true
+ },
+ "key_row": 21,
+ "exe": {
+  "key": "0x9cf360",
+  "create": "0x835320",
+  "create_fn": "create_italian_comps",
+  "create_spec": "ITALIAN_COMPS",
+  "setup_row": "0x34af",
+  "transfer_rules": "0x661380",
+  "transfer_rules_slot": 14
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "31/01",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "31/03",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "24/06",
+     "end": "08/06"
+    }
+   }
+  },
+  {
+   "name": "subs_italy_9_5",
+   "label": "Subs: 9+5 Italy",
+   "targets": [
+    "ita_ser_a",
+    "ita_ser_b",
+    "ita_ser_c1a",
+    "ita_ser_c1b",
+    "ita_ser_c2a",
+    "ita_ser_c2b",
+    "ita_ser_c2c",
+    "ita_cup",
+    "ita_c_cup",
+    "ita_super",
+    "ita_c1_super"
+   ],
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

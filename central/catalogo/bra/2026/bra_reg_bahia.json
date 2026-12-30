@@ -1,0 +1,182 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_bahia",
+ "label": "Campeonato Baiano",
+ "about": {
+  "pt": "Dez clubes se enfrentam uma vez, em nove rodadas, de janeiro a fevereiro. Os quatro primeiros vão às semifinais: 1º contra 4º e 2º contra 3º. Semifinais e final são em jogo único, na casa de quem tem a melhor campanha, e o empate vai direto aos pênaltis. Os amarelos são zerados depois da primeira fase. Os dois últimos caem para a Série B.",
+  "en": "Ten clubs meet once, in nine rounds, from January to February. The first four go to the semi-finals: 1st against 4th and 2nd against 3rd. Semi-finals and final are single matches at the ground of the club with the better record, and a draw goes straight to penalties. The last two go down to Série B. The bookings are wiped after the first stage.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Baiano Série A 2027 (FBF), arts. 6 a 19 e 30, nas datas de 2026",
+   "en": "Regulations of the 2027 Campeonato Baiano Série A (FBF), arts. 6 to 19 and 30, on the 2026 dates"
+  },
+  "not_as_real": [
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {
+    "pt": "O dinheiro é o do jogo original, de 2001: o prêmio de hoje não foi achado.",
+    "en": "The money is that of the original game, from 2001: today's prize money was not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Bahia State Championship",
+  "db_aliases": ["Campeonato Baiano", "Campeonato Baiano Série A", "Baianão", "Brazilian Campeonato Baiano"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": "state_reserve_division", "format": "league_and_knockout"}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "bra_ba_b"
+ },
+ "table": {"division": "bra_reg_bahia", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "11/01", "end": "07/03"},
+ "generator": {
+  "weekdays": ["sun", "sat"],
+  "midweek": ["wed"],
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "11/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "18/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "25/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "01/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "08/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "15/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:4", "table:2", "table:3"],
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "wipe_bookings": true
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 150000, 100000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_bahia", "bra_ba_b", {"db": "Brazilian Bahia Lower Division"}]},
+ "records": {"qualified": [0, 130, 50]},
+ "modes_params": {"progress_codes": {"best": {"2": 1, "3": 1, "4": 1}, "worst": {"1": 3, "2": 3, "4": 3}}},
+ "variants": [
+  {
+   "from": 2027,
+   "until": 2027,
+   "stages": {
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "02/03", "year": 0, "weekday": "tue"},
+       "match": {"date": "07/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 150,
+       "bits": [16, 1, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 14426, 9618]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

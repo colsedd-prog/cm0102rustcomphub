@@ -1,0 +1,122 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "jap",
+ "about": {
+  "pt": "O Japão joga de março a dezembro, com a Copa do Imperador até o dia 1º de janeiro. São duas divisões, com 18 e 19 clubes, a Copa da Liga e a Supercopa, que abre a temporada. Cada clube tem três estrangeiros e mais um de um país da Ásia. O quarto cartão amarelo na liga dá um jogo de suspensão, e nas copas o segundo.",
+  "en": "Japan plays from March to December, with the Emperor's Cup until 1 January. There are two divisions, with 18 and 19 clubs, the League Cup and the Super Cup, which opens the season. A club has three foreigners and one more from a country of Asia. The fourth yellow card in the league brings a ban of one match, and in the cups the second.",
+  "regulation": "2010",
+  "not_as_real": [
+   {
+    "pt": "As janelas de 2010 não foram encontradas: são as da opção \"Janelas de transferência atualizadas\" do próprio jogo.",
+    "en": "The 2010 windows were not found: they are those of the game's own \"Updated transfer windows\" option."
+   }
+  ]
+ },
+ "identity": {"db": "Japan", "continent": "asia"},
+ "roles": {"top_league": "jap_j1", "main_cup": "jap_emp_cup", "league_cup": "jap_j_cup", "super_cup": "jap_super"},
+ "season": {
+  "start": "27/02",
+  "start_weekday": "sat",
+  "start_year": {"base": "start_date", "offset": 0},
+  "end": "04/12",
+  "end_weekday": "sat",
+  "end_year": {"base": "start_date", "offset": 0},
+  "end_day": "25/01",
+  "season_year": {"base": "start_date", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "27/02",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "04/12",
+   "end_next_year": false,
+   "end_weekday": "sat",
+   "end_day": "25/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 15,
+  "windows": [
+   {"open": "09/01", "open_moves_to": null, "close": "01/04", "close_moves_to": null},
+   {"open": "27/06", "open_moves_to": null, "close": "27/07", "close_moves_to": null}
+  ],
+  "loans": {"mode": "always"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 3,
+  "non_eu_squad": null,
+  "foreigners_named": 3,
+  "non_eu_named": null,
+  "foreigners_signing": 4,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_counted": null,
+  "not_foreign": null,
+  "extra_slots": [{"nations": ["afc", "aus"], "count": 1}]
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "japan_league",
+   "rule_set": 19,
+   "slot": "league",
+   "rules": {"league": 19, "cup": 20, "continental": 255},
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 4, "every": 4, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": {"by_offence": [{"from": -1, "value": 1}, {"from": 10, "value": 2}, {"from": 11, "value": 3}, {"from": 12, "value": 4}]},
+     "offence_ban": null
+    },
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "japan_cup",
+   "rule_set": 20,
+   "slot": "cup",
+   "rules": {"league": 19, "cup": 20, "continental": 255},
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 2, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": {"by_offence": [{"from": -1, "value": 1}, {"from": 10, "value": 2}, {"from": 11, "value": 3}, {"from": 12, "value": 4}]},
+     "offence_ban": null
+    },
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [],
+ "calendar_roles": {"christmas_allowed": true, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true}
+}

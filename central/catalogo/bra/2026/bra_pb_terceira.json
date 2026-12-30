@@ -1,0 +1,90 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_pb_terceira",
+ "label": "Campeonato Paraibano, 3ª divisão",
+ "about": {
+  "pt": "Terceira e última divisão da Paraíba. Não aconteceu em 2025 nem em 2026, por falta de inscritos: este é o formato de 2023 e 2024. Quatro clubes se enfrentam uma vez, em três rodadas. Os dois primeiros sobem e decidem o título num jogo só, na casa do melhor colocado, com pênaltis no empate.",
+  "en": "The third and last level in Paraíba. It was not held in 2025 or 2026, because nobody signed up: this is the format of 2023 and 2024. Four clubs meet once, in three rounds. The first two go up and play for the title in one match, at the ground of the better placed, with penalties after a draw.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "Campeonato Paraibano da terceira divisão de 2024 (FPF-PB)", "en": "Campeonato Paraibano third division 2024 (FPF-PB)"},
+  "not_as_real": [
+   {"pt": "As datas são estimadas.", "en": "The dates are estimated."},
+   {"pt": "Os critérios de desempate são os da segunda divisão.", "en": "The tie-breakers are those of the second division."},
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Paraíba Terceira Divisão",
+  "db_aliases": ["Campeonato Paraibano Terceira Divisão", "Campeonato Paraibano Série C"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_pb_segunda"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 10, "stages": 1, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_pb_segunda",
+  "league_below": null
+ },
+ "table": {"division": "bra_pb_terceira", "clubs": 4, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "01/11", "end": "22/11"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "title",
+   "sides": ["table:1", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 3000, 1500]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Paraíba Terceira Divisão", "short_name": "Paraíba Terceira", "abbreviation": "PB3", "reputation": 1}
+}

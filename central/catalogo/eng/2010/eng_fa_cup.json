@@ -1,0 +1,179 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_fa_cup",
+ "label": "FA Cup",
+ "about": {
+  "pt": "A copa mais antiga do mundo, aberta a clubes de todos os níveis, com sorteio livre a cada rodada. O empate leva a outro jogo, na casa do adversário, até as quartas de final; se esse também empata, há prorrogação e pênaltis. Aqui ela começa na segunda fase classificatória, com 160 clubes. A Conference Premier entra na quarta fase, a League One e a League Two na primeira rodada, e a Championship e a Premier League na terceira. As semifinais e a final são num jogo só, no estádio nacional.",
+  "en": "The oldest cup in the world, open to clubs of every level, with an open draw for each round. A draw leads to a replay at the other club, up to the quarter-finals; if that is level too, there are extra time and penalties. Here it begins with the second qualifying round, of 160 clubs. The Conference Premier enters in the fourth qualifying round, League One and League Two in the first round proper, and the Championship and the Premier League in the third. The semi-finals and the final are single matches at the national stadium.",
+  "model": "cup_replays",
+  "regulation": {"pt": "FA Cup, temporada 2010/11", "en": "FA Cup, 2010/11 season"},
+  "prize_real": {
+   "pt": "Por vitória: 2ª fase classificatória £4.500, 3ª £7.500, 4ª £12.500; 1ª rodada £18.000, 2ª £27.000, 3ª £67.500, 4ª £90.000, 5ª £180.000, quartas £360.000, semifinal £450.000; campeão £1.800.000, vice £900.000",
+   "en": "Per win: 2nd qualifying round £4,500, 3rd £7,500, 4th £12,500; 1st round £18,000, 2nd £27,000, 3rd £67,500, 4th £90,000, 5th £180,000, quarter-finals £360,000, semi-final £450,000; champion £1,800,000, runner-up £900,000"
+  },
+  "not_as_real": [
+   {
+    "pt": "A copa real teve 759 clubes e mais três fases antes destas. Os 116 que viriam delas são sorteados entre os 180 mais conhecidos de fora das divisões.",
+    "en": "The real cup had 759 clubs and three more stages before these. The 116 that would come from them are drawn from the 180 best known outside the divisions."
+   },
+   {
+    "pt": "Os sete reservas e as três substituições não foram conferidos no regulamento daquela temporada.",
+    "en": "The seven substitutes and the three changes were not checked against that season's regulations."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "English FA Cup", "db_aliases": ["FA Cup", "English Football Association Challenge Cup"], "nation": "eng", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 2000000},
+ "dates": {"start": "25/09", "end": "14/05"},
+ "generator": {"weekdays": ["sat"], "midweek": [], "draw_days": 9},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "16/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 260,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [160, 80, 160, 0],
+     "pairing": [1, 1, 3],
+     "prizes": [0, 3600, 0]
+    },
+    {
+     "draw": {"date": "30/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 270,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [80, 40, 0, 0],
+     "pairing": [1, 1, 3],
+     "prizes": [0, 6000, 0]
+    },
+    {
+     "draw": {"date": "14/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "23/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 220,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [64, 32, 24, 160],
+     "pairing": [1, 1, 3],
+     "prizes": [0, 10000, 0]
+    },
+    {
+     "draw": {"date": "28/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [80, 40, 48, 184],
+     "pairing": [1, 1, 10],
+     "prizes": [0, 20000, 0]
+    },
+    {
+     "draw": {"date": "18/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "27/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [40, 20, 0, 0],
+     "pairing": [1, 1, 10],
+     "prizes": [0, 20000, 0]
+    },
+    {
+     "draw": {"date": "09/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "08/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [64, 32, 44, 232],
+     "pairing": [1, 1, 10],
+     "prizes": [0, 30000, 0]
+    },
+    {
+     "draw": {"date": "20/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "29/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [1, 1, 10],
+     "prizes": [0, 50000, 0]
+    },
+    {
+     "draw": {"date": "10/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "19/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [1, 1, 10],
+     "prizes": [0, 75000, 0]
+    },
+    {
+     "draw": {"date": "03/03", "year": 1, "weekday": "thu"},
+     "match": {"date": "12/03", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 3],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [1, 1, 10],
+     "prizes": [0, 150000, 0]
+    },
+    {
+     "draw": {"date": "24/03", "year": 1, "weekday": "thu"},
+     "match": {"date": "16/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 400000, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 2, "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]}},
+      {"slot": 1, "weekday": "sun", "time": "afternoon", "code": 2, "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]}}
+     ]
+    },
+    {
+     "draw": {"date": "18/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "14/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 2000000, 1000000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["eng_prm", "eng_first"], "round": 6},
+  {"from": ["eng_second", "eng_third"], "round": 4},
+  {"from": "eng_conf", "round": 3},
+  {"from": {"nation": "eng", "outside_divisions": true}, "exclude": ["b_teams", "second_teams"], "order": "reputation", "fill_to": 116, "round": 3},
+  {"from": ["eng_conf_north", "eng_conf_south"]},
+  {"from": {"nation": "eng", "outside_divisions": true}, "exclude": ["b_teams", "second_teams"], "order": "reputation", "shuffle_best": 60, "fill_to": 276}
+ ],
+ "variants": [],
+ "presets": []
+}

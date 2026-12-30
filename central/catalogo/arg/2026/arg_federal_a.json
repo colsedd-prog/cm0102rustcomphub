@@ -1,0 +1,418 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "arg_federal_a",
+ "engine": "data",
+ "about": {
+  "pt": "A terceira divisão dos clubes do interior: 37 em quatro zonas, em turno e returno. Dezoito passam a duas zonas de nove, em turno único, e os quatro primeiros de cada jogam quartas e semifinais em ida e volta e uma final em campo neutro, que dá o título e o acesso. Quem fica pelo caminho vai à Reválida, uma chave que recolhe os eliminados de cada fase e dá a segunda vaga. Na igualdade passa o mais bem colocado; só os pênaltis decidem as duas finais. Caem os dois últimos de cada zona da primeira etapa da Reválida, contados os pontos do ano.",
+  "en": "The third level for the clubs of the interior: 37 in four zones, home and away. Eighteen go on to two zones of nine that meet once, and the first four of each play quarter-finals and semi-finals in two legs and a final on a neutral ground, which gives the title and the promotion. The ones who fall on the way go to the Reválida, a bracket that takes in the losers of each stage and gives the second place. When level the better placed goes through; only the two finals have penalties. The last two of each zone of the first stage of the Reválida go down, by the points of the year.",
+  "model": "groups_then_groups",
+  "regulation": "Torneo Federal A 2026 (Consejo Federal)",
+  "not_as_real": [
+   {
+    "pt": "As duas zonas da segunda fase são sorteadas: como se formam não foi achado.",
+    "en": "The two zones of the second stage are drawn: how they are formed was not found."
+   },
+   {
+    "pt": "Numa das zonas da Reválida a queda sai da média de pontos por jogo, e não da soma: aqui é a soma nas duas.",
+    "en": "In one of the zones of the Reválida relegation is decided by the average of points per match, not by the total: here it is the total in both."
+   },
+   {
+    "pt": "A ordem dos clubes na Reválida é a da fase de onde vêm e da colocação: na regra, também os pontos contam.",
+    "en": "The order of the clubs in the Reválida is that of the stage they come from and their position: under the rule, points also count."
+   },
+   {"pt": "O número de clubes muda todo ano: aqui são sempre os 37 de 2026.", "en": "The number of clubs changes every year: here it is always the 37 of 2026."},
+   {
+    "pt": "O torneio regional não é jogado: quem cai troca de lugar com clubes de menor nível, pela reputação.",
+    "en": "The regional tournament is not played: whoever goes down swaps places with lower-level clubs, by reputation."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "O dinheiro é estimado pelo da segunda divisão de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of second divisions of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Argentine Torneo Federal A",
+  "db_aliases": ["Torneo Federal A", "Argentine Federal A", "Torneo Argentino A"],
+  "nation": "arg",
+  "roles": [],
+  "tier": 3
+ },
+ "class": {"type": "league", "modes": {"format": "zones_and_promotion_cup"}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": 3, "importance": 15, "stages": 15},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "arg_second",
+  "league_below": {"db": "Argentine Primera C Metropolitana", "db_aliases": ["Argentine Fourth Division", "Argentine Lower Division", "A Lower Division"]},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "arg_federal_a", "clubs": 10, "prize_share": null, "tv": 0, "prize_mode": 2, "label": 1055, "order": "latitude"},
+ "dates": {"start": "20/03", "end": "13/12"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "breaks": [{"from": "21/07", "to": "31/12"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "22/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "17/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 9},
+  {"type": "league", "stage": 1, "phase": 0, "label": 1057, "size": 9},
+  {"type": "league", "stage": 2, "phase": 0, "label": 1058, "size": 9},
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 1,
+   "label": 1055,
+   "sides": {
+    "drawn": [
+     "table:1", "stage:0:1", "stage:1:1", "stage:2:1", "table:2", "stage:0:2", "stage:1:2", "stage:2:2", "table:3", "stage:0:3", "stage:1:3", "stage:2:3",
+     "table:4", "stage:0:4", "stage:1:4", "stage:2:4", "table:5", "best:5:1"
+    ]
+   },
+   "repeated": "next",
+   "legs": 1,
+   "match_category": 5,
+   "bits": 8,
+   "places": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "labels": {"stage": "Segunda fase"}
+  },
+  {
+   "type": "league",
+   "stage": 4,
+   "phase": 1,
+   "label": 1056,
+   "sides": {
+    "drawn": [
+     "table:1", "stage:0:1", "stage:1:1", "stage:2:1", "table:2", "stage:0:2", "stage:1:2", "stage:2:2", "table:3", "stage:0:3", "stage:1:3", "stage:2:3",
+     "table:4", "stage:0:4", "stage:1:4", "stage:2:4", "table:5", "best:5:1"
+    ]
+   },
+   "repeated": "next",
+   "legs": 1,
+   "match_category": 5,
+   "bits": 8,
+   "places": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "labels": {"stage": "Segunda fase"}
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 1,
+   "label": 1055,
+   "sides": ["table:6", "table:7", "table:8", "table:9", "table:10", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9"],
+   "legs": 1,
+   "match_category": 5,
+   "bits": 8,
+   "places": {"direct": 5, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "labels": {"stage": "Reválida"}
+  },
+  {
+   "type": "league",
+   "stage": 6,
+   "phase": 1,
+   "label": 1056,
+   "sides": [
+    "stage:1:6",
+    "stage:1:7",
+    "stage:1:8",
+    "stage:1:9",
+    "stage:2:6",
+    "stage:2:7",
+    "stage:2:8",
+    "stage:2:9",
+    {
+     "first_of": ["stage:0:5", "stage:1:5", "stage:2:5"],
+     "without": [
+      "stage:3:1", "stage:3:2", "stage:3:3", "stage:3:4", "stage:3:5", "stage:3:6", "stage:3:7", "stage:3:8", "stage:3:9", "stage:4:1", "stage:4:2",
+      "stage:4:3", "stage:4:4", "stage:4:5", "stage:4:6", "stage:4:7", "stage:4:8", "stage:4:9"
+     ]
+    },
+    {
+     "first_of": ["stage:0:5", "stage:1:5", "stage:2:5"],
+     "without": [
+      "stage:3:1", "stage:3:2", "stage:3:3", "stage:3:4", "stage:3:5", "stage:3:6", "stage:3:7", "stage:3:8", "stage:3:9", "stage:4:1", "stage:4:2",
+      "stage:4:3", "stage:4:4", "stage:4:5", "stage:4:6", "stage:4:7", "stage:4:8", "stage:4:9"
+     ]
+    }
+   ],
+   "legs": 1,
+   "match_category": 5,
+   "bits": 8,
+   "places": {"direct": 5, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "labels": {"stage": "Reválida"}
+  },
+  {
+   "type": "league",
+   "stage": 7,
+   "phase": 2,
+   "label": 1100,
+   "sides": ["stage:5:1", "stage:5:2", "stage:5:3", "stage:5:4", "stage:5:5", "stage:5:6", "stage:5:7", "stage:5:8", "stage:5:9"],
+   "carry": "sum",
+   "decides": "relegation",
+   "bits": 2,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2}
+  },
+  {
+   "type": "league",
+   "stage": 8,
+   "phase": 2,
+   "label": 1100,
+   "sides": ["stage:6:1", "stage:6:2", "stage:6:3", "stage:6:4", "stage:6:5", "stage:6:6", "stage:6:7", "stage:6:8", "stage:6:9", "stage:6:10"],
+   "carry": "sum",
+   "decides": "relegation",
+   "bits": 2,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2}
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:4:4", "stage:3:1", "stage:4:3", "stage:3:2", "stage:3:4", "stage:4:1", "stage:3:3", "stage:4:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "seeds": [4, 1, 3, 2, 4, 1, 3, 2],
+   "labels": {"stage": "Tercera fase"},
+   "rounds": [
+    {
+     "draw": {"date": "22/09", "year": 0, "weekday": "tue"},
+     "match": {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 512, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:9:2", "stage:9:1", "stage:9:4", "stage:9:3"],
+   "first_round": "set_up",
+   "tree": true,
+   "seeds": [2, 1, 2, 1],
+   "labels": {"stage": "Cuarta fase"},
+   "rounds": [
+    {
+     "draw": {"date": "06/10", "year": 0, "weekday": "tue"},
+     "match": {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 11,
+   "phase": 3,
+   "label": 0,
+   "sides": [
+    "stage:6:5", "stage:9:5", "stage:5:5", "stage:9:6", "stage:6:4", "stage:9:7", "stage:5:4", "stage:9:8", "stage:6:3", "stage:3:5", "stage:5:3", "stage:4:5",
+    "stage:6:2", "stage:3:6", "stage:5:2", "stage:4:6", "stage:6:1", "stage:3:7", "stage:5:1", "stage:4:7", "stage:4:9", "stage:3:8", "stage:3:9", "stage:4:8"
+   ],
+   "first_round": "set_up",
+   "tree": true,
+   "seeds": [24, 1, 23, 2, 22, 3, 21, 4, 20, 5, 19, 6, 18, 7, 17, 8, 16, 9, 15, 10, 14, 11, 13, 12],
+   "labels": {"stage": "Reválida"},
+   "rounds": [
+    {
+     "draw": {"date": "06/10", "year": 0, "weekday": "tue"},
+     "match": {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 512, 2052],
+     "match_category": 5,
+     "teams": [24, 12, 24, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 12,
+   "phase": 4,
+   "label": 1113,
+   "sides": ["stage:10:1", "stage:10:2"],
+   "first_round": "set_up",
+   "decides": "title",
+   "tree": true,
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {
+     "draw": {"date": "20/10", "year": 0, "weekday": "tue"},
+     "match": {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 13,
+   "phase": 4,
+   "label": 0,
+   "sides": [
+    "stage:11:12", "stage:10:3", "stage:11:11", "stage:10:4", "stage:11:10", "stage:11:1", "stage:11:9", "stage:11:2", "stage:11:8", "stage:11:3", "stage:11:7",
+    "stage:11:4", "stage:11:6", "stage:11:5"
+   ],
+   "first_round": "set_up",
+   "tree": true,
+   "seeds": [14, 1, 13, 2, 12, 3, 11, 4, 10, 5, 9, 6, 8, 7],
+   "labels": {"stage": "Reválida"},
+   "rounds": [
+    {
+     "draw": {"date": "20/10", "year": 0, "weekday": "tue"},
+     "match": {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 512, 2052],
+     "match_category": 5,
+     "teams": [14, 7, 14, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 14,
+   "phase": 5,
+   "label": 0,
+   "sides": ["stage:13:7", "stage:12:2", "stage:13:4", "stage:13:3", "stage:13:6", "stage:13:1", "stage:13:5", "stage:13:2"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "tree": true,
+   "seeds": [8, 1, 5, 4, 7, 2, 6, 3],
+   "labels": {"stage": "Reválida"},
+   "rounds": [
+    {
+     "draw": {"date": "03/11", "year": 0, "weekday": "tue"},
+     "match": {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 512, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "17/11", "year": 0, "weekday": "tue"},
+     "match": {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "01/12", "year": 0, "weekday": "tue"},
+     "match": {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Argentine Torneo Federal A", "short_name": "Torneo Federal A", "abbreviation": "TFA", "reputation": 6}
+}

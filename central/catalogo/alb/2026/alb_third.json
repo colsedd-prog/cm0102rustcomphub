@@ -1,0 +1,164 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "alb_third",
+ "engine": "data",
+ "identity": {"db": "Albanian Third Division", "db_aliases": ["Albanian Second Category"], "nation": "alb"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Vinte e três clubes em dois grupos geográficos jogam ida e volta. Os campeões e vices dos grupos sobem e os campeões fazem a final do título; do 3º ao 6º fazem play-off por mais duas vagas contra o 9º e o 10º da divisão acima. Os últimos de cada grupo descem.",
+  "en": "Twenty-three clubs in two geographic groups play home and away. The two group winners and runners-up go up and the winners meet in the title final; places 3-6 play off for two more places against the 9th and 10th of level 2. The last of each group go down.",
+  "model": "parallel_divisions",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os números não fecham com os da divisão de cima (caem 2, sobem 4): aqui trocam de divisão 2.",
+    "en": "The numbers do not match those of the upper division (2 go down, 4 come up): here 2 change division."
+   },
+   {"pt": "Quantos jogos tem a repescagem não foi achado: aqui, ida e volta.", "en": "How many matches the play-off has was not found: here, two legs."},
+   {
+    "pt": "Os grupos são sorteados a cada temporada: não se achou como são montados.",
+    "en": "The groups are drawn every season: how they are made up was not found."
+   }
+  ]
+ },
+ "new_competition": {"name": "Albanian Third Division", "short_name": "Albanian Third Division", "abbreviation": "ATD", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 1, "playoff_up": 4, "playoff_down": 0, "relegated": 1},
+  "league_above": "alb_second",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "alb_third", "clubs": 12, "clubs_per": "group", "label": 1000, "order": "drawn", "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "08/09", "end": "14/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "24/12", "to": "16/01"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 11, "label": 1001, "legs": 2, "places": {"direct": 1, "playoff_up": 4, "playoff_down": 0, "relegated": 1}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["stage:0:5", "table:2", "table:4", "stage:0:3", "table:5", "stage:0:2", "stage:0:4", "table:3"],
+   "seeds": [8, 1, 5, 4, 7, 2, 6, 3],
+   "tree": true,
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "13/05", "year": 1, "weekday": "thu"},
+     "match": {"date": "19/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [16, 3, 0],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "20/05", "year": 1, "weekday": "thu"},
+     "match": {"date": "26/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 180,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "18/05", "end": "28/05"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 160,
+   "sides": ["stage:0:1", "table:1"],
+   "seeds": [2, 1],
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "31/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/06", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "01/06", "end": "07/06"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 1112,
+   "sides": ["stage:1:1", "alb_second:playoff_down:2", "stage:1:2", "alb_second:playoff_down:1"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "07/06", "year": 1, "weekday": "mon"},
+     "match": {"date": "13/06", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "11/06", "end": "17/06"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

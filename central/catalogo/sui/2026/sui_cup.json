@@ -1,0 +1,182 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sui_cup",
+ "engine": "data",
+ "identity": {"db": "Swiss Cup", "db_aliases": ["Schweizer Cup"], "nation": "sui"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Sessenta e quatro clubes em seis fases de jogo único, com prorrogação e pênaltis no empate. Entram os das duas ligas profissionais, os sete melhores da Promotion League e clubes menores do país todo; os times sub-21 e os clubes de Liechtenstein ficam de fora. O clube da divisão mais baixa joga sempre em casa, menos na final. Na primeira fase o sorteio é feito em quatro regiões e dois profissionais não podem se enfrentar, na segunda dois da Super League também não, e depois o sorteio é livre.",
+  "en": "Sixty-four clubs in six rounds of single matches, with extra time and penalties after a draw. The clubs of the two professional leagues enter, with the best seven of the Promotion League and smaller clubs from all over the country; the under-21 teams and the clubs of Liechtenstein stay out. The club of the lower division is always at home, except in the final. In the first round the draw is made in four regions and two professional clubs cannot meet, in the second two of the Super League cannot, and after that the draw is free.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As vagas dos menores são 10 da 1. Liga Classic, 25 de amadores e uma do troféu fair play; aqui são de clubes sorteados entre os mais conhecidos das divisões de baixo.",
+    "en": "The places for the smaller clubs are 10 from the 1. Liga Classic, 25 from amateurs and one from the fair play trophy; here they are clubs drawn from among the best known of the lower divisions."
+   },
+   {
+    "pt": "As quatro regiões do sorteio da primeira fase não foram achadas: aqui são o sul e o norte do país, cada um cortado em oeste e leste.",
+    "en": "The four regions of the first-stage draw were not found: here they are the south and north of the country, each cut into west and east."
+   },
+   {"pt": "O estádio da final não foi achado: aqui é o estádio nacional.", "en": "The stadium of the final was not found: here it is the national stadium."},
+   {
+    "pt": "Os cartões da copa contam à parte, e a suspensão vem a cada dois jogos com amarelo, a regra simples do jogo: a do regulamento não foi achada.",
+    "en": "The cup's cards are counted separately, and suspension comes every two matches with a yellow, the game's simple rule: the one in the regulations was not found."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições, como na Bundesliga da Áustria: nesta competição não foram conferidos.",
+    "en": "A bench of nine and five substitutions, as in the Austrian Bundesliga: they were not checked for this competition."
+   },
+   {
+    "pt": "O prêmio é uma estimativa pelo tamanho da copa em 2001: não se achou quanto ela paga hoje.",
+    "en": "The prize money is an estimate from the size of the cup in 2001: how much it pays today was not found."
+   }
+  ]
+ },
+ "new_competition": {"name": "Swiss Cup", "short_name": "Swiss Cup", "abbreviation": "SUC", "reputation": 10},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 64, "prize_fund": 150000},
+ "dates": {"start": "14/08", "end": "06/06"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "31/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "draw": {"date": "17/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/02", "year": 1, "weekday": "fri"},
+     "match": {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [1, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/06", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": "sui_premier",
+   "exclude": [
+    "b_teams",
+    {
+     "clubs": [
+      {"name": "FC Vaduz", "guest": true},
+      {"name": "FC Balzers", "guest": true},
+      {"name": "USV Eschen/Mauren", "aliases": ["USV Eschen-Mauren"], "guest": true}
+     ]
+    }
+   ],
+   "class": 3
+  },
+  {
+   "from": "sui_first",
+   "exclude": [
+    "b_teams",
+    {
+     "clubs": [
+      {"name": "FC Vaduz", "guest": true},
+      {"name": "FC Balzers", "guest": true},
+      {"name": "USV Eschen/Mauren", "aliases": ["USV Eschen-Mauren"], "guest": true}
+     ]
+    }
+   ],
+   "class": 2
+  },
+  {
+   "from": "sui_second",
+   "last_season": true,
+   "exclude": [
+    "b_teams",
+    {
+     "clubs": [
+      {"name": "FC Vaduz", "guest": true},
+      {"name": "FC Balzers", "guest": true},
+      {"name": "USV Eschen/Mauren", "aliases": ["USV Eschen-Mauren"], "guest": true}
+     ]
+    }
+   ],
+   "order": "position",
+   "count": 7,
+   "class": 1
+  },
+  {
+   "from": {"nation": "sui", "outside_divisions": true},
+   "exclude": [
+    "b_teams",
+    {
+     "clubs": [
+      {"name": "FC Vaduz", "guest": true},
+      {"name": "FC Balzers", "guest": true},
+      {"name": "USV Eschen/Mauren", "aliases": ["USV Eschen-Mauren"], "guest": true}
+     ]
+    }
+   ],
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 64,
+   "class": 1
+  }
+ ]
+}

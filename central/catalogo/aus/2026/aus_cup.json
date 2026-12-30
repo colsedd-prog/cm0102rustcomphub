@@ -1,0 +1,165 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "aus_cup",
+ "about": {
+  "pt": "Mata-mata de 32 clubes em jogo único, de julho a outubro. Entram direto os clubes australianos da A-League; os da Nova Zelândia não jogam. Uma vaga é do campeão do Campeonato Australiano do ano anterior, e as outras são de clubes das ligas estaduais. O clube de baixo joga sempre em casa contra um da A-League. O empate vai à prorrogação e aos pênaltis. O campeão vai à AFC Champions League Two.",
+  "en": "A knockout of 32 clubs in single matches, from July to October. The Australian clubs of the A-League go straight in; the ones from New Zealand do not play. One place is for the winner of the last Australian Championship, and the others for clubs of the state leagues. The lower club is always at home against one of the A-League. A draw goes to extra time and penalties. The winner goes to the AFC Champions League Two.",
+  "model": "cup_single",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "As 21 vagas saem das fases de cada federação estadual; aqui os clubes da cota de cada uma são sorteados entre os de maior reputação da região dela. A vaga de uma região sem clubes na base vai para um de outra.",
+    "en": "The 21 places come from the stages of each state federation; here the clubs in each one's quota are drawn from among those with the highest reputation in its region. The place of a region with no clubs in the database goes to one from another."
+   },
+   {
+    "pt": "A final é sempre no AAMI Park, de Melbourne, a sede de 2026; a federação escolhe uma a cada ano.",
+    "en": "The final is always at AAMI Park, Melbourne, the 2026 venue; the federation picks one each year."
+   },
+   {
+    "pt": "Os prêmios do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prize money in the file is an estimate on the game's scale (2001): the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Australia Cup", "db_aliases": ["FFA Cup"], "nation": "aus", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 32, "prize_fund": 150000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "01/07", "year": 0, "weekday": "wed"},
+     "match": {"date": "21/07", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "31/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "11/08", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/08", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [1, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/10", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "venue": {"stadium": "Melbourne Rectangular Stadium", "aliases": ["AAMI Park"], "town": "Melbourne", "capacity": 30050},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "aus", "divisions": ["aus_nsl"]}},
+  {"from": "aus_championship", "winner": true, "fallback": {"nation": "aus", "outside_divisions": true}},
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Sydney", "Blacktown", "Parramatta", "Penrith", "Liverpool", "Dee Why", "Gosford", "Wollongong", "Bathurst"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 4
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Melbourne", "Geelong", "Dandenong", "Cranbourne", "Sunbury", "Ballarat", "Bendigo", "Shepparton", "Morwell"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 4
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Brisbane", "Ipswich*", "Gold Coast", "Redcliffe", "Sunshine Coast", "Toowoomba", "Bundaberg", "Rockhampton", "Mackay", "Townsville", "Cairns"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 4
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Adelaide", "Port Pirie", "Whyalla", "Mount Gambier"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 2
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Perth*", "Fremantle", "Rockingham", "Mandurah", "Bunbury", "Geraldton"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 2
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Newcastle*", "Maitland", "Lake Macquarie*", "Weston", "Cessnock", "Tamworth", "Coffs Harbour"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 2
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Canberra", "Queanbeyan", "Gungahlin", "Cooma"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Hobart", "Clarence", "Launceston", "Devonport", "Burnie", "Ulverstone"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {
+   "from": {"nation": "aus", "outside_divisions": true},
+   "city": ["Darwin", "Palmerston", "Alice Springs"],
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 1
+  },
+  {"from": {"nation": "aus", "outside_divisions": true}, "order": "reputation", "shuffle_best": true, "fill_to": 32}
+ ],
+ "new_competition": {"name": "Australia Cup", "short_name": "Australia Cup", "abbreviation": "AUC", "reputation": 8}
+}

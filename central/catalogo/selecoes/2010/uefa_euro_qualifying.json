@@ -1,0 +1,117 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_euro_qualifying",
+ "label": "UEFA Euro qualifying",
+ "engine": "data",
+ "identity": {
+  "db": "European Championship Qualifying",
+  "db_aliases": ["UEFA Euro Qualifying", "UEFA European Championship Qualifying"],
+  "confederation": "uefa",
+  "roles": ["international_tournament"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "about": {
+  "pt": "As seleções da Europa, menos as sedes da Eurocopa, em nove grupos de 5 ou 6, em turno e returno, de setembro de 2010 a outubro de 2011. As nove vencedoras e a melhor segunda, sem contar os jogos com a sexta, se classificam. As outras oito segundas jogam em novembro quatro confrontos de ida e volta, e cada um vale uma vaga. A soma empatada é decidida pelos gols fora de casa, depois pela prorrogação e pelos pênaltis. Os grupos da Euro de 2012 são os do sorteio real, sem Polônia e Ucrânia, as sedes.",
+  "en": "The national teams of Europe, without the hosts of the Euro, in nine groups of 5 or 6, home and away, from September 2010 to October 2011. The nine winners and the best second, without the matches with the sixth, qualify. The other eight seconds play four ties of two legs in November, each for one place. Level ties are settled by away goals, then by extra time and penalties. The groups of the Euro of 2012 are those of the real draw, without Poland and Ukraine, the hosts.",
+  "model": "qualifying_groups",
+  "regulation": "Euro 2012",
+  "not_as_real": [
+   {
+    "pt": "As seleções jogaram em doze datas; aqui são dez, duas em cada período de setembro e outubro e uma em março e em junho.",
+    "en": "The national teams played on twelve dates; here there are ten, two in each of the September and October periods and one in March and in June."
+   },
+   {
+    "pt": "Os cabeças de chave da repescagem são os quatro melhores segundos, e não os do ranking.",
+    "en": "The seeds in the play-off are the four best runners-up, not those of the ranking."
+   },
+   {
+    "pt": "Quando a Eurocopa tem uma sede só, a vaga a mais fica com a melhor das segundas que perdem a repescagem.",
+    "en": "When the European Championship has a single host, the extra place goes to the best of the runners-up that lose the play-off."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 15},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "head_to_head_away_goals", "goal_difference", "goals_for", "away_goals", "fewest_cards", "lots"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 7,
+  "subs": 3,
+  "bits": 36
+ },
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2010}},
+ "dates": {"setup": "01/07"},
+ "entrants": [
+  {
+   "from_year": 2010,
+   "until": 2010,
+   "from": {"confederation": "uefa"},
+   "nations": [
+    "Germany", "Russia", "Italy", "France", "Holland", "Netherlands", "Croatia", "England", "Portugal", "Spain", "Turkey", "Türkiye", "Slovakia", "Yugoslavia",
+    "Serbia", "Romania", "Sweden", "Greece", "Switzerland", "Denmark", "Czech Republic", "Czechia", "Austria", "Republic of Ireland", "Ireland",
+    "Northern Ireland", "Bosnia-Herzegovina", "Bosnia and Herzegovina", "Finland", "Israel", "Bulgaria", "Norway", "Scotland", "Belgium", "FYR of Macedonia",
+    "North Macedonia", "Slovenia", "Belarus", "Hungary", "Latvia", "Wales", "Cyprus", "Lithuania", "Kazakhstan", "Armenia", "Estonia", "Albania", "Moldova",
+    "Georgia", "Montenegro", "Iceland", "Liechtenstein", "Azerbaijan", "Andorra", "Faroe Islands", "Luxembourg", "San Marino", "Malta"
+   ]
+  },
+  {"until": 2009, "from": {"confederation": "uefa"}, "order": "reputation", "exclude": [{"hosts": {"of": "uefa_euro", "years": 2}}]},
+  {"from_year": 2011, "from": {"confederation": "uefa"}, "order": "reputation", "exclude": [{"hosts": {"of": "uefa_euro", "years": 2}}]}
+ ],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 9}, {"pots": 9}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 7],
+   "count": 9,
+   "size": 6,
+   "legs": 2,
+   "qualify": 1,
+   "best_runners_up": 8,
+   "best_against": 5,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "03/09", "year": 0, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/09", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "08/10", "year": 0, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "25/03", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "03/06", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "03/09", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/09", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "08/10", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/10", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 1,
+   "decides": "promotion",
+   "label": 160,
+   "sides": ["best:2:2", "best:2:3", "best:2:4", "best:2:5", "best:2:6", "best:2:7", "best:2:8", "best:2:9"],
+   "seeds": [1, 1, 1, 1, 0, 0, 0, 0],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "20/10", "year": 1, "weekday": null},
+     "match": {"date": "12/11", "year": 1, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 1024, 3],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": [{"from": 2010, "until": 2010, "deal": [{"pots": 9}]}]
+}

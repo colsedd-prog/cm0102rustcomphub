@@ -1,0 +1,63 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "nep",
+ "playable": true,
+ "like": "kor",
+ "identity": {"db": "Nepal", "continent": "asia"},
+ "about": {
+  "pt": "Temporada de abril a novembro. Uma divisão, de 14 clubes. Também estão aqui: Copa ANFA.",
+  "en": "The season goes from April to November. One division, of 14 clubs. Also here: ANFA Cup.",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "As janelas de transferências são as usuais da confederação: as do país não foram procuradas.",
+    "en": "The transfer windows are the usual ones of the confederation: those of the country were not looked up."
+   },
+   {
+    "pt": "Os cartões são como na Coreia do Sul do jogo original, o país mais parecido na temporada.",
+    "en": "Cards are as in South Korea in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {"pt": "O limite de estrangeiros não foi achado: aqui não há nenhum.", "en": "The limit on foreign players was not found: here there is none."},
+   {
+    "pt": "Liga da Divisão B Mártir Memorial (liga) não está aqui: não se achou como é jogada.",
+    "en": "Martyr's Memorial B Division League (league) is not here: how it is played was not found."
+   },
+   {
+    "pt": "Divisão C do Nepal (liga) não está aqui: não se achou como é jogada.",
+    "en": "Nepal C Division (league) is not here: how it is played was not found."
+   }
+  ]
+ },
+ "roles": {"top_league": "nep_first", "main_cup": "nep_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "nep_first"}, {"id": "nep_cup"}],
+ "season": {"start": "10/04", "start_weekday": null, "end": "08/12", "end_weekday": null, "end_day": "10/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "15/01", "open_moves_to": null, "close": "26/03", "close_moves_to": null},
+   {"open": "01/07", "open_moves_to": null, "close": "31/07", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ }
+}

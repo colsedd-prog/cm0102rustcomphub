@@ -1,0 +1,129 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_emp_cup",
+ "about": {
+  "pt": "Mata-mata de 88 clubes em jogo único. Na primeira fase jogam os campeões das 47 províncias, entre eles clubes da J3, da JFL e de universidades, e um clube amador convidado. Os 40 da J1 e da J2 entram na segunda. O empate vai à prorrogação e aos pênaltis. As fases vão de agosto a dezembro, e a final volta ao dia de Ano-Novo, no Estádio Nacional. O campeão vai à AFC Champions League Two.",
+  "en": "A knockout of 88 clubs in single matches. In the first round play the champions of the 47 prefectures, among them clubs of the J3, of the JFL and of universities, and one amateur club that is invited. The 40 of the J1 and the J2 come in at the second. A draw goes to extra time and penalties. The rounds go from August to December, and the final is back on New Year's Day, at the National Stadium. The winner goes to the AFC Champions League Two.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "prize_real": {
+   "pt": "campeão 150 milhões de ienes, vice 50 milhões, terceiros 20 milhões; por vitória, de 500 mil a 3 milhões (2026/27)",
+   "en": "champion 150 million yen, runner-up 50 million, third-placed clubs 20 million; per win, from 500,000 to 3 million (2026/27)"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os campeões das províncias saem de 47 torneios; aqui são 16 clubes da J3, dez da JFL e 22 de outros, sorteados com preferência pelos de maior reputação.",
+    "en": "The prefectural champions come from 47 tournaments; here they are 16 J3 clubs, ten JFL clubs and 22 others, drawn with preference for those of higher reputation."
+   },
+   {
+    "pt": "A federação designa a sede de cada jogo; aqui o mando é sorteado, e a final é no Estádio Nacional.",
+    "en": "The federation designates the venue of each match; here the home side is drawn, and the final is at the National Stadium."
+   },
+   {
+    "pt": "Os prêmios do arquivo são os do jogo original; os de verdade estão ao lado.",
+    "en": "The prize money in the file is that of the original game; the real amounts are alongside."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Japanese Emperor's Cup", "db_aliases": ["Japanese Rising Sun Cup", "Emperor's Cup"], "nation": "jap", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 88, "prize_fund": 7000000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "01/08", "year": 0, "weekday": "sat"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [48, 24, 48, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "20/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 40, 48],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "23/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "10/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "23/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "27/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "wipe_bookings": true
+    },
+    {
+     "draw": {"date": "28/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/01", "year": 1, "weekday": null, "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "jap_j3", "order": "reputation", "shuffle_best": true, "count": 16},
+  {"from": "jap_jfl", "order": "reputation", "shuffle_best": true, "count": 10},
+  {"from": {"nation": "jap", "outside_divisions": true}, "order": "reputation", "shuffle_best": true, "fill_to": 48},
+  {"from": "jap_j2", "round": 2},
+  {"from": "jap_j1", "round": 2}
+ ]
+}

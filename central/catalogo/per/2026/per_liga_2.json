@@ -1,0 +1,282 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "per_liga_2",
+ "engine": "data",
+ "about": {
+  "pt": "Dezoito clubes em dois grupos regionais de nove, em turno e returno. Os seis primeiros de cada vão a três grupos de quatro, com 2, 1 ou nenhum ponto de saída, conforme a colocação; os três últimos, a dois triangulares contra a queda. Os líderes dos três grupos e o melhor segundo jogam semifinais e final em ida e volta, e o campeão sobe. O vice tem outra chance: enfrenta, em jogo único em casa, o vencedor da repescagem entre os dois eliminados nas semifinais, e quem ganha também sobe. Cai o último de cada triangular.",
+  "en": "Eighteen clubs in two regional groups of nine, home and away. The first six of each go to three groups of four, starting with 2, 1 or no points by their place; the last three to two groups of three against relegation. The winners of the three groups and the best second play semi-finals and a final in two legs, and the champion goes up. The runner-up has another chance: at home, in one match, against the winner of the tie between the two losing semi-finalists, and the winner goes up too. The last of each group of three goes down.",
+  "model": "groups_then_groups",
+  "regulation": {"pt": "Liga 2 de 2026 (Peru)", "en": "Liga 2 2026 (Peru)"},
+  "not_as_real": [
+   {
+    "pt": "Os quatro das semifinais são ordenados pelos pontos do ano, com os de saída: na regra, sem eles.",
+    "en": "The four in the semi-finals are ranked by the year's points, including the starting ones: in the rule, without them."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "O dinheiro é estimado pelo de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {"db": "Peruvian Liga 2", "db_aliases": ["Peruvian Segunda División", "Peruvian Second Division"], "nation": "per", "roles": [], "tier": 2},
+ "class": {"type": "league", "modes": {"format": "zones_and_promotion_cup"}},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20, "stages": 11},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "per_liga_1",
+  "league_below": {"db": "Peruvian Liga 3", "db_aliases": ["Copa Perú", "Peruvian Third Division", "Peruvian Lower Division", "A Lower Division"]},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "per_liga_2", "clubs": 9, "prize_share": 8000, "tv": 20000, "prize_mode": 1, "label": 1055, "order": "latitude", "b_teams": "barred"},
+ "dates": {"start": "27/03", "end": "13/12"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed", "tue"], "breaks": [{"from": "01/06", "to": "18/07"}, {"from": "13/09", "to": "31/12"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 9},
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1101,
+   "sides": ["table:1", "stage:0:3", "table:4", "stage:0:6"],
+   "legs": 2,
+   "starting_points": [2, 1, 0, 0],
+   "match_category": 5,
+   "rounds": [
+    {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "bits": 8,
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 1102,
+   "sides": ["stage:0:1", "table:3", "stage:0:4", "table:6"],
+   "legs": 2,
+   "starting_points": [2, 1, 0, 0],
+   "match_category": 5,
+   "rounds": [
+    {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "bits": 8,
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 1,
+   "label": 1103,
+   "sides": ["best:2:1", "best:2:2", "table:5", "stage:0:5"],
+   "legs": 2,
+   "starting_points": [2, 1, 0, 0],
+   "match_category": 5,
+   "rounds": [
+    {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "bits": 8,
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  },
+  {
+   "type": "league",
+   "stage": 4,
+   "phase": 1,
+   "label": 1141,
+   "sides": ["table:7", "stage:0:8", "table:9"],
+   "legs": 2,
+   "starting_points": [0, 0, -1],
+   "match_category": 5,
+   "rounds": [
+    {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []}
+   ],
+   "bits": 2,
+   "decides": "relegation",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 1,
+   "label": 1142,
+   "sides": ["stage:0:7", "table:8", "stage:0:9"],
+   "legs": 2,
+   "starting_points": [0, 0, -1],
+   "match_category": 5,
+   "rounds": [
+    {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []}
+   ],
+   "bits": 2,
+   "decides": "relegation",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}
+  },
+  {
+   "type": "league",
+   "stage": 6,
+   "phase": 2,
+   "label": 1020,
+   "sides": ["stage:1:2", "stage:2:2", "stage:3:2"],
+   "carry": "sum",
+   "bits": 8,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 3,
+   "label": 1112,
+   "sides": ["stage:1:1", "stage:2:1", "stage:3:1", "stage:6:1"],
+   "first_round": "set_up",
+   "tree": true,
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 4,
+   "label": 1113,
+   "sides": ["stage:7:1", "stage:7:2"],
+   "first_round": "set_up",
+   "decides": "title",
+   "tree": true,
+   "seeds": "campaign",
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {
+     "draw": {"date": "23/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 4,
+   "label": 1114,
+   "sides": ["stage:7:3", "stage:7:4"],
+   "first_round": "set_up",
+   "tree": true,
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 5,
+   "label": 1114,
+   "sides": ["stage:8:2", "stage:9:1"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "07/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 240,
+     "bits": [0, 513, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Peruvian Liga 2", "short_name": "Peruvian Liga 2", "abbreviation": "PL2", "reputation": 6}
+}

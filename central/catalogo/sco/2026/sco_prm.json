@@ -1,0 +1,207 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_prm",
+ "label": "Scottish Premiership",
+ "about": {
+  "pt": "Doze clubes se enfrentam três vezes, em 33 rodadas. Depois a tabela se divide: os seis primeiros jogam entre si pelo título e pelas vagas europeias, e os seis últimos, para não cair. São mais cinco rodadas, com todos os pontos mantidos, e ninguém passa de uma metade para a outra. O 12º cai. O 11º defende a vaga, em ida e volta, contra o clube que venceu o mata-mata da Championship.",
+  "en": "Twelve clubs meet three times, over 33 rounds. Then the table splits: the first six play each other for the title and the European places, and the last six to stay up. There are five more rounds, every point is kept, and nobody crosses from one half to the other. The 12th goes down. The 11th defends its place over two legs against the winner of the Championship play-offs.",
+  "model": "split_table",
+  "regulation": {"pt": "SPFL, temporada 2026/27 (regulamento de 10/06/2026)", "en": "SPFL, 2026/27 season (regulations of 10/06/2026)"},
+  "not_as_real": [
+   {
+    "pt": "O jogo extra entre clubes iguais em tudo não é jogado pelo 6º lugar, que diz em que metade da tabela cada um termina.",
+    "en": "The extra match between clubs level on everything is not played for 6th place, which says in which half of the table each one ends."
+   },
+   {
+    "pt": "O começo e o fim da temporada são os reais; os dias das outras rodadas saíram do gerador.",
+    "en": "The start and end of the season are the real ones; the days of the other rounds came from the generator."
+   },
+   {"pt": "A pausa de inverno de 2026/27 não foi confirmada: não há.", "en": "The 2026/27 winter break was not confirmed: there is none."},
+   {
+    "pt": "Quando há prorrogação, o regulamento dá uma sexta substituição, que o jogo não tem.",
+    "en": "When there is extra time, the regulations give a sixth substitution, which the game does not have."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Scottish Premier Division",
+  "db_aliases": ["Scottish Premiership", "Scottish Premier League"],
+  "nation": "sco",
+  "tier": 1,
+  "roles": ["nation.top_league"]
+ },
+ "new_competition": {"name": "Scottish Premiership", "short_name": "Premiership", "abbreviation": "PRM"},
+ "class": {"type": "league", "modes": {"turnover": "pyramid_chain", "split": "split_after_games"}},
+ "constructor": {"discipline": 24, "importance": 20, "stages": 2, "year": "game", "ground_capacity": 10000, "ground_seated": 10000},
+ "rules": {
+  "legs": 3,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "sco_first",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "games_per_club": null,
+  "round_count": 33
+ },
+ "table": {
+  "clubs": 12,
+  "division": "sco_prm",
+  "prize_share": 50000,
+  "tv": 500000,
+  "prize_mode": 1,
+  "lines": [{"places": 6, "name": {"pt": "Grupo do título", "en": "Championship group"}, "color": "blue"}]
+ },
+ "dates": {"start": "31/07", "end": "16/05"},
+ "generator": {
+  "rounds": 33,
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": ["fifa_dates", {"from": "11/04", "to": "23/04"}],
+  "slot": "afternoon",
+  "midweek_slot": "evening",
+  "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "26/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "30/12", "year": 0, "weekday": null, "slot": "evening", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": null, "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "03/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "17/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 2}]},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1099,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "importance": 20,
+   "rounds": [
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+    {
+     "places": {"cup": "uefa_champions_league"},
+     "name": {"pt": "Liga dos Campeões", "en": "Champions League"},
+     "mark": {"pt": "LC", "en": "CL"},
+     "color": "blue"
+    },
+    {"places": {"cup": "uefa_cup"}, "name": {"pt": "Liga Europa", "en": "Europa League"}, "mark": {"pt": "LE", "en": "EL"}, "color": "orange"},
+    {"places": {"cup": "uefa_conference_league"}, "name": {"pt": "Liga Conferência", "en": "Conference League"}, "mark": "CO", "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1100,
+   "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 1, "relegated": 1},
+   "importance": 20,
+   "rounds": [
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {
+     "places": "playoff_down",
+     "name": {"pt": "Play-off da permanência", "en": "Relegation play-off"},
+     "mark": {"pt": "PP", "en": "RP"},
+     "color": "yellow",
+     "from": "bottom"
+    },
+    {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "tie_matches": {"between": ["title", "champions_league", "uefa_cup", "playoff_down", "relegation"], "level": "all"},
+   "rounds": [
+    {
+     "draw": {"date": "17/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "18/05", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "ladder": ["sco_prm", "sco_first", "sco_second", "sco_third", ["sco_lowland", "sco_lowland_west", "sco_highland"], {"db": "A Lower Division"}],
+  "pairs": true,
+  "feeder": {"b_teams": "never"},
+  "regroup": [
+   {"divisions": ["sco_lowland", "sco_highland"], "by": "latitude", "size": 16},
+   {"divisions": ["sco_lowland_west", "sco_highland"], "by": "latitude", "size": 17},
+   {"divisions": ["sco_lowland_west", "sco_lowland"], "by": "longitude", "size": 17}
+  ],
+  "caps": [{"league": "sco_second", "args": [2, -3, 3, 0]}, {"league": "sco_third", "args": [2, 0, -3, 0]}]
+ },
+ "modes_params": {"split": {"after_games": 33, "halves": 6}},
+ "variants": []
+}

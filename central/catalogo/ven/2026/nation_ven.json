@@ -1,0 +1,76 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ven",
+ "playable": true,
+ "like": "arg",
+ "about": {
+  "pt": "A Venezuela joga dentro do ano. A primeira divisão tem dois torneios, o Apertura e o Clausura, e uma final entre os dois campeões. A segunda tem dois grupos regionais e manda um clube para cima. A Copa Venezuela reúne as duas divisões, sem filiais, e a Supercopa abre o ano seguinte.",
+  "en": "Venezuela plays within the year. The first division has two tournaments, the Apertura and the Clausura, and a final between the two champions. The second has two regional groups and sends one club up. The Copa Venezuela brings both divisions together, without second teams, and the Supercopa opens the next year.",
+  "regulation": {"pt": "Federación Venezolana de Fútbol e Liga FUTVE, temporada de 2026", "en": "Federación Venezolana de Fútbol and Liga FUTVE, 2026 season"},
+  "not_as_real": [
+   {
+    "pt": "As datas do mercado e o limite de estrangeiros não foram achados: os estrangeiros são os da Argentina, 6 no elenco e 5 por jogo, e o mercado abre antes de cada torneio.",
+    "en": "The transfer market dates and the limit on foreign players were not found: the foreign players are those of Argentina, 6 in the squad and 5 per match, and the market opens before each tournament."
+   },
+   {
+    "pt": "Os cartões seguem a regra mais comum da América do Sul (um jogo a cada 5 amarelos): a do regulamento não foi lida.",
+    "en": "Cards follow the most common rule in South America (one match for every 5 yellows): the one in the regulations was not read."
+   },
+   {
+    "pt": "O mínimo de jovens em campo, que na Copa custou derrotas por 0 a 3, não existe no jogo.",
+    "en": "The minimum number of young players on the pitch, which in the Cup cost 0-3 defeats, does not exist in the game."
+   }
+  ]
+ },
+ "identity": {"db": "Venezuela", "continent": "south_america"},
+ "roles": {"top_league": "ven_liga_futve", "main_cup": "ven_cup", "league_cup": null, "super_cup": "ven_super_cup"},
+ "competitions": [{"id": "ven_liga_futve"}, {"id": "ven_futve_2"}, {"id": "ven_cup"}, {"id": "ven_super_cup"}],
+ "season": {"start": "22/01", "start_weekday": "thu", "end": "12/12", "end_weekday": "sat", "end_day": "10/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "05/01", "open_moves_to": null, "close": "28/02", "close_moves_to": null},
+   {"open": "01/07", "open_moves_to": null, "close": "15/08", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": 6,
+  "non_eu_squad": null,
+  "foreigners_named": {"reserve": null, "default": 5},
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 5, "reserve_fixtures": true}
+}

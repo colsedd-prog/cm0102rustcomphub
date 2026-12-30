@@ -1,0 +1,303 @@
+[
+  {"key": "subs_seven",
+   "label": {"pt": "Banco de 7 na Inglaterra, Escócia, Dinamarca e França", "en": "Bench of 7 in England, Scotland, Denmark and France"},
+   "what": {"pt": "7 reservas nas quatro divisões inglesas, na Copa da Inglaterra, na Copa da Liga Inglesa e nas primeiras divisões da Dinamarca, da França e da Escócia. O FA Trophy fica com 5 reservas, e a Charity Shield, com 6 trocas.", "en": "7 substitutes named in the four English divisions, the FA Cup, the League Cup and the first divisions of Denmark, France and Scotland. The FA Trophy keeps a bench of 5, and the Charity Shield gets 6 changes."},
+   "patch": [
+    {"files": "eng_prm eng_first eng_second eng_third eng_fa_cup eng_cc_cup den_prm fra_first sco_prm",
+     "set": {"rules.bench": 7}},
+    {"files": "eng_fa_trophy",
+     "set": {"rules.bench": 5}},
+    {"files": "eng_charity",
+     "set": {"rules.subs": 6}}
+   ]},
+  {"key": "subs_england_9_5",
+   "label": {"pt": "9 reservas e 5 trocas na Inglaterra", "en": "Bench of 9 and 5 changes in England"},
+   "what": {"pt": "9 reservas e 5 trocas nas quatro divisões, na Conference e no FA Trophy. A Charity Shield fica com 9 reservas.", "en": "9 substitutes named and 5 changes in the four divisions, the Conference and the FA Trophy. The Charity Shield gets a bench of 9."},
+   "patch": [
+    {"files": "eng_prm eng_first eng_second eng_third eng_conf eng_fa_trophy",
+     "set": {"rules.bench": 9, "rules.subs": 5}},
+    {"files": "eng_charity",
+     "set": {"rules.bench": 9}}
+   ]},
+  {"key": "subs_italy_9_5",
+   "label": {"pt": "9 reservas e 5 trocas na Itália", "en": "Bench of 9 and 5 changes in Italy"},
+   "what": {"pt": "9 reservas e 5 trocas em todas as competições italianas.", "en": "9 substitutes named and 5 changes in every Italian competition."},
+   "patch": [
+    {"files": "ita_c1_super ita_c_cup ita_cup ita_ser_a ita_ser_b ita_ser_c1a ita_ser_c1b ita_ser_c2a ita_ser_c2b ita_ser_c2c ita_super",
+     "set": {"rules.bench": 9, "rules.subs": 5}}
+   ]},
+  {"key": "subs_brazil_9",
+   "label": {"pt": "9 reservas no Brasil", "en": "Bench of 9 in Brazil"},
+   "what": {"pt": "9 reservas em todas as competições brasileiras. As trocas não mudam.", "en": "9 substitutes named in every Brazilian competition. The changes stay as they are."},
+   "patch": [
+    {"files": "bra_champ_cup bra_cup bra_nat_first bra_nat_second bra_nat_third bra_reg_bahia bra_reg_central bra_reg_gaucho bra_reg_goias bra_reg_minas_gerais bra_reg_north bra_reg_northeast bra_reg_parana bra_reg_pern bra_reg_rio bra_reg_santa bra_reg_sp",
+     "set": {"rules.bench": 9}}
+   ]},
+  {"key": "subs_libertadores_9_5",
+   "label": {"pt": "9 reservas e 5 trocas na Libertadores", "en": "Bench of 9 and 5 changes in the Libertadores"},
+   "what": {"pt": "9 reservas e 5 trocas na Copa Libertadores.", "en": "9 substitutes named and 5 changes in the Copa Libertadores."},
+   "patch": [
+    {"files": "conmebol_libertadores",
+     "set": {"rules.bench": 9, "rules.subs": 5}}
+   ]},
+  {"key": "subs_french_finals_9_5",
+   "label": {"pt": "9 reservas e 5 trocas nas finais da França", "en": "Bench of 9 and 5 changes in the French finals"},
+   "what": {"pt": "9 reservas e 5 trocas na Supercopa da França e nas finais da Copa da França e da Copa da Liga Francesa.", "en": "9 substitutes named and 5 changes in the French Champions Trophy and in the finals of the Coupe de France and of the League Cup."},
+   "patch": [
+    {"files": "fra_super",
+     "set": {"rules.bench": 9, "rules.subs": 5}},
+    {"files": "fra_cup fra_lge_cup",
+     "set": {"rules.final_bench": 9, "rules.final_subs": 5}}
+   ]},
+  {"key": "subs_all_9_5",
+   "label": {"pt": "9 reservas e 5 trocas em quase tudo", "en": "Bench of 9 and 5 changes almost everywhere"},
+   "what": {"pt": "9 reservas e 5 trocas em quase todas as competições. Ficam de fora as que a opção não alcança: a liga da Austrália e as copas da França e da Grécia.", "en": "9 substitutes named and 5 changes in nearly every competition. The ones the option does not reach stay out: the Australian league and the cups of France and Greece."},
+   "patch": [
+    {"files": "afc_asian_cup afc_champions_cup afc_cup_winners_cup afc_super_cup fifa_wcq_asia arg_prm arg_second bel_fa_cup bel_first bel_second bel_super bel_third bra_champ_cup bra_cup bra_nat_first bra_nat_second bra_nat_third bra_reg_bahia bra_reg_central bra_reg_gaucho bra_reg_goias bra_reg_minas_gerais bra_reg_north bra_reg_northeast bra_reg_parana bra_reg_pern bra_reg_rio bra_reg_santa bra_reg_sp caf_african_nations_cup fifa_wcq_africa fifa_wcq_europe concacaf_champions_cup concacaf_interamerican_cup fifa_wcq_concacaf concacaf_merconorte conmebol_copa_america conmebol_libertadores conmebol_mercosur fifa_wcq_south_america cro_a1 cro_a2a cro_a2b cro_cup den_cup den_first den_prm den_second eng_auto_cup eng_cc_cup eng_conf eng_fa_cup eng_fa_trophy eng_first eng_prm eng_second eng_third fifa_club_world_championship fifa_confederations_cup fifa_intercontinental_cup fifa_olympics fifa_world_cup fin_cup fin_first fin_prm fra_cfa fra_first fra_lower fra_second fra_super fra_third ger_cup ger_first ger_lge_cup ger_regional ger_second gre_prm gre_second gre_super hol_cup hol_first hol_prm hol_super ire_chal_cup ire_first ire_leinster_cup ire_lge_cup ire_munster_cup ire_pres_cup ire_prm ita_c1_super ita_c_cup ita_cup ita_ser_a ita_ser_b ita_ser_c1a ita_ser_c1b ita_ser_c2a ita_ser_c2b ita_ser_c2c ita_super jap_emp_cup jap_j1 jap_j2 jap_j_cup jap_super kor_fa_cup kor_league kor_league_cup kor_super_cup nir_charity nir_cup nir_first nir_lge_cup nir_prm nor_cup nor_first nor_prm fifa_wcq_oceania ofc_club_championship ofc_nations_cup pol_cup pol_first pol_lge_cup pol_second pol_super por_cup por_prm por_second por_second_b por_super rus_cup rus_first rus_prm sco_chal_cup sco_fa_cup sco_first sco_lge_cup sco_prm sco_second sco_third spa_cup spa_first spa_lower spa_second spa_second_b spa_super swe_cup swe_first swe_prm swe_second tur_cup tur_first tur_second tur_second_b uefa_champions_league uefa_cup uefa_euro uefa_euro_qualifying uefa_intertoto_cup uefa_super_cup usa_mls usa_mls_all_stars usa_open_cup wel_cup wel_first wel_lge_cup wel_prm_cup",
+     "set": {"rules.bench": 9, "rules.subs": 5}},
+    {"files": "eng_charity ire_super_cup",
+     "set": {"rules.bench": 9}},
+    {"files": "mini_cup mini_league",
+     "set": {"rules.subs": 5}}
+   ]},
+  {"key": "subs_all_but_england_9_5",
+   "label": {"pt": "9 reservas e 5 trocas fora da Inglaterra", "en": "Bench of 9 and 5 changes outside England"},
+   "what": {"pt": "O mesmo do pacote anterior, sem as competições inglesas.", "en": "The same as the pack before, without the English competitions."},
+   "patch": [
+    {"files": "afc_asian_cup afc_champions_cup afc_cup_winners_cup afc_super_cup fifa_wcq_asia arg_prm arg_second bel_fa_cup bel_first bel_second bel_super bel_third bra_champ_cup bra_cup bra_nat_first bra_nat_second bra_nat_third bra_reg_bahia bra_reg_central bra_reg_gaucho bra_reg_goias bra_reg_minas_gerais bra_reg_north bra_reg_northeast bra_reg_parana bra_reg_pern bra_reg_rio bra_reg_santa bra_reg_sp caf_african_nations_cup fifa_wcq_africa fifa_wcq_europe concacaf_champions_cup concacaf_interamerican_cup fifa_wcq_concacaf concacaf_merconorte conmebol_copa_america conmebol_libertadores conmebol_mercosur fifa_wcq_south_america cro_a1 cro_a2a cro_a2b cro_cup den_cup den_first den_prm den_second fifa_club_world_championship fifa_confederations_cup fifa_intercontinental_cup fifa_olympics fifa_world_cup fin_cup fin_first fin_prm fra_cfa fra_first fra_lower fra_second fra_super fra_third ger_cup ger_first ger_lge_cup ger_regional ger_second gre_prm gre_second gre_super hol_cup hol_first hol_prm hol_super ire_chal_cup ire_first ire_leinster_cup ire_lge_cup ire_munster_cup ire_pres_cup ire_prm ita_c1_super ita_c_cup ita_cup ita_ser_a ita_ser_b ita_ser_c1a ita_ser_c1b ita_ser_c2a ita_ser_c2b ita_ser_c2c ita_super jap_emp_cup jap_j1 jap_j2 jap_j_cup jap_super kor_fa_cup kor_league kor_league_cup kor_super_cup nir_charity nir_cup nir_first nir_lge_cup nir_prm nor_cup nor_first nor_prm fifa_wcq_oceania ofc_club_championship ofc_nations_cup pol_cup pol_first pol_lge_cup pol_second pol_super por_cup por_prm por_second por_second_b por_super rus_cup rus_first rus_prm sco_chal_cup sco_fa_cup sco_first sco_lge_cup sco_prm sco_second sco_third spa_cup spa_first spa_lower spa_second spa_second_b spa_super swe_cup swe_first swe_prm swe_second tur_cup tur_first tur_second tur_second_b uefa_champions_league uefa_cup uefa_euro uefa_euro_qualifying uefa_intertoto_cup uefa_super_cup usa_mls usa_mls_all_stars usa_open_cup wel_cup wel_first wel_lge_cup wel_prm_cup",
+     "set": {"rules.bench": 9, "rules.subs": 5}},
+    {"files": "mini_cup mini_league",
+     "set": {"rules.subs": 5}},
+    {"files": "ire_super_cup",
+     "set": {"rules.bench": 9}}
+   ]},
+  {"key": "foreign_england",
+   "label": {"pt": "Inglaterra sem limite de não europeus", "en": "England without a limit of non-EU players"},
+   "what": {"pt": "Sem limite de não europeus por jogo na Inglaterra, na Dinamarca e na Suécia, que usam a mesma regra no jogo.", "en": "No limit of non-EU players in a match in England, Denmark and Sweden, which share one rule in the game."},
+   "patch": [
+    {"files": "nation:eng nation:den nation:swe",
+     "set": {"squad.non_eu_named": null}}
+   ]},
+  {"key": "foreign_none_all",
+   "label": {"pt": "Nenhum limite de estrangeiros", "en": "No limit of foreigners at all"},
+   "what": {"pt": "Sem limite de estrangeiros, de não europeus nem de idade nos jogos, e 50 estrangeiros no elenco onde há limite.", "en": "No limit of foreigners, of non-EU players or of age in a match, and 50 foreigners in the squad where there is a limit."},
+   "patch": [
+    {"files": "nation:arg nation:aus nation:bra nation:kor nation:pol nation:usa",
+     "set": {"squad.foreigners_named": null, "squad.foreigners_squad": 50}},
+    {"files": "nation:bel",
+     "set": {"squad.age_rule": null, "squad.foreigners_squad": 50}},
+    {"files": "nation:cro nation:jap nation:rus",
+     "set": {"squad.foreigners_named": null}},
+    {"files": "nation:den nation:eng nation:fra nation:ger nation:gre nation:nor nation:por nation:swe",
+     "set": {"squad.non_eu_named": null}},
+    {"files": "nation:ita nation:sco",
+     "set": {"squad.age_rule": null}},
+    {"files": "nation:spa",
+     "set": {"squad.non_eu_named": null, "variants": []}},
+    {"files": "nation:tur",
+     "set": {"squad.foreigners_named": null, "squad.age_rule": null, "squad.foreigners_squad": 50}}
+   ]},
+  {"key": "foreign_none_eu",
+   "label": {"pt": "Nenhum limite de não europeus por jogo", "en": "No limit of non-EU players in a match"},
+   "what": {"pt": "Sem limite de não europeus por jogo nos países que têm um. O limite do elenco não muda.", "en": "No limit of non-EU players in a match in the nations that have one. The squad limit stays."},
+   "patch": [
+    {"files": "nation:den nation:eng nation:fra nation:ger nation:gre nation:nor nation:por nation:swe",
+     "set": {"squad.non_eu_named": null}},
+    {"files": "nation:spa",
+     "set": {"squad.non_eu_named": null, "variants": []}}
+   ]},
+  {"key": "foreign_mls",
+   "label": {"pt": "MLS sem limite de estrangeiros", "en": "MLS without a limit of foreigners"},
+   "what": {"pt": "Nos Estados Unidos, 50 estrangeiros no elenco e nenhum limite por jogo.", "en": "In the United States, 50 foreigners in the squad and no limit in a match."},
+   "patch": [
+    {"files": "nation:usa",
+     "set": {"squad.foreigners_squad": 50, "squad.foreigners_named": null}}
+   ]},
+  {"key": "foreign_poland",
+   "label": {"pt": "Polônia com 17 estrangeiros por jogo", "en": "Poland with 17 foreigners in a match"},
+   "what": {"pt": "Na Polônia, 50 estrangeiros no elenco e 17 por jogo.", "en": "In Poland, 50 foreigners in the squad and 17 in a match."},
+   "patch": [
+    {"files": "nation:pol",
+     "set": {"squad.foreigners_squad": 50, "squad.foreigners_named": 17}}
+   ]},
+  {"key": "foreign_portugal",
+   "label": {"pt": "Portugal sem limite de não europeus por jogo", "en": "Portugal without a limit of non-EU players in a match"},
+   "what": {"pt": "Sem limite de não europeus por jogo em Portugal.", "en": "No limit of non-EU players in a match in Portugal."},
+   "missing": {"pt": "os 50 estrangeiros na conferência da proposta", "en": "the 50 foreigners in the check of an offer"},
+   "patch": [
+    {"files": "nation:por",
+     "set": {"squad.non_eu_named": null}}
+   ]},
+  {"key": "rules_turkey",
+   "label": {"pt": "Turquia: banco de 9 e mais estrangeiros", "en": "Turkey: bench of 9 and more foreigners"},
+   "what": {"pt": "Na Turquia, 9 reservas nas três ligas e na copa, 14 estrangeiros no elenco e nenhuma regra de idade. Por jogo, 11 estrangeiros na Primeira Divisão e na copa, 5 na Segunda e nenhum na Segunda B.", "en": "In Turkey, 9 substitutes named in the three leagues and the cup, 14 foreigners in the squad and no age rule. In a match, 11 foreigners in the First Division and the cup, 5 in the Second and none in the Second B."},
+   "missing": {"pt": "os 10 estrangeiros fora da Primeira Divisão na conferência da proposta, e a proibição de estrangeiros só na Segunda B", "en": "the 10 foreigners outside the First Division in the check of an offer, and the ban on foreigners in the Second B alone"},
+   "patch": [
+    {"files": "tur_first tur_second tur_second_b tur_cup",
+     "set": {"rules.bench": 9}},
+    {"files": "nation:tur",
+     "set": {"squad.foreigners_squad": 14, "squad.foreigners_named": {"tur_first": 11, "tur_cup": 11, "tur_second_b": 0, "default": 5}, "squad.age_rule": null}}
+   ]},
+  {"key": "no_work_permits",
+   "label": {"pt": "Sem visto de trabalho no Reino Unido e na Irlanda", "en": "No work permits in the United Kingdom and Ireland"},
+   "what": {"pt": "Ninguém precisa de visto de trabalho na Inglaterra, na Escócia, no País de Gales, na Irlanda do Norte e na Irlanda.", "en": "Nobody needs a work permit in England, Scotland, Wales, Northern Ireland and Ireland."},
+   "patch": [
+    {"files": "nation:eng nation:ire nation:nir nation:sco nation:wel",
+     "set": {"transfers.work_permit": null}}
+   ]},
+  {"key": "loans_increase",
+   "label": {"pt": "Mais empréstimos", "en": "More loans"},
+   "what": {"pt": "Na Inglaterra, 9 empréstimos por temporada e até 8 outros emprestados ao mesmo tempo. Na Irlanda, 9 por temporada. Na França e na Irlanda, o empréstimo pode acabar a qualquer hora. Na Escócia, vai até o fim da temporada em qualquer idade.", "en": "In England, 9 loans in a season and up to 8 others on loan at a time. In Ireland, 9 in a season. In France and Ireland a loan may end at any time. In Scotland it lasts until the end of the season at any age."},
+   "patch": [
+    {"files": "nation:eng",
+     "set": {"transfers.loans.per_season": 9, "transfers.loans.max_other_on_loan": 8}},
+    {"files": "nation:ire",
+     "set": {"transfers.loans.per_season": 9, "transfers.loan_end": "any_time"}},
+    {"files": "nation:fra",
+     "set": {"transfers.loan_end": "any_time"}},
+    {"files": "nation:sco",
+     "set": {"transfers.loan_period.under_age": 100}}
+   ]},
+  {"key": "loans_update",
+   "label": {"pt": "Empréstimos mais longos e mais livres", "en": "Longer and freer loans"},
+   "what": {"pt": "Na Inglaterra, até 8 outros emprestados ao mesmo tempo e o empréstimo longo em qualquer idade. Na França e na Irlanda, o empréstimo pode acabar a qualquer hora. Na Escócia, vai até o fim da temporada em qualquer idade.", "en": "In England, up to 8 others on loan at a time and the long loan at any age. In France and Ireland a loan may end at any time. In Scotland it lasts until the end of the season at any age."},
+   "patch": [
+    {"files": "nation:eng",
+     "set": {"transfers.loans.max_other_on_loan": 8, "transfers.loan_period.under_age": 100}},
+    {"files": "nation:fra nation:ire",
+     "set": {"transfers.loan_end": "any_time"}},
+    {"files": "nation:sco",
+     "set": {"transfers.loan_period.under_age": 100}}
+   ]},
+  {"key": "loans_no_4_month_limit",
+   "label": {"pt": "Empréstimos até o fim da temporada", "en": "Loans until the end of the season"},
+   "what": {"pt": "Na Inglaterra e na Escócia, o empréstimo vai sempre até o fim da temporada, em qualquer idade.", "en": "In England and Scotland a loan always lasts until the end of the season, at any age."},
+   "patch": [
+    {"files": "nation:eng",
+     "set": {"transfers.loan_period": "next_month_to_season_end"}},
+    {"files": "nation:sco",
+     "set": {"transfers.loan_period.under_age": 100}}
+   ]},
+  {"key": "loans_same_division",
+   "label": {"pt": "Empréstimos entre clubes da primeira divisão", "en": "Loans between first division clubs"},
+   "what": {"pt": "Clubes da primeira divisão da Inglaterra, e os da Escócia, podem emprestar entre si.", "en": "Clubs of the English Premier Division, and those of the Scottish one, may lend to each other."},
+   "patch": [
+    {"files": "nation:eng nation:sco",
+     "set": {"transfers.loans.same_division": true}}
+   ]},
+  {"key": "fitness_fiestita",
+   "label": {"pt": "Temporada mais longa para o preparo físico", "en": "A longer season for fitness"},
+   "what": {"pt": "A temporada de 18 países começa mais cedo (em geral em 24 de junho) e acaba perto de 1º de junho. O jogo usa estas datas no preparo físico.", "en": "The season of 18 nations starts earlier (24 June in most) and ends near 1 June. The game uses these dates for fitness."},
+   "patch": [
+    {"files": "nation:arg",
+     "set": {"season.start": "01/08", "season.end": "01/07"}},
+    {"files": "nation:bel nation:hol nation:ita nation:por",
+     "set": {"season.start": "24/06"}},
+    {"files": "nation:cro",
+     "set": {"season.start": "25/06", "season.end": "01/06"}},
+    {"files": "nation:den nation:eng nation:ire nation:sco",
+     "set": {"season.start": "24/06", "season.end": "01/06"}},
+    {"files": "nation:fin nation:nor nation:swe",
+     "set": {"season.start": "25/01", "season.end": "24/12"}},
+    {"files": "nation:ger",
+     "set": {"season.start": "24/06", "season.end": "06/06"}},
+    {"files": "nation:gre nation:tur",
+     "set": {"season.start": "24/06", "season.end": "31/05"}},
+    {"files": "nation:nir",
+     "set": {"season.start": "24/06", "season.end": "05/06"}},
+    {"files": "nation:spa",
+     "set": {"season.start": "24/06", "season.end": "08/06"}}
+   ]},
+  {"key": "conference_two_up",
+   "label": {"pt": "Dois sobem da Conference", "en": "Two go up from the Conference"},
+   "what": {"pt": "Dois clubes sobem da Conference e dois caem da Terceira Divisão. A Conference passa a usar números fixos. Precisa das divisões de baixo da Inglaterra na carreira.", "en": "Two clubs go up from the Conference and two go down from the Third Division. The Conference gets squad numbers. It needs England's lower divisions in the career."},
+   "patch": [
+    {"files": "eng_conf",
+     "set": {"rules.promotion.direct": 2, "rules.fixed_numbers": 2}},
+    {"files": "eng_third",
+     "set": {"rules.promotion.relegated": 2}}
+   ]},
+  {"key": "comp_polish_cup_one_leg",
+   "label": {"pt": "Copa da Polônia em jogo único", "en": "Polish Cup in one leg"},
+   "what": {"pt": "A Copa da Polônia em jogo único das oitavas até a final.", "en": "The Polish Cup in one leg from the round of 16 to the final."},
+   "patch": [
+    {"files": "pol_cup",
+     "set": {"stages.0.rounds.3.bits.1": 3, "stages.0.rounds.3.pairing.1": 1, "stages.0.rounds.3.pairing.2": 0, "stages.0.rounds.4.bits.1": 3, "stages.0.rounds.4.pairing.1": 1, "stages.0.rounds.4.pairing.2": 0, "stages.0.rounds.5.bits.1": 3, "stages.0.rounds.5.pairing.1": 1, "stages.0.rounds.5.pairing.2": 0, "stages.0.rounds.6.bits.1": 3, "stages.0.rounds.6.pairing.1": 1, "stages.0.rounds.6.pairing.2": 0}}
+   ]},
+  {"key": "transfer_windows",
+   "label": {"pt": "Janelas de transferência atuais", "en": "Present transfer windows"},
+   "what": {"pt": "Janelas novas em 27 países, quase sempre de 1º de julho a 1º de setembro e de 1º de janeiro a 1º de fevereiro. A Dinamarca e a Suécia, que não têm janela no original, ganham duas. Com elas saem os limites de contratações da Alemanha e da Bélgica e a contratação tardia da Noruega, o Brasil passa a 50 estrangeiros no elenco, e a Suécia, a 2 não europeus por jogo e empréstimo só na janela.", "en": "New windows in 27 nations, mostly from 1 July to 1 September and from 1 January to 1 February. Denmark and Sweden, which have none in the original, get two. With them, the limits on signings of Germany and Belgium and Norway's late signing go out, Brazil gets 50 foreigners in the squad, and Sweden 2 non-EU players in a match and loans only in a window."},
+   "missing": {"pt": "os prazos da lista europeia; na Argentina, a proposta sem limite na segunda janela; na Noruega e na Suécia, o jogo liberado para o emprestado que o contrato impede de jogar", "en": "the deadlines of the European list; in Argentina, the offer without a limit in the second window; in Norway and Sweden, the match open to the player on loan whose contract keeps him out"},
+   "patch": [
+    {"files": "nation:arg",
+     "set": {"transfers.windows": [{"open": "19/06", "open_moves_to": null, "close": "10/09", "close_moves_to": null}, {"open": "25/01", "open_moves_to": null, "close": "24/02", "close_moves_to": null}]}},
+    {"files": "nation:aus",
+     "set": {"transfers.windows": [{"open": "28/07", "open_moves_to": null, "close": "19/10", "close_moves_to": null}, {"open": "04/01", "open_moves_to": null, "close": "01/02", "close_moves_to": null}]}},
+    {"files": "nation:eng nation:gre nation:hol nation:nir nation:por nation:sco nation:spa nation:tur nation:wel",
+     "set": {"transfers.windows": [{"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null}, {"open": "01/01", "open_moves_to": null, "close": "01/02", "close_moves_to": null}]}},
+    {"files": "nation:bra",
+     "set": {"transfers.windows": [{"open": "28/01", "open_moves_to": null, "close": "20/04", "close_moves_to": null}, {"open": "20/06", "open_moves_to": null, "close": "19/07", "close_moves_to": null}], "squad.foreigners_squad": 50}},
+    {"files": "nation:cro",
+     "set": {"transfers.windows": [{"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null}, {"open": "18/01", "open_moves_to": null, "close": "15/02", "close_moves_to": null}]}},
+    {"files": "nation:den",
+     "set": {"transfers.windows": [{"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null}, {"open": "01/01", "open_moves_to": null, "close": "01/02", "close_moves_to": null}], "transfers.loan_period": "month_plus_3_clamped", "squad.non_eu_named": null}},
+    {"files": "nation:fin",
+     "set": {"transfers.windows": [{"open": "12/02", "open_moves_to": null, "close": "05/05", "close_moves_to": null}, {"open": "05/08", "open_moves_to": null, "close": "02/09", "close_moves_to": null}]}},
+    {"files": "nation:fra",
+     "set": {"transfers.windows": [{"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null}, {"open": "01/09", "open_moves_to": null, "close": "31/12", "close_moves_to": null}, {"open": "01/01", "open_moves_to": null, "close": "01/02", "close_moves_to": null}]}},
+    {"files": "nation:bel nation:ger",
+     "set": {"transfers.windows": [{"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null}, {"open": "01/01", "open_moves_to": null, "close": "01/02", "close_moves_to": null}], "transfers.signing_limits": null}},
+    {"files": "nation:ire",
+     "set": {"transfers.windows": [{"open": "01/12", "open_moves_to": null, "close": "22/02", "close_moves_to": null}, {"open": "01/07", "open_moves_to": null, "close": "31/07", "close_moves_to": null}]}},
+    {"files": "nation:ita",
+     "set": {"transfers.windows": [{"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null}, {"open": "01/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}, {"open": "01/07", "open_moves_to": null, "close": "31/03", "close_moves_to": null}]}},
+    {"files": "nation:jap",
+     "set": {"transfers.windows": [{"open": "09/01", "open_moves_to": null, "close": "01/04", "close_moves_to": null}, {"open": "27/06", "open_moves_to": null, "close": "27/07", "close_moves_to": null}]}},
+    {"files": "nation:kor",
+     "set": {"transfers.windows": [{"open": "05/01", "open_moves_to": null, "close": "28/03", "close_moves_to": null}, {"open": "30/06", "open_moves_to": null, "close": "29/07", "close_moves_to": null}]}},
+    {"files": "nation:nor",
+     "set": {"transfers.windows": [{"open": "08/01", "open_moves_to": null, "close": "31/03", "close_moves_to": null}, {"open": "22/07", "open_moves_to": null, "close": "18/08", "close_moves_to": null}], "squad.late_signing": null, "squad.contract_type_5_plays": true}},
+    {"files": "nation:pol",
+     "set": {"transfers.windows": [{"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null}, {"open": "01/02", "open_moves_to": null, "close": "01/03", "close_moves_to": null}]}},
+    {"files": "nation:rus",
+     "set": {"transfers.windows": [{"open": "09/06", "open_moves_to": null, "close": "01/09", "close_moves_to": null}, {"open": "27/01", "open_moves_to": null, "close": "26/02", "close_moves_to": null}]}},
+    {"files": "nation:swe",
+     "set": {"transfers.windows": [{"open": "08/01", "open_moves_to": null, "close": "31/03", "close_moves_to": null}, {"open": "22/07", "open_moves_to": null, "close": "18/08", "close_moves_to": null}], "transfers.loans": {"mode": "window_only", "refusal": 9}, "squad.non_eu_named": 2}},
+    {"files": "nation:usa",
+     "set": {"transfers.windows": [{"open": "18/02", "open_moves_to": null, "close": "11/05", "close_moves_to": null}, {"open": "04/07", "open_moves_to": null, "close": "03/08", "close_moves_to": null}]}}
+   ]},
+  {"key": "comp_wales",
+   "label": {"pt": "País de Gales: menos dinheiro e sem a Premier Cup", "en": "Wales: less money and no Premier Cup"},
+   "what": {"pt": "No País de Gales, cota de 2.500 por posição, janela a partir de 2 de maio e nada de Welsh Premier Cup. O limite passa a ser de 3 não europeus por jogo lá, na Finlândia, na Holanda, na Irlanda e na Irlanda do Norte.", "en": "In Wales, a prize of 2,500 a place, the window from 2 May and no Welsh Premier Cup. The limit becomes 3 non-EU players in a match there, in Finland, Holland, Ireland and Northern Ireland."},
+   "missing": {"pt": "os 3 rebaixados, a troca deles com as divisões de baixo, os 50.000 da TV e a escolha dos clubes da Copa do País de Gales", "en": "the 3 clubs that go down, their exchange with the divisions below, the 50,000 of TV and the choice of the clubs of the Welsh Cup"},
+   "inactive": ["wel_prm_cup"],
+   "patch": [
+    {"files": "wel_first",
+     "set": {"table.prize_share": 2500}},
+    {"files": "nation:wel",
+     "set": {"transfers.windows.0.open": "02/05", "squad.non_eu_named": 3}},
+    {"files": "nation:fin nation:hol nation:ire nation:nir",
+     "set": {"squad.non_eu_named": 3}}
+   ]},
+  {"key": "no_basque_rule",
+   "label": {"pt": "Sem clubes só de bascos", "en": "No clubs only for Basques"},
+   "what": {"pt": "Os 23 clubes bascos contratam quem quiserem. A Real Sociedad continua sem contratar espanhóis que não sejam bascos.", "en": "The 23 Basque clubs sign whom they like. Real Sociedad still sign no Spaniard who is not a Basque."},
+   "patch": [
+    {"files": "nation:spa",
+     "set": {"squad.clubs_sign_only": [{"clubs": [{"name": "Real Sociedad C.F."}, {"name": "Real Sociedad C.F. B"}], "nations": [{"db": "Pays Basque"}], "applies_to": "nationals"}]}}
+   ]},
+  {"key": "basque_not_foreign",
+   "label": {"pt": "O basco não é estrangeiro na Espanha", "en": "A Basque is no foreigner in Spain"},
+   "what": {"pt": "O jogador basco, pela primeira ou pela segunda nacionalidade, não conta como estrangeiro nos clubes espanhóis.", "en": "A Basque player, by the first nationality or the second, does not count as a foreigner in the Spanish clubs."},
+   "patch": [
+    {"files": "nation:spa",
+     "set": {"squad.not_foreign": [{"db": "Pays Basque"}]}}
+   ]},
+  {"key": "january_champions",
+   "label": {"pt": "Contratados de janeiro na Liga dos Campeões", "en": "January signings in the Champions League"},
+   "what": {"pt": "Na Liga dos Campeões joga qualquer jogador do clube, também quem chegou em janeiro ou já jogou uma copa europeia por outro. As outras copas europeias continuam com a lista de inscritos.", "en": "Every player of a club plays in the Champions League, the ones who came in January and the ones who played a European cup for another club too. The other European cups keep the list of registered players."},
+   "patch": [
+    {"files": "world",
+     "set": {"registration.european.january_signings": true}}
+   ]}
+]

@@ -1,0 +1,110 @@
+use super::*;
+
+/// Builds the Russian awards (`nation_awards_construct` with `RUSSIA_AWARDS`): the saved awards with a file, else
+/// `RussiaAwards::init_awards(file)`. Returns this.
+/// Original: `RussiaAwards::RussiaAwards` (0x7ec210, russia_awards.cpp, thiscall, ret 4).
+pub(crate) unsafe extern "thiscall" fn russia_awards_construct(this: u32, file: u32) -> u32 {
+    nation_awards_construct(this, &RUSSIA_AWARDS, file, core::mem::transmute(FN_RUSSIA_AWARDS_INIT as usize))
+}
+
+/// Builds the seven Russian awards (`nation_awards_build`, the error box at line 0x69): the Russian player of the year
+/// (national and world reputations 4000/2000, no competition, kind 0); then, for the Premier Division and the First
+/// Division, the team of the week and the team of the year (team awards, 0/0, span 0, formation mode 3) and the player
+/// of the month (a month award from April to November of the current year, 4000/2000 and 1000/500).
+/// Original: `RussiaAwards::init_awards` (0x7ec2a0, russia_awards.cpp, thiscall, ret 4).
+pub(crate) unsafe extern "thiscall" fn russia_awards_init(this: u32, file: u32) {
+    let y = read_u16(G_CURRENT_DATE_YEAR) as u32;
+    let n = read_u32(this + nation_awards_fields::NATION_ID);
+    let f = file as u32;
+    let k = |key: u32| read_u32(key);
+    let (prem, first) = (k(KEY_CLUB_COMP_RUSSIAN_PREMIER_DIVISION), k(KEY_CLUB_COMP_RUSSIAN_FIRST_DIVISION));
+    let team = |i: u32, key: u32, comp: u32| AwardSpec::Team([n, i, k(key), 0, 0, comp, 0, 3, f, 1]);
+    let month = |i: u32, key: u32, national: u32, world: u32, comp: u32| AwardSpec::Month([n, i, k(key), national, world, comp, 3, y, 0xa, y, f, 1]);
+    let specs = [
+        AwardSpec::Year([n, 0, k(KEY_STAFF_COMP_RUSSIAN_PLAYER_OF_THE_YEAR), 4000, 2000, u32::MAX, 0, 0, 0, f, 1]),
+        team(1, KEY_STAFF_COMP_RUSSIAN_PREMIER_DIVISION_TEAM_OF_THE_WEE, prem),
+        team(2, KEY_STAFF_COMP_RUSSIAN_PREMIER_DIVISION_TEAM_OF_THE_YEA, prem),
+        month(3, KEY_STAFF_COMP_RUSSIAN_PREMIER_DIVISION_PLAYER_OF_THE_M, 4000, 2000, prem),
+        team(4, KEY_STAFF_COMP_RUSSIAN_FIRST_DIVISION_TEAM_OF_THE_WEEK, first),
+        team(5, KEY_STAFF_COMP_RUSSIAN_FIRST_DIVISION_TEAM_OF_THE_YEAR, first),
+        month(6, KEY_STAFF_COMP_RUSSIAN_FIRST_DIVISION_PLAYER_OF_THE_MON, 1000, 500, first),
+    ];
+    covered!("sx04c_12 russian awards built");
+    nation_awards_build(this, &specs, RUSSIA_AWARDS_CPP, 0x69);
+}
+
+/// The Russian awards' day: on 30 November (`awards_day_is`), the Russian player of the year from the year ratings'
+/// top three (`award_top_three_from_ratings`: Russian players, mode 0x11) and the teams of the season of the Premier
+/// Division and the First Division; then, every day, the base daily update (the month awards are never moved on).
+/// Original: `RussiaAwards::daily_update` (0x7ec600, russia_awards.cpp, thiscall, ret 4).
+pub(crate) unsafe extern "thiscall" fn russia_awards_daily_update(this: u32, today: u32) {
+    // Packs: Saturn v8 "Russian awards date sync" (the folder only): Date(19, 4, year, 5), the weekday 5 from 19 May,
+    // not 30 November (its text says November; its bytes give May).
+    let (day, month, weekday) = if opt_packs::pack_on(opt_packs::S8) { (0x13, 4, 5) } else { (0x1e, 0xa, u32::MAX) };
+    if is_date_today(make_date_dword(day, month, read_u16(today + cm_date::YEAR) as u32, weekday), today) {
+        covered!("sx04c_12 russian awards day");
+        award_top_three_from_ratings(this, today, nation_award(this, 0), [-1, -1, -1, read_i32(KEY_NATION_RUSSIA), -1, 0, 0x11]);
+        award_team_of_season(this, KEY_CLUB_COMP_RUSSIAN_PREMIER_DIVISION, nation_award(this, 2));
+        award_team_of_season(this, KEY_CLUB_COMP_RUSSIAN_FIRST_DIVISION, nation_award(this, 5));
+    }
+    nation_awards_base_daily_update(this, today);
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_russia_awards_construct(this: u32, file: u32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32) -> u32>(IDX_RUSSIA_AWARDS_CONSTRUCT as u32)(this, file);
+    compare_nation_awards_built(r, this, file, &RUSSIA_AWARDS, 7, "russia_awards_construct")
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_russia_awards_init(this: u32, file: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_RUSSIA_AWARDS_INIT as u32);
+    compare_nation_awards_init(this, || o(this, file), "russia_awards_init");
+}
+
+/// Comparer for `russia_awards_daily_update`: the awards cannot be given twice; only the original runs.
+pub(crate) unsafe extern "thiscall" fn compare_russia_awards_daily_update(this: u32, today: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_RUSSIA_AWARDS_DAILY_UPDATE as u32)(this, today)
+}
+
+/// "E:\dev\CM3\cm3 00-01\cm3\code\award\russia_awards.cpp" (the error box).
+pub(crate) const RUSSIA_AWARDS_CPP: u32 = 0xa7ad00;
+
+/// `RussiaAwards::init_awards(file)` (0x7ec2a0, thiscall, ret 4), through its hook.
+pub(crate) const FN_RUSSIA_AWARDS_INIT: u32 = 0x7ec2a0;
+
+/// The Russian awards' class: the vtable 0x96f32c, Russia (`KEY_NATION_RUSSIA`), nation id 0x1b, type 1, no month
+/// ratings (so `RussiaAwards::on_month_change` never runs: defect of the original, the two players of the month are
+/// never given).
+pub(crate) const RUSSIA_AWARDS: NationAwardsClass = NationAwardsClass { vtable: 0x96f32c, nation_key: Some(KEY_NATION_RUSSIA), nation_id: 0x1b, kind: 1, month_ratings: None };
+
+/// Builds the team of the week of a team award of Russia: only for the Premier and First Division teams of the week (awards 1 and 4) (`RUSSIA_TEAMS_OF_THE_WEEK`).
+/// Original: `RussiaAwards::update_team_of_the_week` (0x7ec6a0, russia_awards.cpp, thiscall, ret 4).
+pub(crate) unsafe extern "thiscall" fn russia_awards_team_of_the_week(this: u32, award: u32) {
+    nation_awards_team_of_the_week_of(this, award, &RUSSIA_TEAMS_OF_THE_WEEK);
+}
+
+pub(crate) unsafe extern "thiscall" fn compare_russia_awards_team_of_the_week(this: u32, award: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_RUSSIA_AWARDS_TEAM_OF_THE_WEEK as u32);
+    compare_team_of_the_week_of(this, award, &RUSSIA_TEAMS_OF_THE_WEEK, || o(this, award), "russia_awards_team_of_the_week");
+}
+
+/// The team awards of Russia: the Premier and First Division teams of the week (awards 1 and 4).
+pub(crate) const RUSSIA_TEAMS_OF_THE_WEEK: [u32; 2] = [1, 4];
+
+/// The Russian month: except when the month ratings cover June (month 5), the player of the month of the Premier
+/// Division (award 3) and of the First Division (award 6), each the best of the month ratings in its division with no
+/// age limit (`award_month_best_player`). Never runs in the game: the Russian awards have no month ratings, so the base
+/// daily update never calls it (defect of the original).
+/// Original: `RussiaAwards::on_month_change` (0x7ec6c0, russia_awards.cpp, thiscall).
+pub(crate) unsafe extern "thiscall" fn russia_awards_on_month_change(this: u32) {
+    if read_u8(read_usize(this + nation_awards_fields::MONTH_RATINGS) + month_ratings_fields::MONTH) == 5 {
+        return;
+    }
+    covered!("sx04c_13 russian players of the month");
+    award_month_best_player(this, nation_award(this, 3), KEY_CLUB_COMP_RUSSIAN_PREMIER_DIVISION, -1);
+    award_month_best_player(this, nation_award(this, 6), KEY_CLUB_COMP_RUSSIAN_FIRST_DIVISION, -1);
+}
+
+/// Comparer for `russia_awards_on_month_change`: the awards cannot be given twice; only the original runs.
+pub(crate) unsafe extern "thiscall" fn compare_russia_awards_on_month_change(this: u32) {
+    original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_RUSSIA_AWARDS_ON_MONTH_CHANGE as u32)(this)
+}

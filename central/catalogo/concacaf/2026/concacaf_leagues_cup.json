@@ -1,0 +1,235 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "concacaf_leagues_cup",
+ "source": "CONCACAF, 2026",
+ "engine": "data",
+ "about": {
+  "pt": "A copa das duas grandes ligas da América do Norte, em agosto: os 18 clubes do México e 18 da MLS, os que foram ao mata-mata do ano anterior. Na primeira fase cada um faz três jogos, todos contra a outra liga, e há uma tabela para cada liga. Não há empate: depois dos 90 minutos vêm os pênaltis, que valem dois pontos a quem vence e um a quem perde. Passam os quatro primeiros de cada tabela, e as quartas são sempre um mexicano contra um da MLS, o 1º de um lado contra o 4º do outro. Dali em diante é jogo único, com pênaltis no empate. Os três primeiros vão à Copa dos Campeões da CONCACAF, e o campeão entra lá nas oitavas.",
+  "en": "The cup of the two big leagues of North America, in August: the 18 clubs of Mexico and 18 of the MLS, the ones that reached the play-offs of the year before. In the first phase each plays three matches, all against the other league, and each league has its table. No match is drawn: after 90 minutes come penalties, worth two points to the winner and one to the loser. The first four of each table go through, and every quarter-final is a Mexican club against one of the MLS, the first of one side against the fourth of the other. From then on it is one match, with penalties when level. The first three go to the CONCACAF Champions Cup, and the winner enters it in the round of 16.",
+  "model": "conferences",
+  "regulation": "Leagues Cup 2026",
+  "prize_real": {
+   "pt": "Os valores de 2026 não foram achados; em 2023 a imprensa falou em 40 milhões de dólares no total e 2 milhões ao campeão.",
+   "en": "The 2026 amounts were not found; in 2023 the press spoke of 40 million dollars in total and 2 million to the champion."
+  },
+  "not_as_real": [
+   {
+    "pt": "Os três adversários são sorteados na outra liga, um de cada faixa da tabela dela; no regulamento saem também da mesma região.",
+    "en": "The three opponents are drawn from the other league, one from each band of its table; in the regulations they also come from the same region."
+   },
+   {
+    "pt": "Cada clube tem um ou dois jogos em casa, também os mexicanos; na realidade quase tudo é nos Estados Unidos e no Canadá.",
+    "en": "Each club has one or two home matches, the Mexican clubs too; in reality almost all are played in the United States and Canada."
+   },
+   {
+    "pt": "Das quartas em diante o clube da MLS recebe o mexicano; no regulamento, o campeão e os mais bem colocados do México também podem receber, até a semifinal.",
+    "en": "From the quarter-finals on, the MLS club hosts the Mexican one; in the regulations, the champion and the best-placed Mexican clubs can also host, up to the semi-final."
+   },
+   {
+    "pt": "No desempate pelos cartões, o vermelho por dois amarelos pesa 4 pontos, como o direto, e não 3.",
+    "en": "In the cards tie-breaker, a red card for two yellows counts 4 points, like a straight red, and not 3."
+   },
+   {
+    "pt": "O México não tem liga no jogo: os clubes dele são os 18 de maior reputação. Numa base com menos de 18 clubes na MLS, completam os das outras ligas do país.",
+    "en": "Mexico has no league in the game: its clubs are the 18 with the highest reputation. In a database with fewer than 18 MLS clubs, the gaps are filled with clubs from the country's other leagues."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."}
+  ]
+ },
+ "identity": {"db": "Leagues Cup", "confederation": "concacaf", "roles": [], "tier": 2},
+ "class": {"type": "group_cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 15, "stages": 6},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "one_per_match",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "match_category": 7, "bench": 9, "subs": 5, "word_ab": 1, "points_shootout": 2},
+ "table": {"clubs": 36, "prize_fund": 0, "show": {"groups": "one"}},
+ "dates": {"setup": "10/07", "start": "04/08", "end": "06/09"},
+ "entrants": [
+  {"from": "usa_mls", "last_season": true, "positions": "1..3", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 36},
+  {"from": "usa_mls", "last_season": true, "positions": "1..3", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 30},
+  {"from": "usa_mls", "last_season": true, "positions": "1..3", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 24},
+  {"from": "usa_mls", "last_season": true, "positions": "1..3", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 18},
+  {"from": "usa_mls", "last_season": true, "positions": "1..3", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 12},
+  {"from": "usa_mls", "last_season": true, "positions": "1..3", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 6},
+  {"from": "usa_mls", "last_season": true, "positions": "4..6", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 34},
+  {"from": "usa_mls", "last_season": true, "positions": "4..6", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 28},
+  {"from": "usa_mls", "last_season": true, "positions": "4..6", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 22},
+  {"from": "usa_mls", "last_season": true, "positions": "4..6", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 16},
+  {"from": "usa_mls", "last_season": true, "positions": "4..6", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 10},
+  {"from": "usa_mls", "last_season": true, "positions": "4..6", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 4},
+  {"from": "usa_mls", "last_season": true, "positions": "7..9", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 32},
+  {"from": "usa_mls", "last_season": true, "positions": "7..9", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 26},
+  {"from": "usa_mls", "last_season": true, "positions": "7..9", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 20},
+  {"from": "usa_mls", "last_season": true, "positions": "7..9", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 14},
+  {"from": "usa_mls", "last_season": true, "positions": "7..9", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 8},
+  {"from": "usa_mls", "last_season": true, "positions": "7..9", "order": "drawn", "repeat": "next_in_table", "count": 1, "class": 2},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 2, "count": 1, "class": 35},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 29},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 23},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 17},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "count": 1, "class": 11},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "count": 1, "class": 5},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 2, "count": 1, "class": 33},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 27},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 21},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 15},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "count": 1, "class": 9},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "count": 1, "class": 3},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 2, "count": 1, "class": 31},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 25},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 19},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": 1, "count": 1, "class": 13},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "count": 1, "class": 7},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "count": 1, "class": 1}
+ ],
+ "deal": [{"sort": "class"}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 36,
+   "legs": 1,
+   "opponents": {"groups": 2, "matrix": [[0, 3], [3, 0]]},
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "wins", "goals_for", "goals_against", {"by": "fewest_cards", "yellow": 1, "red": 4}, "lots"],
+   "qualify": 8,
+   "bits": 8,
+   "match_category": 7,
+   "rounds": [
+    {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "08/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": []},
+    {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "count": 2,
+   "size": 18,
+   "display_only": 1,
+   "places": {"direct": 4},
+   "bits": 8,
+   "labels": {"stage": {"pt": "Primeira fase", "en": "Phase One"}, "gender": "f", "groups": ["MLS", "Liga MX"]}
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "importance": 15,
+   "tree": true,
+   "sides": ["group:1:4", "group:2:1", "group:1:2", "group:2:3", "group:1:1", "group:2:4", "group:1:3", "group:2:2"],
+   "rounds": [
+    {
+     "draw": {"date": "14/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 513, 0],
+     "match_category": 8,
+     "wipe_bookings": true,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "importance": 16,
+   "tree": true,
+   "sides": [
+    {"first_of": ["group:1:2", "group:1:4", "group:2:1", "group:2:3"], "without": ["stage:2:5", "stage:2:6"]},
+    {"first_of": ["stage:2:1", "stage:2:2"]},
+    {"first_of": ["group:1:1", "group:1:3", "group:2:2", "group:2:4"], "without": ["stage:2:7", "stage:2:8"]},
+    {"first_of": ["stage:2:3", "stage:2:4"]}
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 513, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 60000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 3,
+   "importance": 14,
+   "tree": true,
+   "sides": [
+    {
+     "first_of": ["group:1:1", "group:1:2", "group:1:3", "group:1:4", "group:2:1", "group:2:2", "group:2:3", "group:2:4"],
+     "without": ["stage:2:5", "stage:2:6", "stage:2:7", "stage:2:8", "stage:3:1", "stage:3:2"]
+    },
+    {"first_of": ["stage:3:3", "stage:3:4"]}
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 310,
+     "bits": [0, 513, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 3,
+   "importance": 18,
+   "tree": true,
+   "sides": [
+    {
+     "first_of": ["group:1:1", "group:1:2", "group:1:3", "group:1:4", "group:2:1", "group:2:2", "group:2:3", "group:2:4"],
+     "without": ["stage:2:5", "stage:2:6", "stage:2:7", "stage:2:8", "stage:3:3", "stage:3:4"]
+    },
+    {"first_of": ["stage:3:1", "stage:3:2"]}
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/09", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 160000, 80000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "Leagues Cup", "short_name": "Leagues Cup", "gender": "f", "abbreviation": "LGC", "reputation": 9}
+}

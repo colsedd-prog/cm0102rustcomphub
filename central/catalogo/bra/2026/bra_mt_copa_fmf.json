@@ -1,0 +1,137 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_mt_copa_fmf",
+ "label": "Copa FMF",
+ "about": {
+  "pt": "Copa do segundo semestre para os clubes de Mato Grosso, que voltou em 2026. São nove clubes em dois grupos, um de cinco e um de quatro, em turno e returno. Os dois primeiros de cada grupo vão às semifinais, em ida e volta, o 1º de um contra o 2º do outro. A final é um jogo só, na Arena Pantanal, em Cuiabá, e a igualdade vai aos pênaltis. Cada clube tem de relacionar ao menos cinco jogadores de até 23 anos por jogo. O campeão ganha vaga na Copa do Brasil.",
+  "en": "A cup of the second half of the year for the clubs of Mato Grosso, back in 2026. There are nine clubs in two groups, one of five and one of four, home and away. The first two of each group go to the semi-finals, over two legs, the 1st of one against the 2nd of the other. The final is one match, at the Arena Pantanal in Cuiabá, and a level tie goes to penalties. Each club has to name at least five players of 23 or younger for a match. The winner gets a place in the Copa do Brasil.",
+  "model": "cup_with_groups",
+  "regulation": {
+   "pt": "Regulamento da Copa FMF 2026 (FMF, Mato Grosso), arts. 11 a 53",
+   "en": "Regulamento da Copa FMF 2026 (FMF, Mato Grosso), arts. 11 to 53"
+  },
+  "not_as_real": [
+   {
+    "pt": "Quem quer se inscreve, até quem está na Série B do Brasil; aqui entram os nove de maior reputação do estado fora das Séries A e B.",
+    "en": "Anyone who wants can enter, even clubs in Brazil's Série B; here the nine highest-reputation clubs of the state outside Séries A and B take part."
+   },
+   {
+    "pt": "O jogo só aplica um limite por jogo: vale o da idade, e o de estrangeiros não.",
+    "en": "The game only applies one limit per match: the age one applies, and the foreign-player one does not."
+   },
+   {"pt": "Não achei as datas de 2026: aqui a copa vai de agosto a outubro.", "en": "I did not find the 2026 dates: here the cup runs from August to October."},
+   {
+    "pt": "A partir de 2027 ela passa a ter 16 clubes, os dez da primeira divisão e os seis melhores da segunda; o formato ainda não saiu.",
+    "en": "From 2027 it will have 16 clubs, the ten of the top division and the six best of the second; the format has not been released yet."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {"pt": "A copa não paga prêmio aqui: não achei nenhum valor.", "en": "The cup pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Copa FMF",
+  "db_aliases": ["Copa Federação Mato-Grossense de Futebol", "Copa Mato Grosso", "Copa Governador de Mato Grosso", "Brazilian Copa FMF"],
+  "nation": "bra",
+  "roles": []
+ },
+ "new_competition": {"name": "Copa FMF", "short_name": "Copa FMF", "abbreviation": "CMT", "reputation": 4},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "needs": ["bra_mt_segunda"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 3},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "squad": {"age_rule": {"age": 23, "by": "year", "over": 15}},
+ "table": {"clubs": 9, "prize_fund": 0},
+ "dates": {"start": "01/08", "end": "24/10"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "entrants": [
+  {
+   "from": {"nation": "bra", "divisions": {"not": ["bra_nat_first", "bra_nat_second"]}},
+   "section": ["bra_mt_matogrossense", "bra_mt_segunda"],
+   "order": "reputation",
+   "count": 9
+  },
+  {"from": {"nation": "bra"}, "section": ["bra_mt_matogrossense", "bra_mt_segunda"], "order": "reputation", "fill_to": 9}
+ ],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 2}, {"pots": 2}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": [5, 4],
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["stage:0:2", "table:1", "table:2", "stage:0:1"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "05/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "venue": {
+      "stadium": "Arena Pantanal",
+      "aliases": ["Estádio Arena Pantanal", "Governador José Fragelli", "Estádio Governador José Fragelli"],
+      "town": "Cuiabá",
+      "capacity": 42968
+     },
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bel_super",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Belgian Super Cup",
+  "nation": "bel",
+  "roles": [
+   "nation.super_cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 5,
+  "discipline_name": "belgium_cup",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 7,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "05/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      8,
+      513,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "bel_first",
+   "winner": true,
+   "class": 1,
+   "from_year": 2001,
+   "until": 2001
+  },
+  {
+   "from": "bel_fa_cup",
+   "winner": true,
+   "in_front": true,
+   "class": 2,
+   "from_year": 2001,
+   "until": 2001
+  },
+  {
+   "if_same_club": {
+    "from": "bel_first",
+    "runner_up": true,
+    "in_front": true,
+    "class": 2
+   },
+   "from_year": 2001,
+   "until": 2001
+  },
+  {
+   "from": "bel_first",
+   "winner": true,
+   "class": 2
+  },
+  {
+   "from": "bel_fa_cup",
+   "winner": true,
+   "class": 1
+  },
+  {
+   "if_same_club": {
+    "from": "bel_first",
+    "runner_up": true,
+    "class": 1
+   }
+  }
+ ],
+ "exe": {
+  "vtable": "0x967aa8",
+  "id": "0x9cf6fc",
+  "key": "KEY_CLUB_COMP_BELGIAN_SUPER_CUP",
+  "constructor": "0x420ef0",
+  "routines": {
+   "select_teams": "0x4212f0",
+   "start_new_season": "0x421540",
+   "constructor": "0x420ef0",
+   "create_round_table": "0x4211b0",
+   "~BelSuper": "0x4210e0",
+   "scalar_deleting_destructor": "0x4210c0"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "in 2001 the two swap places, not classes"
+ },
+ "status": "complete"
+}

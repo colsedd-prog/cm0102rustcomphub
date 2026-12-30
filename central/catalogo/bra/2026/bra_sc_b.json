@@ -1,0 +1,181 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_sc_b",
+ "label": "Campeonato Catarinense Série B",
+ "about": {
+  "pt": "Segundo nível de Santa Catarina. Em 2026 dez clubes jogaram em turno e returno, em 18 rodadas, sem mata-mata: subiu só o campeão e caíram dois. De 2027 em diante são onze clubes em turno único, em 11 rodadas, com uma folga para cada um. Os oito primeiros fazem as quartas e as semifinais em ida e volta, e a final é em jogo único. Na igualdade passa o melhor colocado na primeira fase, sem pênaltis. Sobem dois, e cai só o 11º.",
+  "en": "The second level in Santa Catarina. In 2026 ten clubs met home and away, in 18 rounds, with no knockout: only the champion went up and two went down. From 2027 on there are eleven clubs, which meet once, in 11 rounds, each resting in one. The first eight play quarter-finals and semi-finals over two legs, and the final is a single match. A level tie goes to the better placed in the first stage, with no penalties. Two go up, and only the 11th goes down.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "REC Catarinense Série B 2026 (FCF), arts. 5 a 14; de 2027 em diante, o formato do conselho técnico de 25/11/2026",
+   "en": "REC of the 2026 Catarinense Série B (FCF), arts. 5 to 14; from 2027 on, the format of the technical council of 25/11/2026"
+  },
+  "not_as_real": [
+   {
+    "pt": "A notícia do formato de 2027 fala em dois acessos sem dizer quais: aqui sobem os dois finalistas.",
+    "en": "The report of the 2027 format speaks of two promotions without saying which: here the two finalists go up."
+   },
+   {
+    "pt": "Só o começo (26/05) e o fim (29/08) de 2027 foram divulgados: as outras datas são do jogo. O mando, também não divulgado, é do melhor colocado na volta e na final.",
+    "en": "Only the start (26/05) and the end (29/08) of 2027 were announced: the other dates are the game's. The home advantage, not announced either, is of the better placed in the second leg and in the final."
+   },
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.", "en": "The championship pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Santa Catarina Série B",
+  "db_aliases": ["Campeonato Catarinense Série B", "Catarinense Série B", "Brazilian Campeonato Catarinense Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Santa Catarina Série B", "short_name": "Santa Catarina Série B", "abbreviation": "SC2", "reputation": 5},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_reg_santa"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 12, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_reg_santa",
+  "league_below": "bra_sc_c"
+ },
+ "table": {"division": "bra_sc_b", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "21/04", "end": "25/07"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:8", "table:1", "table:5", "table:4", "table:7", "table:2", "table:6", "table:3"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "26/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "09/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "23/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 2048, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  }
+ ],
+ "variants": [
+  {"until": 2025, "rules": {"promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 1}}},
+  {
+   "from": 2027,
+   "dates": {"start": "24/05", "end": "30/08"},
+   "table": {"clubs": 11},
+   "rules": {"legs": 1, "promotion": {"direct": 0, "playoff_up": 8, "playoff_down": 0, "relegated": 1}},
+   "calendar": {
+    "rounds": [
+     {"date": "26/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "30/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "06/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "09/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "13/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "20/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "27/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "04/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "11/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "18/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "25/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {"0": {"made": true}, "1": {"made": true}, "2": {"made": true}}
+  }
+ ]
+}

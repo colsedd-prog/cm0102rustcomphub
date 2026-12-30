@@ -1,0 +1,106 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ban_first",
+ "engine": "data",
+ "identity": {"db": "Bangladesh Football League", "nation": "ban"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Treze clubes jogam entre si em ida e volta desde 18 de setembro de 2026 (53 jogos até 19 de dezembro). A data final não está fixada. Entraram os promovidos da segunda divisão (City Club e Dhaka Wanderers), além do Chattogram City, campeão da segunda divisão. Caem 2.",
+  "en": "Thirteen clubs play each other home and away from 18 September 2026 (53 matches played by 19 December). The end date is not set. The two promoted clubs from the second level (City Club and Dhaka Wanderers) joined, plus Chattogram City, the second-level champions.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os números não fecham com os da divisão de baixo (caem 2, sobem 3): aqui trocam de divisão 2.",
+    "en": "The numbers do not match those of the lower division (2 go down, 3 come up): here 2 change division."
+   },
+   {"pt": "O último dia não foi achado: aqui é 29/05.", "en": "The last day was not found: here it is 29/05."}
+  ]
+ },
+ "new_competition": {"name": "Bangladesh Football League", "short_name": "Football League", "abbreviation": "BFL", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "ban_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "ban_first",
+  "clubs": 13,
+  "prize_share": 1000,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [
+   {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+   {
+    "places": {"cup": "afc_champions_cup"},
+    "name": {"pt": "Liga dos Campeões da Ásia", "en": "AFC Champions League"},
+    "mark": {"pt": "LC", "en": "CL"},
+    "color": "blue"
+   },
+   {
+    "places": {"cup": "afc_cup_winners_cup"},
+    "name": {"pt": "Liga dos Campeões 2", "en": "Champions League Two"},
+    "mark": {"pt": "L2", "en": "CL2"},
+    "color": "orange"
+   },
+   {"places": {"cup": "afc_challenge_league"}, "name": "Challenge League", "mark": "CH", "color": "green"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "18/09", "end": "29/05"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {"ladder": ["ban_first", "ban_second", "ban_third", {"db": "A Lower Division"}], "feeder": {"picks": 6, "b_teams": "never"}}
+}

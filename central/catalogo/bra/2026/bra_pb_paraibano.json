@@ -1,0 +1,158 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_pb_paraibano",
+ "label": "Campeonato Paraibano",
+ "about": {
+  "pt": "Dez clubes se enfrentam uma vez, em nove rodadas, de janeiro a fevereiro. Os quatro primeiros vão às semifinais. Semifinais e final são em ida e volta, com o segundo jogo na casa do melhor colocado; de 2027 em diante a final é um jogo só, na casa da melhor campanha. A igualdade vai aos pênaltis, sem prorrogação. Os dois últimos caem para a segunda divisão.",
+  "en": "Ten clubs meet once, in nine rounds, from January to February. The first four go to the semi-finals. Semi-finals and final have two legs, the second at the ground of the better placed; from 2027 the final is a single match, at the ground of the better record. A level tie goes to penalties, with no extra time. The last two go down to the second division.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Campeonato Paraibano 2026 (FPF-PB); em 2027, o conselho técnico de 23/11/2026, pela A União e pelo Jornal da Paraíba",
+   "en": "Campeonato Paraibano 2026 (FPF-PB); in 2027, the technical council of 23/11/2026, by A União and Jornal da Paraíba"
+  },
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Nordeste do jogo original, que não existe na realidade, para os clubes da Paraíba.",
+    "en": "It takes the place of the original game's Campeonato do Nordeste, which does not exist in reality, for the clubs of Paraíba."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os sete paraibanos que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the seven Paraíba clubs it has play."
+   },
+   {
+    "pt": "O jogo de abertura vale também a Recopa Paraibana, que não está aqui.",
+    "en": "The opening match also counts for the Recopa Paraibana, which is not here."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Paraíba State Championship",
+  "db_aliases": ["Campeonato Paraibano", "Campeonato Paraibano Primeira Divisão", "Brazilian Campeonato Paraibano"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "bra_pb_segunda"
+ },
+ "table": {"division": "bra_pb_paraibano", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "18/01", "end": "21/03"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "09/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 6],
+     "prizes": [0, 50000, 25000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "Botafogo Futebol Clube (PB)", "Treze Futebol Clube", "Campinense Clube", "Auto Esporte Clube", "Souza Esporte Clube", "Atlético Cajazeirense de Desportos",
+    "Guarabira Esporte Clube"
+   ],
+   "if": {"not": {"from": {"nation": "bra"}, "section": "bra_pb_paraibano"}}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_pb_paraibano", "bra_pb_segunda", "bra_pb_terceira"]},
+ "records": {"qualified": [0, 130, 50]},
+ "new_competition": {"name": "Brazilian Paraíba State Championship", "short_name": "Paraíba State", "abbreviation": "PB1", "reputation": 7},
+ "variants": [
+  {
+   "from": 2027,
+   "stages": {
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "09/03", "year": 0, "weekday": "mon"},
+       "match": {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 150,
+       "bits": [16, 1, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 50000, 25000]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

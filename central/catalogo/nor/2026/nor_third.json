@@ -1,0 +1,117 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nor_third",
+ "label": "3. divisjon",
+ "about": {
+  "pt": "Oitenta e quatro clubes em seis grupos de catorze, por região, jogam em casa e fora: 26 rodadas, de abril ao fim de outubro. O primeiro de cada grupo sobe para a 2. divisjon e os três últimos caem para a 4. divisjon. Não há play-off. Muitos dos clubes são os times reservas dos grandes.",
+  "en": "Eighty-four clubs in six groups of fourteen, by region, play home and away: 26 rounds, from April to the end of October. The first of each group goes up to the 2. divisjon and the last three go down to the 4. divisjon. There are no play-offs. Many of the clubs are the reserve teams of the big ones.",
+  "model": "parallel_divisions",
+  "regulation": "3. divisjon 2026",
+  "not_as_real": [
+   {
+    "pt": "Os grupos são refeitos a cada temporada pela latitude dos estádios; de verdade quem divide é a federação.",
+    "en": "The groups are redone every season by the latitude of the stadiums; in reality the federation divides them."
+   },
+   {
+    "pt": "O jogo guarda como campeão da divisão o primeiro do grupo 1; na realidade cada grupo tem o seu.",
+    "en": "The game keeps the first of group 1 as division champion; in reality each group has its own."
+   },
+   {
+    "pt": "Não se achou a condição para um time reserva subir: aqui basta não ficar na divisão do time principal nem acima dela.",
+    "en": "The condition for a reserve team to go up was not found: here it is enough not to be left in the main team's division or above it."
+   },
+   {
+    "pt": "A 4. divisjon não é jogada: os dezoito clubes que sobem dela são sorteados entre os 54 de maior reputação.",
+    "en": "The 4. divisjon is not played: the eighteen clubs that go up from it are drawn from the 54 of highest reputation."
+   },
+   {
+    "pt": "As datas da pausa de verão não foram achadas: aqui ela é o mês de julho.",
+    "en": "The dates of the summer break were not found: here it is the month of July."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates."
+   },
+   {
+    "pt": "O banco de nove e as cinco substituições são os da final da copa de 2025; o regulamento da liga não foi lido.",
+    "en": "The bench of nine and the five substitutions are those of the 2025 cup final; the league regulation was not read."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {"db": "Norwegian Third Division", "db_aliases": ["Norwegian 3rd Division"], "nation": "nor", "roles": [], "tier": 4},
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 21, "importance": 20, "stages": 5},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": "nor_second",
+  "league_below": null,
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "nor_third",
+  "clubs": 14,
+  "clubs_per": "group",
+  "section": {"db": "Norwegian Second Division Group 3"},
+  "label": 1000,
+  "prize_share": null,
+  "prize_mode": 2,
+  "tv": 0
+ },
+ "dates": {"start": "06/04", "end": "31/10"},
+ "generator": {"weekdays": ["sat", "mon"], "midweek": ["wed"], "slot": "afternoon", "breaks": [{"from": "28/06", "to": "31/07"}], "min_rest_days": 2, "tv": []},
+ "calendar": {
+  "rounds": [
+   {"date": "06/04", "year": 0, "weekday": "mon", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1001, "sides": {"division": "nor_third", "section": {"db": "Norwegian Second Division Group 4"}}},
+  {"type": "league", "stage": 1, "phase": 0, "label": 1002, "sides": {"division": "nor_third", "section": {"db": "Norwegian Second Division Group 5"}}},
+  {"type": "league", "stage": 2, "phase": 0, "label": 1003, "sides": {"division": "nor_third", "section": {"db": "Norwegian Second Division Group 6"}}},
+  {"type": "league", "stage": 3, "phase": 0, "label": 1004, "sides": {"division": "nor_third", "section": {"db": "Norwegian Second Division Group 7"}}},
+  {"type": "league", "stage": 4, "phase": 0, "label": 1005, "sides": {"division": "nor_third", "section": {"db": "Norwegian Second Division Group 8"}}}
+ ],
+ "entrants": [],
+ "variants": []
+}

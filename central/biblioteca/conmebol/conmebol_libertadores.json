@@ -1,0 +1,508 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_libertadores",
+ "source": "3.9.68",
+ "identity": {
+  "db": "South American Copa Libertadores",
+  "nation": null,
+  "confederation": "conmebol",
+  "roles": [
+   "continent.main_cup",
+   "libertadores"
+  ]
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {
+   "draw": "open"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 246,
+  "discipline": 2,
+  "importance": 15,
+  "stages": 8,
+  "discipline_body": "RbSouthAmerica"
+ },
+ "rules": {
+  "legs": 2,
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "club_type": 2,
+  "points_win": 3,
+  "subs": 3,
+  "points_draw": 1,
+  "match_category": 7,
+  "league_above": null,
+  "league_below": null,
+  "bench": 7,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "start": {
+   "date": "15/01",
+   "weekday": null
+  },
+  "bits": 40
+ },
+ "table": {
+  "clubs": 32,
+  "prize_fund": 2000000
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_south_american_club_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    6
+   ],
+   "count": 8,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 2,
+   "draw": "open",
+   "label_base": 1001,
+   "rounds": [
+    {
+     "date": "25/02",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "04/03",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "11/03",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "18/03",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "25/03",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    },
+    {
+     "date": "01/04",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0,
+     "tv": []
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 7,
+   "from_groups": "top 2 of each group",
+   "sides": [
+    "table:1",
+    "table:2",
+    "stage:0:1",
+    "stage:0:2",
+    "stage:1:1",
+    "stage:1:2",
+    "stage:2:1",
+    "stage:2:2",
+    "stage:3:1",
+    "stage:3:2",
+    "stage:4:1",
+    "stage:4:2",
+    "stage:5:1",
+    "stage:5:2",
+    "stage:6:1",
+    "stage:6:2"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {
+      "date": "02/04",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "15/04",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      4,
+      1
+     ],
+     "match_category": 7,
+     "teams": [
+      16,
+      8,
+      16,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "30/04",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "20/05",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      4,
+      1
+     ],
+     "match_category": 8,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "28/05",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "03/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      4,
+      1
+     ],
+     "match_category": 8,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "11/06",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "17/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      4,
+      1
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      2000000,
+      800000
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continental": "conmebol_libertadores",
+   "source": "motor/comp/eurocomp/conmebol_liber.rs 0x4c3f40"
+  },
+  {
+   "from": "conmebol_libertadores",
+   "winner": true,
+   "round": 1,
+   "outside_quota": true,
+   "source": "motor/comp/conmebol_seeding.rs 0x4c6430"
+  },
+  {
+   "by_nation": {
+    "nations": [
+     {
+      "nation": "Brazil",
+      "places": 4
+     },
+     {
+      "nation": "Argentina",
+      "places": 4
+     },
+     {
+      "nation": "Venezuela",
+      "places": 1
+     },
+     {
+      "nation": "Mexico",
+      "places": 1
+     }
+    ],
+    "others": 3,
+    "max_nations": 11
+   },
+   "pool": "nations of South America and Mexico, in nation table order",
+   "round": 2,
+   "fill": "first clubs of the nation without a place (division, position, reputation)",
+   "repeat": "place_lost",
+   "source": "motor/comp/conmebol_seeding.rs 0x4c5fe0"
+  },
+  {
+   "from": {
+    "db": "Brazilian National First Division"
+   },
+   "positions": [
+    1,
+    2
+   ],
+   "round": 2,
+   "in_quota": true,
+   "source": "motor/comp/conmebol_seeding.rs 0x4c6430"
+  },
+  {
+   "clubs": [
+    {
+     "name": "Sociedade Esportiva Palmeiras"
+    },
+    {
+     "name": "Cruzeiro Esporte Clube"
+    }
+   ],
+   "until": 2002,
+   "round": 2,
+   "in_quota": true,
+   "source": "motor/comp/conmebol_seeding.rs 0x4c6430"
+  },
+  {
+   "from": {
+    "db": "Brazilian Cup"
+   },
+   "winner": true,
+   "repeat": "runner_up",
+   "from_year": 2003,
+   "round": 2,
+   "in_quota": true,
+   "source": "motor/comp/conmebol_seeding.rs 0x4c6430"
+  },
+  {
+   "from": {
+    "db": "Brazilian Champions Cup"
+   },
+   "winner": true,
+   "from_year": 2003,
+   "round": 2,
+   "in_quota": true,
+   "stored_by": "set_bra_champ_cup_winner",
+   "source": "motor/comp/conmebol_seeding.rs 0x4c6430"
+  }
+ ],
+ "entrants_rules": {
+  "mode": "conmebol_seeding",
+  "rollover": "when the game year changes (Libertadores and Mercosur turnover)",
+  "source": "motor/comp/conmebol_seeding.rs 0x4c61b0"
+ },
+ "dates": {
+  "setup": "15/01"
+ },
+ "deal": [
+  {
+   "shuffle": true
+  }
+ ],
+ "mark": "season",
+ "exe": {
+  "id": "0x9cf63c",
+  "key": "KEY_CLUB_COMP_SOUTH_AMERICAN_COPA_LIBERTADORES",
+  "class": "ConmebolLiber",
+  "constructor": "0x4c2f50",
+  "source_file": "motor/comp/eurocomp/conmebol_liber.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "update_for_date": "0x4c4410",
+   "build_first_group_table": "0x4c37a0",
+   "create_group_stage": "0x4c3b10",
+   "set_up_rules": "0x4c3890",
+   "select_qualified_clubs": "0x4c3f40",
+   "update_staff_records_for_status": "0x4c4080",
+   "advance_stage": "0x4c3a80",
+   "create_schedule": "0x4c31c0",
+   "create_knockout_stage": "0x4c3d10",
+   "set_predicted_positions": "0x4c4210",
+   "start_new_season": "0x4c3980",
+   "ConmebolLiber": "0x4c2f50",
+   "~ConmebolLiber": "0x4c3100",
+   "scalar_deleting_destructor": "0x4c30e0",
+   "build_fate_news_text": "0x4c3680",
+   "set_club_progress": "0x4c4610"
+  },
+  "sources": [
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/conmebol_liber.rs",
+   "motor/comp/eurocomp/conmebol_merc.rs",
+   "motor/comp/eurocomp/conmebol_merc.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "libertadores_subs_9_5",
+   "label": "subs_libertadores_9_5 (NickPatcher)",
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  },
+  {
+   "name": "conmebol_seeding_libertadores_nations",
+   "label": "pack_2020..pack_2026 (Venezuela in place of Mexico)",
+   "rule": "libertadores_nations",
+   "patch": null
+  },
+  {
+   "name": "conmebol_seeding_libertadores_quota",
+   "label": "pack_2020..pack_2026 (Brazil 6, Argentina 5, Chile and Colombia 4, the others 2)",
+   "rule": "libertadores_quota",
+   "patch": null
+  },
+  {
+   "name": "conmebol_liber_knockout_legs",
+   "label": "saturn_v7 / pack_* (one-match final on neutral ground)",
+   "rule": "knockout_legs",
+   "patch": null
+  },
+  {
+   "name": "conmebol_liber_knockout_tiebreak",
+   "label": "saturn_v6 / pack_* (away goals before penalties in the first three rounds, final with extra time and penalties)",
+   "rule": "knockout_tiebreak",
+   "patch": null
+  },
+  {
+   "name": "conmebol_liber_round_names",
+   "label": "saturn_v2 / pack_* (Round Name Changes)",
+   "rule": "round_names",
+   "patch": null
+  },
+  {
+   "name": "conmebol_liber_winner_to_intercontinental",
+   "label": "pack_2020..2026 and saturn_v1 (German Super Cup in place of the World Championship: the winner does not go)",
+   "rule": "winner_to_intercontinental",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "presets: final in one match on neutral ground (saturn_v7 / pack_*), away goals before penalties (saturn_v6 / pack_*)",
+  "presets: the patch values of conmebol_seeding_libertadores_nations, conmebol_seeding_libertadores_quota, conmebol_liber_knockout_legs, conmebol_liber_knockout_tiebreak, conmebol_liber_round_names, conmebol_liber_winner_to_intercontinental"
+ ]
+}

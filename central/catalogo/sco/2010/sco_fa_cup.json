@@ -1,0 +1,155 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_fa_cup",
+ "label": "Scottish Cup",
+ "about": {
+  "pt": "Copa de 81 clubes em oito rodadas. Os de fora das ligas começam em setembro; a Third Division entra na segunda rodada, a Second e a First na terceira, e a Premier League na quarta, em janeiro. Até as quartas de final o empate leva a outro jogo, na casa do outro clube, e só ele vai à prorrogação e aos pênaltis. As semifinais e a final são em Hampden Park, em jogo único.",
+  "en": "A cup of 81 clubs in eight rounds. Those from outside the leagues start in September; the Third Division comes in at the second round, the Second and the First at the third, and the Premier League at the fourth, in January. Up to the quarter-finals a draw brings another match, at the ground of the other club, and only that one goes to extra time and penalties. The semi-finals and the final are single matches at Hampden Park.",
+  "model": "cup_replays",
+  "regulation": {"pt": "Scottish Cup, temporada 2010/11", "en": "Scottish Cup, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "Quem entra em cada rodada além dos doze da Premier League não foi conferido clube a clube: na quarta entram também os quatro primeiros da First Division, e na segunda, quatro clubes da Highland League.",
+    "en": "Who enters in each round besides the twelve of the Premier League was not checked club by club: in the fourth round the top four of the First Division also enter, and in the second, four Highland League clubs."
+   },
+   {
+    "pt": "O banco e as substituições de 2010/11 não foram conferidos: sete no banco e três substituições.",
+    "en": "The bench and substitutions for 2010/11 were not checked: seven on the bench and three substitutions."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Scottish Cup", "nation": "sco", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 25, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 81, "prize_fund": 1000000},
+ "dates": {"start": "25/09", "end": "21/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "25/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [34, 17, 34, 0],
+     "pairing": [1, 1, 0],
+     "prizes": [0, 3000, 0]
+    },
+    {
+     "draw": {"date": "03/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "23/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [32, 16, 15, 34],
+     "pairing": [1, 1, 0],
+     "prizes": [0, 4500, 0]
+    },
+    {
+     "draw": {"date": "31/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "20/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [32, 16, 16, 49],
+     "pairing": [1, 1, 0],
+     "prizes": [0, 6000, 0]
+    },
+    {
+     "draw": {"date": "28/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "08/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [32, 16, 16, 65],
+     "pairing": [1, 1, 0],
+     "prizes": [0, 10000, 0]
+    },
+    {
+     "draw": {"date": "17/01", "year": 1, "weekday": "mon"},
+     "match": {"date": "05/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [1, 1, 0],
+     "prizes": [0, 15000, 0]
+    },
+    {
+     "draw": {"date": "14/02", "year": 1, "weekday": "mon"},
+     "match": {"date": "12/03", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 3],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [1, 1, 0],
+     "prizes": [0, 20000, 0]
+    },
+    {
+     "draw": {"date": "21/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "16/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 70000, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 2, "venue": {"stadium": "Hampden Park"}},
+      {"slot": 1, "weekday": "sun", "time": "afternoon", "code": 2, "venue": {"stadium": "Hampden Park"}}
+     ]
+    },
+    {
+     "draw": {"date": "18/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "21/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 150000, 0],
+     "venue": {"stadium": "Hampden Park"}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "sco_prm", "round": 4},
+  {"from": "sco_first", "order": "last_season", "count": 4, "round": 4},
+  {"from": "sco_first", "round": 3},
+  {"from": "sco_second", "round": 3},
+  {"from": "sco_third", "round": 2},
+  {"from": "sco_highland", "order": "position", "count": 4, "round": 2},
+  {
+   "from": {"nation": "sco", "divisions": {"not": ["sco_prm", "sco_first", "sco_second", "sco_third", "sco_highland"]}},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "count": 1,
+   "round": 2
+  },
+  {"from": "sco_highland"},
+  {
+   "from": {"nation": "sco", "divisions": {"not": ["sco_prm", "sco_first", "sco_second", "sco_third", "sco_highland"]}},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "count": 20
+  }
+ ],
+ "variants": []
+}

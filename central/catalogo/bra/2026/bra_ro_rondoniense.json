@@ -1,0 +1,246 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ro_rondoniense",
+ "label": "Campeonato Rondoniense",
+ "about": {
+  "pt": "Oito clubes em turno e returno, em 14 rodadas, de janeiro a março. O confronto direto é o segundo critério de desempate, logo depois das vitórias. Os quatro primeiros vão às semifinais. Semifinais e final são em ida e volta, com o segundo jogo na casa do melhor colocado e pênaltis na igualdade. Os amarelos são zerados depois da primeira fase. O último cai para a segunda divisão. De 2027 em diante são dois grupos de quatro, por região, em turno e returno: o 1º vai à semifinal, e o 2º recebe o 3º do outro grupo num jogo só, com a vantagem do empate. Há um jogo pelo 3º lugar, e ninguém cai.",
+  "en": "Eight clubs home and away, in 14 rounds, from January to March. The head-to-head is the second tie-break, right after the wins. The first four go to the semi-finals. Semi-finals and final have two legs, the second at the ground of the better placed, with penalties when level. The last goes down to the second division, and the bookings are wiped after the first stage. From 2027 on there are two groups of four, by region, home and away: the first goes to the semi-finals, and the second receives the third of the other group in a single match and goes through with a draw. There is a match for third place, and nobody goes down.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Rondoniense 2026 (FFER), arts. 5 a 17",
+   "en": "Regulations of the 2026 Campeonato Rondoniense (FFER), arts. 5 to 17"
+  },
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Norte do jogo original, que não existe na realidade, para os clubes de Rondônia.",
+    "en": "It takes the place of the original game's North Championship, which does not exist in reality, for the clubs of Rondônia."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os cinco rondonienses que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the five Rondônia clubs that it has play."
+   },
+   {"pt": "Em 2026 um dos oito clubes desistiu e jogaram sete.", "en": "In 2026 one of the eight clubs withdrew and seven played."},
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."},
+   {
+    "pt": "Em 2027 o formato muda: dois grupos de quatro, os da capital e os do interior, em turno e returno; o 1º vai à semifinal, o 2º recebe o 3º do outro grupo num jogo só, com a vantagem do empate, e ninguém cai. Aqui segue o de 2026: a virada de uma tabela para dois grupos ainda não fecha a conta dos clubes.",
+    "en": "In 2027 the format changes: two groups of four, those of the capital and those of the interior, home and away; the 1st goes to the semi-finals, the 2nd receives the 3rd of the other group in a single match, going through with a draw, and nobody goes down. Here the 2026 one stays: the change from one table to two groups does not add up the clubs yet."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Rondônia State Championship",
+  "db_aliases": ["Campeonato Rondoniense", "Campeonato Rondoniense Primeira Divisão", "Brazilian Campeonato Rondoniense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "head_to_head", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": null,
+  "league_below": "bra_ro_b"
+ },
+ "table": {"division": "bra_ro_rondoniense", "clubs": 8, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "18/01", "end": "28/03"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "15/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "made": false, "size": 4, "places": {"direct": 1, "playoff_up": 2, "playoff_down": 0, "relegated": 0}, "bits": 8},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:2", "stage:0:3", "stage:0:2", "table:3"],
+   "rounds": [
+    {
+     "draw": {"date": "04/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "07/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 2048, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "wipe_bookings": true,
+   "made": false,
+   "seeds": [1, 2, 1, 2]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "08/03", "year": 0, "weekday": "sun"},
+     "match": {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "wipe_bookings": true
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:2:3", "stage:2:4"],
+   "rounds": [
+    {
+     "draw": {"date": "17/03", "year": 0, "weekday": "wed"},
+     "match": {"date": "20/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 140,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false,
+   "seeds": "campaign"
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:2:1", "stage:2:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "19/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 15000, 8000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "Esporte Clube Gênus Rondoniense", "Guajará Esporte Clube", "Ji-Paraná Futebol Clube", "Associação Pinheiros Futebol Clube",
+    "Sociedade Esportiva União Cacoalense"
+   ],
+   "if": {"not": {"from": {"nation": "bra"}, "section": "bra_ro_rondoniense"}}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_ro_rondoniense", "bra_ro_b"]},
+ "records": {"qualified": [0, 130, 50]},
+ "new_competition": {"name": "Brazilian Rondônia State Championship", "short_name": "Rondônia State", "abbreviation": "RO1", "reputation": 4},
+ "variants": [
+  {
+   "from": 2027,
+   "dates": {"start": "17/01", "end": "28/03"},
+   "table": {"clubs": 4, "clubs_per": "group", "order": "latitude"},
+   "rules": {"promotion": {"direct": 1, "playoff_up": 2, "playoff_down": 0, "relegated": 0}},
+   "calendar": {
+    "rounds": [
+     {"date": "17/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "24/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "31/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "07/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "21/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "28/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {
+    "0": {"made": true},
+    "1": {"made": true},
+    "2": {
+     "phase": 2,
+     "sides": ["table:1", "stage:0:1", "stage:1:1", "stage:1:2"],
+     "cross": "campaign",
+     "seeds": "campaign",
+     "rounds": [
+      {
+       "draw": {"date": "11/03", "year": 0, "weekday": "thu"},
+       "match": {"date": "14/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 130,
+       "bits": [0, 0, 5],
+       "match_category": 8,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 3],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "3": {"made": true},
+    "4": {
+     "phase": 3,
+     "rounds": [
+      {
+       "draw": {"date": "18/03", "year": 0, "weekday": "thu"},
+       "match": {"date": "21/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 150,
+       "bits": [8, 0, 5],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 15000, 8000]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

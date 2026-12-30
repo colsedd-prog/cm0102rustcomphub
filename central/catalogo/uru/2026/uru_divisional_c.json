@@ -1,0 +1,212 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uru_divisional_c",
+ "engine": "data",
+ "identity": {
+  "db": "Uruguayan Third Division",
+  "db_aliases": ["Primera Divisional C", "Divisional C", "Primera División Amateur", "Uruguayan Third Level"],
+  "nation": "uru"
+ },
+ "new_competition": {"name": "Uruguayan Third Division", "short_name": "Uruguayan Third", "abbreviation": "UTD", "reputation": 3},
+ "about": {
+  "pt": "A terceira divisão, amadora, com 28 clubes. No Torneo Inicial eles jogam em três séries, em turno único; os três líderes e o melhor 2º decidem o título em semifinais e final de jogo único. Os seis primeiros de cada série fazem o Torneo Final, 18 clubes em turno único, e o campeão sobe. O vice joga a outra vaga, num jogo só, com o campeão do Torneo Inicial, ou sobe sem jogo quando este é um dos dois. Ninguém cai.",
+  "en": "The third level, amateur, with 28 clubs. In the Torneo Inicial they play in three series, meeting once; the three leaders and the best 2nd decide its title in semi-finals and a final of one match. The first six of each series play the Torneo Final, 18 clubs meeting once, and its champion goes up. The runner-up plays for the other place, in one match, against the winner of the Torneo Inicial, or goes up without a match when he is one of the two. Nobody goes down.",
+  "model": "groups_then_groups",
+  "regulation": {"pt": "Regulamento da Primera Divisional C 2026 (AUF).", "en": "Regulations of the Primera Divisional C 2026 (AUF)."},
+  "not_as_real": [
+   {
+    "pt": "O sorteio das séries é livre; no de 2026 os seis clubes mais longe de Montevidéu saíram de dois potes.",
+    "en": "The draw for the series is free; in the 2026 one the six clubs furthest from Montevideo came out of two pots."
+   },
+   {
+    "pt": "Que o vice suba sem jogo, quando o campeão do Torneo Inicial é um dos dois primeiros do Final, é do regulamento de 2025: o de 2026 não diz.",
+    "en": "That the runner-up goes up without a match, when the Torneo Inicial champion is one of the top two in the Final, comes from the 2025 regulations: the 2026 ones do not say."
+   },
+   {"pt": "Os clubes são amadores; o jogo não faz diferença nos contratos.", "en": "The clubs are amateur; the game makes no difference to contracts."},
+   {"pt": "Não há prêmios.", "en": "There is no prize money."}
+  ]
+ },
+ "class": {"type": "league"},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "uru_second",
+  "league_below": null,
+  "bench": "nation",
+  "subs": "nation",
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "division": "uru_divisional_c",
+  "clubs": 10,
+  "prize_share": 0,
+  "tv": 0,
+  "prize_mode": 2,
+  "label": 0,
+  "clubs_per": "group",
+  "order": "drawn",
+  "labels": {"stage": "Torneo Inicial", "gender": "m", "groups": ["Serie A", "Serie B", "Serie C"]},
+  "zones": {"direct": 6, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "dates": {"start": "02/05", "end": "13/12"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": []},
+ "calendar": {
+  "rounds": [
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "label": 0,
+   "size": 9,
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 0,
+   "label": 0,
+   "size": 9,
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "labels": {"stage": "Torneo Inicial", "gender": "m"},
+   "tree": true,
+   "best_by": "average",
+   "seeds": [1, 4, 2, 3],
+   "sides": ["best:1:1", "best:2:1", "best:1:2", "best:1:3"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "06/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 513, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 1,
+   "label": 0,
+   "decides": "places",
+   "places": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": "Torneo Final", "gender": "m"},
+   "sides": [
+    "table:1", "table:2", "table:3", "table:4", "table:5", "table:6", "stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4", "stage:0:5", "stage:0:6", "stage:1:1",
+    "stage:1:2", "stage:1:3", "stage:1:4", "stage:1:5", "stage:1:6"
+   ],
+   "legs": 1,
+   "rounds": [
+    {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "label": 1114,
+   "decides": "promotion",
+   "skip_if_same_winner": true,
+   "sides": ["stage:3:2", {"from": "uru_divisional_c", "places": ["stage:2:1"], "exclude": [{"from": "uru_divisional_c", "places": ["stage:3:1"]}]}],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 240,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

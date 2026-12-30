@@ -1,0 +1,86 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_rn_segunda",
+ "label": "Campeonato Potiguar, 2ª divisão",
+ "about": {
+  "pt": "Segunda divisão do Rio Grande do Norte, de outubro a novembro. Em 2026 foram cinco clubes, em turno e returno: dez rodadas, com um clube de folga em cada uma. Não há mata-mata. O primeiro é o campeão, e ele e o segundo sobem.",
+  "en": "The second level in Rio Grande do Norte, from October to November. In 2026 there were five clubs, home and away: ten rounds, with one club resting in each. There is no knockout. The first is the champion, and he and the second go up.",
+  "model": "round_robin",
+  "regulation": {
+   "pt": "REC da 2ª Divisão 2026 (FNF), art. 5, lido em novembro de 2026, e Agora RN (11/09/2026)",
+   "en": "REC of the 2026 second division (FNF), art. 5, read in November 2026, and Agora RN (11/09/2026)"
+  },
+  "not_as_real": [
+   {
+    "pt": "Na base do jogo original jogam só dois clubes, os outros potiguares que ela tem.",
+    "en": "In the original game's database only two clubs play, the other Potiguar clubs that it has."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Rio Grande do Norte Segunda Divisão",
+  "db_aliases": ["Campeonato Potiguar Segunda Divisão", "Campeonato Potiguar Série B", "Brazilian Campeonato Potiguar Segunda Divisão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_rn_potiguar"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "head_to_head", "goals_for", "goals_against", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_rn_potiguar",
+  "league_below": null
+ },
+ "table": {
+  "division": "bra_rn_segunda",
+  "clubs": 5,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2,
+  "place_prizes": [10000, 5000]
+ },
+ "dates": {"start": "07/10", "end": "22/11"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [
+  {"clubs": ["Clube Atlético Piranhas", "Sport Clube Parnamirim"], "if": {"not": {"from": {"nation": "bra"}, "section": ["bra_rn_potiguar", "bra_rn_segunda"]}}}
+ ],
+ "new_competition": {"name": "Brazilian Rio Grande do Norte Segunda Divisão", "short_name": "RG do Norte Segunda", "abbreviation": "RN2", "reputation": 3}
+}

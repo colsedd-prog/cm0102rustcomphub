@@ -1,0 +1,199 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_asia",
+ "label": "World Cup qualifying, Asia",
+ "engine": "data",
+ "identity": {"db": "World Cup Asian Qualifying Section", "confederation": "afc", "roles": ["world_cup_family", "world_cup_qualifying_label"]},
+ "about": {
+  "pt": "A Ásia disputa quatro vagas na Copa do Mundo e uma na repescagem contra outro continente, em dois anos. As cinco melhores esperam a terceira fase. Outras 38 jogam ida e volta, e as oito piores das vencedoras jogam mais um confronto. As vinte que ficam formam cinco grupos de quatro, em turno e returno, e as duas primeiras de cada um vão a dois grupos de cinco. As duas primeiras destes se classificam, e as duas terceiras decidem em ida e volta quem vai à repescagem.",
+  "en": "Asia plays for four places in the World Cup and one in the play-offs against another continent, over two years. The best five wait for the third round. Another 38 play two-legged ties, and the eight lowest of the winners play one more. The twenty left make five groups of four, home and away, and the first two of each go to two groups of five. The first two of these qualify, and the two third ones play home and away for the place in the play-offs.",
+  "model": "qualifying_stages",
+  "regulation": {"pt": "Eliminatórias da AFC para a Copa de 2010 (2007 a 2009)", "en": "AFC qualifiers for the 2010 World Cup (2007 to 2009)"},
+  "not_as_real": [
+   {
+    "pt": "As datas são as das janelas da FIFA de 2010/11, as mesmas dos países desta época, e não os dias exatos daquelas eliminatórias.",
+    "en": "The dates are those of the FIFA windows of 2010/11, the same as for the countries of this era, and not the exact days of those qualifiers."
+   },
+   {
+    "pt": "Os potes saem da reputação e da campanha na fase anterior; os de verdade saíam da campanha nas eliminatórias de 2006.",
+    "en": "The pots come from reputation and from the record in the previous stage; the real ones came from the record in the 2006 qualifiers."
+   },
+   {
+    "pt": "Das 46 seleções, 43 se inscreveram; aqui ficam de fora as três piores.",
+    "en": "Of the 46 national teams, 43 entered; here the three worst are left out."
+   },
+   {
+    "pt": "Quando a Copa é na Ásia, o país-sede está classificado e não joga, e as vagas continuam as mesmas.",
+    "en": "When the World Cup is in Asia, the host country is already qualified and does not play, and the places stay the same."
+   },
+   {
+    "pt": "Depois do confronto direto, a FIFA podia marcar um jogo de desempate em campo neutro; aqui decide o sorteio.",
+    "en": "After head-to-head, FIFA could schedule a tie-breaker match on neutral ground; here the draw decides."
+   }
+  ]
+ },
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 10, "stages": 9},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 7,
+  "subs": 3,
+  "legs": null,
+  "promotion": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2007}},
+ "dates": {"setup": "01/08"},
+ "entrants": [
+  {"from": {"confederation": "afc"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 5, "class": 0, "round": 2},
+  {"from": {"confederation": "afc"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 19, "class": 1},
+  {"from": {"confederation": "afc"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 19, "class": 0}
+ ],
+ "deal": null,
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "phase": 0,
+   "rounds": [
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": null},
+     "match": {"date": "08/10", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1024, 3],
+     "match_category": 10,
+     "teams": [38, 19, 38, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Segunda fase", "en": "Second round"}, "gender": "f"},
+   "sides": ["table:12", "table:19", "table:13", "table:18", "table:14", "table:17", "table:15", "table:16"],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "20/10", "year": 0, "weekday": "wed"},
+     "match": {"date": "10/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 512, 3],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [1, 5],
+   "phase": 2,
+   "count": 5,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1054,
+   "labels": {
+    "stage": {"pt": "Terceira fase", "en": "Third round"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Grupo A", "en": "Group A"},
+     {"pt": "Grupo B", "en": "Group B"},
+     {"pt": "Grupo C", "en": "Group C"},
+     {"pt": "Grupo D", "en": "Group D"},
+     {"pt": "Grupo E", "en": "Group E"}
+    ]
+   },
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "sides": {
+    "drawn": [
+     ["entrant:1", "entrant:2", "entrant:3", "entrant:4", "entrant:5"],
+     ["table:1", "table:2", "table:3", "table:4", "table:5"],
+     ["table:6", "table:7", "table:8", "table:9", "table:10"],
+     ["table:11", "stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"]
+    ]
+   },
+   "rounds": [
+    {"date": "09/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "03/06", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/06", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "14/06", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "21/06", "year": 1, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [6, 7],
+   "phase": 3,
+   "count": 2,
+   "size": 5,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1049,
+   "labels": {
+    "stage": {"pt": "Quarta fase", "en": "Fourth round"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}]
+   },
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "bits": 36,
+   "places": {"direct": 2, "playoff_up": 1},
+   "sides": {"drawn": [["best:1:1", "best:1:2"], ["best:1:3", "best:1:4"], ["best:1:5", "best:2:1"], ["best:2:2", "best:2:3"], ["best:2:4", "best:2:5"]]},
+   "rounds": [
+    {"date": "03/09", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/09", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "08/10", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "17/11", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/02", "year": 2, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/03", "year": 2, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "29/03", "year": 2, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "03/06", "year": 2, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/06", "year": 2, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 4,
+   "labels": {"stage": {"pt": "Quinta fase", "en": "Fifth round"}, "gender": "f"},
+   "sides": ["stage:6:3", "stage:7:3"],
+   "decides": "promotion",
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "15/06", "year": 2, "weekday": null},
+     "match": {"date": "03/09", "year": 2, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 0, 3],
+     "match_category": 10,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": []
+}

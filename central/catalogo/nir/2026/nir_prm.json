@@ -1,0 +1,247 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nir_prm",
+ "label": "NIFL Premiership",
+ "about": {
+  "pt": "Doze clubes se enfrentam três vezes, em 33 rodadas. Depois a tabela se divide em duas metades de seis, com mais cinco rodadas e todos os pontos mantidos. O 12º cai, e o 11º defende a vaga em ida e volta contra o vice da Championship. O 3º ao 6º e o vencedor da metade de baixo, menos quem já tem vaga pela copa, jogam um mata-mata em jogos únicos, na casa do mais bem colocado, por uma vaga na Conference League.",
+  "en": "Twelve clubs meet three times, over 33 rounds. Then the table splits into two halves of six, with five more rounds and every point kept. The 12th goes down, and the 11th defends its place over two legs against the runner-up of the Championship. The 3rd to the 6th and the winner of the lower half, but for the one with a place by the cup, play single matches, at the ground of the better placed, for a place in the Conference League.",
+  "model": "split_table",
+  "regulation": {"pt": "NIFL, temporada 2026/27", "en": "NIFL, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "O mata-mata europeu é o de 2025/26: o texto de 2026/27 não foi lido.",
+    "en": "The European play-off is that of 2025/26: the 2026/27 text was not read."
+   },
+   {
+    "pt": "Nas semifinais do mata-mata europeu, os dois melhores pegam os outros dois por sorteio; no real, o melhor pega o último.",
+    "en": "In the semi-finals of the European play-off, the two best face the other two by draw; in reality, the best faces the last."
+   },
+   {
+    "pt": "Em 2025/26 o campeão da Copa da Liga entrou direto na final do mata-mata europeu; aqui não entra.",
+    "en": "In 2025/26 the League Cup winner went straight into the final of the European play-off; here it does not."
+   },
+   {
+    "pt": "O banco e as substituições de 2026/27 não foram confirmados: sete no banco e cinco substituições, como na Copa da Irlanda.",
+    "en": "The bench and substitutions for 2026/27 were not confirmed: seven on the bench and five substitutions, as in the Irish Cup."
+   },
+   {
+    "pt": "O começo e o fim da temporada são os reais; os dias das outras rodadas saíram do gerador.",
+    "en": "The start and end of the season are the real ones; the days of the other rounds came from the generator."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Northern Ireland Premier Division",
+  "db_aliases": ["Irish League Premier Division", "Northern Irish League Premier Division", "NIFL Premiership", "Irish Premier League"],
+  "nation": "nir",
+  "tier": 1,
+  "roles": ["nation.top_league"]
+ },
+ "new_competition": {"name": "NIFL Premiership", "short_name": "Premiership", "abbreviation": "NIP"},
+ "class": {"type": "league", "modes": {"turnover": "pyramid_chain"}},
+ "constructor": {"discipline": 36, "importance": 20, "stages": 3, "year": "game"},
+ "rules": {
+  "legs": 3,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "nir_first",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "round_count": 33
+ },
+ "table": {
+  "clubs": 12,
+  "division": "nir_prm",
+  "prize_share": 500,
+  "tv": 0,
+  "prize_mode": 1,
+  "lines": [{"places": 6, "name": {"pt": "Grupo do título", "en": "Championship group"}, "color": "blue"}]
+ },
+ "dates": {"start": "07/08", "end": "24/04"},
+ "generator": {
+  "rounds": 33,
+  "weekdays": ["sat", "fri"],
+  "midweek": ["tue"],
+  "slot": "afternoon",
+  "midweek_slot": "evening",
+  "breaks": [{"from": "28/03", "to": "24/04"}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "07/08", "year": 0, "weekday": "fri", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/01", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1099,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "importance": 20,
+   "rounds": [
+    {"date": "30/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/04", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+    {
+     "places": {"cup": "uefa_champions_league"},
+     "name": {"pt": "Liga dos Campeões", "en": "Champions League"},
+     "mark": {"pt": "LC", "en": "CL"},
+     "color": "blue"
+    },
+    {"places": {"cup": "uefa_cup"}, "name": {"pt": "Liga Europa", "en": "Europa League"}, "mark": {"pt": "LE", "en": "EL"}, "color": "orange"},
+    {"places": {"cup": "uefa_conference_league"}, "name": {"pt": "Liga Conferência", "en": "Conference League"}, "mark": "CO", "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1100,
+   "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 1, "relegated": 1},
+   "importance": 20,
+   "rounds": [
+    {"date": "30/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/04", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Play-off europeu", "en": "European play-off"}, "mark": {"pt": "PE", "en": "EP"}, "color": "cyan"},
+    {
+     "places": "playoff_down",
+     "name": {"pt": "Play-off da permanência", "en": "Relegation play-off"},
+     "mark": {"pt": "PP", "en": "RP"},
+     "color": "yellow",
+     "from": "bottom"
+    },
+    {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "sides": [
+    {"first_of": ["stage:1:1", "stage:0:6"], "without": ["nir_cup:1"]},
+    {
+     "from": {"nations": ["Northern Ireland"]},
+     "places": ["stage:1:1", "stage:0:6", "stage:0:5"],
+     "exclude": {"places": ["nir_cup:1"]},
+     "read": 2,
+     "order": "reverse",
+     "count": 1
+    },
+    {
+     "from": {"nations": ["Northern Ireland"]},
+     "places": ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4", "stage:0:5", "stage:0:6"],
+     "exclude": {"places": ["nir_cup:1"]},
+     "read": 5,
+     "order": "reverse",
+     "max": 3
+    }
+   ],
+   "label": 160,
+   "by_order": true,
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "03/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "05/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "06/05", "year": 1, "weekday": "thu"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 1027, 0],
+     "match_category": 5,
+     "teams": [4, 2, 3, 2],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "10/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "12/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["nir_prm", "nir_first", "nir_second", {"db": "A Lower Division"}], "pairs": true, "feeder": {"b_teams": "never"}},
+ "modes_params": {"progress_codes": null},
+ "variants": []
+}

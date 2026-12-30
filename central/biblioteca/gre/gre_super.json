@@ -1,0 +1,127 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "gre_super",
+ "source": "3.9.68",
+ "identity": {
+  "db": "greek super cup",
+  "nation": "gre",
+  "roles": [
+   "nation.super_cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 32,
+  "discipline_name": "greece",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "02/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 4,
+     "name": 0,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "gre_prm",
+   "winner": true
+  },
+  {
+   "from": {
+    "nation": "gre"
+   },
+   "fill_to": 1
+  },
+  {
+   "from": "gre_cup",
+   "winner": true
+  },
+  {
+   "if_same_club": {
+    "from": "gre_prm",
+    "runner_up": true
+   }
+  },
+  {
+   "from": {
+    "nation": "gre"
+   },
+   "fill_to": 2
+  }
+ ],
+ "exe": {
+  "vtable": "0x96b6d0",
+  "id": "0x9cf93c",
+  "key": "KEY_CLUB_COMP_GREEK_SUPER_CUP",
+  "constructor": "0x5ec040",
+  "routines": {
+   "constructor": "0x5ec040",
+   "create_round_table": "0x5ec2f0",
+   "select_teams": "0x5ec430",
+   "start_new_season": "0x5ec6b0",
+   "~GreSuper": "0x5ec220",
+   "scalar_deleting_destructor": "0x5ec200"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack Greek Subs Increase (the Greek Super Cup: 9 named, 5 used)"
+ ]
+}

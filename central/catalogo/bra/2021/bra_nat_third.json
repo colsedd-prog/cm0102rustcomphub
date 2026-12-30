@@ -1,0 +1,357 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_nat_third",
+ "label": "Campeonato Brasileiro Série C",
+ "about": {
+  "pt": "Vinte clubes em dois grupos regionais de dez, com ida e volta: 18 rodadas. Os dois últimos de cada grupo caem para a Série D. Os quatro primeiros vão a dois quadrangulares, que misturam os dois grupos, em ida e volta. Os dois primeiros de cada quadrangular sobem para a Série B. Os líderes decidem o título em dois jogos, com pênaltis no empate e sem gol fora de casa.",
+  "en": "Twenty clubs in two regional groups of ten, home and away: 18 rounds. The last two of each group go down to Série D. The first four go to two groups of four that mix the two, home and away. The first two of each go up to Série B. The leaders play for the title over two legs, with penalties when level and without away goals.",
+  "model": "groups_then_groups",
+  "regulation": {
+   "pt": "Campeonato Brasileiro Série C de 2021 (o formato valeu em 2020 e 2021).",
+   "en": "Campeonato Brasileiro Série C 2021 (the format applied in 2020 and 2021)."
+  },
+  "not_as_real": [
+   {
+    "pt": "Os grupos são cortados pelo mapa, do sul ao norte. Na realidade quem divide é a CBF.",
+    "en": "The groups are cut by the map, from south to north. In reality the CBF does the dividing."
+   },
+   {
+    "pt": "As rodadas foram distribuídas entre as datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread across the real start and end dates; the day of each one is not that of the official calendar."
+   },
+   {
+    "pt": "Não há prêmio em dinheiro, como no jogo original; o valor da época não foi encontrado.",
+    "en": "There is no prize money, as in the original game; the figure for the period was not found."
+   },
+   {"pt": "O banco de verdade tem mais lugares; o jogo só aceita nove.", "en": "The real bench has more places; the game accepts only nine."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian National Third Division",
+  "db_aliases": ["Campeonato Brasileiro Série C", "Brazilian Série C", "Brasileirão Série C"],
+  "nation": "bra",
+  "roles": [],
+  "tier": 3
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "bottom_exchange": null, "format": null}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 20, "stages": 4},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_nat_second",
+  "league_below": "bra_nat_fourth",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "division": "bra_nat_third",
+  "prize_share": null,
+  "tv": 0,
+  "prize_mode": 2,
+  "predicted": null,
+  "clubs": 10,
+  "clubs_per": "group",
+  "label": 1055,
+  "order": "latitude",
+  "show": {"groups": "one"},
+  "lines": [
+   {"places": "direct", "name": {"pt": "Classificados", "en": "Through"}, "mark": "Q", "color": "green"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "29/05", "end": "25/09"},
+ "generator": {
+  "weekdays": ["sat"],
+  "midweek": ["wed"],
+  "min_rest_days": 2,
+  "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "29/05",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "05/06",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "12/06",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "19/06",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "26/06",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "03/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "10/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "17/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "24/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "31/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "07/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "14/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "21/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "28/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "04/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "11/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "18/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "25/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056},
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1101,
+   "decides": "promotion",
+   "sides": ["table:1", "table:3", "stage:0:2", "stage:0:4"],
+   "legs": 2,
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 2,
+   "match_category": 5,
+   "records": {"qualified": [0, 150, 40], "losers": false},
+   "rounds": [
+    {
+     "date": "02/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "09/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "16/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "23/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "30/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "06/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    }
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Acesso e final", "en": "Promoted, and the final"}, "mark": "F", "color": "gold"},
+    {"places": 1, "name": {"pt": "Acesso", "en": "Promoted"}, "mark": {"pt": "A", "en": "P"}, "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 1102,
+   "decides": "promotion",
+   "sides": ["stage:0:1", "stage:0:3", "table:2", "table:4"],
+   "legs": 2,
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 2,
+   "match_category": 5,
+   "records": {"qualified": [0, 150, 40], "losers": false},
+   "rounds": [
+    {
+     "date": "02/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "09/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "16/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "23/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "30/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "06/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}, {"weekday": "sun", "slot": "afternoon", "matches": 1}]
+    }
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Acesso e final", "en": "Promoted, and the final"}, "mark": "F", "color": "gold"},
+    {"places": 1, "name": {"pt": "Acesso", "en": "Promoted"}, "mark": {"pt": "A", "en": "P"}, "color": "green"}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:1:1", "stage:2:1"],
+   "seeds": "campaign",
+   "decides": "title",
+   "records": {"losers": false},
+   "rounds": [
+    {
+     "draw": {"date": "08/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "modes_params": {"progress_codes": null},
+ "records": {"qualified": [20, 0, 40], "knocked_out": false, "relegated": null}
+}

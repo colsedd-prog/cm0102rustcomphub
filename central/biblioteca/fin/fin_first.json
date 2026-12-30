@@ -1,0 +1,712 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fin_first",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Finnish First Division",
+  "nation": "fin",
+  "roles": []
+ },
+ "class": {
+  "type": "league",
+  "class": "FinFirst",
+  "modes": {
+   "turnover": "pyramid_chain",
+   "format": "split_by_latitude"
+  }
+ },
+ "constructor": {
+  "year": "start(0)",
+  "discipline": 10,
+  "importance": 20,
+  "stages": 4,
+  "ground_capacity": null,
+  "ground_seated": null
+ },
+ "rules": {
+  "legs": 3,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 0,
+   "playoff_down": 1,
+   "relegated": 2
+  },
+  "league_above": "fin_prm",
+  "league_below": null
+ },
+ "table": {
+  "division": "fin_first",
+  "clubs": 10,
+  "prize_share": null,
+  "tv": 0,
+  "prize_mode": 2,
+  "label": 1053,
+  "section": {
+   "db": "Finnish First Division North"
+  }
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "29/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/05",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "24/05",
+    "year": 0,
+    "weekday": "thu",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "27/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/06",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "10/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/06",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "17/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/07",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "15/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/08",
+    "year": 0,
+    "weekday": "thu",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "06/08",
+    "year": 0,
+    "weekday": "mon",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "12/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "09/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "23/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "rounds": [
+    {
+     "date": "29/04",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "06/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "12/05",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "20/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "24/05",
+     "year": 0,
+     "weekday": "thu",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "27/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "03/06",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "06/06",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "10/06",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "13/06",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "17/06",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "08/07",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "11/07",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "15/07",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "22/07",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "29/07",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "02/08",
+     "year": 0,
+     "weekday": "thu",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "06/08",
+     "year": 0,
+     "weekday": "mon",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "12/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "19/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "26/08",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "02/09",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "09/09",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "16/09",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "23/09",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "29/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "06/10",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    }
+   ],
+   "label": 1054,
+   "stage": 0,
+   "phase": 0,
+   "sides": {
+    "division": "fin_first",
+    "section": {
+     "db": "Finnish First Division South"
+    }
+   }
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "30/10",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "05/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      512,
+      3
+     ],
+     "match_category": 5,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      3
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "09/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "12/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 5,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      3
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "label": 1112,
+   "stage": 1,
+   "sides": [
+    "table:1",
+    "stage:0:2",
+    "table:2",
+    "stage:0:1"
+   ],
+   "phase": 1,
+   "decides": "title"
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "30/10",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "05/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      512,
+      3
+     ],
+     "match_category": 5,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "label": 1106,
+   "stage": 2,
+   "sides": [
+    "table:8",
+    {
+     "from": {
+      "nation": "fin",
+      "divisions": [
+       {
+        "db": "Finnish Second Division North"
+       },
+       {
+        "db": "Finnish Second Division South"
+       },
+       {
+        "db": "Finnish Second Division West"
+       },
+       {
+        "db": "Finnish Second Division East"
+       }
+      ]
+     },
+     "order": "reputation",
+     "shuffle_best": 6,
+     "count": 2
+    },
+    "stage:0:8"
+   ],
+   "phase": 1,
+   "decides": "relegation"
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "16/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "19/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 160,
+     "bits": [
+      0,
+      512,
+      3
+     ],
+     "match_category": 5,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      4
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "label": 0,
+   "stage": 3,
+   "sides": [
+    "stage:1:2",
+    "fin_prm:playoff_down:1"
+   ],
+   "decides": "promotion",
+   "phase": 2,
+   "first_round": "draw_day"
+  }
+ ],
+ "entrants": [],
+ "exe": {
+  "id": "0x9cf7f8",
+  "key": "KEY_CLUB_COMP_FINNISH_FIRST_DIVISION",
+  "constructor": "0x592eb0",
+  "size": "0xfe",
+  "rules": "0x593b80",
+  "table": "0x593a70",
+  "turnover": "0x593c20",
+  "calendar": "0x5931c0",
+  "routines": {
+   "FinFirst::FinFirst": "0x592eb0",
+   "FinFirst::scalar_deleting_destructor": "0x5930e0",
+   "FinFirst::~FinFirst": "0x593100",
+   "FinFirst::create_schedule": "0x5931c0",
+   "FinFirst::create_table": "0x593a70",
+   "FinFirst::set_up_rules": "0x593b80",
+   "FinFirst::start_new_season": "0x593c20",
+   "FinFirst::set_club_progress": "0x593e10",
+   "FinFirst::advance_stage": "0x593f90",
+   "FinFirst::create_play_off_stages": "0x594080",
+   "FinFirst::create_premier_play_off_stage": "0x594610",
+   "FinFirst::update_staff_records_for_status": "0x594810",
+   "FinFirst::build_fate_news_text": "0x594a10",
+   "FinFirst::create_south_group_stage": "0x594cd0",
+   "FinFirst::load_extra_data": "0x594fb0",
+   "FinFirst::save_extra_data": "0x594fd0",
+   "FinFirst::set_predicted_positions": "0x594ff0",
+   "FinFirst::record_season_honours": "0x595160"
+  },
+  "vtable": "0x96a400",
+  "source": "0x9c818c"
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete"
+}

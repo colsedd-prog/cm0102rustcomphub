@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "mda",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Moldova", "continent": "europe"},
+ "about": {
+  "pt": "Temporada de junho a maio. Duas divisões, de 8 e 12 clubes. Também estão aqui: Copa da Moldávia e Supercopa da Moldávia.",
+  "en": "The season goes from June to May. Two divisions, of 8 and 12 clubs. Also here: Moldovan Cup and Moldovan Super Cup.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As janelas de transferências são as usuais da confederação: as do país não foram procuradas.",
+    "en": "The transfer windows are the usual ones of the confederation: those of the country were not looked up."
+   },
+   {
+    "pt": "Os cartões são como na Croácia do jogo original, o país mais parecido na temporada.",
+    "en": "Cards are as in Croatia in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {"pt": "O limite de estrangeiros não foi achado: aqui não há nenhum.", "en": "The limit on foreign players was not found: here there is none."}
+  ]
+ },
+ "roles": {"top_league": "mda_first", "main_cup": "mda_cup", "league_cup": null, "super_cup": "mda_super"},
+ "competitions": [{"id": "mda_first"}, {"id": "mda_second"}, {"id": "mda_cup"}, {"id": "mda_super"}],
+ "season": {"start": "12/06", "start_weekday": null, "end": "01/06", "end_weekday": null, "end_day": "02/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null},
+   {"open": "18/01", "open_moves_to": null, "close": "15/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ }
+}

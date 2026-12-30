@@ -1,0 +1,110 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "egy_super_cup",
+ "about": {
+  "pt": "Quatro clubes decidem a Supercopa em poucos dias, em campo neutro, em dezembro. O campeão da liga pega o da Copa da Liga, e o campeão da Copa do Egito pega o quarto clube, que vem da classificação da liga. São duas semifinais, a final e a disputa do terceiro lugar, sempre em jogo único. O empate vai direto aos pênaltis. Quando um clube ganhou mais de um título, a vaga que sobra é do seguinte da liga.",
+  "en": "Four clubs decide the Super Cup in a few days, on neutral ground, in December. The champion of the league meets the winner of the League Cup, and the winner of the Egypt Cup meets the fourth club, which comes from the league table. There are two semi-finals, the final and a match for third place, all of them single. A draw goes straight to penalties. When a club won more than one title, the place left goes to the next one of the league.",
+  "model": "super_cup_four",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "A data de 2026 não foi encontrada: falava-se em dezembro.", "en": "The 2026 date was not found: December was mentioned."},
+   {
+    "pt": "A regra escrita do quarto clube não foi encontrada; em 2026 seria o terceiro da liga.",
+    "en": "The written rule for the fourth club was not found; in 2026 it would be the third of the league."
+   },
+   {
+    "pt": "Se há prorrogação antes dos pênaltis não foi encontrado; aqui não há.",
+    "en": "Whether there is extra time before penalties was not found; here there is none."
+   },
+   {
+    "pt": "A sede desta edição não foi anunciada: ficam os estádios de 2025, nos Emirados Árabes. Uma base sem eles põe um campo neutro do Egito no lugar.",
+    "en": "The venue of this edition was not announced: the 2025 stadiums stay, in the United Arab Emirates. A database without them puts a neutral ground in Egypt in their place."
+   },
+   {
+    "pt": "Os prêmios e a TV do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prizes and TV money in the file are an estimate on the game's scale (2001): the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Egyptian Super Cup", "nation": "egy", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 20, "stages": 0},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/12", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 8,
+     "name": 130,
+     "bits": [0, 769, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "thu",
+       "time": "evening",
+       "code": 3,
+       "venue": {"stadium": "Hazza bin Zayed Stadium", "town": "Al Ain", "nation": "United Arab Emirates", "capacity": 25965}
+      },
+      {
+       "slot": 1,
+       "weekday": "thu",
+       "time": "evening",
+       "code": 3,
+       "venue": {"stadium": "Al Nahyan Stadium", "town": "Abu Dhabi", "nation": "United Arab Emirates", "capacity": 12201, "aliases": ["Zayed Al-Nahyan"]}
+      }
+     ]
+    },
+    {
+     "draw": {"date": "18/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "20/12", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 8,
+     "venue": {
+      "stadium": "Mohammed bin Zayed Stadium",
+      "town": "Abu Dhabi",
+      "nation": "United Arab Emirates",
+      "capacity": 42056,
+      "aliases": ["Mohammed Bin Zayed"]
+     },
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 32000, 16000]
+    },
+    {
+     "draw": {"date": "18/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "20/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 8,
+     "venue": {"stadium": "Al Nahyan Stadium", "town": "Abu Dhabi", "nation": "United Arab Emirates", "capacity": 12201, "aliases": ["Zayed Al-Nahyan"]},
+     "name": 140,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 9500, 6400]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "egy_first", "winner": true},
+  {"from": "egy_league_cup", "winner": true, "fallback": "egy_first"},
+  {"from": "egy_cup", "winner": true, "fallback": "egy_first"},
+  {"from": "egy_first", "order": "position", "fill_to": 4}
+ ],
+ "new_competition": {"name": "Egyptian Super Cup", "short_name": "Egyptian Super Cup", "abbreviation": "ESC", "reputation": 8}
+}

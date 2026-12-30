@@ -1,0 +1,56 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_super",
+ "label": "Supercopa da Itália",
+ "engine": "data",
+ "source": "2026/27",
+ "about": {
+  "pt": "Um jogo só, em dezembro, em San Siro, Milão, entre o campeão italiano e o vencedor da Copa da Itália da temporada anterior. Quando o mesmo clube ganhou os dois, entra o vice da Copa. O empate leva à prorrogação e aos pênaltis. Em 2026 a Supercopa voltou à Itália e a este formato, depois de três edições com quatro clubes na Arábia Saudita.",
+  "en": "One match, in December, at San Siro, Milan, between the champion of Italy and the winner of the Coppa Italia of the season before. When one club won both, the runner-up of the cup plays. A draw leads to extra time and penalties. In 2026 the Supercoppa came back to Italy and to this format, after three editions with four clubs in Saudi Arabia.",
+  "model": "super_cup",
+  "regulation": {"pt": "Edição de 2026 (22/12/2026, Milão)", "en": "2026 edition (22/12/2026, Milan)"},
+  "not_as_real": [
+   {
+    "pt": "O formato e o estádio das edições de 2027 em diante ainda não foram anunciados: aqui todas são como a de 2026, em San Siro.",
+    "en": "The format and stadium of the 2027 editions onwards have not been announced yet: here all are like the 2026 one, at San Siro."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; na Itália são mais.",
+    "en": "The bench has 9 substitutes, the maximum the game accepts; in Italy there are more."
+   }
+  ]
+ },
+ "identity": {"db": "Italian Super Cup", "nation": "ita", "roles": ["nation.super_cup"]},
+ "optional": true,
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"year": "game", "discipline": 17, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "22/12", "end": "22/12"},
+ "generator": {"weekdays": ["tue"], "midweek": [], "slot": "evening", "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "22/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Stadio Giuseppe Meazza", "aliases": ["Giuseppe Meazza", "San Siro"]}
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "ita_ser_a", "winner": true}, {"from": "ita_cup", "winner": true}, {"if_same_club": {"from": "ita_cup", "runner_up": true}}],
+ "notes": null,
+ "variants": []
+}

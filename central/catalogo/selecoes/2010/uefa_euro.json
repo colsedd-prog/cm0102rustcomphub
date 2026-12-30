@@ -1,0 +1,250 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_euro",
+ "label": "UEFA EURO",
+ "engine": "data",
+ "identity": {
+  "db": "European Football Championship",
+  "db_aliases": ["UEFA European Championship", "UEFA Euro", "European Championship"],
+  "confederation": "uefa",
+  "roles": ["international_finals", "no_team_order_draw", "fifa_weight", "international_tournament"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "about": {
+  "pt": "As 16 melhores seleções da Europa, de quatro em quatro anos, em junho e julho. São quatro grupos de 4, em turno único, e as duas primeiras de cada um vão às quartas. Quartas, semifinais e final são em jogo único, com prorrogação e pênaltis, sem disputa de terceiro lugar. As sedes entram direto, com as nove vencedoras de grupo das eliminatórias, a melhor segunda e as quatro da repescagem. A de 2012 é na Polônia e na Ucrânia, com a abertura em Varsóvia e a final em Kiev.",
+  "en": "The 16 best national teams of Europe, every four years, in June and July. There are four groups of 4 who meet once, and the first two of each go to the quarter-finals. Quarter-finals, semi-finals and final are single matches, with extra time and penalties, and there is no match for the third place. The hosts are in, with the nine group winners of the qualifiers, the best second and the four of the play-offs. The one of 2012 is in Poland and Ukraine, with the opening in Warsaw and the final in Kiev.",
+  "model": "finals_groups",
+  "regulation": "Euro 2012",
+  "not_as_real": [
+   {
+    "pt": "O banco tem 9 reservas, o máximo do jogo; na realidade são todos os inscritos.",
+    "en": "The bench has 9 substitutes, the game's maximum; in reality it is everyone registered."
+   },
+   {"pt": "Os potes do sorteio saem da reputação, e não do ranking da UEFA.", "en": "The draw pots come from reputation, not from the UEFA ranking."},
+   {
+    "pt": "Entre os gols e os cartões vinha o ranking da UEFA, que o jogo não tem.",
+    "en": "Between goals and cards came the UEFA ranking, which the game does not have."
+   },
+   {
+    "pt": "Os amarelos zerados aqui são zerados também nas outras competições de seleções em andamento: o jogo tem uma conta só para todas.",
+    "en": "Yellow cards reset here are also reset in the other national-team competitions in progress: the game has a single count for all of them."
+   },
+   {
+    "pt": "As sedes são as das edições reais de 2004 a 2032, no máximo duas por edição; depois voltam na mesma ordem. O formato continua o de 16.",
+    "en": "The hosts are those of the real editions from 2004 to 2032, at most two per edition; after that they repeat in the same order. The format stays that of 16."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 15},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 3,
+  "bits": 40
+ },
+ "table": {"clubs": 16, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2012}},
+ "dates": {"setup": "01/12"},
+ "hosts": {
+  "editions": [
+   {"year": 2004, "bids": [["Portugal"]], "status": "fixed"},
+   {"year": 2008, "bids": [["Switzerland", "Austria"]], "status": "fixed"},
+   {"year": 2012, "bids": [["Poland", "Ukraine"]], "status": "fixed"},
+   {"year": 2016, "bids": [["France"]], "status": "fixed"},
+   {"year": 2020, "bids": [["Italy", "England"]], "status": "fixed"},
+   {"year": 2024, "bids": [["Germany"]], "status": "fixed"},
+   {"year": 2028, "bids": [["Wales", "England"]], "status": "fixed"},
+   {"year": 2032, "bids": [["Italy", "Turkey"]], "status": "fixed"}
+  ]
+ },
+ "entrants": [
+  {"hosts": true, "in_front": true},
+  {
+   "places": [
+    "uefa_euro_qualifying:1", "uefa_euro_qualifying:stage:0:1", "uefa_euro_qualifying:stage:1:1", "uefa_euro_qualifying:stage:2:1",
+    "uefa_euro_qualifying:stage:3:1", "uefa_euro_qualifying:stage:4:1", "uefa_euro_qualifying:stage:5:1", "uefa_euro_qualifying:stage:6:1",
+    "uefa_euro_qualifying:stage:7:1", "uefa_euro_qualifying:best:2:1", "uefa_euro_qualifying:stage:8:1", "uefa_euro_qualifying:stage:8:2",
+    "uefa_euro_qualifying:stage:8:3", "uefa_euro_qualifying:stage:8:4", "uefa_euro_qualifying:stage:8:5"
+   ],
+   "fill_to": 16
+  },
+  {"from": {"confederation": "uefa"}, "order": "reputation", "fill_to": 16}
+ ],
+ "deal": [{"entries": [2, 16], "sort": "reputation"}, {"shuffle_each": 4}, {"pots": 4}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 4,
+   "legs": 1,
+   "qualify": 2,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "12/06", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 1, "tv": []},
+    {"date": "15/06", "year": 0, "weekday": "wed", "slot": "afternoon", "value": 1, "tv": []},
+    {"date": "19/06", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 1, "tv": []}
+   ],
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 64},
+     {"round": 0, "match": 1, "weekday": "fri", "slot": "evening", "matches": 3, "value": 128},
+     {"round": 1, "match": 0, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 16384},
+     {"round": 1, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "sat", "slot": "evening", "matches": 3, "value": 4096},
+     {"round": 2, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 8192}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 256},
+     {"round": 0, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 512},
+     {"round": 1, "match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 64},
+     {"round": 1, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 128},
+     {"round": 2, "match": 0, "weekday": "sun", "slot": "evening", "matches": 3, "value": 16384},
+     {"round": 2, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 4}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 1024},
+     {"round": 0, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 1, "match": 0, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 256},
+     {"round": 1, "match": 1, "weekday": "thu", "slot": "evening", "matches": 3, "value": 512},
+     {"round": 2, "match": 0, "weekday": "mon", "slot": "evening", "matches": 3, "value": 64},
+     {"round": 2, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 128}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4096},
+     {"round": 0, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 8192},
+     {"round": 1, "match": 0, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 1024},
+     {"round": 1, "match": 1, "weekday": "fri", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 2, "match": 0, "weekday": "tue", "slot": "evening", "matches": 3, "value": 256},
+     {"round": 2, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 512}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "decides": "title",
+   "tree": true,
+   "sides": ["table:1", "stage:0:2", "stage:1:1", "stage:2:2", "stage:0:1", "table:2", "stage:2:1", "stage:1:2"],
+   "rounds": [
+    {
+     "draw": {"date": "21/06", "year": 0, "weekday": "tue"},
+     "match": {"date": "25/06", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 1,
+     "name": 120,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "thu", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 128},
+      {"slot": 2, "weekday": "fri", "time": "evening", "code": 3, "venue": 256},
+      {"slot": 3, "weekday": "sun", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "27/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "wipe_bookings": true,
+     "match_days": [
+      {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 128},
+      {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "01/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/07", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "variants": [
+    {
+     "from": 2004,
+     "until": 2004,
+     "rounds": [
+      {
+       "draw": {"date": "21/06", "year": 0, "weekday": "tue"},
+       "match": {"date": "25/06", "year": 0, "weekday": "sat", "slot": "evening"},
+       "home": 1,
+       "name": 120,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "thu", "time": "evening", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 128},
+        {"slot": 2, "weekday": "fri", "time": "evening", "code": 3, "venue": 256},
+        {"slot": 3, "weekday": "sun", "time": "evening", "code": 3, "venue": 4},
+        {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "27/06", "year": 0, "weekday": "mon"},
+       "match": {"date": "29/06", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 1,
+       "name": 130,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "wipe_bookings": true,
+       "match_days": [
+        {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 128},
+        {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 64},
+        {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "01/07", "year": 0, "weekday": "fri"},
+       "match": {"date": "03/07", "year": 0, "weekday": "sun", "slot": "evening"},
+       "venue": {"stadium": "Estádio da Luz", "town": "Lisbon", "nation": "Portugal", "capacity": 68100},
+       "name": 150,
+       "bits": [0, 515, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {"from": 2008, "until": 2008, "deal": [{"entries": [3, 16], "sort": "reputation"}, {"shuffle_each": 4}, {"pots": 4}]},
+  {"from": 2012, "until": 2012, "deal": [{"entries": [3, 16], "sort": "reputation"}, {"shuffle_each": 4}, {"pots": 4}]},
+  {"from": 2020, "until": 2020, "deal": [{"entries": [3, 16], "sort": "reputation"}, {"shuffle_each": 4}, {"pots": 4}]},
+  {"from": 2028, "until": 2028, "deal": [{"entries": [3, 16], "sort": "reputation"}, {"shuffle_each": 4}, {"pots": 4}]},
+  {"from": 2032, "until": 2032, "deal": [{"entries": [3, 16], "sort": "reputation"}, {"shuffle_each": 4}, {"pots": 4}]},
+  {"from": 2040, "until": 2040, "deal": [{"entries": [3, 16], "sort": "reputation"}, {"shuffle_each": 4}, {"pots": 4}]}
+ ]
+}

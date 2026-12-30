@@ -1,0 +1,113 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uzb_cup",
+ "engine": "data",
+ "identity": {"db": "Uzbekistan Cup", "nation": "uzb"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Quarenta e cinco clubes dos níveis de cima: fases de qualificação, uma fase de grupos jogada de forma central em maio, depois oitavas, quartas, semifinais e final em Tashkent.",
+  "en": "Forty-five clubs from the top levels: qualifying rounds, a centrally played group stage in May, then round of 16, quarter-finals, semi-finals and a final in Tashkent.",
+  "model": "cup_single",
+  "regulation": "2026",
+  "not_as_real": [
+   {"pt": "Há uma fase de grupos que não foi descrita: aqui é tudo mata-mata.", "en": "There is a group stage that was not described: here it is all knockout."},
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Uzbekistan Cup", "short_name": "Uzbekistan Cup", "abbreviation": "UC", "reputation": 7},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 45, "prize_fund": 50000},
+ "dates": {"start": "22/03", "end": "12/12"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "26/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [26, 13, 26, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 19, 26],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "06/12", "year": 0, "weekday": "sun"},
+     "match": {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "uzb_first", "round": 2, "class": 3},
+  {"from": "uzb_second", "order": "last_season", "count": 3, "round": 2, "class": 2},
+  {"from": "uzb_second", "round": 1, "class": 2},
+  {"from": {"nation": "uzb", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 15, "round": 1, "class": 1}
+ ]
+}

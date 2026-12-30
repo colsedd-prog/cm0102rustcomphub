@@ -1,0 +1,294 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ger_regional",
+ "label": "Regionalliga",
+ "engine": "data",
+ "about": {
+  "pt": "A quarta divisão são cinco ligas lado a lado, uma por região: Norte, Nordeste, Oeste, Sudoeste e Baviera, com 18 clubes cada uma em turno e returno. Quatro clubes sobem para a 3. Liga. Os campeões do Oeste e do Sudoeste sobem sempre; a terceira vaga direta roda entre os outros três e em 2026/27 é do Nordeste. Os campeões do Norte e da Baviera jogam a quarta vaga em dois jogos. Caem três de cada grupo, um a mais para cada clube da região que vem da 3. Liga e um a menos para o que sobe: em geral, de dois a cinco. De 2028/29 em diante são quatro grupos de 20 clubes: sobem os quatro campeões e caem os quatro últimos de cada um.",
+  "en": "The fourth division is five leagues side by side, one for each region: North, Northeast, West, Southwest and Bavaria, with 18 clubs each, home and away. Four clubs go up to the 3. Liga. The champions of the West and of the Southwest always go up; the third direct place goes round the other three and in 2026/27 it is the one of the Northeast. The champions of the North and of Bavaria play for the fourth place in two matches. Three go down from each group, one more for each club of the region that comes down from the 3. Liga and one fewer for the one that goes up: from two to five as a rule. From 2028/29 on there are four groups of 20 clubs: the four champions go up and the last four of each go down.",
+  "model": "parallel_divisions",
+  "regulation": {
+   "pt": "Federações regionais e DFB, 2026/27; reforma decidida pelo DFB-Bundestag em 18/12/2026",
+   "en": "Regional associations and DFB, 2026/27; reform decided by the DFB-Bundestag on 18 December 2026"
+  },
+  "not_as_real": [
+   {
+    "pt": "A Baviera tem 19 clubes em 2026/27, um a mais que o número dela; aqui os cinco grupos têm 18.",
+    "en": "Bavaria has 19 clubs in 2026/27, one more than its quota; here the five groups have 18."
+   },
+   {
+    "pt": "Os grupos de verdade são os das federações regionais. Aqui são refeitos pelo mapa a cada temporada: os 36 clubes mais ao sul em Sudoeste e Baviera, os outros 54 em Oeste, Norte e Nordeste.",
+    "en": "The real groups are those of the regional associations. Here they are redone by the map every season: the 36 clubs furthest south in Southwest and Bavaria, the other 54 in West, North and Northeast."
+   },
+   {
+    "pt": "A repescagem da Baviera contra clubes da Bayernliga não é jogada: lá se contam três quedas, como nos outros grupos.",
+    "en": "The Bavarian play-off against Bayernliga clubs is not played: three relegations are counted there, as in the other groups."
+   },
+   {
+    "pt": "O time B de um clube da 3. Liga não pode jogar a Regionalliga; aqui pode.",
+    "en": "The B team of a 3. Liga club cannot play in the Regionalliga; here it can."
+   },
+   {
+    "pt": "Em 2027/28 a vaga direta fica com a Baviera, a única dos três que ainda não a teve: o rodízio daquele ano não foi publicado. Antes de 2026 vale o de 2026/27.",
+    "en": "In 2027/28 the direct place goes to Bavaria, the only one of the three that has not yet had it: that year's rotation was not published. Before 2026 that of 2026/27 applies."
+   },
+   {
+    "pt": "Os quatro grupos de 2028/29 ainda não têm nome nem mapa: aqui são os quatro cantos do país. A divisão encolhe pelos piores colocados, e não pelas cotas de cada região.",
+    "en": "The four groups of 2028/29 have no name or map yet: here they are the four corners of the country. The division shrinks by the worst placed, not by the quotas of each region."
+   },
+   {
+    "pt": "A data do play-off não foi marcada: aqui é na semana depois da última rodada. Banco e substituições não foram conferidos.",
+    "en": "The play-off date has not been set: here it is the week after the last round. Bench and substitutions were not checked."
+   }
+  ]
+ },
+ "identity": {
+  "db": "German Regional",
+  "db_aliases": ["German Regionalliga"],
+  "nation": "ger",
+  "tier": 4,
+  "roles": ["nation.extra_division"],
+  "only_with_extra_division": true
+ },
+ "class": {"type": "league", "modes": {"turnover": "pyramid_chain", "format": null, "regroup": "zones"}},
+ "constructor": {"year": "game", "discipline": 13, "importance": 20, "stages": 5, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 3},
+  "keeps_size": true,
+  "league_above": "ger_third",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 66,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "clubs": 18,
+  "clubs_per": "group",
+  "division": "ger_regional",
+  "section": {"db": "German Regional Division North", "db_aliases": ["German Regionalliga Nord", "Regionalliga Nord"]},
+  "b_teams": null,
+  "label": "Regionalliga Nord",
+  "prize_share": null,
+  "prize_mode": 2,
+  "tv": 0
+ },
+ "dates": {"start": "24/07", "end": "23/05"},
+ "generator": {"weekdays": ["sat"], "midweek": [], "breaks": [{"from": "14/12", "to": "12/02"}], "min_rest_days": 2, "slot": "afternoon"},
+ "calendar": {
+  "rounds": [
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "label": 1108,
+   "labels": {"stage": "Regionalliga Nordost"},
+   "sides": {
+    "division": "ger_regional",
+    "section": {"db": "German Regional Division East", "db_aliases": ["German Regionalliga Nordost", "Regionalliga Nordost"]}
+   },
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+   "decides": "promotion"
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 0,
+   "label": 1153,
+   "labels": {"stage": "Regionalliga West"},
+   "sides": {
+    "division": "ger_regional",
+    "section": {"db": "German Regional Division West/Southwest", "db_aliases": ["German Regionalliga West", "Regionalliga West"]}
+   },
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+   "decides": "promotion"
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 0,
+   "label": 1109,
+   "labels": {"stage": "Regionalliga Südwest"},
+   "sides": {
+    "division": "ger_regional",
+    "section": {"db": "German Regional Division South", "db_aliases": ["German Regionalliga Südwest", "Regionalliga Südwest"]}
+   },
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+   "decides": "promotion"
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 0,
+   "label": 1110,
+   "labels": {"stage": "Regionalliga Bayern"},
+   "sides": {"division": "ger_regional", "section": {"db": "German Regionalliga Bayern", "db_aliases": ["Regionalliga Bayern", "German Regional"]}},
+   "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 3}
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 1,
+   "sides": ["table:playoff_up:1", "stage:3:playoff_up:1"],
+   "first_round": "draw",
+   "decides": "promotion",
+   "label": 1112,
+   "rounds": [
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "26/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": [
+  {
+   "from": 2027,
+   "until": 2027,
+   "stages": {
+    "0": {"places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 3}, "decides": null},
+    "3": {"places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 3}, "decides": "promotion"},
+    "4": {"sides": ["table:playoff_up:1", "stage:0:playoff_up:1"]}
+   }
+  },
+  {
+   "from": 2028,
+   "rules": {"promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 4}, "keeps_size": false},
+   "table": {
+    "clubs": 20,
+    "section": {"db": "German Regional Division West/Southwest", "db_aliases": ["German Regionalliga West", "Regionalliga West"]},
+    "label": 1000
+   },
+   "calendar": {
+    "rounds": [
+     {"date": "29/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "05/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "12/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "19/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "26/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "02/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "06/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "09/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "16/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "23/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "30/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "07/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "14/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "21/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "28/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "04/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "11/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "18/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "22/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "25/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "02/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "09/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "10/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "17/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "24/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "03/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "10/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "17/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "24/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "31/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "07/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "11/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "14/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "21/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "28/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "05/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "12/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "19/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {
+    "0": {
+     "label": 1001,
+     "labels": null,
+     "sides": {
+      "division": "ger_regional",
+      "section": {"db": "German Regional Division East", "db_aliases": ["German Regionalliga Nordost", "Regionalliga Nordost"]}
+     },
+     "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 4},
+     "decides": null
+    },
+    "1": {
+     "label": 1002,
+     "labels": null,
+     "sides": {
+      "division": "ger_regional",
+      "section": {"db": "German Regional Division South", "db_aliases": ["German Regionalliga Südwest", "Regionalliga Südwest"]}
+     },
+     "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 4},
+     "decides": null
+    },
+    "2": {
+     "label": 1003,
+     "labels": null,
+     "sides": {"division": "ger_regional", "section": {"db": "German Regionalliga Bayern", "db_aliases": ["Regionalliga Bayern", "German Regional"]}},
+     "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 4},
+     "decides": null
+    },
+    "3": {"made": false, "phase": 1},
+    "4": {"made": false}
+   }
+  }
+ ],
+ "presets": []
+}

@@ -1,0 +1,585 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_confederations_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "confederations cup",
+  "nation": null,
+  "confederation": "fifa",
+  "roles": [
+   "international_finals",
+   "international_tournament"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "entrants": "continental_champions",
+   "draw": "open"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 246,
+  "discipline": 0,
+  "importance": 15,
+  "stages": 2,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "points_win": 3,
+  "subs": 3,
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "legs": 1,
+  "points_draw": 1,
+  "match_category": 10,
+  "bench": 7,
+  "bits": 40,
+  "tiebreaks": [
+   "head_to_head",
+   "goal_difference",
+   "goals_for"
+  ],
+  "club_type": 4
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 2
+  },
+  "setup": "create_other_int_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    0
+   ],
+   "count": 2,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 2,
+   "label_base": 1001,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "29/07",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "evening",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "01/08",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "04/08",
+     "year": 0,
+     "weekday": "fri",
+     "slot": "evening",
+     "value": 1
+    }
+   ],
+   "group_matches": [
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "tue",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "thu",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "thu",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "sat",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "fri",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     }
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/08",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "06/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 1,
+     "name": 130,
+     "bits": [
+      0,
+      899,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "sun",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 64
+      },
+      {
+       "slot": 1,
+       "weekday": "sun",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 4
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "07/08",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "09/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "07/08",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "08/08",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon"
+     },
+     "home": 64,
+     "name": 140,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "hosts": true
+  },
+  {
+   "winners_of": [
+    "fifa_confederations_cup",
+    "uefa_euro",
+    "conmebol_copa_america",
+    "caf_african_nations_cup",
+    "afc_asian_cup",
+    "ofc_nations_cup"
+   ],
+   "fallback": {
+    "nations": [
+     "Brazil",
+     "Italy",
+     "Spain",
+     "Argentina",
+     "United States",
+     "Australia",
+     "France",
+     "Germany"
+    ]
+   },
+   "source": "motor/comp/intercomp/fifa_confed.rs"
+  },
+  {
+   "concacaf": {
+    "until_2001": "Canada",
+    "from_2002": "drawn from CONFED_CONCACAF_NATIONS"
+   },
+   "source": "motor/comp/intercomp/fifa_confed.rs"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": null,
+    "bids": [
+     [
+      "South Korea"
+     ]
+    ],
+    "status": "fixed",
+    "decision": null
+   }
+  ]
+ },
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 2,
+    "first": 2003
+   }
+  },
+  "dates": {
+   "setup": "20/02"
+  },
+  "entrants": [
+   {
+    "hosts": true,
+    "from_year": 2003
+   },
+   {
+    "from": "fifa_confederations_cup",
+    "winner": true,
+    "fallback": {
+     "nations": [
+      "Brazil",
+      "Italy",
+      "Spain",
+      "Argentina",
+      "United States",
+      "Australia",
+      "France",
+      "Germany"
+     ]
+    },
+    "from_year": 2003
+   },
+   {
+    "from": "uefa_euro",
+    "winner": true,
+    "fallback": {
+     "nations": [
+      "Brazil",
+      "Italy",
+      "Spain",
+      "Argentina",
+      "United States",
+      "Australia",
+      "France",
+      "Germany"
+     ]
+    },
+    "from_year": 2003
+   },
+   {
+    "from": "conmebol_copa_america",
+    "winner": true,
+    "fallback": {
+     "nations": [
+      "Brazil",
+      "Italy",
+      "Spain",
+      "Argentina",
+      "United States",
+      "Australia",
+      "France",
+      "Germany"
+     ]
+    },
+    "from_year": 2003
+   },
+   {
+    "from": "caf_african_nations_cup",
+    "winner": true,
+    "fallback": {
+     "nations": [
+      "Brazil",
+      "Italy",
+      "Spain",
+      "Argentina",
+      "United States",
+      "Australia",
+      "France",
+      "Germany"
+     ]
+    },
+    "from_year": 2003
+   },
+   {
+    "from": "afc_asian_cup",
+    "winner": true,
+    "fallback": {
+     "nations": [
+      "Brazil",
+      "Italy",
+      "Spain",
+      "Argentina",
+      "United States",
+      "Australia",
+      "France",
+      "Germany"
+     ]
+    },
+    "from_year": 2003
+   },
+   {
+    "from": "ofc_nations_cup",
+    "winner": true,
+    "fallback": {
+     "nations": [
+      "Brazil",
+      "Italy",
+      "Spain",
+      "Argentina",
+      "United States",
+      "Australia",
+      "France",
+      "Germany"
+     ]
+    },
+    "from_year": 2003
+   },
+   {
+    "nations": [
+     "United States",
+     "Canada",
+     "Mexico",
+     "Jamaica"
+    ],
+    "order": "drawn",
+    "count": 1,
+    "from_year": 2003
+   }
+  ],
+  "deal": [
+   {
+    "shuffle": true
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf964",
+  "key": "KEY_CLUB_COMP_CONFEDERATIONS_CUP",
+  "class": "FifaConfed",
+  "constructor": "0x58b310",
+  "source_file": "motor/comp/intercomp/fifa_confed.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_schedule": "0x58b560",
+   "set_up_rules": "0x58bdb0",
+   "FifaConfed": "0x58b310",
+   "update_for_date": "0x58c4b0",
+   "~FifaConfed": "0x58b4a0",
+   "scalar_deleting_destructor": "0x58b480",
+   "start_new_season": "0x58bff0",
+   "pick_continental_champion": "0x58ccb0",
+   "select_teams": "0x58c6b0",
+   "set_predicted_positions": "0x58ca40",
+   "create_group_table": "0x58bcb0",
+   "create_group_stage": "0x58c100",
+   "create_knockout_stage": "0x58c2d0",
+   "advance_stage": "0x58c070",
+   "update_staff_records_for_status": "0x58be70",
+   "set_club_progress": "0x58cba0",
+   "build_fate_news_text": "0x58ba10"
+  },
+  "sources": [
+   "motor/comp/intercomp/fifa_confed.rs",
+   "motor/comp/intercomp/fifa_confed.rs",
+   "motor/comp/intercomp/fifa_confed.rs",
+   "motor/comp/intercomp/fifa_confed.rs",
+   "motor/comp/intercomp/fifa_confed.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "fifa_confed_format",
+   "label": "saturn_v4 / saturn_v6 (a year skipped)",
+   "rule": "format",
+   "patch": null
+  }
+ ],
+ "status": [
+  "presets: the patch values of fifa_confed_format"
+ ]
+}

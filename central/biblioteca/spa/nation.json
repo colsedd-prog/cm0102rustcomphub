@@ -1,0 +1,453 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "spa",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Spain",
+  "key": "KEY_NATION_SPAIN",
+  "key_text": "SPAIN",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "spa_first",
+  "main_cup": "spa_cup",
+  "league_cup": null,
+  "super_cup": "spa_super"
+ },
+ "competitions": [
+  {
+   "id": "spa_first"
+  },
+  {
+   "id": "spa_second"
+  },
+  {
+   "id": "spa_second_b",
+   "extra_division": true
+  },
+  {
+   "id": "spa_cup"
+  },
+  {
+   "id": "spa_super"
+  }
+ ],
+ "competition_count": {
+  "mode": "extra_division",
+  "without": 4,
+  "with": 5,
+  "guard": "count_is_larger"
+ },
+ "season": {
+  "start": "01/09",
+  "start_weekday": "sun",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "14/06",
+  "end_weekday": "sat",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "01/09",
+   "start_next_year": false,
+   "start_weekday": "sun",
+   "end": "14/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 22,
+  "windows": [
+   {
+    "open": "17/06",
+    "open_moves_to": "thu",
+    "close": "20/08",
+    "close_moves_to": "fri"
+   },
+   {
+    "open": "15/12",
+    "open_moves_to": null,
+    "close": "31/01",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "spain",
+   "window_only": true,
+   "same_division_after_league_matches": 5
+  },
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": {
+   "non_eu_refused_to": [
+    "spa_first",
+    "spa_second",
+    "no_division"
+   ],
+   "defect": "can_sign_player inverted against can_make_offer"
+  }
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 6,
+  "foreigners_named": null,
+  "non_eu_named": {
+   "spa_first": 4,
+   "spa_cup": 4,
+   "default": 4
+  },
+  "non_eu_squad_by_division": {
+   "spa_first": 4,
+   "spa_second": 3,
+   "default": 0
+  },
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": true,
+  "b_team_joint_squad": 48,
+  "reserve_squads": false,
+  "second_national_sides": false,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": 2,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": [
+   {
+    "clubs": [
+     {
+      "name": "Athletic Club de Bilbao"
+     },
+     {
+      "name": "Athletic Club de Bilbao B"
+     },
+     {
+      "name": "S.D. Éibar"
+     },
+     {
+      "name": "Amurrio C.F."
+     },
+     {
+      "name": "C.D. Aurrerá Vitoria"
+     },
+     {
+      "name": "Barakaldo C.F."
+     },
+     {
+      "name": "S.D. Beasaín"
+     },
+     {
+      "name": "Bermeo Club"
+     },
+     {
+      "name": "Gernika Club"
+     },
+     {
+      "name": "S.D. Lemona"
+     },
+     {
+      "name": "Elgoibar C.D."
+     },
+     {
+      "name": "Hernani C.D.",
+      "aliases": [
+       "C.D. Hernani"
+      ]
+     },
+     {
+      "name": "Zalla U.C."
+     },
+     {
+      "name": "Cultural Durango"
+     },
+     {
+      "name": "S.D. Amorebieta"
+     },
+     {
+      "name": "Arenas Getxo Bilbao"
+     },
+     {
+      "name": "Aurrerá Ondarroa C.D."
+     },
+     {
+      "name": "Baskonia C.D."
+     },
+     {
+      "name": "S.D. Éibar B"
+     },
+     {
+      "name": "U.D. San Pedro",
+      "aliases": [
+       "San Pedro U.D."
+      ]
+     },
+     {
+      "name": "Santurtzi C.D."
+     },
+     {
+      "name": "Sestao River Club"
+     },
+     {
+      "name": "Tolosa C.F."
+     }
+    ],
+    "nations": [
+     {
+      "db": "Pays Basque"
+     }
+    ],
+    "applies_to": "everyone"
+   },
+   {
+    "clubs": [
+     {
+      "name": "Real Sociedad C.F."
+     },
+     {
+      "name": "Real Sociedad C.F. B"
+     }
+    ],
+    "nations": [
+     {
+      "db": "Pays Basque"
+     }
+    ],
+    "applies_to": "nationals"
+   }
+  ],
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "spa_first"
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "spain_league",
+   "rule_set": 26,
+   "scale": 10,
+   "slot": "league",
+   "rules": {
+    "league": 26,
+    "cup": 27,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 5,
+     "every": 5,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ee74",
+    "constructor": "0x7e2f80",
+    "source": "ruling_body/rb_spain_league.rs"
+   }
+  },
+  {
+   "id": "cup",
+   "name": "spain_cup",
+   "rule_set": 27,
+   "scale": 10,
+   "slot": "cup",
+   "rules": {
+    "league": 26,
+    "cup": 27,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 2,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ee54",
+    "constructor": "0x7e2c30",
+    "source": "ruling_body/rb_spain_cup.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true
+ },
+ "key_row": 30,
+ "exe": {
+  "key": "0x9cf488",
+  "create": "0x837560",
+  "create_fn": "create_spanish_comps",
+  "create_spec": "SPANISH_COMPS",
+  "setup_row": "0x372e",
+  "transfer_rules": "0x859400",
+  "transfer_rules_slot": 22
+ },
+ "variants": [
+  {
+   "from": 2001,
+   "squad": {
+    "non_eu_named": {
+     "spa_first": 3,
+     "spa_cup": 3,
+     "default": 3
+    }
+   }
+  },
+  {
+   "from": 2003,
+   "squad": {
+    "non_eu_named": {
+     "spa_first": 3,
+     "spa_cup": 3,
+     "default": 2
+    }
+   }
+  }
+ ],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "01/02",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "24/06",
+     "end": "08/06"
+    }
+   }
+  },
+  {
+   "name": "no_basque_rule",
+   "label": "No Basque-only clubs",
+   "patch": {
+    "squad": {
+     "clubs_sign_only": [
+      {
+       "clubs": [
+        {
+         "name": "Real Sociedad C.F."
+        },
+        {
+         "name": "Real Sociedad C.F. B"
+        }
+       ],
+       "nations": [
+        {
+         "db": "Pays Basque"
+        }
+       ],
+       "applies_to": "nationals"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "basque_not_foreign",
+   "label": "Basques at home in Spain",
+   "with_the_hub": true,
+   "patch": {
+    "squad": {
+     "not_foreign": [
+      {
+       "db": "Pays Basque"
+      }
+     ]
+    }
+   },
+   "note": "the original counts a Basque as a foreigner in Spain"
+  }
+ ],
+ "status": "complete"
+}

@@ -1,0 +1,275 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "kor_k2",
+ "about": {
+  "pt": "Dezessete clubes em turno e returno, 34 rodadas com uma folga em cada turno, de fevereiro a novembro. Em 2026 os dois primeiros sobem direto. Do terceiro ao sexto disputam outra vaga em jogo único, na casa do mais bem colocado, que passa com o empate. O perdedor da decisão ainda tem uma chance: ida e volta contra um clube da primeira divisão. Nenhum clube cai.",
+  "en": "Seventeen clubs meet home and away, 34 rounds with a rest in each half, from February to November. In 2026 the first two go straight up. The third to the sixth play for another place in single matches, at the ground of the better placed, who goes through with a draw. The loser of the last one still has a chance: two legs against a club of the top division. No club goes down.",
+  "model": "round_robin_playoffs",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Até 2025 e de 2027 em diante sobe um direto; o segundo e o vencedor do play-off do terceiro ao quinto enfrentam os dois clubes da primeira divisão na repescagem. A regra de 2027 ainda não foi publicada, e esta é a de até 2025.",
+    "en": "Until 2025 and from 2027 onwards one club is promoted directly; the second and the winner of the play-off between third and fifth face the two first-division clubs in the promotion play-off. The 2027 rule has not been published yet, and this is the one up to 2025."
+   },
+   {
+    "pt": "O jogo do último contra o campeão da K3 não está aqui: em 2026 não foi jogado, porque nenhum clube da K3 tinha licença.",
+    "en": "The match between the bottom club and the K3 champion is not here: in 2026 it was not played, because no K3 club had a licence."
+   },
+   {
+    "pt": "De 2027 em diante são 15 clubes em turno e returno; o número de turnos não foi publicado.",
+    "en": "From 2027 onwards there are 15 clubs in a double round robin; the number of rounds of matches was not published."
+   },
+   {
+    "pt": "Os prêmios são uma fração dos da primeira divisão: os valores de verdade não foram encontrados.",
+    "en": "The prize money is a fraction of the first division's: the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "K League 2", "db_aliases": ["Korean K League 2", "Korean K-League 2"], "nation": "kor", "tier": 2, "roles": []},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "start(0)", "discipline": "national", "importance": 20, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goals_for", "goal_difference", "wins", "head_to_head", "fewest_cards", "lots"],
+  "promotion": {"direct": 1, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+  "league_above": "kor_league",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "kor_k2", "clubs": 17, "prize_share": 3000, "tv": 0, "prize_mode": 1},
+ "dates": {"start": "28/02", "end": "29/11"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "22/03", "to": "24/03"}, {"from": "09/11", "to": "11/11"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:4", "table:5", "table:3"],
+   "seeds": [4, 5, 3],
+   "tree": true,
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 180,
+     "bits": [0, 2048, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "03/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 170,
+     "bits": [16, 2560, 0],
+     "match_category": 5,
+     "teams": [2, 1, 1, 2],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 1112,
+   "sides": ["stage:0:1", "kor_league:stage:1:playoff_down:1"],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "07/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 1112,
+   "sides": ["table:2", "kor_league:stage:1:playoff_down:2"],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "07/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from_year": 2027, "until": 2027, "clubs": [
+   "Ansan Greeners",
+   "Busan IPark",
+   "Cheonan City",
+   {"name": "Chungbuk Cheongju FC", "aliases": ["Cheongju FC"]},
+   "Chungnam Asan",
+   "Gimhae FC",
+   "Gimpo FC",
+   "Gyeongnam FC",
+   "Hwaseong FC",
+   "Jeonnam Dragons",
+   "Paju Frontier",
+   "Seongnam FC",
+   "Seoul E-Land",
+   "Yongin FC",
+   "Gimcheon Sangmu"
+  ]}
+ ],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "rules": {"promotion": {"direct": 2}},
+   "stages": {
+    "0": {
+     "sides": ["table:3", "table:6", "table:4", "table:5"],
+     "seeds": [3, 6, 4, 5],
+     "decides": "promotion",
+     "rounds": [
+      {
+       "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+       "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 180,
+       "bits": [0, 2048, 0],
+       "match_category": 5,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      },
+      {
+       "draw": {"date": "03/12", "year": 0, "weekday": "thu"},
+       "match": {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 0,
+       "name": 170,
+       "bits": [16, 2560, 0],
+       "match_category": 5,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "1": {"sides": ["stage:0:2", "kor_league:stage:1:playoff_down:1"]},
+    "2": {"made": false}
+   }
+  },
+  {
+   "from": 2027,
+   "table": {"clubs": 15},
+   "dates": {"start": "27/02", "end": "28/11"},
+   "calendar": {
+    "rounds": [
+     {"date": "27/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "06/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "20/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "27/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "03/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "17/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "24/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "01/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "15/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "22/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "29/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "12/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "19/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "26/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "10/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "17/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "31/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "07/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "14/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "28/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "04/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "11/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "25/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "02/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "09/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "23/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "30/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "06/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "20/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {"1": {"sides": ["stage:0:1", "kor_league:playoff_down:1"]}, "2": {"sides": ["table:2", "kor_league:playoff_down:2"]}}
+  }
+ ],
+ "new_competition": {"name": "K League 2", "short_name": "K League 2", "abbreviation": "KL2", "reputation": 7}
+}

@@ -1,0 +1,54 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "concacaf_campeones_cup",
+ "source": "CONCACAF, 2026",
+ "engine": "data",
+ "about": {
+  "pt": "Um jogo só, em setembro, entre o campeão da MLS do ano anterior e o campeão dos campeões do México. O clube da MLS joga em casa. O empate vai direto aos pênaltis. Vale só a taça: não dá vaga em outra copa.",
+  "en": "One match, in September, between the winner of the MLS of the year before and the champion of champions of Mexico. The MLS club plays at home. A draw goes straight to penalties. Only the trophy is at stake: it gives no place in another cup.",
+  "model": "super_cup",
+  "regulation": "Campeones Cup 2026",
+  "not_as_real": [
+   {
+    "pt": "O México não tem liga no jogo: o clube dele é sorteado entre os três de maior reputação.",
+    "en": "Mexico has no league in the game: its club is drawn from the three of highest reputation."
+   },
+   {"pt": "Que não há prorrogação foi deduzido das edições de 2023 e 2024.", "en": "That there is no extra time was deduced from the 2023 and 2024 editions."},
+   {"pt": "O prêmio não foi achado: o valor é estimado.", "en": "The prize money was not found: the amount is estimated."},
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."}
+  ]
+ },
+ "identity": {"db": "Campeones Cup", "confederation": "concacaf", "roles": [], "tier": 5},
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 15},
+ "rules": {"club_type": 2, "match_category": 8, "bench": 9, "subs": 5},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"setup": "14/08", "start": "16/09", "end": "16/09"},
+ "entrants": [
+  {"from": "usa_mls", "winner": true, "repeat": "next_in_table", "class": 2},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 1}
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "21/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 513, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "Campeones Cup", "short_name": "Campeones Cup", "gender": "f", "abbreviation": "CPC", "reputation": 6}
+}

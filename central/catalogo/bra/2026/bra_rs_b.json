@@ -1,0 +1,135 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_rs_b",
+ "label": "Campeonato Gaúcho Série B",
+ "about": {
+  "pt": "Terceiro e último nível do Rio Grande do Sul, para jogadores de até 23 anos. Dez clubes jogam uma vez entre si, em nove rodadas. O 1º e o 2º vão direto às semifinais; do 3º ao 6º jogam antes uma rodada em jogo único, na casa do mais bem colocado. Semifinais e final são em ida e volta. A igualdade vai aos pênaltis. Os dois finalistas sobem para a Série A2, e ninguém cai.",
+  "en": "The third and last level in Rio Grande do Sul, for players up to 23 years old. Ten clubs meet once, in nine rounds. The 1st and the 2nd go straight to the semi-finals; the 3rd to the 6th play a round before, single matches at the ground of the better placed. Semi-finals and final have two legs. A level tie goes to penalties. Both finalists go up to Série A2, and nobody goes down.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "REC Gauchão Série B 2026 (FGF), arts. 6 a 29", "en": "REC Gauchão Série B 2026 (FGF), arts. 6 to 29"},
+  "not_as_real": [
+   {
+    "pt": "Os amarelos da rodada do 3º ao 6º também são zerados antes das semifinais; na regra, só os da primeira fase.",
+    "en": "The yellow cards from the round of the 3rd to 6th placed are also wiped before the semi-finals; in the rule, only those of the first stage."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {"pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.", "en": "The championship pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Gaúcho Série B",
+  "db_aliases": ["Campeonato Gaúcho Série B", "Gauchão Série B", "Brazilian Campeonato Gaúcho Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Gaúcho Série B", "short_name": "Gaúcho Série B", "abbreviation": "RS3", "reputation": 4},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_rs_a2"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 10, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 6, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_rs_a2",
+  "league_below": null
+ },
+ "squad": {"age_rule": {"age": 23, "by": "year", "over": 0}},
+ "table": {"division": "bra_rs_b", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "06/09", "end": "28/11"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:5", "table:3", "table:6"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "26/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:0:1", "table:1", "stage:0:2", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

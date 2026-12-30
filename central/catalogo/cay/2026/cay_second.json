@@ -1,0 +1,105 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cay_second",
+ "engine": "data",
+ "identity": {"db": "Caymanian Second Division", "nation": "cay"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dez clubes; o campeão sobe e o vice enfrenta o nono da Premier League.",
+  "en": "Ten clubs; the winner goes up and the runner-up plays the ninth of the Premier League.",
+  "model": "round_robin_playoffs",
+  "regulation": "2025/26",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As regras são as da temporada 2025/26.", "en": "The rules are those of the 2025/26 season."},
+   {"pt": "Não se achou divisão de baixo nem rebaixamento: ninguém cai.", "en": "No lower division or relegation was found: nobody goes down."},
+   {
+    "pt": "Os números não fecham com os da divisão de cima (caem 3, sobem 1): aqui trocam de divisão 1.",
+    "en": "The numbers do not match those of the division above (3 go down, 1 goes up): here 1 changes division."
+   },
+   {"pt": "Quantos jogos tem a repescagem não foi achado: aqui, ida e volta.", "en": "How many matches the play-off has was not found: here, two legs."},
+   {"pt": "As datas não foram achadas: aqui vão de 04/10 a 31/05.", "en": "The dates were not found: here they run from 4 October to 31 May."},
+   {
+    "pt": "Quantas vezes os clubes se enfrentam não foi achado em todas as fases: aqui vai o mais comum.",
+    "en": "How many times the clubs play each other was not found for every stage: here the most common is used."
+   }
+  ]
+ },
+ "new_competition": {"name": "Caymanian Second Division", "short_name": "Caymanian Second Division", "abbreviation": "CSD", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+  "league_above": "cay_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "cay_second", "clubs": 10, "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "04/10", "end": "31/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue", "thu", "mon"], "breaks": [], "min_rest_days": 1},
+ "calendar": {
+  "rounds": [
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:playoff_up:1", "cay_first:playoff_down:1"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "01/06", "year": 1, "weekday": "tue"},
+     "match": {"date": "07/06", "year": 1, "weekday": "mon", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "04/06", "end": "10/06"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

@@ -1,0 +1,158 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "caf_champions_league",
+ "about": {
+  "pt": "Entram 56 clubes: dois de cada um dos 13 países mais bem colocados no ranking e um de cada um dos outros. Três fases em ida e volta, de fevereiro a maio, deixam oito clubes; os oito melhores da lista só entram na segunda. Esses oito formam dois grupos de quatro, em turno e returno, de julho a setembro. Os dois primeiros de cada grupo fazem a semifinal, e a final também é em ida e volta, em outubro e novembro. No empate vale o gol fora de casa e, depois, os pênaltis. Quem perde na terceira fase cai para a Copa da Confederação, e o campeão vai ao Mundial de Clubes.",
+  "en": "There are 56 clubs: two of each of the 13 countries best placed in the ranking and one of each of the others. Three rounds of two legs, from February to May, leave eight clubs; the first eight of the list only come in at the second round. These eight make two groups of four, home and away, from July to September. The first two of each group play the semi-finals, and the final has two legs too, in October and November. A level tie goes by away goals and then penalties. The losers of the third round go down to the Confederation Cup, and the winner goes to the Club World Cup.",
+  "model": "cup_groups_in_the_middle",
+  "regulation": "2010",
+  "not_as_real": [
+   {
+    "pt": "Os países são postos na ordem do ranking da FIFA, porque o ranking de cinco anos da CAF não existe no jogo: a lista dos que têm dois clubes não é a de verdade.",
+    "en": "Countries are put in FIFA ranking order, because the CAF five-year ranking does not exist in the game: the list of those with two clubs is not the real one."
+   },
+   {
+    "pt": "O número de clubes muda a cada ano; aqui é sempre o que jogou em 2010, sem os dois inscritos que não chegaram a jogar.",
+    "en": "The number of clubs changes every year; here it is always the number that played in 2010, without the two entrants that never played."
+   },
+   {
+    "pt": "Os desempates dos grupos nessa época não foram encontrados: são o confronto direto, o saldo e os gols.",
+    "en": "The group tie-breakers of that time were not found: they are head-to-head, goal difference and goals."
+   },
+   {
+    "pt": "A regra dos cartões não foi encontrada: um jogo de suspensão a cada dois com amarelo.",
+    "en": "The cards rule was not found: a one-match suspension for every two yellow cards."
+   },
+   {
+    "pt": "Os prêmios de 2010 não foram encontrados: são os de 2026/27, na proporção do fundo do jogo original.",
+    "en": "The 2010 prize money was not found: it is that of 2026/27, in proportion to the original game's fund."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "African Champions League",
+  "db_aliases": ["CAF Champions League"],
+  "nation": null,
+  "confederation": "caf",
+  "tier": 1,
+  "roles": ["continent.main_cup"]
+ },
+ "class": {"type": "cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 15, "stages": 3},
+ "rules": {"club_type": 2, "bench": 7, "subs": 3},
+ "table": {"clubs": 56, "prize_fund": 0},
+ "mark": true,
+ "dates": {"setup": "10/01", "start": "13/02", "end": "13/11"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "12/01", "year": 0, "weekday": "tue"},
+     "match": {"date": "13/02", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 230,
+     "bits": [12, 0, 1],
+     "match_category": 8,
+     "teams": [48, 24, 48, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "tue"},
+     "match": {"date": "20/03", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [12, 0, 1],
+     "match_category": 8,
+     "teams": [32, 16, 8, 48],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "06/04", "year": 0, "weekday": "tue"},
+     "match": {"date": "24/04", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [12, 0, 1],
+     "match_category": 8,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "count": 2,
+   "size": 4,
+   "legs": 2,
+   "sides": {"drawn": [["table:1", "table:2"], ["table:3", "table:4"], ["table:5", "table:6"], ["table:7", "table:8"]]},
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "away_goals"],
+   "qualify": 2,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 1,
+   "label_base": 1055,
+   "prize_on_entry": 58000,
+   "rounds": [
+    {"date": "17/07", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "31/07", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "14/08", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "28/08", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "11/09", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "18/09", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "tree": true,
+   "sides": ["stage:1:2", "stage:0:1", "stage:0:2", "stage:1:1"],
+   "rounds": [
+    {
+     "draw": {"date": "22/09", "year": 0, "weekday": "wed"},
+     "match": {"date": "02/10", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 512, 1],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [25000, 0, 0]
+    },
+    {
+     "draw": {"date": "18/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "30/10", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 512, 1],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 396000, 66000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "caf_champions_league", "winner": true, "round": 2, "class": 0},
+  {"from": {"rank": [1, 7], "of": "caf"}, "positions": [1], "repeat": "next_in_table", "round": 2, "class": 0},
+  {"if": {"not": {"from": "caf_champions_league", "winner": true}}, "from": {"rank": [8, 8], "of": "caf"}, "positions": [1], "count": 1, "round": 2, "class": 0},
+  {"from": {"rank": [1, 7], "of": "caf"}, "positions": [2], "class": 0},
+  {"from": {"rank": [8, 13], "of": "caf"}, "positions": [1, 2], "class": 0},
+  {"from": {"rank": [14, 56], "of": "caf"}, "positions": [1], "class": 1}
+ ],
+ "variants": [],
+ "new_competition": {"name": "CAF Champions League", "short_name": "CAF Champions League", "gender": "f", "abbreviation": "CCL", "reputation": 10}
+}

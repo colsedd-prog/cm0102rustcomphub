@@ -1,0 +1,117 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_lge_cup",
+ "label": "Scottish League Cup",
+ "about": {
+  "pt": "Os 42 clubes das quatro divisões em seis rodadas de jogo único, com prorrogação e pênaltis. Os trinta da Football League da temporada anterior jogam a primeira; na segunda entram os sete da Premier League que não estão nas copas europeias, e na terceira, os cinco que estão. As semifinais, em janeiro, e a final, em março, são em campo neutro.",
+  "en": "The 42 clubs of the four divisions in six rounds of single matches, with extra time and penalties. The thirty of the Football League of the season before play the first; in the second come the seven of the Premier League that are not in the European cups, and in the third the five that are. The semi-finals, in January, and the final, in March, are on neutral ground.",
+  "model": "cup_single",
+  "regulation": {"pt": "Scottish League Cup, temporada 2010/11", "en": "Scottish League Cup, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "Quando a Escócia tem menos de cinco clubes nas copas europeias, os melhores da última Premier League completam os que entram na terceira rodada.",
+    "en": "When Scotland has fewer than five clubs in the European cups, the best of the last Premier League fill the places entering in the third round."
+   },
+   {"pt": "O dia da final, em março, é provável.", "en": "The day of the final, in March, is probable."},
+   {
+    "pt": "O banco e as substituições de 2010/11 não foram conferidos: sete no banco e três substituições.",
+    "en": "The bench and substitutions for 2010/11 were not checked: seven on the bench and three substitutions."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Scottish League Cup", "nation": "sco", "roles": ["nation.league_cup"]},
+ "class": {"type": "cup", "modes": {"exemptions": null}},
+ "constructor": {"discipline": 25, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 42, "prize_fund": 1000000},
+ "dates": {"setup": "22/06", "start": "31/07", "end": "20/03"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed", "tue"], "draw_days": 13},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "31/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [30, 15, 30, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [22, 11, 7, 30],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 5, 37],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "27/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 2, "venue": 4},
+      {"slot": 1, "weekday": "sun", "time": "afternoon", "code": 2, "venue": 4}
+     ]
+    },
+    {
+     "draw": {"date": "31/01", "year": 1, "weekday": "mon"},
+     "match": {"date": "20/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "sco_prm", "last_season": true, "continental": ["uefa_champions_league", "uefa_cup"], "count": 5, "round": 3},
+  {"from": "sco_prm", "last_season": true, "order": "position", "fill_to": 5, "round": 3},
+  {"from": "sco_prm", "last_season": true, "order": "position", "fill_to": 12, "round": 2},
+  {"from": ["sco_prm", "sco_first", "sco_second", "sco_third"]}
+ ],
+ "variants": []
+}

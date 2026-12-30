@@ -1,0 +1,127 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_al_alagoano",
+ "label": "Campeonato Alagoano",
+ "about": {
+  "pt": "Oito clubes se enfrentam uma vez, em sete rodadas, de janeiro ao começo de fevereiro. Os quatro primeiros vão às semifinais. Semifinais e final são em ida e volta, com o segundo jogo na casa do melhor colocado e pênaltis na igualdade. Só o último cai para a Série B.",
+  "en": "Eight clubs meet once, in seven rounds, from January to early February. The first four go to the semi-finals. Semi-finals and final have two legs, the second at the ground of the better placed, with penalties when level. Only the last goes down to Série B.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Regulamento Específico do Campeonato Alagoano Série A 2026 (FAF), arts. 3 a 25; fórmula mantida em 2027 pelo conselho arbitral",
+   "en": "Specific regulations of the 2026 Campeonato Alagoano Série A (FAF), arts. 3 to 25; formula kept in 2027 by the arbitral council"
+  },
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Nordeste do jogo original, que não existe na realidade, para os clubes de Alagoas.",
+    "en": "It takes the place of the original game's Campeonato do Nordeste, which does not exist in reality, for the clubs of Alagoas."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os oito alagoanos que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the eight Alagoas clubs it has play."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12.", "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12."},
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Alagoas State Championship",
+  "db_aliases": ["Campeonato Alagoano", "Campeonato Alagoano Série A", "Brazilian Campeonato Alagoano"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": null,
+  "league_below": "bra_al_b"
+ },
+ "table": {"division": "bra_al_alagoano", "clubs": 8, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "11/01", "end": "07/03"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "11/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "08/02", "year": 0, "weekday": "sun"},
+     "match": {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 8],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 50000, 25000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "Clube de Regatas Brasil", "Centro Sportivo Alagoano", "Sport Club Corinthians Alagoano", "Clube Sportivo Miguelense", "Murici Futebol Clube",
+    "Agremiação Sportiva Arapiraquense", "Capela Esporte Clube", "Sport Club Penedense"
+   ],
+   "if": {"not": {"from": {"nation": "bra"}, "section": "bra_al_alagoano"}}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_al_alagoano", "bra_al_b"]},
+ "records": {"qualified": [0, 130, 50]},
+ "new_competition": {"name": "Brazilian Alagoas State Championship", "short_name": "Alagoas State", "abbreviation": "AL1", "reputation": 7}
+}

@@ -1,0 +1,163 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_conf_south",
+ "label": "Conference South",
+ "about": {
+  "pt": "Metade sul do sexto nível: 22 clubes em turno e returno, 42 rodadas. O campeão sobe para a Conference Premier. Do 2º ao 5º, quatro clubes jogam pela segunda vaga: semifinais em ida e volta, e a final num jogo só, na casa do mais bem colocado. Os três últimos caem para as ligas regionais do sétimo nível. A cada temporada os 44 clubes da North e da South são repartidos de novo pelo mapa.",
+  "en": "The southern half of the sixth level: 22 clubs that meet home and away, over 42 rounds. The champion goes up to the Conference Premier. The clubs from 2nd to 5th play for the second place: semi-finals over two legs, and the final in one match, at the better placed club. The last three go down to the regional leagues of the seventh level. Every season the 44 clubs of the North and the South are shared out again by the map.",
+  "model": "round_robin_playoffs",
+  "regulation": {"pt": "Conference South, temporada 2010/11", "en": "Conference South, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "O número de rebaixados é o que se tira da tabela daquele ano, em que houve exclusões e clubes poupados.",
+    "en": "The number of relegated clubs is what can be taken from that year's table, in which there were expulsions and spared clubs."
+   },
+   {
+    "pt": "O sétimo nível não é jogado: sobem no lugar dos que caem seis clubes sorteados entre os 18 mais conhecidos de fora das divisões.",
+    "en": "The seventh level is not played: in place of the relegated clubs, six clubs drawn from the 18 best known outside the divisions are promoted."
+   },
+   {
+    "pt": "O começo, o fim e o mata-mata têm as datas reais; as rodadas são as da Conference Premier, menos quatro.",
+    "en": "The start, the end and the knockout have the real dates; the rounds are those of the Conference Premier, minus four."
+   },
+   {
+    "pt": "As datas são as de 2010/11, com cada rodada no mesmo dia da semana nos outros anos.",
+    "en": "The dates are those of 2010/11, with each round on the same day of the week in other years."
+   },
+   {
+    "pt": "Os cinco reservas e as três substituições não foram conferidos no regulamento daquela temporada.",
+    "en": "The five substitutes and the three changes were not checked against that season's regulations."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "English Conference South",
+  "db_aliases": ["English National League South", "Conference South", "National League South"],
+  "nation": "eng",
+  "tier": 6,
+  "roles": [],
+  "only_with_extra_division": true
+ },
+ "new_competition": {"name": "English Conference South", "short_name": "Conference South", "abbreviation": "CSO", "reputation": 2},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 20, "stages": 2, "year": "game", "ground_capacity": 3000, "ground_seated": 250},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 1, "playoff_up": 4, "playoff_down": 0, "relegated": 3},
+  "league_above": "eng_conf",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 5,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"clubs": 22, "division": "eng_conf_south", "prize_share": 2000, "tv": 40000, "prize_mode": 1},
+ "dates": {"start": "14/08", "end": "30/04"},
+ "generator": {"weekdays": ["sat"], "midweek": ["tue"], "breaks": [], "slot": "afternoon", "midweek_slot": "evening"},
+ "calendar": {
+  "rounds": [
+   {"date": "14/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "21/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "28/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/08", "year": 0, "weekday": "mon", "slot": "afternoon", "tv": []},
+   {"date": "04/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "28/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "02/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "13/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "28/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "03/01", "year": 1, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "08/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/02", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "26/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "12/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": [], "at_easter": "easter-3"},
+   {"date": "02/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "easter+1", "year": 1, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "30/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 160,
+   "sides": ["table:5", "table:2", "table:4", "table:3"],
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "01/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "03/05", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 516, 3],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 150,
+   "sides": ["stage:0:1", "stage:0:2"],
+   "tree": true,
+   "cross": "places",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "10/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "15/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": [],
+ "presets": []
+}

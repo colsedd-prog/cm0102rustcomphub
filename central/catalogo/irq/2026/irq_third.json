@@ -1,0 +1,181 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "irq_third",
+ "engine": "data",
+ "identity": {"db": "Iraq Third Division", "nation": "irq"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Vinte clubes em dois grupos de dez, ida e volta. Os campeões dos grupos sobem e disputam o título; os vice-campeões disputam vaga na repescagem de acesso. O último de cada grupo e o perdedor do confronto entre os nonos colocados caem.",
+  "en": "Twenty clubs in two groups of ten, home and away. Both group winners go up and meet for the title; the runners-up play for a place in the promotion play-off. The last of each group and the loser of a tie between the ninth-placed clubs go down.",
+  "model": "parallel_divisions",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 14/08 a 28/05.", "en": "The dates were not found: here they run from 14 August to 28 May."},
+   {
+    "pt": "Os grupos são sorteados a cada temporada: não se achou como são montados.",
+    "en": "The groups are drawn every season: how they are made up was not found."
+   },
+   {
+    "pt": "Quantas vezes os clubes se enfrentam não foi achado em todas as fases: aqui vai o mais comum.",
+    "en": "How many times the clubs play each other was not found for every stage: here the most common is used."
+   },
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Iraq Third Division", "short_name": "Iraq Third Division", "abbreviation": "ITD", "reputation": 3},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 1, "relegated": 1},
+  "league_above": "irq_second",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "irq_third", "clubs": 10, "clubs_per": "group", "label": 1000, "order": "drawn", "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "14/08", "end": "04/05"},
+ "generator": {"weekdays": ["fri", "sat"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "14/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "28/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "13/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 10, "label": 1001, "legs": 2, "places": {"direct": 1, "playoff_up": 1, "playoff_down": 1, "relegated": 1}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 160,
+   "sides": ["stage:0:1", "table:1"],
+   "seeds": [2, 1],
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "08/05", "year": 1, "weekday": "sat"},
+     "match": {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "08/05", "end": "14/05"},
+   "generator": {"weekdays": ["fri", "sat", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 1106,
+   "sides": ["stage:0:9", "table:9"],
+   "seeds": [2, 1],
+   "first_round": "set_up",
+   "decides": "relegation",
+   "rounds": [
+    {
+     "draw": {"date": "16/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "18/05", "end": "28/05"},
+   "generator": {"weekdays": ["fri", "sat", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 1112,
+   "sides": ["stage:0:playoff_up:1", "table:playoff_up:1"],
+   "seeds": [2, 1],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "05/06", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 170,
+     "bits": [16, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "01/06", "end": "07/06"},
+   "generator": {"weekdays": ["fri", "sat", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 4,
+   "label": 1112,
+   "sides": ["stage:3:1", "irq_second:playoff_down:1"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "06/06", "year": 1, "weekday": "sun"},
+     "match": {"date": "12/06", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "11/06", "end": "17/06"},
+   "generator": {"weekdays": ["fri", "sat", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

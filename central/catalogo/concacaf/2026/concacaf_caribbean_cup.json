@@ -1,0 +1,162 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "concacaf_caribbean_cup",
+ "source": "CONCACAF, 2026",
+ "engine": "data",
+ "about": {
+  "pt": "Dez clubes do Caribe, de agosto a dezembro, em dois grupos de cinco. Cada um joga uma vez contra os outros, dois jogos em casa e dois fora, e passam os dois primeiros. As semifinais cruzam os grupos, o 1º de um com o 2º do outro, e o 1º decide em casa. O 3º lugar e a final também são em ida e volta: no empate valem os gols fora, depois a prorrogação e os pênaltis. Os três primeiros vão à Copa dos Campeões da CONCACAF, e o campeão entra lá nas oitavas.",
+  "en": "Ten clubs of the Caribbean, from August to December, in two groups of five. Each plays once against the others, two matches at home and two away, and the first two go through. The semi-finals cross the groups, the first of one with the second of the other, and the first plays the second leg at home. The third place and the final are two legs too: level, the away goals count, then extra time and penalties. The first three go to the CONCACAF Champions Cup, and the winner enters it in the round of 16.",
+  "model": "continental_groups_of_five",
+  "regulation": "CONCACAF Caribbean Cup 2026",
+  "not_as_real": [
+   {
+    "pt": "Os clubes de cada país vão pela colocação da última temporada na liga dele. Se a carreira não joga essa liga, são sorteados entre os de maior reputação. As duas vagas da CFU Club Shield, que não está aqui, vão a clubes de outros países da região.",
+    "en": "The clubs of each country go by last season's places in its league. When the career does not play that league, they are drawn from among those of highest reputation. The two places of the CFU Club Shield, which is not here, go to clubs of other countries of the region."
+   },
+   {
+    "pt": "A base original não tem clubes da República Dominicana: as vagas dela vão a Cuba, a Porto Rico e a outros.",
+    "en": "The original database has no clubs from the Dominican Republic: its places go to Cuba, Puerto Rico and others."
+   },
+   {
+    "pt": "Os dois jogos de cada semifinal e da final são nas casas dos clubes, também quando o estádio não seria aceito pela CONCACAF.",
+    "en": "Both legs of each semi-final and of the final are at the clubs' own grounds, also when the stadium would not be accepted by CONCACAF."
+   },
+   {
+    "pt": "O ranking de clubes da CONCACAF, que vem antes do sorteio nos desempates, não existe no jogo. Nos cartões, o vermelho por dois amarelos pesa 4 pontos, como o direto, e não 3.",
+    "en": "The CONCACAF club ranking, which comes before the draw in the tie-breakers, does not exist in the game. In the cards count, a red for two yellows weighs 4 points, like a straight red, and not 3."
+   },
+   {"pt": "O regulamento não traz prêmios: os valores são estimados.", "en": "The regulations carry no prize money: the amounts are estimated."},
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."}
+  ]
+ },
+ "identity": {
+  "db": "CONCACAF Caribbean Cup",
+  "db_aliases": ["Caribbean Club Championship", "CFU Club Championship"],
+  "confederation": "concacaf",
+  "roles": [],
+  "tier": 4
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 4},
+ "rules": {"club_type": 2, "match_category": 7, "bench": 9, "subs": 5},
+ "table": {"clubs": 10, "prize_fund": 0},
+ "dates": {"setup": "01/07", "start": "04/08", "end": "05/12"},
+ "entrants": [
+  {"from": {"db": "Dominican Republic First Division", "db_aliases": ["Dominican Football League"]}, "last_season": true, "order": "position", "max_per_nation": 2},
+  {"from": {"nation": "Dominican Republic"}, "order": "reputation", "shuffle_best": true, "max_per_nation": 2},
+  {"from": {"db": "Jamaican Premier League"}, "last_season": true, "order": "position", "max_per_nation": 2},
+  {"from": {"nation": "Jamaica"}, "order": "reputation", "shuffle_best": true, "max_per_nation": 2},
+  {"from": {"db": "Trinidad and Tobago First Division"}, "last_season": true, "order": "position", "max_per_nation": 2},
+  {"from": {"nation": "Trinidad & Tobago"}, "order": "reputation", "shuffle_best": true, "max_per_nation": 2},
+  {"from": {"db": "Haitian First Division"}, "last_season": true, "order": "position", "max_per_nation": 1},
+  {"from": {"nation": "Haiti"}, "order": "reputation", "shuffle_best": true, "max_per_nation": 1},
+  {"from": {"db": "Surinamese First Division"}, "last_season": true, "order": "position", "max_per_nation": 1},
+  {"from": {"nation": "Surinam"}, "order": "reputation", "shuffle_best": true, "max_per_nation": 1},
+  {"from": {"confederation": "concacaf"}, "exclude": [{"from": {"nation": ["Mexico", "United States", "Canada", "Costa Rica", "Guatemala", "Honduras", "Panama", "El Salvador", "Nicaragua", "Belize"]}}], "order": "reputation", "shuffle_best": true, "max_per_nation": 1, "fill_to": 10},
+  {"from": {"confederation": "concacaf"}, "exclude": [{"from": {"nation": ["Mexico", "United States", "Canada", "Costa Rica", "Guatemala", "Honduras", "Panama", "El Salvador", "Nicaragua", "Belize"]}}], "order": "reputation", "max_per_nation": 2, "fill_to": 10},
+  {"from": {"confederation": "concacaf"}, "exclude": [{"from": {"nation": ["Mexico", "United States", "Canada", "Costa Rica", "Guatemala", "Honduras", "Panama", "El Salvador", "Nicaragua", "Belize"]}}], "order": "reputation", "fill_to": 10}
+ ],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 2}, {"pots": 2, "apart": ["nation"]}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 5,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", {"by": "fewest_cards", "yellow": 1, "red": 4}, "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "match_category": 7,
+   "label_base": 1056,
+   "labels": {"stage": {"pt": "Fase de grupos", "en": "Group stage"}, "gender": "f"},
+   "rounds_by_group_half": [
+    [
+     {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+    ],
+    [
+     {"date": "06/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "20/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "03/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "10/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "17/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "importance": 14,
+   "tree": true,
+   "sides": ["stage:0:2", "table:1", "table:2", "stage:0:1"],
+   "rounds": [
+    {
+     "draw": {"date": "18/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 512, 3],
+     "match_category": 8,
+     "wipe_bookings": true,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 15000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "importance": 13,
+   "tree": true,
+   "sides": ["stage:1:3", "stage:1:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "01/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 310,
+     "bits": [8, 512, 3],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 10000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "importance": 16,
+   "tree": true,
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "01/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 3],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 30000, 15000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "CONCACAF Caribbean Cup", "short_name": "Caribbean Cup", "gender": "f", "abbreviation": "CCB", "reputation": 5}
+}

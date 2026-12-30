@@ -1,0 +1,33 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "pack",
+ "id": "loans_same_division",
+ "label": "Empréstimos entre clubes da primeira divisão",
+ "source": "Opção `loans_same_division` da caixa. Clubes da primeira divisão da Inglaterra, e os da Escócia, podem emprestar entre si.",
+ "inactive": [],
+ "files": [
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "eng",
+   "transfers": {
+    "loans": {
+     "same_division": true
+    }
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "sco",
+   "transfers": {
+    "loans": {
+     "same_division": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bol_cup",
+ "engine": "data",
+ "about": {
+  "pt": "A copa dos 16 clubes da primeira divisão. São quatro grupos de quatro em turno e returno, e passam os dois primeiros. Quartas, semifinais e final em ida e volta: nas quartas, quem venceu o grupo decide em casa. O empate na soma dos gols vai aos pênaltis, sem gol fora. O campeão vai à Libertadores e o vice, à Sul-Americana.",
+  "en": "The cup of the 16 clubs of the first division. There are four groups of four, home and away, and the first two go on. Quarter-finals, semi-finals and final are two legs: in the quarter-finals the group winner has the second at home. A level aggregate goes to penalties, with no away goals. The winner goes to the Libertadores and the runner-up to the Sudamericana.",
+  "model": "cup_with_groups",
+  "regulation": "Copa Bolivia 2026 (FBF)",
+  "not_as_real": [
+   {
+    "pt": "Os dois jogos contra o clássico, que está em outro grupo e conta na tabela, não são jogados: cada clube faz 6 jogos na fase de grupos, e não 8.",
+    "en": "The two matches against the derby rival, who is in another group and counts in the table, are not played: each club plays 6 matches in the group stage, not 8."
+   },
+   {"pt": "Os grupos são sorteados: a regra de 2026 não foi achada.", "en": "The groups are drawn: the 2026 rule was not found."},
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "O dinheiro é estimado pelo de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {"db": "Copa Bolivia", "db_aliases": ["Bolivian Cup", "Copa de la División Profesional"], "nation": "bol", "roles": ["nation.main_cup"]},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {"match_category": 4, "club_type": 1, "bench": "nation", "subs": "nation"},
+ "table": {"clubs": 16, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "away_goals", "fewest_reds", "fewest_yellows"],
+   "qualify": 2,
+   "match_category": 4,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "18/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "08/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "29/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 0,
+   "sides": ["stage:2:2", "table:1", "stage:0:2", "stage:1:1", "stage:1:2", "stage:0:1", "table:2", "stage:2:1"],
+   "first_round": "set_up",
+   "tree": true,
+   "prize_fund": 100000,
+   "rounds": [
+    {
+     "draw": {"date": "17/10", "year": 0, "weekday": "sat"},
+     "match": {"date": "20/10", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 512, 5],
+     "match_category": 6,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 512, 5],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 512, 5],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "bol_primera"}],
+ "deal": [{"shuffle": true}],
+ "new_competition": {"name": "Copa Bolivia", "short_name": "Copa Bolivia", "abbreviation": "CBO", "reputation": 8}
+}

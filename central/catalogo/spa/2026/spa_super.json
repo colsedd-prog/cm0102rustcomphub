@@ -1,0 +1,86 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "spa_super",
+ "label": "Supercopa de España",
+ "source": "2026/27",
+ "engine": "data",
+ "about": {
+  "pt": "Quatro clubes decidem o título em uma semana, em campo neutro: os dois finalistas da última Copa do Rei e os dois primeiros da última La Liga. Se um clube tem as duas vagas, entra o seguinte da liga. Numa semifinal o campeão da liga enfrenta o vice da Copa, e na outra o campeão da Copa enfrenta o segundo da liga. Cada confronto é um jogo, e o empate vai direto aos pênaltis. Nesta temporada ela é em fevereiro, em Istambul.",
+  "en": "Four clubs decide the title in one week, on neutral ground: the two finalists of the last Copa del Rey and the first two of the last La Liga. If a club has both places, the next of the league comes in. In one semi-final the champion of the league meets the runner-up of the cup, and in the other the winner of the cup meets the second of the league. Each tie is one match, and a draw goes straight to penalties. This season it is in February, in Istanbul.",
+  "model": "super_cup_four",
+  "regulation": "RFEF, Supercopa de España 2026/27",
+  "not_as_real": [
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; no regulamento são 12.",
+    "en": "The bench has 9 substitutes, the most the game accepts; in the regulations it is 12."
+   },
+   {
+    "pt": "A data e a cidade valem para todas as temporadas; na realidade as outras edições são na Arábia Saudita, em janeiro.",
+    "en": "The date and the city apply to all seasons; in reality the other editions are in Saudi Arabia, in January."
+   }
+  ]
+ },
+ "identity": {"db": "Spanish Super Cup", "db_aliases": ["Supercopa de España", "Spanish Supercopa de España"], "nation": "spa", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"discipline": 26, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 130,
+     "draw": {"date": "15/12", "year": 0, "weekday": "tue"},
+     "match": {"date": "02/02", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 8,
+     "bits": [0, 769, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "tue",
+       "time": "evening",
+       "code": 3,
+       "venue": {"stadium": "Şükrü Saracoğlu", "aliases": ["Sükrü Saraçoglu", "Sükrü Saracoglu", "Ülker", "Chobani"]}
+      },
+      {
+       "slot": 1,
+       "weekday": "wed",
+       "time": "evening",
+       "code": 3,
+       "venue": {"stadium": "Beşiktaş Park", "aliases": ["Tüpraş Stadyumu", "Tüpras Stadyumu", "Tüpras", "Vodafone Park", "Inönü"]}
+      }
+     ]
+    },
+    {
+     "name": 150,
+     "draw": {"date": "04/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "06/02", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 8,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Rams Park", "aliases": ["Ali Sami Yen Spor Kompleksi", "Ali Sami Yen Spor Kompleksi Nef Stadyumu", "Ali Sami Yen"]}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "spa_cup", "runner_up": true},
+  {"from": "spa_cup", "winner": true},
+  {"from": "spa_first", "last_season": true, "order": "position", "count": 1, "in_front": true},
+  {"from": "spa_first", "last_season": true, "order": "position", "fill_to": 4}
+ ],
+ "variants": [],
+ "presets": []
+}

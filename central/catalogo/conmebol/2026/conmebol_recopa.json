@@ -1,0 +1,98 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_recopa",
+ "source": "CONMEBOL, 2026",
+ "engine": "data",
+ "about": {
+  "pt": "A supercopa da América do Sul, em fevereiro: o campeão da Libertadores contra o da Sul-Americana do ano anterior, em ida e volta, com uma semana entre os jogos. A volta é na casa do campeão da Libertadores. Se a soma dos gols empata, há prorrogação na volta, sem gol fora, e depois pênaltis.",
+  "en": "The super cup of South America, in February: the winner of the Libertadores against the winner of the Sudamericana of the year before, in two legs, a week apart. The second leg is at home of the winner of the Libertadores. When the two matches are level on goals there is extra time in the second, without away goals, and then penalties.",
+  "model": "super_cup_two_legs",
+  "regulation": "CONMEBOL Recopa 2026",
+  "prize_real": {
+   "pt": "Em 2026: 1,8 milhão de dólares ao campeão e 900 mil ao vice",
+   "en": "In 2026: 1.8 million dollars to the champion and 900 thousand to the runner-up"
+  },
+  "not_as_real": [
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "Na primeira temporada, numa base sem o campeão da Sul-Americana, joga o último da Mercosul.",
+    "en": "In the first season, in a database without the Sudamericana champion, the last Mercosur club plays."
+   }
+  ]
+ },
+ "identity": {"db": "South American Recopa", "db_aliases": ["Recopa Sudamericana", "CONMEBOL Recopa"], "confederation": "conmebol", "roles": [], "tier": 3},
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 18},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "one_per_match",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "match_category": 8, "bench": 9, "subs": 5},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"setup": "14/01", "start": "18/02", "end": "26/02"},
+ "entrants": [
+  {"from": "conmebol_sudamericana", "winner": true, "fallback": "conmebol_mercosur", "class": 2},
+  {"from": "conmebol_libertadores", "winner": true, "class": 1},
+  {"if_same_club": {"from": "conmebol_libertadores", "runner_up": true, "class": 1}}
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/01", "year": 0, "weekday": "tue"},
+     "match": {"date": "19/02", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 512, 7],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 144000, 72000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "Recopa Sudamericana", "short_name": "Recopa Sudamericana", "gender": "f", "abbreviation": "REC", "reputation": 10},
+ "variants": [
+  {
+   "from": 2027,
+   "until": 2027,
+   "dates": {"start": "17/02", "end": "24/02"},
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "20/01", "year": 0, "weekday": "wed"},
+       "match": {"date": "17/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 0,
+       "bits": [8, 512, 7],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 991325, 495662]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

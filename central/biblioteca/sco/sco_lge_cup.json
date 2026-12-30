@@ -1,0 +1,349 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_lge_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Scottish League Cup",
+  "nation": "sco",
+  "roles": []
+ },
+ "class": {
+  "type": "cup",
+  "modes": {
+   "exemptions": "league_cup"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 25,
+  "discipline_name": "scotland_cup",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 42,
+  "prize_fund": 1000000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "10/07",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "31/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": null,
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "01/08",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "17/08",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      1027,
+      0
+     ],
+     "match_category": 4,
+     "teams": null,
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "19/08",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "22/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      null,
+      null
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "23/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "01/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      4
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "02/12",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "16/02",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 40,
+     "name": 130,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "17/02",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "19/03",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "sco_prm",
+   "continental": {
+    "not": [
+     "uefa_champions_league",
+     "uefa_cup"
+    ]
+   },
+   "order": "position",
+   "in_front": true
+  },
+  {
+   "from": "sco_first",
+   "continental": {
+    "not": [
+     "uefa_champions_league",
+     "uefa_cup"
+    ]
+   },
+   "order": "last_season",
+   "in_front": true
+  },
+  {
+   "from": "sco_second",
+   "continental": {
+    "not": [
+     "uefa_champions_league",
+     "uefa_cup"
+    ]
+   },
+   "order": "position",
+   "in_front": true
+  },
+  {
+   "from": "sco_third",
+   "continental": {
+    "not": [
+     "uefa_champions_league",
+     "uefa_cup"
+    ]
+   },
+   "order": "position",
+   "in_front": true
+  },
+  {
+   "from": [
+    "sco_prm",
+    "sco_first",
+    "sco_second",
+    "sco_third"
+   ],
+   "continental": [
+    "uefa_champions_league",
+    "uefa_cup"
+   ],
+   "max": 7,
+   "round": 3,
+   "note": "above 7 the one of the European cup of lowest reputation loses the bye"
+  }
+ ],
+ "exe": {
+  "vtable": "0x96f568",
+  "id": "0x9cf760",
+  "key": "KEY_CLUB_COMP_SCOTTISH_LEAGUE_CUP",
+  "constructor": "0x7ef9e0",
+  "routines": {
+   "constructor": "0x7ef9e0",
+   "create_round_table": "0x7efcb0",
+   "update_for_date": "0x7f0230",
+   "start_new_season": "0x7f0930",
+   "load_extra_data": "0x7f0ae0",
+   "~ScoLgeCup": "0x7efbe0",
+   "scalar_deleting_destructor": "0x7efbc0",
+   "collect_entrants": "0x7f0400"
+  }
+ },
+ "variants": [
+  {
+   "from": 1999,
+   "until": 1999,
+   "table": {
+    "clubs": 40
+   }
+  }
+ ],
+ "presets": [],
+ "notes": {
+  "order": "class = position + 0x50 / 0x3c / 0x28 / 0x14"
+ },
+ "status": "complete",
+ "dates": {
+  "setup": "22/06"
+ }
+}

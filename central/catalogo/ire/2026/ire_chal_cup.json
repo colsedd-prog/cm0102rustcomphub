@@ -1,0 +1,116 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_chal_cup",
+ "label": "FAI Cup",
+ "about": {
+  "pt": "A Copa da Irlanda: 44 clubes em seis rodadas de jogo único, de maio a novembro. Começam 24 clubes amadores, e os vinte da League of Ireland entram na segunda rodada. O sorteio é livre, e o empate vai à prorrogação e aos pênaltis. A final é em novembro, no Aviva Stadium, e o campeão tem vaga na Liga Europa.",
+  "en": "The Cup of Ireland: 44 clubs in six rounds of single matches, from May to November. It starts with 24 amateur clubs, and the twenty of the League of Ireland come in at the second round. The draw is open, and a draw on the pitch goes to extra time and penalties. The final is in November, at the Aviva Stadium, and the winner has a place in the Europa League.",
+  "model": "cup_single",
+  "regulation": {"pt": "FAI Cup, edição de 2026", "en": "FAI Cup, 2026 edition"},
+  "not_as_real": [
+   {
+    "pt": "Os 24 amadores são os mais conhecidos de fora da League of Ireland; no real são os que chegam das copas intermediária e júnior.",
+    "en": "The 24 amateurs are the best known from outside the League of Ireland; in reality they are those that come through from the Intermediate and Junior cups."
+   },
+   {
+    "pt": "Os dias das semifinais são prováveis: só se sabe que foram em outubro.",
+    "en": "The days of the semi-finals are probable: all that is known is that they were in October."
+   },
+   {
+    "pt": "O tamanho do banco não foi confirmado: são nove, com cinco substituições.",
+    "en": "The size of the bench was not confirmed: it is nine, with five substitutions."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Irish Senior Challenge Cup", "db_aliases": ["FAI Cup"], "nation": "ire", "roles": ["nation.main_cup"]},
+ "new_competition": {"name": "FAI Cup", "short_name": "FAI Cup", "abbreviation": "FAI"},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 16, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 44, "prize_fund": 100000},
+ "dates": {"start": "16/05", "end": "08/11"},
+ "generator": {"weekdays": ["fri", "sat", "sun"], "midweek": [], "draw_days": 17},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "27/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [24, 12, 24, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/07", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 20, 24],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "20/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/08", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "Aviva Stadium", "aliases": ["Lansdowne Road"]}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["ire_prm", "ire_first"], "round": 2},
+  {"from": {"nation": "ire", "divisions": {"not": ["ire_prm", "ire_first"]}}, "exclude": "b_teams", "order": "reputation", "shuffle_best": 12, "count": 24}
+ ],
+ "variants": []
+}

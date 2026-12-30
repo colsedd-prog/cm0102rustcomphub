@@ -1,0 +1,74 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_charity",
+ "label": "FA Community Shield",
+ "about": {
+  "pt": "O jogo que abre a temporada, em agosto: o campeão da Premier League contra o da FA Cup. Se um clube ganhou os dois, o vice da liga entra no lugar da copa. O empate vai direto aos pênaltis. É em Wembley (em 2026, em Cardiff), e cada time pode fazer seis substituições.",
+  "en": "The match that opens the season, in August: the champion of the Premier League against the winner of the FA Cup. If one club won both, the runner-up of the league takes the other place. A draw goes straight to penalties. It is at Wembley (in 2026, in Cardiff), and each side may make six substitutions.",
+  "model": "super_cup",
+  "regulation": "FA Community Shield, 2026",
+  "not_as_real": []
+ },
+ "optional": true,
+ "engine": "data",
+ "identity": {
+  "db": "English Charity Shield",
+  "db_aliases": ["English Community Shield", "English FA Community Shield", "FA Community Shield"],
+  "nation": "eng",
+  "roles": ["nation.super_cup"]
+ },
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 6, "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 300000},
+ "dates": {"start": "16/08", "end": "16/08"},
+ "generator": {"weekdays": ["sun"], "midweek": [], "draw_days": 42},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "sat"},
+     "match": {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]},
+     "name": 0,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "eng_prm", "winner": true}, {"from": "eng_fa_cup", "winner": true}, {"if_same_club": {"from": "eng_prm", "runner_up": true}}],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "05/07", "year": 0, "weekday": "sat"},
+       "match": {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 4,
+       "venue": {"stadium": "The Millennium Stadium", "aliases": ["Principality Stadium", "Millennium Stadium"]},
+       "name": 0,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

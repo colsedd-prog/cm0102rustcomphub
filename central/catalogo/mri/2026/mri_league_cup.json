@@ -1,0 +1,88 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mri_league_cup",
+ "engine": "data",
+ "identity": {"db": "Mauritian Republic Cup", "nation": "mri"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Segunda copa importante para os clubes da elite, criada em 1990 e em geral disputada no verão.",
+  "en": "Second major cup for the top-flight clubs, created in 1990 and usually played in the summer.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Quantos clubes entram e em que fase não foi achado: aqui são 10.", "en": "How many clubs enter and at which stage was not found: here there are 10."},
+   {"pt": "As datas não foram achadas: aqui vão de 29/09 a 13/02.", "en": "The dates were not found: here they run from 29/09 to 13/02."}
+  ]
+ },
+ "new_competition": {"name": "Mauritian Republic Cup", "short_name": "Mauritian Republic Cup", "abbreviation": "MRC", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 10, "prize_fund": 2000},
+ "dates": {"start": "29/09", "end": "13/02"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "04/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "19/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 6, 4],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "31/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/02", "year": 1, "weekday": "sun"},
+     "match": {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "mri_first", "order": "last_season", "count": 6, "round": 2, "class": 2}, {"from": "mri_first", "round": 1, "class": 2}]
+}

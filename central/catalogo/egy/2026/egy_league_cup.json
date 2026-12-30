@@ -1,0 +1,119 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "egy_league_cup",
+ "about": {
+  "pt": "Só os 20 clubes da primeira divisão, em quatro grupos de cinco, um turno só, com uma folga por rodada. Os grupos são jogados de outubro a janeiro, nas pausas da liga. Os dois primeiros de cada grupo vão às quartas de final. Quartas e semifinais são em ida e volta, e a igualdade na soma vai direto aos pênaltis. A final e o terceiro lugar são em jogo único, em campo neutro, em junho. O campeão vai à Supercopa.",
+  "en": "Only the 20 clubs of the Premier League, in four groups of five that meet once, with one club resting in each round. The groups are played from October to January, in the breaks of the league. The first two of each group go to the quarter-finals. Quarter-finals and semi-finals have two legs, and a tie level on aggregate goes straight to penalties. The final and the match for third place are single matches on neutral ground, in June. The winner goes to the Super Cup.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As fases finais de 2026/27 não foram encontradas: são as de 2025/26 (ida e volta, pênaltis sem prorrogação, final e terceiro lugar em jogo único, em Suez). As semifinais ficam entre abril e maio, e a final na primeira semana de junho, antes da data das seleções: as semanas daquela edição caíam nela, e o jogo adiava as partidas para depois do fim da temporada.",
+    "en": "The final stages of 2026/27 were not found: they are those of 2025/26 (two legs, penalties without extra time, final and third place in a single match, in Suez). The semi-finals are between April and May and the final in the first week of June, before the dates of the national teams: the weeks of that edition fell on them, and the game put the matches off past the end of the season."
+   },
+   {
+    "pt": "Os grupos são sorteados por potes de quatro, pela posição na última liga; o sorteio de verdade não foi encontrado, nem os cruzamentos das quartas.",
+    "en": "The groups are drawn by pots of four, by position in the last league; the real draw was not found, nor were the quarter-final pairings."
+   },
+   {"pt": "O gol fora de casa não desempata: a fonte não o cita.", "en": "Away goals do not break ties: the source does not mention them."},
+   {
+    "pt": "Com 19 e 18 clubes na liga (2027/28 em diante) um ou dois grupos ficam com quatro: suposição.",
+    "en": "With 19 and 18 clubs in the league (2027/28 onwards) one or two groups end up with four: an assumption."
+   },
+   {
+    "pt": "Os prêmios e a TV do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prizes and TV money in the file are an estimate on the game's scale (2001): the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Egyptian League Cup", "nation": "egy", "roles": ["nation.league_cup"]},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 4},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 5,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "06/01", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "21/01", "year": 1, "weekday": "thu", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "sides": ["table:1", "stage:0:2", "stage:1:1", "stage:2:2", "stage:0:1", "table:2", "stage:2:1", "stage:1:2"],
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "25/01", "year": 1, "weekday": "mon"},
+     "match": {"date": "24/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 4, 5],
+     "match_category": 6,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "09/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 516, 5],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "10/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "02/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 8,
+     "venue": {"stadium": "Suez Stadium", "town": "Suez", "capacity": 27000},
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 3600, 2400]
+    },
+    {
+     "draw": {"date": "10/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "02/06", "year": 1, "weekday": "wed", "slot": "afternoon"},
+     "home": 8,
+     "venue": {"stadium": "Suez Stadium", "town": "Suez", "capacity": 27000},
+     "name": 140,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "egy_first"}],
+ "deal": [{"sort": "position"}, {"shuffle_each": 4}, {"pots": 4}],
+ "variants": [{"from": 2027, "until": 2027, "stages": {"0": {"size": [5, 5, 5, 4]}}}, {"from": 2028, "stages": {"0": {"size": [5, 5, 4, 4]}}}],
+ "new_competition": {"name": "Egyptian League Cup", "short_name": "Egyptian League Cup", "abbreviation": "ELC", "reputation": 7}
+}

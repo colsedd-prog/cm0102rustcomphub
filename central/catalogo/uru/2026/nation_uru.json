@@ -1,0 +1,62 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "uru",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Uruguay"},
+ "about": {
+  "pt": "O futebol do Uruguai em 2026: a Liga AUF Uruguaya com 16 clubes e três torneios no ano, a Segunda com 14, a Divisional C, amadora, com 28, a Copa AUF Uruguay, a Copa de la Liga de janeiro e a Supercopa. Cada clube pode ter seis estrangeiros, com cinco no jogo. A cada cinco cartões amarelos na liga, o jogador fica fora de um jogo.",
+  "en": "Uruguayan football in 2026: the Liga AUF Uruguaya with 16 clubs and three tournaments in the year, the Segunda with 14, the amateur Divisional C with 28, the Copa AUF Uruguay, the Copa de la Liga in January and the Supercopa. Each club may have six foreigners, with five in the match. Every five yellow cards in the league keep a player out of one match.",
+  "regulation": {
+   "pt": "Regulamentos da AUF para 2026, pelas enciclopédias que os citam, pela RSSSF e pela imprensa; janelas de inscrição da FIFA para 2026.",
+   "en": "AUF regulations for 2026, from the encyclopaedias that cite them, from the RSSSF and from the press; FIFA registration windows for 2026."
+  },
+  "not_as_real": [
+   {
+    "pt": "O limite de estrangeiros é o do acordo relatado para 2025, não confirmado para 2026.",
+    "en": "The limit on foreign players is that of the agreement reported for 2025, not confirmed for 2026."
+   },
+   {
+    "pt": "Não se achou se a conta dos amarelos volta a zero entre os torneios: aqui ela é do ano inteiro.",
+    "en": "It was not found whether the yellow card count goes back to zero between tournaments: here it covers the whole year."
+   },
+   {
+    "pt": "A Divisional D e as ligas do interior não são jogadas; os clubes delas entram só na Copa AUF Uruguay.",
+    "en": "Divisional D and the interior leagues are not played; their clubs enter only the Copa AUF Uruguay."
+   }
+  ]
+ },
+ "roles": {"top_league": "uru_premier", "main_cup": "uru_cup", "league_cup": "uru_league_cup", "super_cup": "uru_super_cup"},
+ "competitions": [{"id": "uru_premier"}, {"id": "uru_second"}, {"id": "uru_divisional_c"}, {"id": "uru_cup"}, {"id": "uru_league_cup"}, {"id": "uru_super_cup"}],
+ "season": {"start": "14/01", "start_weekday": "wed", "end": "13/12", "end_weekday": "sun", "end_day": "08/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "01/01", "open_moves_to": null, "close": "25/02", "close_moves_to": null},
+   {"open": "08/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null}
+  ],
+  "free_transfer": false
+ },
+ "squad": {"subs_named": 9, "subs_used": 5, "foreigners_squad": 6, "foreigners_named": 5, "non_eu_squad": null, "non_eu_named": null},
+ "discipline": [
+  {
+   "id": "national",
+   "mode": "per_yellows",
+   "scale": 10,
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ]
+}

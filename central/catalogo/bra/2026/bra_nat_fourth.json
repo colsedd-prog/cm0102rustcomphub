@@ -1,0 +1,573 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_nat_fourth",
+ "label": "Campeonato Brasileiro Série D",
+ "about": {
+  "pt": "A porta de entrada do futebol nacional: 96 clubes em 16 grupos de seis, divididos pelo mapa, com ida e volta em dez rodadas. Os quatro primeiros de cada grupo vão ao mata-mata, sempre em dois jogos, de 64 clubes até a final. Sobem seis à Série C: os quatro que vencem as quartas e mais dois, saídos de um play-off entre os quatro que perdem. Ninguém cai: os clubes são escolhidos de novo todo ano. Entram os que caíram da Série C, os 26 que chegaram à terceira fase e não subiram, 64 dos campeonatos e das copas estaduais e os outros pela reputação.",
+  "en": "The way into the national leagues: 96 clubs in 16 groups of six, split by the map, home and away in ten rounds. The first four of each group go to the knockout, always over two legs, from 64 clubs to the final. Six go up to Série C: the four quarter-final winners and two more, from a play-off between the four losers. Nobody goes down: the clubs are chosen again every year. In come the ones down from Série C, the 26 that reached the third stage and did not go up, 64 from the state championships and state cups and the others by reputation.",
+  "model": "groups_and_finals",
+  "regulation": {
+   "pt": "Regulamento Específico da CBF para 2026, artigos 13 a 21 e 36, e anexo B.",
+   "en": "CBF Specific Regulations for 2026, articles 13 to 21 and 36, and annex B."
+  },
+  "not_as_real": [
+   {
+    "pt": "As vagas do Ranking Nacional de Clubes vão para os clubes sem divisão de maior reputação: o jogo não tem esse ranking.",
+    "en": "The places from the National Club Ranking go to the highest-reputation clubs without a division: the game has no such ranking."
+   },
+   {
+    "pt": "Em São Paulo e no Rio o campeão da copa do estado escolhe entre a Série D e a Copa do Brasil; aqui ele fica com a da Copa do Brasil, e a desta é do vice.",
+    "en": "In São Paulo and Rio the state cup champion chooses between the Série D and the Copa do Brasil; here it takes the Copa do Brasil place, and this competition's place goes to the runner-up."
+   },
+   {
+    "pt": "Os grupos são cortados pelo mapa: quatro faixas do sul ao norte, cada uma em quatro grupos do oeste ao leste. Na realidade quem divide é a CBF.",
+    "en": "The groups are cut by the map: four bands from south to north, each into four groups from west to east. In reality the CBF does the dividing."
+   },
+   {
+    "pt": "Não há prêmio em dinheiro, como na Série C do jogo original; o valor de verdade não foi encontrado.",
+    "en": "There is no prize money, as in the original game's Série C; the real figure was not found."
+   },
+   {
+    "pt": "O tamanho do banco e o número de substituições são os da Série A: o regulamento desta não os diz.",
+    "en": "The size of the bench and the number of substitutions are those of the Série A: this competition's regulations do not state them."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian National Fourth Division",
+  "db_aliases": ["Campeonato Brasileiro Série D", "Brazilian Série D", "Brasileirão Série D"],
+  "nation": "bra",
+  "roles": [],
+  "tier": 4
+ },
+ "class": {"type": "group_cup", "modes": {}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 20, "stages": 22},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1, "match_category": 4, "fixed_numbers": 0, "league_above": "bra_nat_third", "league_below": null},
+ "table": {
+  "division": "bra_nat_fourth",
+  "clubs": 96,
+  "prize_share": null,
+  "tv": null,
+  "prize_mode": 2,
+  "show": {"groups": "one", "per_page": 4},
+  "lines": [{"places": "direct", "name": {"pt": "Classificados", "en": "Through"}, "mark": "Q", "color": "green"}]
+ },
+ "dates": {"start": "05/04", "end": "13/09"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "breaks": [{"from": "03/06", "to": "09/06"}]},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 14],
+   "count": 16,
+   "size": 6,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "tiebreaks_three": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 4,
+   "bits": 40,
+   "label_base": 1056,
+   "labels": {
+    "groups": [
+     {"pt": "Grupo A1", "en": "Group A1"},
+     {"pt": "Grupo A2", "en": "Group A2"},
+     {"pt": "Grupo A3", "en": "Group A3"},
+     {"pt": "Grupo A4", "en": "Group A4"},
+     {"pt": "Grupo A5", "en": "Group A5"},
+     {"pt": "Grupo A6", "en": "Group A6"},
+     {"pt": "Grupo A7", "en": "Group A7"},
+     {"pt": "Grupo A8", "en": "Group A8"},
+     {"pt": "Grupo A9", "en": "Group A9"},
+     {"pt": "Grupo A10", "en": "Group A10"},
+     {"pt": "Grupo A11", "en": "Group A11"},
+     {"pt": "Grupo A12", "en": "Group A12"},
+     {"pt": "Grupo A13", "en": "Group A13"},
+     {"pt": "Grupo A14", "en": "Group A14"},
+     {"pt": "Grupo A15", "en": "Group A15"},
+     {"pt": "Grupo A16", "en": "Group A16"}
+    ]
+   },
+   "rounds": [
+    {
+     "date": "05/04",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "12/04",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "19/04",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "26/04",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "03/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "10/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "17/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "24/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "31/05",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {
+     "date": "14/06",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 15,
+   "phase": 1,
+   "label": 0,
+   "sides": [
+    "stage:0:4", "table:1", "table:3", "stage:0:2", "table:4", "stage:0:1", "stage:0:3", "table:2", "stage:2:4", "stage:1:1", "stage:1:3", "stage:2:2",
+    "stage:1:4", "stage:2:1", "stage:2:3", "stage:1:2", "stage:4:4", "stage:3:1", "stage:3:3", "stage:4:2", "stage:3:4", "stage:4:1", "stage:4:3", "stage:3:2",
+    "stage:6:4", "stage:5:1", "stage:5:3", "stage:6:2", "stage:5:4", "stage:6:1", "stage:6:3", "stage:5:2", "stage:8:4", "stage:7:1", "stage:7:3", "stage:8:2",
+    "stage:7:4", "stage:8:1", "stage:8:3", "stage:7:2", "stage:10:4", "stage:9:1", "stage:9:3", "stage:10:2", "stage:9:4", "stage:10:1", "stage:10:3",
+    "stage:9:2", "stage:12:4", "stage:11:1", "stage:11:3", "stage:12:2", "stage:11:4", "stage:12:1", "stage:12:3", "stage:11:2", "stage:14:4", "stage:13:1",
+    "stage:13:3", "stage:14:2", "stage:13:4", "stage:14:1", "stage:14:3", "stage:13:2"
+   ],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "15/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/06", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 16,
+   "phase": 2,
+   "label": 0,
+   "sides": [
+    "stage:15:1", "stage:15:6", "stage:15:2", "stage:15:5", "stage:15:3", "stage:15:8", "stage:15:4", "stage:15:7", "stage:15:9", "stage:15:14", "stage:15:10",
+    "stage:15:13", "stage:15:11", "stage:15:16", "stage:15:12", "stage:15:15", "stage:15:17", "stage:15:22", "stage:15:18", "stage:15:21", "stage:15:19",
+    "stage:15:24", "stage:15:20", "stage:15:23", "stage:15:25", "stage:15:30", "stage:15:26", "stage:15:29", "stage:15:27", "stage:15:32", "stage:15:28",
+    "stage:15:31"
+   ],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 17,
+   "phase": 3,
+   "label": 0,
+   "sides": [
+    "stage:16:1", "stage:16:6", "stage:16:2", "stage:16:5", "stage:16:3", "stage:16:8", "stage:16:4", "stage:16:7", "stage:16:9", "stage:16:14", "stage:16:10",
+    "stage:16:13", "stage:16:11", "stage:16:16", "stage:16:12", "stage:16:15"
+   ],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "13/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 18,
+   "phase": 4,
+   "label": 0,
+   "sides": ["stage:17:1", "stage:17:2", "stage:17:3", "stage:17:4", "stage:17:5", "stage:17:6", "stage:17:7", "stage:17:8"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "decides": "promotion",
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "27/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 19,
+   "phase": 5,
+   "label": 1112,
+   "sides": ["stage:18:5", "stage:18:6", "stage:18:7", "stage:18:8"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "decides": "promotion",
+   "role": "promotion_playoff",
+   "rounds": [
+    {
+     "draw": {"date": "17/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 20,
+   "phase": 5,
+   "label": 0,
+   "sides": ["stage:18:1", "stage:18:2", "stage:18:3", "stage:18:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "17/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 21,
+   "phase": 6,
+   "label": 0,
+   "sides": ["stage:20:1", "stage:20:2"],
+   "seeds": "campaign",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "31/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_nat_fourth", "came_from": "bra_nat_third"},
+  {"from": "bra_nat_fourth", "came_from": "bra_nat_fourth", "positions": "..32", "order": "position"},
+  {"from": "bra_reg_sp", "by": "reserve_division", "order": "position", "count": 3},
+  {"from": "bra_reg_minas_gerais", "by": "reserve_division", "order": "position", "count": 3},
+  {"from": "bra_reg_parana", "by": "reserve_division", "order": "position", "count": 3},
+  {"from": "bra_ce_cearense", "by": "reserve_division", "order": "position", "count": 3},
+  {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 3},
+  {"from": "bra_reg_bahia", "by": "reserve_division", "order": "position", "count": 3},
+  {"from": "bra_reg_rio", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_gaucho", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_santa", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_pern", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_al_alagoano", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_pa_paraense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_mt_matogrossense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_am_amazonense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_rn_potiguar", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_pb_paraibano", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ma_maranhense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_df_brasiliense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_pi_piauiense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_to_tocantinense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ac_acreano", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ro_rondoniense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_rr_roraimense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ms_sulmatogrossense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ap_amapaense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_se_sergipano", "by": "reserve_division", "order": "position", "count": 1},
+  {"from": "bra_es_capixaba", "by": "reserve_division", "order": "position", "count": 1},
+  {"from": "bra_sp_copa_paulista", "runner_up": true, "count": 1, "fallback": "bra_reg_sp"},
+  {"from": "bra_rj_copa_rio", "runner_up": true, "count": 1, "fallback": "bra_reg_rio"},
+  {"from": "bra_rs_copa_fgf", "winner": true, "count": 1, "fallback": "bra_reg_gaucho"},
+  {"from": "bra_sc_copa_santa_catarina", "runner_up": true, "count": 1, "fallback": "bra_reg_santa"},
+  {"from": "bra_es_copa_espirito_santo", "winner": true, "count": 1, "fallback": "bra_es_capixaba"},
+  {"from": "bra_se_copa_governo", "winner": true, "count": 1, "fallback": "bra_se_sergipano"},
+  {"from": {"nation": "bra", "outside_divisions": true}, "order": "reputation", "fill_to": 96}
+ ],
+ "deal": [
+  {"sort": "latitude"},
+  {"entries": [1, 24], "sort": "longitude"},
+  {"entries": [25, 48], "sort": "longitude"},
+  {"entries": [49, 72], "sort": "longitude"},
+  {"entries": [73, 96], "sort": "longitude"}
+ ],
+ "variants": [
+  {
+   "from": 2027,
+   "until": 2027,
+   "dates": {"start": "04/04", "end": "12/09"},
+   "generator": {"weekdays": ["sun"], "midweek": ["wed"], "breaks": [{"from": "19/06", "to": "10/07"}]},
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "date": "04/04",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "11/04",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "18/04",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "25/04",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "02/05",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "09/05",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "16/05",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "23/05",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "30/05",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      },
+      {
+       "date": "06/06",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+      }
+     ]
+    },
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "08/06", "year": 0, "weekday": "tue"},
+       "match": {"date": "13/06", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 20,
+       "bits": [0, 0, 5],
+       "match_category": 5,
+       "teams": [64, 32, 64, 0],
+       "pairing": [0, 2, 5],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "2": {
+     "rounds": [
+      {
+       "draw": {"date": "14/06", "year": 0, "weekday": "mon"},
+       "match": {"date": "11/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 30,
+       "bits": [8, 0, 5],
+       "match_category": 5,
+       "teams": [32, 16, 32, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "3": {
+     "rounds": [
+      {
+       "draw": {"date": "19/07", "year": 0, "weekday": "mon"},
+       "match": {"date": "24/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 0,
+       "name": 40,
+       "bits": [8, 0, 5],
+       "match_category": 5,
+       "teams": [16, 8, 16, 0],
+       "pairing": [0, 2, 8],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "4": {
+     "rounds": [
+      {
+       "draw": {"date": "02/08", "year": 0, "weekday": "mon"},
+       "match": {"date": "08/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 120,
+       "bits": [8, 0, 5],
+       "match_category": 5,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "5": {
+     "rounds": [
+      {
+       "draw": {"date": "16/08", "year": 0, "weekday": "mon"},
+       "match": {"date": "25/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 160,
+       "bits": [8, 0, 2052],
+       "match_category": 5,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "6": {
+     "rounds": [
+      {
+       "draw": {"date": "16/08", "year": 0, "weekday": "mon"},
+       "match": {"date": "22/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 130,
+       "bits": [8, 0, 5],
+       "match_category": 5,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "7": {
+     "rounds": [
+      {
+       "draw": {"date": "30/08", "year": 0, "weekday": "mon"},
+       "match": {"date": "05/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 150,
+       "bits": [8, 0, 5],
+       "match_category": 5,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "new_competition": {"name": "Brazilian National Fourth Division", "short_name": "National Fourth Division", "abbreviation": "ND4", "reputation": 6}
+}

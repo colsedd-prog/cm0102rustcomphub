@@ -1,0 +1,227 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mex_second",
+ "engine": "data",
+ "identity": {"db": "Mexican First Division A", "db_aliases": ["Liga de Expansion MX", "Liga Premier de México"], "nation": "mex"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dezesseis clubes (Cruz Azul Hidalgo, Durango e Piratas são novos). Dois torneios de turno único com liguilla de oito clubes cada; os dois campeões se enfrentam no Campeão dos Campeões.",
+  "en": "Sixteen clubs (Cruz Azul Hidalgo, Durango and Piratas are new). Two tournaments of a single round-robin with an eight-club liguilla each; the two champions meet in a Campeon de Campeones.",
+  "model": "two_tournaments_final",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As rodadas do Apertura são 15 sábados entre o primeiro e o último dia reais: a tabela rodada a rodada não foi lida.",
+    "en": "The rounds of the Apertura are 15 Saturdays between the real first and last days: the fixture list round by round was not read."
+   },
+   {"pt": "As datas do Clausura de 2027 não foram achadas: são as nossas.", "en": "The dates of the 2027 Clausura were not found: they are our own."}
+  ]
+ },
+ "new_competition": {"name": "Liga de Expansion MX", "short_name": "Liga de Expansion MX", "abbreviation": "LDE", "reputation": 9},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "mex_first",
+  "league_below": "mex_third",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "mex_second", "clubs": 16, "label": 1076, "prize_share": 2500, "prize_mode": 1, "tv": 20000},
+ "dates": {"start": "24/07", "end": "30/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "14/12", "to": "08/01"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1076,
+   "sides": ["table:8", "table:1", "table:5", "table:4", "table:7", "table:2", "table:6", "table:3"],
+   "seeds": [8, 1, 5, 4, 7, 2, 6, 3],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 4, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 516, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 516, 7],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "03/11", "end": "28/11"},
+   "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "14/12", "to": "08/01"}], "min_rest_days": 2}
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 2,
+   "label": 1077,
+   "sides": {"division": "mex_second"},
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "09/01", "end": "11/04"},
+   "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "14/12", "to": "08/01"}], "min_rest_days": 2},
+   "rounds": [
+    {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 1077,
+   "sides": ["stage:1:8", "stage:1:1", "stage:1:5", "stage:1:4", "stage:1:7", "stage:1:2", "stage:1:6", "stage:1:3"],
+   "seeds": [8, 1, 5, 4, 7, 2, 6, 3],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "12/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 4, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "25/04", "year": 1, "weekday": "sun"},
+     "match": {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 516, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "10/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 516, 7],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "13/04", "end": "23/05"},
+   "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "14/12", "to": "08/01"}], "min_rest_days": 2}
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 4,
+   "label": 0,
+   "labels": {"stage": {"pt": "Tabela do ano", "en": "Table of the year"}, "gender": "f"},
+   "sides": {"division": "mex_second"},
+   "carry": "sum",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 5,
+   "label": 160,
+   "sides": ["stage:2:1", "stage:0:1"],
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "24/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "skip_if_same_winner": true,
+   "dates": {"start": "25/05", "end": "30/05"},
+   "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "14/12", "to": "08/01"}], "min_rest_days": 2}
+  }
+ ],
+ "entrants": []
+}

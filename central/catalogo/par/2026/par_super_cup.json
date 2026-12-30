@@ -1,0 +1,94 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "par_super_cup",
+ "engine": "data",
+ "about": {
+  "pt": "Um jogo só, no fim da temporada, entre o campeão da Copa Paraguay e o campeão da liga. Dos dois campeões do ano, o do Apertura e o do Clausura, joga o que somou mais pontos. Se o mesmo clube ganhou a copa e a liga, entra o seguinte. O empate vai direto aos pênaltis.",
+  "en": "One match, at the end of the season, between the winner of the Copa Paraguay and the champion of the league. Of the two champions of the year, the one of the Apertura and the one of the Clausura, the one with more points plays. If one club won the cup and the league, the next one comes in. A draw goes straight to penalties.",
+  "model": "super_cup",
+  "regulation": "Supercopa Paraguay 2026 (APF)",
+  "prize_real": {"pt": "1.000.000.000 de guaranis ao vencedor (cerca de 159.000 dólares)", "en": "1,000,000,000 guaranis to the winner (about 159,000 dollars)"},
+  "not_as_real": [
+   {
+    "pt": "A primeira é a do segundo ano da carreira: a do ano em que ela começa não tem de onde tirar os clubes.",
+    "en": "The first is that of the second year of the career: the one in the year it starts has nowhere to take the clubs from."
+   }
+  ]
+ },
+ "identity": {"db": "Supercopa Paraguay", "db_aliases": ["Paraguayan Super Cup"], "nation": "par", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {"match_category": 6, "club_type": 1, "bench": "nation", "subs": "nation"},
+ "table": {"prize_fund": 0},
+ "dates": {"setup": "08/12", "start": "09/12", "end": "13/12"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "09/12", "year": 0, "weekday": "wed"},
+     "match": {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 0,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": null,
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "par_cup", "winner": true},
+  {
+   "from": "par_primera",
+   "places": ["par_primera:stage:0:1", "par_primera:stage:1:1"],
+   "exclude": {
+    "places": [
+     "par_primera:2", "par_primera:3", "par_primera:4", "par_primera:5", "par_primera:6", "par_primera:7", "par_primera:8", "par_primera:9", "par_primera:10",
+     "par_primera:11", "par_primera:12"
+    ]
+   },
+   "fill_to": 2
+  },
+  {
+   "from": "par_primera",
+   "places": ["par_primera:stage:0:1", "par_primera:stage:1:1"],
+   "exclude": {
+    "places": [
+     "par_primera:3", "par_primera:4", "par_primera:5", "par_primera:6", "par_primera:7", "par_primera:8", "par_primera:9", "par_primera:10", "par_primera:11",
+     "par_primera:12"
+    ]
+   },
+   "fill_to": 2
+  },
+  {
+   "from": "par_primera",
+   "places": ["par_primera:stage:0:1", "par_primera:stage:1:1"],
+   "exclude": {
+    "places": [
+     "par_primera:4", "par_primera:5", "par_primera:6", "par_primera:7", "par_primera:8", "par_primera:9", "par_primera:10", "par_primera:11", "par_primera:12"
+    ]
+   },
+   "fill_to": 2
+  },
+  {
+   "from": "par_primera",
+   "places": ["par_primera:stage:0:1", "par_primera:stage:1:1"],
+   "exclude": {
+    "places": ["par_primera:5", "par_primera:6", "par_primera:7", "par_primera:8", "par_primera:9", "par_primera:10", "par_primera:11", "par_primera:12"]
+   },
+   "fill_to": 2
+  },
+  {"from": "par_primera", "places": ["par_primera:stage:0:1", "par_primera:stage:1:1"], "fill_to": 2},
+  {"from": "par_primera", "places": ["par_primera:1"], "fill_to": 2, "if": {"from": "par_cup", "winner": true}},
+  {"from": "par_primera", "places": ["par_primera:2"], "fill_to": 2, "if": {"from": "par_cup", "winner": true}}
+ ],
+ "needs": ["par_cup"],
+ "new_competition": {"name": "Supercopa Paraguay", "short_name": "Supercopa Paraguay", "abbreviation": "SPA", "reputation": 7}
+}

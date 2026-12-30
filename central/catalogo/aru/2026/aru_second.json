@@ -1,0 +1,132 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "aru_second",
+ "engine": "data",
+ "identity": {"db": "Aruban Second Division", "db_aliases": ["Aruban Division Uno"], "nation": "aru"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "12 clubes em 2 grupos se enfrentam em turno e returno. Os quatro primeiros de cada grupo se juntam aos quatro últimos da Division di Honor na Silver League (duas poules de seis): os campeões das poules sobem e os 2º e 3º disputam um mata-mata cujo vencedor também sobe.",
+  "en": "12 clubs in 2 groups meet home and away. The top four of each pool join the bottom four of Division di Honor in the Silver League (two poules of six): the winners of the poules go up and the 2nd and 3rd placed clubs play a knockout whose winner also goes up.",
+  "model": "parallel_divisions",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Quantos jogos tem a repescagem não foi achado: aqui, ida e volta.", "en": "How many matches the play-off has was not found: here, two legs."},
+   {"pt": "As datas não foram achadas: aqui vão de 12/09 a 13/03.", "en": "The dates were not found: here they run from 12/09 to 13/03."},
+   {
+    "pt": "Os grupos são sorteados a cada temporada: não se achou como são montados.",
+    "en": "The groups are drawn every season: how they are made up was not found."
+   },
+   {
+    "pt": "Quantas vezes os clubes se enfrentam não foi achado em todas as fases: aqui vai o mais comum.",
+    "en": "How many times the clubs play each other was not found for every stage: here the most common is used."
+   }
+  ]
+ },
+ "new_competition": {"name": "Aruban Second Division", "short_name": "Aruban Second Division", "abbreviation": "ASD", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+  "league_above": "aru_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "aru_second", "clubs": 6, "clubs_per": "group", "label": 1000, "order": "drawn", "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "12/09", "end": "13/03"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 6, "label": 1001, "legs": 2, "places": {"direct": 1, "playoff_up": 2, "playoff_down": 0, "relegated": 0}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["stage:0:3", "table:2", "table:3", "stage:0:2"],
+   "seeds": [4, 1, 3, 2],
+   "tree": true,
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "14/03", "year": 1, "weekday": "sun"},
+     "match": {"date": "17/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 180,
+     "bits": [16, 3, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "22/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "28/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 170,
+     "bits": [16, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "17/03", "end": "29/03"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 1112,
+   "sides": ["stage:1:1", "aru_first:playoff_down:1"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "21/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "27/05", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "26/05", "end": "01/06"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

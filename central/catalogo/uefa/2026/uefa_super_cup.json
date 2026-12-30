@@ -1,0 +1,135 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_super_cup",
+ "label": "UEFA Super Cup",
+ "source": "2026/27",
+ "about": {
+  "pt": "Um jogo só, em campo neutro, numa quarta-feira de meados de agosto. O campeão da última Liga dos Campeões enfrenta o da última Liga Europa. Se o jogo acaba empatado, vai direto para os pênaltis, sem prorrogação.",
+  "en": "A single match on neutral ground, on a Wednesday in the middle of August. The winner of the last Champions League meets the winner of the last Europa League. If it ends level it goes straight to penalties, without extra time.",
+  "model": "super_cup",
+  "regulation": {"pt": "UEFA, regulamento da Supercopa de 2026", "en": "UEFA, regulations of the 2026 Super Cup"},
+  "prize_real": {
+   "pt": "Em euros, 2026: 4 milhões a cada clube e mais 1 milhão ao campeão",
+   "en": "In euros, 2026: 4 million to each club, plus 1 million to the champion"
+  },
+  "not_as_real": [
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; no regulamento são 12.",
+    "en": "The bench has 9 substitutes, the most the game accepts; in the regulations it is 12."
+   },
+   {
+    "pt": "A de 2026 é em Salzburgo, a de 2027 em Amsterdã e a de 2028 em Astana; depois o jogo escolhe um campo neutro, pelo público esperado.",
+    "en": "The 2026 one is in Salzburg, the 2027 one in Amsterdam and the 2028 one in Astana; after that the game picks a neutral ground, by expected attendance."
+   },
+   {
+    "pt": "Sem um campeão da Liga Europa no histórico da base, entra o vice da Liga dos Campeões.",
+    "en": "Without a Europa League winner in the database's history, the Champions League runner-up enters."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "European Super Cup", "nation": null, "confederation": "uefa", "roles": [], "db_aliases": ["UEFA Super Cup"]},
+ "new_competition": {"name": "UEFA Super Cup", "short_name": "UEFA Super Cup", "gender": "f"},
+ "class": {"type": "super_cup", "modes": {"entrants": "champions_of"}},
+ "optional": true,
+ "constructor": {"discipline": 1, "importance": 20, "stages": 0},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "12/08", "end": "12/08"},
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "final",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 150,
+     "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 32,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 500000, 400000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "uefa_champions_league", "winner": true},
+  {"from": "uefa_cup", "winner": true},
+  {"from": "uefa_champions_league", "runner_up": true, "fill_to": 2}
+ ],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "name": 150,
+       "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+       "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 1, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 500000, 400000],
+       "venue": {"stadium": "Red Bull Arena Salzburg", "aliases": ["Red Bull Arena", "Stadion Salzburg"], "town": "Salzburg", "capacity": 30188}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2027,
+   "until": 2027,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "name": 150,
+       "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+       "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 1, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 500000, 400000],
+       "venue": {"stadium": "Johan Cruijff ArenA", "aliases": ["Amsterdam ArenA"], "town": "Amsterdam", "capacity": 55445}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2028,
+   "until": 2028,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "name": 150,
+       "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+       "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 1, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 500000, 400000],
+       "venue": {"stadium": "Astana Arena", "town": "Astana", "nation": "Kazakhstan", "capacity": 30000}
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

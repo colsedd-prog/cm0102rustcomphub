@@ -1,0 +1,122 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "hol",
+ "label": "Holanda",
+ "about": {
+  "pt": "A Holanda de 2010/11: duas divisões profissionais, a copa e a supercopa. A temporada vai do fim de julho ao fim de maio. Contrata-se em julho e agosto e em janeiro, e só então há empréstimos. Não há limite de estrangeiros. Os times B não jogavam a segunda divisão.",
+  "en": "The Netherlands in 2010/11: two professional divisions, the cup and the super cup. The season goes from the end of July to the end of May. Players are signed, or lent, in July and August and in January. There is no limit of foreigners. Second teams did not play in the second division.",
+  "regulation": "KNVB, 2010/11",
+  "not_as_real": [
+   {
+    "pt": "O jogador de fora da União Europeia precisava de um salário mínimo alto; o jogo não tem essa regra.",
+    "en": "A player from outside the European Union needed a high minimum salary; the game does not have this rule."
+   },
+   {
+    "pt": "As suspensões por cartões e os empréstimos são os do jogo original, e as janelas, as usuais da época: os regulamentos não foram conferidos.",
+    "en": "The suspensions for cards and the loans are those of the original game, and the windows are the usual ones of the time: the regulations were not checked."
+   }
+  ]
+ },
+ "identity": {"db": "Holland", "db_aliases": ["Netherlands"], "continent": "europe"},
+ "roles": {"top_league": "hol_prm", "main_cup": "hol_cup", "league_cup": null, "super_cup": "hol_super"},
+ "competitions": [{"id": "hol_prm"}, {"id": "hol_first"}, {"id": "hol_cup"}, {"id": "hol_super"}],
+ "menu": [
+  {"comp": "hol_prm", "label": "Eredivisie"},
+  {"comp": "hol_first", "label": "Eerste Divisie"},
+  "-",
+  {"comp": "hol_cup", "label": "KNVB Beker"},
+  {"comp": "hol_super", "label": "Johan Cruijff Schaal"}
+ ],
+ "season": {
+  "start": "31/07",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "04/06",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "16/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "07/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 12,
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "31/08", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "not_foreign": null,
+  "naturalisation": {"years": 5},
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "hol_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "holland",
+   "rule_set": 15,
+   "scale": 17,
+   "slot": "league",
+   "rules": {"league": 15, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 3, "matches": 1}],
+    "then": {"from": 5, "every": 1, "matches": 1},
+    "amount": "at_ban",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": {"up_to": 2}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "national_team_dates": [
+  {"from": "03/09", "to": "07/09"},
+  {"from": "08/10", "to": "12/10"},
+  {"date": "17/11", "weekday": "wed"},
+  {"date": "09/02", "weekday": "wed"},
+  {"from": "25/03", "to": "29/03"}
+ ],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "key_row": 19,
+ "variants": [],
+ "presets": []
+}

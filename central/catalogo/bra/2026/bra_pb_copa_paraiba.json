@@ -1,0 +1,104 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_pb_copa_paraiba",
+ "label": "Copa Paraíba",
+ "about": {
+  "pt": "Copa do fim do ano, que voltou em 2026 depois de 14 anos. Jogam seis clubes, do 3º ao 8º do Campeonato Paraibano do mesmo ano, uma vez entre si. Os quatro primeiros fazem as semifinais, em jogo único na casa do 1º e do 2º. A final é em ida e volta, com pênaltis na igualdade. O campeão ganha uma vaga na Copa do Brasil.",
+  "en": "A cup at the end of the year, back in 2026 after 14 years. Six clubs play it, the 3rd to the 8th of the championship of Paraíba of the same year, each meeting the others once. The first four play the semi-finals, single matches at the grounds of the 1st and the 2nd. The final has two legs, with penalties when level. The winner gets a place in the Copa do Brasil.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "REC Copa Paraíba 2026 (FPF-PB), arts. 8 a 34", "en": "REC Copa Paraíba 2026 (FPF-PB), arts. 8 to 34"},
+  "not_as_real": [
+   {
+    "pt": "O tamanho do banco não foi lido no regulamento: aqui são 9 reservas, o máximo do jogo.",
+    "en": "The size of the bench was not read in the regulations: here there are 9 substitutes, the game's maximum."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Paraíba", "db_aliases": ["Copa Paraíba de Futebol", "Paraíba State Cup", "Brazilian Copa Paraiba"], "nation": "bra", "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "needs": ["bra_pb_paraibano"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 2},
+ "rules": {"match_category": 4, "club_type": 1, "bench": 9, "subs": 5},
+ "table": {"clubs": 6, "prize_fund": 0},
+ "dates": {"setup": "20/10", "start": "07/11", "end": "05/12"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 6,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 4,
+   "bits": 40,
+   "label": 0,
+   "rounds": [
+    {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:4", "table:2", "table:3"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "22/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 10000, 5000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "places": [
+    "bra_pb_paraibano:stage:0:3", "bra_pb_paraibano:stage:0:4", "bra_pb_paraibano:5", "bra_pb_paraibano:6", "bra_pb_paraibano:7", "bra_pb_paraibano:8"
+   ]
+  },
+  {"from": {"nation": "bra"}, "section": ["bra_pb_paraibano"], "order": "reputation", "fill_to": 6}
+ ],
+ "new_competition": {"name": "Copa Paraíba", "short_name": "Copa Paraíba", "abbreviation": "CPB", "reputation": 3}
+}

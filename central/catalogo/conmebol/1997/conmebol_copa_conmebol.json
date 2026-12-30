@@ -1,0 +1,218 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_copa_conmebol",
+ "source": "CONMEBOL, 1997",
+ "engine": "data",
+ "about": {
+  "pt": "A copa dos clubes que ficavam logo atrás dos classificados à Libertadores, no molde da antiga Copa da UEFA, jogada de 1992 a 1999. São 16 clubes: quatro do Brasil, dois da Argentina, da Colômbia e do Uruguai, e um de cada um dos outros seis. Oitavas, quartas, semifinais e final são em ida e volta, de agosto a dezembro, e o empate na soma vai aos pênaltis. Os confrontos das oitavas são arrumados por região, e alguns são entre clubes do mesmo país.",
+  "en": "The cup of the clubs just behind the ones that qualified for the Libertadores, on the lines of the old UEFA Cup, played from 1992 to 1999. There are 16 clubs: four of Brazil, two of Argentina, of Colombia and of Uruguay, and one of each of the other six. The round of 16, the quarter-finals, the semi-finals and the final are two legs, from August to December, and a level aggregate goes to penalties. The ties of the round of 16 are arranged by region, and some are between clubs of one country.",
+  "model": "continental_knockout",
+  "regulation": "Copa CONMEBOL 1997",
+  "prize_real": {"pt": "Os valores não foram achados: os daqui são estimados.", "en": "The amounts were not found: the ones here are estimated."},
+  "not_as_real": [
+   {
+    "pt": "A cada ano a CONMEBOL arrumava os confrontos de outro jeito: aqui as oitavas e a chave são sempre as de 1997.",
+    "en": "Each year CONMEBOL arranged the ties differently: here the round of 16 and the bracket are always those of 1997."
+   },
+   {
+    "pt": "Quem está na Libertadores ou na Supercopa do ano não joga esta.",
+    "en": "Clubs in the Libertadores or the Supercopa of the year do not play this one."
+   },
+   {"pt": "Quem decide em casa é sorteado: a regra não foi achada.", "en": "Who decides at home is drawn: the rule was not found."},
+   {
+    "pt": "A volta da final de 1997 foi 41 dias depois da ida, por causa de uma briga: aqui são 14.",
+    "en": "The second leg of the 1997 final was 41 days after the first leg, because of a fight: here it is 14."
+   },
+   {
+    "pt": "O banco de cinco reservas e as três trocas são os da época, não do regulamento, que não foi lido.",
+    "en": "The bench of five substitutes and the three changes are those of the time, not from the regulations, which were not read."
+   }
+  ]
+ },
+ "identity": {"db": "South American CONMEBOL Cup", "db_aliases": ["Copa CONMEBOL", "CONMEBOL Cup"], "confederation": "conmebol", "roles": [], "tier": 3},
+ "class": {"type": "cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 15},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "one_per_match",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "match_category": 7, "bench": 5, "subs": 3},
+ "table": {"clubs": 16, "prize_fund": 0},
+ "dates": {"setup": "01/08", "start": "26/08", "end": "17/12"},
+ "mark": true,
+ "entrants": [
+  {
+   "from": {"rank": [1, 2], "of": "conmebol", "without": ["Bolivia", "Brazil", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "exclude": [
+    {
+     "clubs": ["Boca Juniors", "River Plate", "Independiente", "Vélez Sarsfield", "Estudiantes de La Plata", "Racing Club", "Club Social y Deportivo Colo Colo"]
+    }
+   ],
+   "max_per_nation": 1,
+   "count": 2
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Argentina", "Bolivia", "Brazil", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Venezuela"]},
+   "positions": "1..40",
+   "exclude": [{"clubs": [{"name": "Club Atlético Peñarol", "aliases": ["Penarol"]}, {"name": "Club Nacional de Fútbol", "aliases": ["Nacional Montevideo"]}]}],
+   "count": 2
+  },
+  {
+   "from": {"rank": [1, 2], "of": "conmebol", "without": ["Argentina", "Bolivia", "Chile", "Colombia", "Ecuador", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "exclude": [
+    {
+     "clubs": [
+      "São Paulo Futebol Clube",
+      {"name": "Clube de Regatas do Flamengo", "aliases": ["Clube de Regatas Flamengo"]},
+      "Cruzeiro Esporte Clube",
+      "Santos Futebol Clube",
+      {"name": "Grêmio Foot-Ball Porto-Alegrense", "aliases": ["Grêmio Foot Ball Porto-Alegrense", "Gremio Foot Ball Porto Alegre"]},
+      "Club Olimpia",
+      "Clube de Regatas Vasco da Gama"
+     ]
+    }
+   ],
+   "max_per_nation": 1,
+   "count": 2
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Bolivia", "Brazil", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "exclude": [{"clubs": ["Boca Juniors", "River Plate", "Independiente", "Vélez Sarsfield", "Estudiantes de La Plata", "Racing Club"]}],
+   "count": 1
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Argentina", "Brazil", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "count": 1
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Argentina", "Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "exclude": [
+    {
+     "clubs": [
+      "São Paulo Futebol Clube",
+      {"name": "Clube de Regatas do Flamengo", "aliases": ["Clube de Regatas Flamengo"]},
+      "Cruzeiro Esporte Clube",
+      "Santos Futebol Clube",
+      {"name": "Grêmio Foot-Ball Porto-Alegrense", "aliases": ["Grêmio Foot Ball Porto-Alegrense", "Gremio Foot Ball Porto Alegre"]},
+      "Clube de Regatas Vasco da Gama"
+     ]
+    }
+   ],
+   "count": 1
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Argentina", "Bolivia", "Brazil", "Chile", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "exclude": [{"clubs": [{"name": "Corporación Deportiva Club Atlético Nacional", "aliases": ["Atlético Nacional"]}]}],
+   "count": 1
+  },
+  {
+   "from": {"rank": [1, 2], "of": "conmebol", "without": ["Argentina", "Bolivia", "Brazil", "Chile", "Colombia", "Paraguay", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "max_per_nation": 1,
+   "count": 2
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Argentina", "Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "exclude": [
+    {
+     "clubs": [
+      "São Paulo Futebol Clube",
+      {"name": "Clube de Regatas do Flamengo", "aliases": ["Clube de Regatas Flamengo"]},
+      "Cruzeiro Esporte Clube",
+      "Santos Futebol Clube",
+      {"name": "Grêmio Foot-Ball Porto-Alegrense", "aliases": ["Grêmio Foot Ball Porto-Alegrense", "Gremio Foot Ball Porto Alegre"]},
+      "Clube de Regatas Vasco da Gama"
+     ]
+    }
+   ],
+   "count": 2
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Argentina", "Bolivia", "Brazil", "Chile", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..40",
+   "exclude": [{"clubs": [{"name": "Corporación Deportiva Club Atlético Nacional", "aliases": ["Atlético Nacional"]}]}],
+   "count": 1
+  },
+  {
+   "from": {"rank": [1, 1], "of": "conmebol", "without": ["Argentina", "Bolivia", "Brazil", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay"]},
+   "positions": "1..40",
+   "count": 1
+  }
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "15/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "27/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 512, 5],
+     "match_category": 7,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 20000, 0]
+    },
+    {
+     "draw": {"date": "12/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "24/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 512, 5],
+     "match_category": 8,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 40000, 0]
+    },
+    {
+     "draw": {"date": "10/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 512, 5],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 80000, 0]
+    },
+    {
+     "draw": {"date": "07/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 512, 5],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 400000, 200000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "Copa CONMEBOL", "short_name": "Copa CONMEBOL", "gender": "f", "abbreviation": "CON", "reputation": 12}
+}

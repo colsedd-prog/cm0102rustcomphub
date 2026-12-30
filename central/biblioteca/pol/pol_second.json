@@ -1,0 +1,960 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "pol_second",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Polish Second Division",
+  "db_aliases": [],
+  "nation": "pol",
+  "key": "KEY_CLUB_COMP_POLISH_SECOND_DIVISION",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "stages": "promotion_playoff"
+  }
+ },
+ "constructor": {
+  "discipline": 31,
+  "importance": 20,
+  "stages": 1,
+  "year": "game"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "head_to_head",
+   "goal_difference",
+   "goals_for"
+  ],
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 2,
+   "playoff_down": 0,
+   "relegated": 4
+  },
+  "league_above": "pol_first",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 18,
+  "division": "pol_second",
+  "prize_share": 20000,
+  "tv": 0,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "29/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "05/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "09/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "30/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "14/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "21/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "01/03",
+    "year": 1,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "04/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/03",
+    "year": 1,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "18/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "01/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "24/05",
+    "year": 1,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "27/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "28/05",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "03/06",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 160,
+     "bits": [
+      0,
+      512,
+      3
+     ],
+     "match_category": 5,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      4
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": 0,
+   "sides": [
+    "table:playoff_up:1",
+    "pol_first:stage:2:playoff_down:1",
+    "table:playoff_up:2",
+    "pol_first:stage:2:playoff_down:2"
+   ],
+   "decides": "promotion",
+   "progress_codes": {
+    "own": {
+     "1": 2,
+     "2": 4,
+     "3": 6
+    },
+    "upper": {
+     "1": 12,
+     "2": 16
+    }
+   }
+  }
+ ],
+ "entrants": [],
+ "exe": {
+  "vtable": "0x96e4b4",
+  "id": "0x9cf85c",
+  "key": "KEY_CLUB_COMP_POLISH_SECOND_DIVISION",
+  "constructor": "0x7cb1d0",
+  "entry_year": "EntryYear::Current(0)",
+  "extra_division": false,
+  "calendar": "0x7cb4a0",
+  "table": "0x7cbdf0",
+  "rules": "0x7cbf40",
+  "turnover": "0x7cc000",
+  "source": "0xa7860c",
+  "routines": {
+   "advance_stage": "0x7cc1c0",
+   "create_play_off_stage": "0x7cc290",
+   "update_staff_records_for_status": "0x7cc490",
+   "build_fate_news_text": "0x7cc680",
+   "set_club_progress": "0x7cc800"
+  }
+ },
+ "variants": [
+  {
+   "from": 2001,
+   "table": {
+    "clubs": 20
+   },
+   "rules": {
+    "promotion": {
+     "relegated": 6
+    }
+   },
+   "calendar": {
+    "rounds": [
+     {
+      "date": "29/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "05/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "12/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "19/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "26/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "02/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "09/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "16/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "20/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "30/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "04/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "14/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "18/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "21/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "04/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "11/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "18/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "25/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "19/02",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "23/02",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "26/02",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "01/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "04/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "11/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "15/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "18/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "25/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "01/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "08/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "15/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "22/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "29/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "06/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "13/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "20/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "24/05",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "27/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   }
+  },
+  {
+   "from": 2002,
+   "table": {
+    "clubs": 18
+   },
+   "rules": {
+    "promotion": {
+     "relegated": 4
+    }
+   },
+   "calendar": {
+    "rounds": [
+     {
+      "date": "29/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "05/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "12/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "19/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "26/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "02/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "09/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "16/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "30/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "14/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "21/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "04/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "11/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "18/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "25/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "19/02",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "26/02",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "01/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "04/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "11/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "15/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "18/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "25/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "01/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "08/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "15/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "22/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "29/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "06/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "13/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "20/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "24/05",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "27/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   }
+  }
+ ],
+ "presets": [
+  {
+   "name": "saturn_v1_polish_restructure",
+   "label": "Saturn v1: the 20-club season is 2015",
+   "patch": {
+    "extra": {
+     "twenty_club_year": 2015
+    }
+   },
+   "targets": [
+    "pol_second"
+   ]
+  },
+  {
+   "name": "saturn_v2",
+   "label": "Saturn v2: the 20-club season is 2016",
+   "patch": {
+    "extra": {
+     "twenty_club_year": 2016
+    }
+   },
+   "targets": [
+    "pol_second"
+   ]
+  }
+ ],
+ "status": "complete",
+ "modes_params": {
+  "progress_codes": {
+   "best": {
+    "3": 2,
+    "4": 2
+   },
+   "worst": {
+    "3": 5
+   }
+  }
+ }
+}

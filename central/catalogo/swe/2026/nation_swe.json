@@ -1,0 +1,136 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "swe",
+ "label": "Suécia",
+ "about": {
+  "pt": "As regras do futebol sueco em 2026. A temporada cabe no ano, de abril ao fim de novembro, com uma pausa no verão; os play-offs vão até o começo de dezembro. A Ettan e a Division 2 entram na carreira quando se escolhem as divisões de baixo. Os clubes contratam e emprestam em duas janelas, no fim do inverno e no verão.",
+  "en": "The rules of Swedish football in 2026. The season fits in the year, from April to the end of November, with a summer break; the play-offs go to the beginning of December. The Ettan and the Division 2 are in the career when the lower divisions are chosen. Clubs sign and loan players in two windows, at the end of the winter and in the summer.",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Nenhum limite de estrangeiros foi achado para hoje: aqui não há nenhum. O jogo também não tem a cota de jogadores formados no país.",
+    "en": "No limit on foreign players was found for today: here there is none. The game also does not have the quota of home-grown players."
+   },
+   {
+    "pt": "Os cartões e as suspensões são os do jogo original: a regra de hoje não foi achada.",
+    "en": "The cards and suspensions are those of the original game: today's rule was not found."
+   }
+  ]
+ },
+ "source": "2026",
+ "identity": {"db": "Sweden", "continent": "europe"},
+ "roles": {"top_league": "swe_prm", "main_cup": "swe_cup", "league_cup": null, "super_cup": null},
+ "competitions": [
+  {"id": "swe_prm"},
+  {"id": "swe_first"},
+  {"id": "swe_second", "extra_division": true},
+  {"id": "swe_third", "extra_division": true},
+  {"id": "swe_cup"}
+ ],
+ "menu": [
+  {"comp": "swe_prm", "label": "Allsvenskan"},
+  {"comp": "swe_first", "label": "Superettan"},
+  {"comp": "swe_second", "label": "Ettan"},
+  {"comp": "swe_third", "label": "Division 2"},
+  "-",
+  {"comp": "swe_cup", "label": "Svenska Cupen"}
+ ],
+ "season": {
+  "start": "04/04",
+  "start_weekday": "sat",
+  "start_year": {"base": "start_date", "offset": 0},
+  "end": "06/12",
+  "end_weekday": "sun",
+  "end_year": {"base": "start_date", "offset": 0},
+  "end_day": "27/12",
+  "season_year": {"base": "start_date", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "04/04",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "06/12",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "27/12"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "29/01", "close": "25/03", "open_moves_to": null, "close_moves_to": null},
+   {"open": "07/07", "close": "31/08", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": true,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "naturalisation": {"years": 5, "eu_too": false, "country_of": "club", "by_origin": [{"nations": ["nordic"], "years": 2}]}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "sweden_league",
+   "rule_set": 28,
+   "scale": 12,
+   "slot": "league",
+   "rules": {"league": 28, "cup": 29, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 3, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "sweden_cup",
+   "rule_set": 29,
+   "scale": 12,
+   "slot": "cup",
+   "rules": {"league": 28, "cup": 29, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 3, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": {"by_bookings": [0, 0, 1, 0]}, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "variants": []
+}

@@ -1,0 +1,100 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cyp_cup",
+ "engine": "data",
+ "identity": {"db": "Cypriot Cup", "nation": "cyp"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Vinte e seis clubes das duas primeiras divisões: vinte jogam a primeira fase e seis têm folga; toda fase é jogo único, exceto as semifinais, em dois jogos, e a final em jogo único.",
+  "en": "Twenty-six clubs from the first two levels: twenty play the first round and six have a bye; every round is one match except the semi-finals, which are two legs, and the final is one match.",
+  "model": "cup_mixed",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   }
+  ]
+ },
+ "new_competition": {"name": "Cypriot Cup", "short_name": "Cypriot Cup", "abbreviation": "CC", "reputation": 8},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 26, "prize_fund": 80000},
+ "dates": {"start": "14/10", "end": "22/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "23/12", "to": "10/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "08/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [20, 10, 20, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 6, 20],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "10/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "cyp_first", "order": "last_season", "count": 6, "round": 2, "class": 4},
+  {"from": "cyp_first", "round": 1, "class": 4},
+  {"from": "cyp_second", "order": "last_season", "count": 12, "round": 1, "class": 3}
+ ]
+}

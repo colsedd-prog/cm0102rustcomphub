@@ -1,0 +1,124 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "tur",
+ "label": "Turquia",
+ "about": {
+  "pt": "As quatro divisões profissionais da Turquia, a Copa e a Supercopa. A temporada vai do começo de agosto ao fim de maio, com uma pausa em janeiro. Há duas janelas de transferência, de 22 de junho a 4 de setembro e de 1º de janeiro a 5 de fevereiro, e os empréstimos só acontecem com elas abertas. Um clube da Süper Lig tem no máximo catorze estrangeiros. Na 1. Lig são oito, e nas divisões de baixo, nenhum.",
+  "en": "The four professional divisions of Turkey, the Cup and the Super Cup. The season goes from the beginning of August to the end of May, with a break in January. There are two transfer windows, from the 22nd of June to the 4th of September and from the 1st of January to the 5th of February, and loans are made only while they are open. A club of the Süper Lig has at most fourteen foreigners. In the 1. Lig there are eight, and in the divisions below, none.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os cartões e as suspensões são os do jogo original: um jogo fora a cada quatro partidas com amarelo, contadas à parte na liga e na Copa.",
+    "en": "The cards and suspensions are those of the original game: one match out for every four matches with a yellow card, counted separately in the league and the Cup."
+   }
+  ]
+ },
+ "identity": {"db": "Turkey", "continent": "europe"},
+ "roles": {"top_league": "tur_first", "main_cup": "tur_cup", "league_cup": null, "super_cup": "tur_super_cup"},
+ "competitions": [{"id": "tur_first"}, {"id": "tur_second"}, {"id": "tur_second_b"}, {"id": "tur_3_lig"}, {"id": "tur_cup"}, {"id": "tur_super_cup"}],
+ "menu": ["tur_first", "tur_second", "tur_second_b", "tur_3_lig", "-", "tur_cup", "tur_super_cup"],
+ "season": {
+  "start": "01/08",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "30/05",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "01/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "30/05",
+   "end_next_year": false,
+   "end_weekday": "sun",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "22/06", "close": "04/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "01/01", "close": "05/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 14,
+  "non_eu_squad": null,
+  "foreigners_named": {"tur_second": 8, "tur_second_b": 0, "tur_3_lig": 0, "default": 14, "tur_first": 14, "tur_cup": 14},
+  "non_eu_named": null,
+  "foreigners_outside_top": {"tur_second": 8, "default": 0},
+  "age_rule": {"reserves": {"age": 21, "over": 0, "read_by_engine": true}},
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_foreign": null,
+  "naturalisation": {"years": 5}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "turkey_league",
+   "rule_set": 37,
+   "scale": 7,
+   "slot": "league",
+   "rules": {"league": 37, "cup": 38, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 4, "every": 4, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "turkey_cup",
+   "rule_set": 38,
+   "scale": 10,
+   "slot": "cup",
+   "rules": {"league": 37, "cup": 38, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 4, "every": 4, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "reserve_young_players": {"competitions": "all", "min_under_22": 15}
+ }
+}

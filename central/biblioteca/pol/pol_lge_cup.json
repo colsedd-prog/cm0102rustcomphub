@@ -1,0 +1,600 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "pol_lge_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Polish League Cup",
+  "nation": "pol",
+  "roles": []
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 31,
+  "discipline_name": "poland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 34,
+  "prize_fund": 400000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "16/07",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "19/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      0,
+      1
+     ],
+     "match_category": 4,
+     "teams": [
+      18,
+      9,
+      18,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      3
+     ],
+     "prizes": [
+      0,
+      6000,
+      3000
+     ]
+    },
+    {
+     "draw": {
+      "date": "23/07",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "26/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      1
+     ],
+     "match_category": 4,
+     "teams": [
+      18,
+      9,
+      9,
+      18
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      10000,
+      5000
+     ]
+    },
+    {
+     "draw": {
+      "date": "06/08",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "30/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      0,
+      1
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      7,
+      27
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      45000,
+      25000
+     ]
+    },
+    {
+     "draw": {
+      "date": "10/09",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "21/02",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      0,
+      1
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      55000,
+      30000
+     ]
+    },
+    {
+     "draw": {
+      "date": "04/03",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "21/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      1
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      65000,
+      35000
+     ]
+    },
+    {
+     "draw": {
+      "date": "05/04",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "09/05",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      1
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      8
+     ],
+     "prizes": [
+      0,
+      120000,
+      60000
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "pol_second",
+   "came_from": {
+    "not": [
+     "pol_first",
+     "pol_second"
+    ]
+   }
+  },
+  {
+   "from": "pol_second"
+  },
+  {
+   "from": "pol_first",
+   "positions": "8..",
+   "round": 3,
+   "until": 2001
+  },
+  {
+   "from": "pol_first",
+   "fill_to": 29,
+   "round": 3,
+   "until": 2001
+  },
+  {
+   "from": "pol_first",
+   "round": 4,
+   "until": 2001
+  },
+  {
+   "from": "pol_first",
+   "positions": "8..",
+   "from_year": 2002
+  },
+  {
+   "from": "pol_first",
+   "fill_to": 27,
+   "from_year": 2002
+  },
+  {
+   "from": "pol_first",
+   "round": 3,
+   "from_year": 2002
+  }
+ ],
+ "exe": {
+  "vtable": "0x96e414",
+  "id": "0x9cf860",
+  "key": "KEY_CLUB_COMP_POLISH_LEAGUE_CUP",
+  "constructor": "0x7ca4e0",
+  "routines": {
+   "collect_entrants": "0x7cad30",
+   "constructor": "0x7ca4e0",
+   "start_new_season": "0x7cafe0",
+   "~PolLgeCup": "0x7ca6d0",
+   "scalar_deleting_destructor": "0x7ca6b0",
+   "set_up_rounds": "0x7cb190",
+   "create_round_table": "0x7ca7a0"
+  }
+ },
+ "variants": [
+  {
+   "from": 2001,
+   "until": 2001,
+   "table": {
+    "clubs": 36
+   },
+   "stages": [
+    {
+     "rounds": [
+      {
+       "draw": {
+        "date": "05/07",
+        "year": 0,
+        "weekday": "wed"
+       },
+       "match": {
+        "date": "12/07",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 10,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 4,
+       "teams": [
+        4,
+        2,
+        4,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        3
+       ],
+       "prizes": [
+        0,
+        4000,
+        2000
+       ]
+      },
+      {
+       "draw": {
+        "date": "16/07",
+        "year": 0,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "19/07",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 20,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 4,
+       "teams": [
+        18,
+        9,
+        16,
+        4
+       ],
+       "pairing": [
+        0,
+        2,
+        3
+       ],
+       "prizes": [
+        0,
+        6000,
+        3000
+       ]
+      },
+      {
+       "draw": {
+        "date": "23/07",
+        "year": 0,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "26/07",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 30,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 4,
+       "teams": [
+        18,
+        9,
+        9,
+        20
+       ],
+       "pairing": [
+        0,
+        2,
+        7
+       ],
+       "prizes": [
+        0,
+        10000,
+        5000
+       ]
+      },
+      {
+       "draw": {
+        "date": "06/08",
+        "year": 0,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "30/08",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 40,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 4,
+       "teams": [
+        16,
+        8,
+        7,
+        29
+       ],
+       "pairing": [
+        0,
+        2,
+        7
+       ],
+       "prizes": [
+        0,
+        45000,
+        25000
+       ]
+      },
+      {
+       "draw": {
+        "date": "10/09",
+        "year": 0,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "21/02",
+        "year": 1,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 120,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 6,
+       "teams": [
+        8,
+        4,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        7
+       ],
+       "prizes": [
+        0,
+        55000,
+        30000
+       ]
+      },
+      {
+       "draw": {
+        "date": "04/03",
+        "year": 1,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "21/03",
+        "year": 1,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 130,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 6,
+       "teams": [
+        4,
+        2,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        14
+       ],
+       "prizes": [
+        0,
+        65000,
+        35000
+       ]
+      },
+      {
+       "draw": {
+        "date": "05/04",
+        "year": 1,
+        "weekday": "thu"
+       },
+       "match": {
+        "date": "09/05",
+        "year": 1,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 150,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 6,
+       "teams": [
+        2,
+        1,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        8
+       ],
+       "prizes": [
+        0,
+        120000,
+        60000
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "presets": [],
+ "status": "complete"
+}

@@ -1,0 +1,34 @@
+use super::*;
+
+/// Constructs the Croatia transfer rules (rule 5): one window, from 1 June to 30 March.
+///
+/// `CROATIA_RULES::CROATIA_RULES`; SEH frame only for the `new`, no destructor on the normal path: the transfer rules
+/// of Croatia (rule 5): the base (`exe::new_transfer_rules`), the vtable 0x969394, 1 window from `CROATIA_TRANSFER_WINDOWS`. Returns the
+/// object.
+/// Original: `CROATIA_RULES::CROATIA_RULES` (0x518500, croatia_rules.cpp, thiscall, ret 0x14).
+pub(crate) unsafe extern "thiscall" fn construct_croatia_rules(this: u32, a1: u32, a2: u32, a3: u32, a4: u32, a5: u32) -> u32 {
+    covered!("cqm_1 croatia");
+    construct_nation_rules(this, [a1, a2, a3, a4, a5], 0x969394, 1, &CROATIA_TRANSFER_WINDOWS, 0x9b5570, 0x4e);
+    this
+}
+
+/// Croatia's squad limits of a match: four foreign players (byte +0) in every competition.
+///
+/// `CROATIA_RULES::fill_squad_restrictions(fixture, out)`: the 42-byte record at 0xff and byte +0 [inference: the
+/// foreign limit] 4. The fixture is not read.
+/// Original: `CROATIA_RULES::fill_squad_restrictions` (0x518620, croatia_rules.cpp, thiscall, ret 8).
+pub(crate) unsafe extern "thiscall" fn croatia_rules_fill_squad_restrictions(_this: u32, _fixture: u32, out: u32) {
+    covered!("sx21_10 croatia squad limits");
+    // Packs: 2020 "PlayerRestrictions" (every yearly pack): Croatia: six non-EU players (byte +5), not four foreign (+0).
+    let pr = opt_packs::pack_on(opt_packs::YEARS);
+    if pr {
+        fixed!("option pack PlayerRestrictions", "Croatia: six non-EU players (byte +5), not four foreign (+0)");
+    }
+    fill_squad_restrictions_with(out, &[if pr { (5, 6) } else { (0, 4) }]); // sx21_10: four foreign players in Croatia
+}
+
+/// Comparer for `croatia_rules_fill_squad_restrictions`.
+pub(crate) unsafe extern "thiscall" fn compare_croatia_rules_fill_squad_restrictions(this: u32, fixture: u32, out: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_CROATIA_RULES_FILL_SQUAD_RESTRICTIONS as u32);
+    compare_squad_restrictions("croatia_rules_fill_squad_restrictions", o, croatia_rules_fill_squad_restrictions, this, fixture, out);
+}

@@ -1,0 +1,136 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_cup",
+ "label": "Copa do Brasil",
+ "about": {
+  "pt": "Mata-mata de 64 clubes em seis fases, todas em ida e volta, no primeiro semestre. Entram clubes de todos os estados e mais dez pelo ranking da CBF. Quem joga a Libertadores do ano fica fora. Nas duas primeiras fases o clube mais fraco joga a ida em casa. O empate na soma é decidido pelos gols fora de casa e depois pelos pênaltis. O campeão vai à Libertadores seguinte.",
+  "en": "A knockout of 64 clubs in six rounds, all of two legs, in the first half of the year. Clubs of every state come in and ten more by the ranking of the CBF. The ones in the Libertadores of the year stay out. In the first two rounds the weaker club plays the first leg at home. When level on aggregate away goals decide, then penalties. The winner goes to the next Libertadores.",
+  "model": "cup_two_legs",
+  "regulation": {"pt": "Copa do Brasil de 2010 (o formato valeu de 2001 a 2012).", "en": "Copa do Brasil 2010 (the format applied from 2001 to 2012)."},
+  "not_as_real": [
+   {
+    "pt": "Nas duas primeiras fases o visitante que ganhava a ida por dois gols ou mais passava sem a volta; aqui os dois jogos são sempre disputados.",
+    "en": "In the first two stages an away side that won the first leg by two goals or more went through without the second leg; here both matches are always played."
+   },
+   {
+    "pt": "As vagas do Ranking da CBF vão para os clubes de maior reputação ainda fora: o jogo não tem esse ranking.",
+    "en": "The places from the CBF Ranking go to the highest-reputation clubs still out: the game has no such ranking."
+   },
+   {
+    "pt": "Os confrontos da primeira fase saíam do ranking; aqui os clubes da Série A são separados e o resto é sorteado.",
+    "en": "The first-stage ties came from the ranking; here the Série A clubs are kept apart and the rest are drawn."
+   },
+   {
+    "pt": "A divisão das vagas por estado é aproximada: os estados do Norte, do Nordeste e do Centro-Oeste sem campeonato próprio no jogo original entram juntos.",
+    "en": "The split of places by state is approximate: the states of the North, Northeast and Centre-West with no championship of their own in the original game enter together."
+   },
+   {
+    "pt": "Os prêmios são os do jogo original; os da época não foram encontrados.",
+    "en": "The prize money is that of the original game; that of the time was not found."
+   },
+   {
+    "pt": "O banco e as substituições são os do jogo original; os da época não foram conferidos.",
+    "en": "The bench and the substitutions are those of the original game; those of the time were not checked."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Brazilian Cup", "db_aliases": ["Copa do Brasil"], "nation": "bra", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {"entrants": null}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": 6, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 64, "prize_fund": 500000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "08/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/02", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 1024, 1],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/03", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 0, 1],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 0, 1],
+     "match_category": 6,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/04", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 1],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/05", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 1],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 1],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 1000000, 800000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_nat_first", "order": "reputation", "seed": 1, "exclude": "european"},
+  {"from": "bra_reg_sp", "by": "reserve_division", "order": "position", "count": 4, "exclude": "european"},
+  {"from": "bra_reg_rio", "by": "reserve_division", "order": "position", "count": 4, "exclude": "european"},
+  {"from": "bra_reg_minas_gerais", "by": "reserve_division", "order": "position", "count": 3, "exclude": "european"},
+  {"from": "bra_reg_gaucho", "by": "reserve_division", "order": "position", "count": 3, "exclude": "european"},
+  {"from": "bra_reg_parana", "by": "reserve_division", "order": "position", "count": 3, "exclude": "european"},
+  {"from": "bra_reg_santa", "by": "reserve_division", "order": "position", "count": 3, "exclude": "european"},
+  {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_reg_bahia", "by": "reserve_division", "order": "position", "count": 3, "exclude": "european"},
+  {"from": "bra_reg_pern", "by": "reserve_division", "order": "position", "count": 3, "exclude": "european"},
+  {"from": "bra_reg_north", "by": "reserve_division", "order": "position", "count": 8, "exclude": "european"},
+  {"from": "bra_reg_northeast", "by": "reserve_division", "order": "position", "count": 10, "exclude": "european"},
+  {"from": "bra_reg_central", "by": "reserve_division", "order": "position", "count": 8, "exclude": "european"},
+  {"from": {"nation": "bra"}, "order": "reputation", "fill_to": 64, "exclude": "european"}
+ ],
+ "presets": []
+}

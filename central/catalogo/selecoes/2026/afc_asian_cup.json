@@ -1,0 +1,347 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_asian_cup",
+ "label": "AFC Asian Cup",
+ "engine": "data",
+ "identity": {"db": "Asian Cup", "db_aliases": ["AFC Asian Cup"], "confederation": "afc", "roles": ["international_finals", "international_tournament"]},
+ "about": {
+  "pt": "As 24 melhores seleções da Ásia jogam a cada quatro anos, do Natal ao fim de janeiro, no país-sede. São seis grupos de quatro, em turno único. Passam as duas primeiras de cada um e as quatro melhores terceiras. Das oitavas à final é jogo único, com prorrogação e pênaltis, e não há disputa de terceiro lugar. Entram a sede, as 18 que passaram da segunda fase das eliminatórias da Copa do Mundo e as seis vencedoras de grupo das eliminatórias da Copa da Ásia.",
+  "en": "The 24 best national teams of Asia play every four years, from Christmas to the end of January, in the host country. There are six groups of four, who meet once. The first two of each and the four best third places go on. From the round of 16 to the final each tie is one match, with extra time and penalties, and there is no match for the third place. The hosts enter, with the 18 that went through the second round of the World Cup qualifiers and the six group winners of the Asian Cup qualifiers.",
+  "model": "finals_best_thirds",
+  "regulation": {
+   "pt": "2027 (de dezembro de 2027 a janeiro de 2028); desempates e cartões da edição de 2023",
+   "en": "2027 (from December 2027 to January 2028); tie-breakers and cards of the 2023 edition"
+  },
+  "not_as_real": [
+   {
+    "pt": "A edição conta pelo ano da final: a que a AFC chama de 2027 é a de 2028, e as seguintes vêm a cada quatro anos (2032 já foi anunciada).",
+    "en": "The edition counts by the year of the final: the one the AFC calls 2027 is the 2028 one, and the following ones come every four years (2032 has already been announced)."
+   },
+   {
+    "pt": "As sedes de 2004 a 2024 são as das edições reais mais próximas. A de 2032 é sorteada entre três das candidatas anunciadas.",
+    "en": "The hosts from 2004 to 2024 are those of the nearest real editions. The 2032 host is drawn from three of the announced candidates."
+   },
+   {
+    "pt": "A edição de 2028 tem as seleções e os grupos do sorteio real; as outras têm quatro potes pelo ranking da FIFA do jogo, com a sede no Grupo A.",
+    "en": "The 2028 edition has the national teams and the groups of the real draw; the others have four pots by the game's FIFA ranking, with the hosts in Group A."
+   },
+   {
+    "pt": "Quando a sede não passa pelas eliminatórias, sobra uma vaga a menos, e fica de fora a pior vencedora de grupo das eliminatórias da Copa da Ásia.",
+    "en": "When the host does not go through the qualifiers, one place fewer is left over, and the worst group winner of the Asian Cup qualifiers is left out."
+   },
+   {
+    "pt": "Quem empata na última rodada com o confronto direto igual não decide nos pênaltis, como manda o regulamento.",
+    "en": "A team level in the last round with an equal head-to-head record is not decided on penalties, as the regulations require."
+   }
+  ]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 15},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 9,
+  "subs": 5,
+  "legs": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null,
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "table": {"clubs": 24, "prize_fund": 0, "show": {"groups": "one"}},
+ "calendar": {"cycle": {"every": 4, "first": 2028}},
+ "dates": {"setup": "01/07"},
+ "hosts": {
+  "mode": "bid_table",
+  "editions": [
+   {"year": 2004, "bids": [["China"]], "status": "fixed", "decision": null},
+   {"year": 2008, "bids": [["Malaysia", "Indonesia"]], "status": "fixed", "decision": null},
+   {"year": 2012, "bids": [["Qatar"]], "status": "fixed", "decision": null},
+   {"year": 2016, "bids": [["Australia"]], "status": "fixed", "decision": null},
+   {"year": 2020, "bids": [["United Arab Emirates"]], "status": "fixed", "decision": null},
+   {"year": 2024, "bids": [["Qatar"]], "status": "fixed", "decision": null},
+   {"year": 2028, "bids": [["Saudi Arabia"]], "status": "fixed", "decision": null},
+   {"year": 2032, "bids": [["Australia"], ["South Korea"], ["Kuwait"]], "status": "closed", "decision": "20/09"}
+  ],
+  "bidding": null,
+  "decision_jitter_days": null,
+  "source": null
+ },
+ "entrants": [
+  {"hosts": true, "from": {"confederation": "afc"}},
+  {
+   "places": [
+    "fifa_wcq_asia:stage:0:1", "fifa_wcq_asia:stage:1:1", "fifa_wcq_asia:stage:2:1", "fifa_wcq_asia:stage:3:1", "fifa_wcq_asia:stage:4:1",
+    "fifa_wcq_asia:stage:5:1", "fifa_wcq_asia:stage:6:1", "fifa_wcq_asia:stage:7:1", "fifa_wcq_asia:stage:8:1", "fifa_wcq_asia:stage:0:2",
+    "fifa_wcq_asia:stage:1:2", "fifa_wcq_asia:stage:2:2", "fifa_wcq_asia:stage:3:2", "fifa_wcq_asia:stage:4:2", "fifa_wcq_asia:stage:5:2",
+    "fifa_wcq_asia:stage:6:2", "fifa_wcq_asia:stage:7:2", "fifa_wcq_asia:stage:8:2"
+   ]
+  },
+  {
+   "places": [
+    "afc_asian_cup_qualifying:best:1:1", "afc_asian_cup_qualifying:best:1:2", "afc_asian_cup_qualifying:best:1:3", "afc_asian_cup_qualifying:best:1:4",
+    "afc_asian_cup_qualifying:best:1:5", "afc_asian_cup_qualifying:best:1:6"
+   ]
+  },
+  {
+   "nations": [
+    "Saudi Arabia", "Uzbekistan", "Iran", "Australia", "South Korea", "Japan", "Kuwait", "Bahrain", "Syria", "Tajikistan", "United Arab Emirates", "Qatar",
+    "Oman", "North Korea", "Kyrgyzstan", "Iraq", "Vietnam", "Thailand", "Palestine", "Jordan", "China", "Singapore", "Yemen", "Indonesia"
+   ],
+   "from_year": 2028,
+   "until": 2028
+  },
+  {"from": {"confederation": "afc"}, "order": "reputation"}
+ ],
+ "deal": [{"entries": [2, 24], "sort": "ranking"}, {"entries": [2, 6], "shuffle": true}, {"entries": [7, 24], "shuffle_each": 6}, {"pots": 6}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 4],
+   "phase": 0,
+   "count": 6,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1056,
+   "labels": {
+    "stage": {"pt": "Fase de grupos", "en": "Group stage"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Grupo A", "en": "Group A"},
+     {"pt": "Grupo B", "en": "Group B"},
+     {"pt": "Grupo C", "en": "Group C"},
+     {"pt": "Grupo D", "en": "Group D"},
+     {"pt": "Grupo E", "en": "Group E"},
+     {"pt": "Grupo F", "en": "Group F"}
+    ]
+   },
+   "legs": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 2,
+   "best_thirds": 4,
+   "bits": 40,
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "thu", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "fri", "slot": "morning", "matches": 3, "value": 64},
+     {"round": 1, "match": 0, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 256},
+     {"round": 1, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 512},
+     {"round": 2, "match": 0, "weekday": "sun", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 2, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 4096}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 128},
+     {"round": 0, "match": 1, "weekday": "fri", "slot": "evening", "matches": 3, "value": 256},
+     {"round": 1, "match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 1024},
+     {"round": 1, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 2, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 8192},
+     {"round": 2, "match": 1, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 16384}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 512},
+     {"round": 0, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 1024},
+     {"round": 1, "match": 0, "weekday": "thu", "slot": "morning", "matches": 3, "value": 4096},
+     {"round": 1, "match": 1, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 8192},
+     {"round": 2, "match": 0, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 64}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sat", "slot": "morning", "matches": 3, "value": 2048},
+     {"round": 0, "match": 1, "weekday": "sun", "slot": "morning", "matches": 3, "value": 4096},
+     {"round": 1, "match": 0, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 16384},
+     {"round": 1, "match": 1, "weekday": "thu", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "tue", "slot": "evening", "matches": 3, "value": 128},
+     {"round": 2, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 256}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 8192},
+     {"round": 0, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 16384},
+     {"round": 1, "match": 0, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 64},
+     {"round": 1, "match": 1, "weekday": "fri", "slot": "evening", "matches": 3, "value": 128},
+     {"round": 2, "match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 512},
+     {"round": 2, "match": 1, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 1024}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 64},
+     {"round": 1, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 256},
+     {"round": 1, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 512},
+     {"round": 2, "match": 0, "weekday": "wed", "slot": "evening", "matches": 3, "value": 2048},
+     {"round": 2, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 4096}
+    ]
+   ],
+   "rounds": [
+    {"date": "25/12", "year": -1, "weekday": "sat", "slot": "evening", "value": 1, "tv": []},
+    {"date": "30/12", "year": -1, "weekday": "thu", "slot": "evening", "value": 1, "tv": []},
+    {"date": "04/01", "year": 0, "weekday": "tue", "slot": "evening", "value": 1, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 1,
+   "decides": "title",
+   "tree": true,
+   "labels": {"stage": {"pt": "Fase final", "en": "Finals"}, "gender": "f"},
+   "sides": [
+    "stage:0:1", "thirds:2", "stage:4:1", "stage:3:2", "table:2", "stage:1:2", "stage:2:1", "thirds:4", "stage:1:1", "thirds:3", "stage:3:1", "stage:2:2",
+    "table:1", "thirds:1", "stage:0:2", "stage:4:2"
+   ],
+   "thirds": ["CDAB", "CABE", "CABF", "DABE", "DABF", "EABF", "CDAE", "CDAF", "CAFE", "DAFE", "CDBE", "CDBF", "ECBF", "EDBF", "CDFE"],
+   "rounds": [
+    {
+     "draw": {"date": "06/01", "year": 0, "weekday": "thu"},
+     "match": {"date": "10/01", "year": 0, "weekday": "mon", "slot": "evening"},
+     "home": 1,
+     "name": 20,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 1, "weekday": "mon", "time": "evening", "code": 3, "venue": 512},
+      {"slot": 2, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 1024},
+      {"slot": 3, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 128},
+      {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 256},
+      {"slot": 5, "weekday": "tue", "time": "afternoon", "code": 3, "venue": 64},
+      {"slot": 6, "weekday": "sun", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 7, "weekday": "mon", "time": "afternoon", "code": 3, "venue": 128}
+     ]
+    },
+    {
+     "draw": {"date": "12/01", "year": 0, "weekday": "wed"},
+     "match": {"date": "13/01", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 1,
+     "name": 120,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "thu", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 1, "weekday": "thu", "time": "afternoon", "code": 3, "venue": 128},
+      {"slot": 2, "weekday": "fri", "time": "afternoon", "code": 3, "venue": 256},
+      {"slot": 3, "weekday": "fri", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "15/01", "year": 0, "weekday": "sat"},
+     "match": {"date": "17/01", "year": 0, "weekday": "mon", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "wipe_bookings": true,
+     "match_days": [
+      {"slot": 0, "weekday": "mon", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 128},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "19/01", "year": 0, "weekday": "wed"},
+     "match": {"date": "21/01", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "from": 2028,
+   "until": 2028,
+   "deal": [{"pots": 6}],
+   "stages": {
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "06/01", "year": 0, "weekday": "thu"},
+       "match": {"date": "10/01", "year": 0, "weekday": "mon", "slot": "evening"},
+       "home": 1,
+       "name": 20,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [16, 8, 16, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "sat", "time": "evening", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "mon", "time": "evening", "code": 3, "venue": 512},
+        {"slot": 2, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 1024},
+        {"slot": 3, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 128},
+        {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 256},
+        {"slot": 5, "weekday": "tue", "time": "afternoon", "code": 3, "venue": 64},
+        {"slot": 6, "weekday": "sun", "time": "evening", "code": 3, "venue": 4},
+        {"slot": 7, "weekday": "mon", "time": "afternoon", "code": 3, "venue": 128}
+       ]
+      },
+      {
+       "draw": {"date": "12/01", "year": 0, "weekday": "wed"},
+       "match": {"date": "13/01", "year": 0, "weekday": "thu", "slot": "evening"},
+       "home": 1,
+       "name": 120,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "thu", "time": "evening", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "thu", "time": "afternoon", "code": 3, "venue": 128},
+        {"slot": 2, "weekday": "fri", "time": "afternoon", "code": 3, "venue": 256},
+        {"slot": 3, "weekday": "fri", "time": "evening", "code": 3, "venue": 4},
+        {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "15/01", "year": 0, "weekday": "sat"},
+       "match": {"date": "17/01", "year": 0, "weekday": "mon", "slot": "evening"},
+       "home": 1,
+       "name": 130,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "wipe_bookings": true,
+       "match_days": [
+        {"slot": 0, "weekday": "mon", "time": "evening", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 128},
+        {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "19/01", "year": 0, "weekday": "wed"},
+       "match": {"date": "21/01", "year": 0, "weekday": "fri", "slot": "evening"},
+       "venue": {"stadium": "King Fahd Sports City", "aliases": ["King Fahd Stadium"]},
+       "name": 150,
+       "bits": [0, 515, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

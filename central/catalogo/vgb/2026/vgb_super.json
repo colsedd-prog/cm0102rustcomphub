@@ -1,0 +1,65 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "vgb_super",
+ "engine": "data",
+ "identity": {"db": "British Virgin Islands Super Cup", "nation": "vgb"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "Quatro clubes jogam duas semifinais e uma final em poucos dias.",
+  "en": "Four clubs play two semi-finals and a final in a few days.",
+  "model": "super_cup_four",
+  "regulation": "2025/26",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "As regras são as da temporada 2025/26.", "en": "The rules are those of the 2025/26 season."},
+   {"pt": "Jogam os quatro primeiros da liga.", "en": "The top four of the league play."},
+   {"pt": "O dia não foi achado: aqui é na semana antes da liga.", "en": "The day was not found: here it is the week before the league."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "British Virgin Islands Super Cup", "short_name": "Virgin Islands Super Cup", "abbreviation": "BVI", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "31/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "07/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 400, 200]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "vgb_first", "winner": true}, {"from": "vgb_first", "runner_up": true}, {"from": "vgb_first", "order": "position", "fill_to": 4}]
+}

@@ -1,0 +1,100 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_africa",
+ "label": "World Cup qualifying, Africa",
+ "engine": "data",
+ "identity": {
+  "db": "World Cup African Qualifying Section",
+  "db_aliases": ["World Cup African Qualifying", "FIFA World Cup Qualifying - CAF"],
+  "confederation": "caf",
+  "roles": ["world_cup_family"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "about": {
+  "pt": "As seleções da África, menos a sede da Copa, em nove grupos de 6, em turno e returno, de setembro de 2027 a outubro de 2029. Os nove vencedores vão à Copa, e os quatro melhores segundos decidem em novembro, em jogo único, as duas vagas da África na repescagem entre confederações. Para 2030, com o Marrocos já dentro, só vão direto os oito melhores vencedores: o nono joga em novembro com os três melhores segundos.",
+  "en": "The national teams of Africa, without the host of the World Cup, in nine groups of 6, home and away, from September 2027 to October 2029. The nine winners go to the World Cup, and the four best seconds decide in November, in single matches, the two places of Africa in the play-offs between confederations. For 2030, with Morocco in already, only the eight best winners go straight: the ninth plays in November with the three best seconds.",
+  "model": "qualifying_groups",
+  "regulation": {"pt": "Copa de 2030, com o formato de 2026", "en": "2030 World Cup, with the 2026 format"},
+  "not_as_real": [
+   {
+    "pt": "O formato para 2030 não foi publicado, só as vagas: nove com a do Marrocos, e duas na repescagem. O daqui é o de 2026, ajustado a elas.",
+    "en": "The format for 2030 has not been published, only the places: nine, counting Morocco's, and two in the play-off. The one here is the 2026 format, adjusted to them."
+   },
+   {
+    "pt": "A repescagem de novembro, na realidade em sede única, é na casa da mais bem colocada, que enfrenta a pior pela campanha, e não pelo ranking da FIFA.",
+    "en": "The November play-off, which in reality is held at a single venue, is played at the home of the better-placed side, which faces the worst-placed by qualifying record, not by FIFA ranking."
+   },
+   {
+    "pt": "Os vencedores e os segundos são comparados só pelos jogos contra os cinco primeiros do grupo, para um grupo de 5 valer o mesmo que um de 6.",
+    "en": "The winners and runners-up are compared only by their matches against the top five of the group, so that a group of 5 counts the same as one of 6."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 10},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "head_to_head_away_goals", "fewest_cards", "lots"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 5,
+  "bits": 36
+ },
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2027}},
+ "dates": {"setup": "01/07"},
+ "entrants": [{"from": {"rank": [1, 256], "of": "caf"}, "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}]}],
+ "deal": [{"shuffle_each": 9}, {"pots": 9}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 7],
+   "count": 9,
+   "size": 6,
+   "legs": 2,
+   "qualify": 1,
+   "best_against": 5,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "29/09", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "10/06", "year": 1, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "15/06", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "24/09", "year": 2, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "28/09", "year": 2, "weekday": "mon", "slot": "evening", "value": 0, "tv": []},
+    {"date": "02/10", "year": 2, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "06/10", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 1,
+   "decides": "promotion",
+   "label": 160,
+   "sides": ["best:2:1", "best:2:4", "best:2:2", "best:2:3"],
+   "rounds": [
+    {
+     "draw": {"date": "20/10", "year": 2, "weekday": null},
+     "match": {"date": "12/11", "year": 2, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "variants": [{"when": "one_exempt", "sides": ["best:1:9", "best:2:3", "best:2:1", "best:2:2"]}]
+  }
+ ],
+ "variants": [{"when": "one_exempt", "rules": {"promotion": {"direct": 0, "playoff_up": 2}}}]
+}

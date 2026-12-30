@@ -1,0 +1,124 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "blr_cup",
+ "engine": "data",
+ "identity": {"db": "Belarusian Cup", "nation": "blr"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Sessenta e nove clubes em mata-mata de jogo único (sete rodadas mais a final), iniciado em 26 de abril de 2026 e que vai até 2027; na temporada passada a final foi em 16 de maio de 2026.",
+  "en": "Sixty-nine clubs in a single-match knockout (seven rounds plus the final), started 26 April 2026 and runs into 2027; last season the final was on 16 May 2026.",
+  "model": "cup_single",
+  "regulation": "2026",
+  "not_as_real": [
+   {"pt": "O último dia não foi achado: aqui é 05/12.", "en": "The last day was not found: here it is 05/12."},
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Belarusian Cup", "short_name": "Belarusian Cup", "abbreviation": "BC", "reputation": 6},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 69, "prize_fund": 30000},
+ "dates": {"start": "26/04", "end": "05/12"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "23/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [10, 5, 10, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "03/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 59, 10],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "blr_first", "round": 2, "class": 3},
+  {"from": "blr_second", "round": 2, "class": 2},
+  {"from": {"nation": "blr", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 25, "round": 2, "class": 1},
+  {"from": {"nation": "blr", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 10, "round": 1, "class": 1}
+ ]
+}

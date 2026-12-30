@@ -1,0 +1,134 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "lby_first",
+ "engine": "data",
+ "identity": {"db": "Libyan Premier League", "nation": "lby"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "28 clubes em 2 grupos se enfrentam em turno e returno. O título sai num mata-mata. Os dois campeões de grupo jogam uma final pelo título. Caem 2.",
+  "en": "Latest report (federation president) for 2026/27: 28 clubs in two groups of fourteen (west and east), home and away; the two group winners play one final for the title. 2 go down.",
+  "model": "groups_and_finals",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "Quantos clubes caem não foi achado: aqui cai um de cada grupo.", "en": "How many clubs go down was not found: here one from each group goes down."},
+   {"pt": "As datas não foram achadas: aqui vão de 12/09 a 29/05.", "en": "The dates were not found: here they run from 12/09 to 29/05."},
+   {
+    "pt": "Os grupos saem do mapa, pela longitude dos estádios: os de verdade são os da federação.",
+    "en": "The groups come from the map, by the longitude of the stadiums: the real ones are the federation's."
+   },
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Libyan Premier League", "short_name": "Libyan Premier League", "abbreviation": "LPL", "reputation": 7},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": null,
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "lby_first",
+  "clubs": 14,
+  "clubs_per": "group",
+  "label": 1000,
+  "order": "longitude",
+  "prize_share": 3000,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [{"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}]
+ },
+ "dates": {"start": "12/09", "end": "29/05"},
+ "generator": {
+  "weekdays": ["fri", "sat"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "06/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "08/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 14, "label": 1001, "legs": 2, "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 160,
+   "sides": ["stage:0:1", "table:1"],
+   "seeds": [2, 1],
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "25/05", "end": "29/05"},
+   "generator": {
+    "weekdays": ["fri", "sat"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   }
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["lby_first", {"db": "A Lower Division"}], "feeder": {"picks": 6, "b_teams": "never"}}
+}

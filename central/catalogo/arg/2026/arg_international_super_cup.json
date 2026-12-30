@@ -1,0 +1,52 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "arg_international_super_cup",
+ "engine": "data",
+ "about": {
+  "pt": "Jogo único em campo neutro entre o vencedor do último Trofeo de Campeones e o 1º da última tabela anual, o Campeón de Liga, com prorrogação e pênaltis. Se for o mesmo clube, entra o 2º da tabela.",
+  "en": "One match on a neutral ground between the winner of the last Trofeo de Campeones and the first of the last table of the year, the Campeón de Liga, with extra time and penalties. If it is one club, the second of the table comes in.",
+  "model": "super_cup",
+  "regulation": {"pt": "Supercopa Internacional, disputada em 2026", "en": "Supercopa Internacional, played in 2026"},
+  "not_as_real": [
+   {"pt": "A data muda todo ano: aqui, 26 de setembro, a de 2026.", "en": "The date changes every year: here, 26 September, that of 2026."},
+   {
+    "pt": "A regra pede estádio no exterior; o jogo de 2026 foi na Argentina, e aqui também é.",
+    "en": "The rule calls for a stadium abroad; the 2026 match was in Argentina, and here it is too."
+   }
+  ]
+ },
+ "identity": {"db": "Supercopa Internacional", "db_aliases": ["Argentine International Super Cup"], "nation": "arg", "roles": []},
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 3, "importance": 20},
+ "rules": {"match_category": 6, "club_type": 1, "bench": 9, "subs": 5},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "14/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 0,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 100000, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "arg_champions_trophy", "winner": true, "fallback": "arg_prm"},
+  {"from": "arg_prm", "last_season": true, "positions": [1], "count": 1},
+  {"if_same_club": {"from": "arg_prm", "last_season": true, "positions": [2]}}
+ ],
+ "needs": ["arg_champions_trophy"],
+ "new_competition": {"name": "Supercopa Internacional", "short_name": "Supercopa Internacional", "abbreviation": "SIN", "reputation": 10}
+}

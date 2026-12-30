@@ -1,0 +1,116 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_copa_centro_oeste",
+ "label": "Copa Centro-Oeste",
+ "about": {
+  "pt": "Doze clubes do Centro-Oeste, do Tocantins e do Espírito Santo, de março a maio: três de Goiás, dois do Distrito Federal, do Mato Grosso, do Tocantins e do Espírito Santo e um do Mato Grosso do Sul. São dois grupos de seis em turno único. Os dois primeiros de cada um fazem as semifinais, em jogo único na casa do líder, e a final é em ida e volta. O campeão decide a Copa Verde contra o da Copa Norte e tem vaga na Copa do Brasil.",
+  "en": "Twelve clubs of the Central-West, Tocantins and Espírito Santo, from March to May: three from Goiás, two from the Federal District, Mato Grosso, Tocantins and Espírito Santo and one from Mato Grosso do Sul. They play two groups of six, each club meeting the others once. The first two of each play the semi-finals, single matches at the group winner, and the final is over two legs. The winner plays for the Copa Verde against the one of the Copa Norte and has a place in the Copa do Brasil.",
+  "model": "cup_with_groups",
+  "regulation": {
+   "pt": "Regulamento Específico da CBF para 2026 (Copa Verde, artigos 13 a 23).",
+   "en": "CBF Specific Regulations for 2026 (Copa Verde, articles 13 to 23)."
+  },
+  "not_as_real": [
+   {
+    "pt": "A 12ª vaga é do Ranking da CBF; aqui é do terceiro de Goiás.",
+    "en": "The 12th place goes to the CBF Ranking; here it goes to the third-placed side of Goiás."
+   },
+   {
+    "pt": "Os prêmios do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prize money in the file is an estimate on the game's scale (2001): the real amounts were not found."
+   },
+   {
+    "pt": "O tamanho do banco e o número de substituições são os da Série A: o regulamento desta não os diz.",
+    "en": "The size of the bench and the number of substitutions are those of the Série A: this competition's regulations do not state them."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Centro-Oeste", "db_aliases": ["Central-West Cup", "Brazilian Campeonato Central"], "nation": "bra", "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 15, "stages": 3},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 12, "prize_fund": 0},
+ "dates": {"setup": "15/03", "start": "25/03", "end": "27/05"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 6,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "25/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "29/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "08/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "15/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "03/05", "year": 0, "weekday": "sun"},
+     "match": {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "07/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 75000, 40000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_mt_matogrossense", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_df_brasiliense", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_to_tocantinense", "by": "reserve_division", "order": "position", "count": 2, "exclude": "european"},
+  {"from": "bra_es_capixaba", "by": "reserve_division", "order": "position", "count": 1, "exclude": "european"},
+  {"from": "bra_es_copa_espirito_santo", "runner_up": true, "count": 1, "fallback": "bra_es_capixaba", "exclude": "european"},
+  {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 1, "exclude": "european"},
+  {"from": "bra_ms_sulmatogrossense", "by": "reserve_division", "order": "position", "count": 1, "exclude": "european"}
+ ],
+ "deal": [{"shuffle_each": 2}, {"pots": 2, "apart": ["state"]}],
+ "new_competition": {"name": "Copa Centro-Oeste", "short_name": "Copa Centro-Oeste", "abbreviation": "CCO", "reputation": 8}
+}

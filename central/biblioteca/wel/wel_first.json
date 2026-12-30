@@ -1,0 +1,499 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "wel_first",
+ "source": "3.9.68",
+ "identity": {
+  "db": "welsh premier division",
+  "db_aliases": [],
+  "nation": "wel",
+  "key": "KEY_CLUB_COMP_WELSH_PREMIER_DIVISION",
+  "tier": 1,
+  "roles": [
+   "nation.top_league"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 40,
+  "importance": 20,
+  "stages": 0,
+  "year": "game"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "promotion": {
+   "direct": 0,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "league_above": null,
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 5,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 18,
+  "division": "wel_first",
+  "prize_share": 10000,
+  "tv": 0,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "19/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "09/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "23/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "30/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/10",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "21/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "09/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ],
+  "christmas": {
+   "reference": 15,
+   "adjust": 13,
+   "cases": {
+    "0": [
+     {
+      "date": "27/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "30/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "1": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "2": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "29/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "3": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "30/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "4": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "31/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "5": [
+     {
+      "date": "26/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "6": [
+     {
+      "date": "28/12",
+      "year": 0,
+      "weekday": null,
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "02/01",
+      "year": 1,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "default": [
+     {
+      "date": "28/12",
+      "year": 0,
+      "weekday": "mon",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "02/01",
+      "year": 1,
+      "weekday": null,
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   }
+  },
+  "after_christmas": [
+   {
+    "date": "06/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "21/02",
+    "year": 1,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "24/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "24/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "31/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "14/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/04",
+    "year": 1,
+    "weekday": "tue",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "21/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "exe": {
+  "vtable": "0x970f80",
+  "id": "0x9cf94c",
+  "key": "KEY_CLUB_COMP_WELSH_PREMIER_DIVISION",
+  "constructor": "0x924e30",
+  "entry_year": "EntryYear::Current(0)",
+  "extra_division": false,
+  "calendar": "0x9250f0",
+  "table": "0x925b30",
+  "rules": "0x925c50",
+  "turnover": "0x925cf0",
+  "source": "0xad56b8",
+  "routines": {}
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "comp_wales",
+   "label": "Welsh league rules",
+   "patch": {
+    "rules": {
+     "promotion": {
+      "relegated": 3
+     }
+    },
+    "table": {
+     "tv_after_turnover": 50000
+    },
+    "extra": {
+     "three_letter_name_first": "W",
+     "relegation_exchange": true
+    }
+   },
+   "targets": [
+    "wel_first"
+   ]
+  },
+  {
+   "name": "welsh_nl",
+   "label": "start: Welsh NL North / South",
+   "patch": {
+    "rules": {
+     "promotion": {
+      "direct": 3,
+      "relegated": 3
+     },
+     "bench": 7
+    },
+    "table": {
+     "tv_after_turnover": 50000
+    },
+    "extra": {
+     "three_letter_name_first": "N"
+    }
+   },
+   "targets": [
+    "wel_first"
+   ]
+  },
+  {
+   "name": "saturn_v3",
+   "label": "Saturn v3: the English discipline rule",
+   "patch": {
+    "constructor": {
+     "discipline": 9
+    }
+   },
+   "targets": [
+    "wel_first"
+   ]
+  }
+ ],
+ "status": "complete"
+}

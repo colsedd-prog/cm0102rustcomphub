@@ -1,0 +1,53 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nir_charity",
+ "label": "Northern Irish Charity Shield",
+ "about": {
+  "pt": "O jogo que abre a temporada, no começo de julho, entre o campeão da liga e o da Copa da Irlanda, na casa do campeão da liga. O empate vai direto aos pênaltis. Se o mesmo clube ganhou os dois, joga o vice da copa.",
+  "en": "The match that opens the season, at the start of July, between the champion of the league and the winner of the Irish Cup, at the ground of the champion. A draw goes straight to penalties. If the same club won both, the runner-up of the cup plays.",
+  "model": "super_cup",
+  "regulation": {"pt": "NIFL Charity Shield, edição de 2026", "en": "NIFL Charity Shield, 2026 edition"},
+  "not_as_real": [
+   {
+    "pt": "Quem entra quando o mesmo clube ganha a liga e a copa não foi achado: é o vice da copa, como no jogo original.",
+    "en": "Who enters when the same club wins the league and the cup was not found: it is the cup runner-up, as in the original game."
+   },
+   {
+    "pt": "O banco e as substituições de 2026/27 não foram confirmados: sete no banco e cinco substituições, como na Copa da Irlanda.",
+    "en": "The bench and substitutions for 2026/27 were not confirmed: seven on the bench and five substitutions, as in the Irish Cup."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Northern Irish Charity Shield", "nation": "nir", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"discipline": 36, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "03/07", "end": "03/07"},
+ "generator": {"weekdays": ["fri"], "midweek": [], "draw_days": 4},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "03/07", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "nir_prm", "winner": true, "class": 1}, {"from": "nir_cup", "winner": true}, {"if_same_club": {"from": "nir_cup", "runner_up": true}}],
+ "variants": []
+}

@@ -1,0 +1,301 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "jap",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Japan",
+  "key": "KEY_NATION_JAPAN",
+  "key_text": "JAPAN",
+  "continent": "asia"
+ },
+ "roles": {
+  "top_league": "jap_j1",
+  "main_cup": null,
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "jap_j1"
+  },
+  {
+   "id": "jap_j2"
+  },
+  {
+   "id": "jap_emp_cup"
+  },
+  {
+   "id": "jap_j_cup"
+  },
+  {
+   "id": "jap_super"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 5
+ },
+ "season": {
+  "start": "14/03",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end": "28/11",
+  "end_weekday": "sat",
+  "end_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end_day": "25/01",
+  "season_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "06/03",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "28/11",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "25/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 15,
+  "windows": [
+   {
+    "open": "12/12",
+    "open_moves_to": "sun",
+    "close": "04/05",
+    "close_moves_to": null
+   },
+   {
+    "open": "30/05",
+    "open_moves_to": "sun",
+    "close": "29/10",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": null,
+  "foreigners_named": 3,
+  "non_eu_named": null,
+  "foreigners_signing": 5,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": null,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 5,
+  "subs_used": 3,
+  "subs_source": "jap_j1"
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "japan_league",
+   "rule_set": 19,
+   "scale": 10,
+   "slot": "league",
+   "rules": {
+    "league": 19,
+    "cup": 20,
+    "continental": 255
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 3,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": {
+      "by_offence": [
+       {
+        "from": -1,
+        "value": 1
+       },
+       {
+        "from": 0,
+        "value": 0
+       },
+       {
+        "from": 9,
+        "value": 1
+       },
+       {
+        "from": 10,
+        "value": 2
+       },
+       {
+        "from": 11,
+        "value": 3
+       },
+       {
+        "from": 12,
+        "value": 4
+       }
+      ]
+     },
+     "offence_ban": null
+    },
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ecd4",
+    "constructor": "0x7e0490",
+    "source": "ruling_body/rb_japan_league.rs"
+   }
+  },
+  {
+   "id": "cup",
+   "name": "japan_cup",
+   "rule_set": 20,
+   "scale": 10,
+   "slot": "cup",
+   "rules": {
+    "league": 19,
+    "cup": 20,
+    "continental": 255
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {
+     "from": 2,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": {
+      "by_offence": [
+       {
+        "from": -1,
+        "value": 0
+       },
+       {
+        "from": 9,
+        "value": 1
+       },
+       {
+        "from": 10,
+        "value": 2
+       },
+       {
+        "from": 11,
+        "value": 3
+       },
+       {
+        "from": 12,
+        "value": 4
+       }
+      ]
+     },
+     "offence_ban": null
+    },
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ecb4",
+    "constructor": "0x7e01b0",
+    "source": "ruling_body/rb_japan_cup.rs"
+   }
+  }
+ ],
+ "banned_dates": [],
+ "calendar_roles": {
+  "christmas_allowed": true,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true
+ },
+ "key_row": 22,
+ "exe": {
+  "key": "0x9cf36c",
+  "create": "0x835900",
+  "create_fn": "create_japanese_comps",
+  "create_spec": "JAPANESE_COMPS",
+  "setup_row": "0x3502",
+  "transfer_rules": "0x666bd0",
+  "transfer_rules_slot": 15
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "09/01",
+       "open_moves_to": null,
+       "close": "01/04",
+       "close_moves_to": null
+      },
+      {
+       "open": "27/06",
+       "open_moves_to": null,
+       "close": "27/07",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  }
+ ],
+ "status": "complete"
+}

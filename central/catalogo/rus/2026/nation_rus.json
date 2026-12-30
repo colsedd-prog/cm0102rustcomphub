@@ -1,0 +1,125 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "rus",
+ "label": "Rússia",
+ "about": {
+  "pt": "As três divisões nacionais da Rússia, a Copa e a Supercopa. A temporada vai de julho ao começo de junho, com uma pausa de quase três meses no inverno; no jogo original ela era a do ano civil. Há duas janelas de transferência, de 19 de junho a 10 de setembro e de 22 de janeiro a 18 de fevereiro, e os empréstimos só acontecem com elas abertas. Um clube da Premier League tem no máximo doze estrangeiros. Num jogo, um clube relaciona no máximo sete na Premier League e na Copa e quatro na Primeira Liga; na Segunda Liga, nenhum. Os da Armênia, da Bielorrússia, do Cazaquistão e do Quirguistão não contam como estrangeiros.",
+  "en": "The three national divisions of Russia, the Cup and the Super Cup. The season goes from July to the beginning of June, with a winter break of almost three months; in the original game it was the one of the calendar year. There are two transfer windows, from the 19th of June to the 10th of September and from the 22nd of January to the 18th of February, and loans are made only while they are open. A club of the Premier League has at most twelve foreigners. For a match, a club names at most seven in the Premier League and in the Cup and four in the First League; in the Second League, none. Those from Armenia, Belarus, Kazakhstan and Kyrgyzstan do not count as foreigners.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os clubes e a seleção da Rússia estão suspensos pela UEFA desde 2022. Isso fica nas Regras gerais, e não aqui.",
+    "en": "Russia's clubs and national team have been suspended by UEFA since 2022. That is in General rules, not here."
+   },
+   {"pt": "Os cartões e as suspensões são os do jogo original.", "en": "Cards and suspensions are those of the original game."},
+   {
+    "pt": "Dos segundos times, só os de clubes com times nas três divisões em 2026/27 e os da base original estão nos pares.",
+    "en": "Of the second teams, only those of clubs with teams in all three divisions in 2026/27 and those of the original database are in the pairs."
+   },
+   {
+    "pt": "Na regra os sete são os que estão em campo; o jogo conta os relacionados, titulares e reservas.",
+    "en": "In the rule the seven are those on the pitch; the game counts those named, starters and substitutes."
+   },
+   {
+    "pt": "Não se achou se a Copa segue o limite de sete estrangeiros da Premier League, nem se a Primeira Liga mantém os quatro em 2026/27.",
+    "en": "It was not found whether the Cup follows the limit of seven foreigners of the Premier League, nor whether the First League keeps its four in 2026/27."
+   }
+  ]
+ },
+ "identity": {"db": "Russia", "continent": "europe"},
+ "roles": {"top_league": "rus_prm", "main_cup": "rus_cup", "league_cup": null, "super_cup": "rus_super_cup"},
+ "competitions": [{"id": "rus_prm"}, {"id": "rus_first"}, {"id": "rus_second_a"}, {"id": "rus_cup"}, {"id": "rus_super_cup"}],
+ "menu": ["rus_prm", "rus_first", "rus_second_a", "-", "rus_cup", "rus_super_cup"],
+ "season": {
+  "start": "11/07",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "06/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "11/07",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "06/06",
+   "end_next_year": false,
+   "end_weekday": "sun",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "19/06", "close": "10/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "22/01", "close": "18/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9},
+  "loan_end": "any_time",
+  "loan_period": "month_plus_3",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": {"rus_prm": 12, "default": null},
+  "non_eu_squad": null,
+  "foreigners_named": {"rus_prm": 7, "rus_cup": 7, "rus_first": 4, "default": null, "rus_second_a": 0},
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_foreign": ["Armenia", "Belarus", "Kazakhstan", "Kyrgyzstan"],
+  "naturalisation": {"years": 5}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "russia",
+   "rule_set": 39,
+   "scale": 8,
+   "slot": "league",
+   "rules": {"league": 39, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "highest_held",
+    "bans": [{"at": 4, "matches": 0, "take_off": 4}],
+    "then": null,
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": {"from": 3, "every": 3, "up_to": 3}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "b_teams": {
+  "pairs": [
+   [
+    {"name": "Zenith St. Petersburg", "aliases": ["Zenit St. Petersburg", "Zenit"]},
+    {"name": "Zenith-2 St. Petersburg", "aliases": ["Zenit-2 St. Petersburg", "Zenit-2"]}
+   ],
+   [{"name": "Dinamo Moscow", "aliases": ["Dynamo Moscow"]}, {"name": "Dinamo-2 Moscow", "aliases": ["Dynamo-2 Moscow", "Dynamo-2"]}],
+   [{"name": "Rodina Moscow", "aliases": ["Rodina"]}, {"name": "Rodina-2 Moscow", "aliases": ["Rodina-2"]}],
+   [{"name": "Arsenal Tula"}, {"name": "Arsenal-2 Tula", "aliases": ["Arsenal-2"]}],
+   [
+    {"name": "Lokomotiv Moscow", "aliases": ["Lokomotiv Moskva"]},
+    {"name": "Lokomotiv-Kazanka Moskow", "aliases": ["Lokomotiv-Kazanka Moscow", "Lokomotiv-2", "Kazanka Moscow"]}
+   ]
+  ],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": false
+ }
+}

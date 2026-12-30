@@ -1,0 +1,151 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_super_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Asian Super Cup",
+  "nation": null,
+  "confederation": "afc",
+  "roles": []
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {
+   "entrants": "champions_of"
+  }
+ },
+ "optional": true,
+ "needs": [
+  "afc_cup_winners_cup"
+ ],
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 178,
+  "discipline": 41,
+  "importance": 20,
+  "stages": 0,
+  "discipline_body": "RbAsia"
+ },
+ "rules": {
+  "club_type": 2,
+  "bench": 7,
+  "subs": 3
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_asian_club_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "final",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "04/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "04/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": "afc_champions_cup",
+   "winner": true,
+   "source": "motor/comp/eurocomp/asia_super_cup.rs"
+  },
+  {
+   "from": "afc_cup_winners_cup",
+   "winner": true,
+   "source": "motor/comp/eurocomp/asia_super_cup.rs"
+  },
+  {
+   "if_same_club": {
+    "from": "afc_champions_cup",
+    "runner_up": true,
+    "in_front": true
+   },
+   "source": "motor/comp/eurocomp/asia_super_cup.rs"
+  }
+ ],
+ "dates": {
+  "setup": "25/06"
+ },
+ "exe": {
+  "id": "0x9cf7d0",
+  "key": "KEY_CLUB_COMP_ASIAN_SUPER_CUP",
+  "class": "AsiaSuperCup",
+  "constructor": "0x410650",
+  "source_file": "motor/comp/eurocomp/asia_super_cup.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_round_table": "0x410910",
+   "select_teams": "0x410a50",
+   "start_new_season": "0x410c50",
+   "AsiaSuperCup": "0x410650",
+   "~AsiaSuperCup": "0x410840",
+   "scalar_deleting_destructor": "0x410820",
+   "update_for_date": "0x410e20"
+  },
+  "sources": [
+   "motor/comp/cups/bra_champ_cup.rs",
+   "motor/comp/eurocomp/asia_super_cup.rs",
+   "motor/comp/eurocomp/asia_super_cup.rs",
+   "motor/comp/eurocomp/asia_super_cup.rs",
+   "motor/comp/eurocomp/asia_super_cup.rs",
+   "motor/comp/eurocomp/asia_super_cup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": "complete"
+}

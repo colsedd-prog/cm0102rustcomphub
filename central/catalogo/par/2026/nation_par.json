@@ -1,0 +1,73 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "par",
+ "playable": true,
+ "like": "arg",
+ "about": {
+  "pt": "O Paraguai joga de janeiro a dezembro. São duas divisões, com a queda pela média de três anos, a Copa Paraguay com clubes de todos os níveis e a Supercopa no fim da temporada. O mercado abre duas vezes por ano: antes do Apertura e entre os dois torneios.",
+  "en": "Paraguay plays from January to December. There are two divisions, with relegation by the average of three years, the Copa Paraguay with clubs of every level and the Supercopa at the end of the season. The transfer market opens twice a year: before the Apertura and between the two tournaments.",
+  "regulation": "Reglamento General de Competiciones de la APF 2026",
+  "not_as_real": [
+   {"pt": "As datas do mercado são estimadas: as de 2026 não foram achadas.", "en": "The market dates are estimated: those of 2026 were not found."},
+   {
+    "pt": "O limite de estrangeiros não foi achado: vale o da Argentina, 6 no elenco e 5 por jogo.",
+    "en": "The foreigner limit was not found: Argentina's applies, 6 in the squad and 5 per match."
+   },
+   {
+    "pt": "Os cartões seguem a regra mais comum da América do Sul (um jogo a cada 5 amarelos): a do regulamento não foi lida.",
+    "en": "Cards follow the most common rule in South America (one match for every 5 yellows): the one in the regulations was not read."
+   }
+  ]
+ },
+ "identity": {"db": "Paraguay", "continent": "south_america"},
+ "roles": {"top_league": "par_primera", "main_cup": "par_cup", "league_cup": null, "super_cup": "par_super_cup"},
+ "competitions": [{"id": "par_primera"}, {"id": "par_intermedia"}, {"id": "par_cup"}, {"id": "par_super_cup"}],
+ "season": {"start": "16/01", "start_weekday": "fri", "end": "13/12", "end_weekday": "sun", "end_day": "10/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "20/12", "open_moves_to": null, "close": "28/02", "close_moves_to": null},
+   {"open": "20/06", "open_moves_to": null, "close": "31/07", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": 6,
+  "non_eu_squad": null,
+  "foreigners_named": {"reserve": null, "default": 5},
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 5, "reserve_fixtures": true}
+}

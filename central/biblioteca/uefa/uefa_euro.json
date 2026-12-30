@@ -1,0 +1,905 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_euro",
+ "source": "3.9.68",
+ "identity": {
+  "db": "European Football Championship",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": [
+   "international_finals",
+   "no_team_order_draw",
+   "fifa_weight",
+   "international_tournament"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "entrants": "qualified_or_default_field",
+   "draw": "seeded_pots_by_reputation"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 322,
+  "discipline": 0,
+  "importance": 15,
+  "stages": 4,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "points_win": 3,
+  "subs": 3,
+  "legs": 1,
+  "points_draw": 1,
+  "match_category": 10,
+  "stage_id": 1000,
+  "bench": 7,
+  "tiebreaks": [
+   "head_to_head",
+   "goal_difference",
+   "goals_for"
+  ],
+  "club_type": 4,
+  "bits": 40
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 4
+  },
+  "setup": "create_other_int_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    2
+   ],
+   "count": 4,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 2,
+   "draw": "seeded_pots_by_reputation",
+   "label_base": 1001,
+   "rounds": [
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "sat",
+       "slot": "evening",
+       "matches": 3,
+       "value": 4
+      },
+      {
+       "match": 1,
+       "weekday": "mon",
+       "slot": "evening",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "09/06",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "thu",
+       "slot": "evening",
+       "matches": 3,
+       "value": 4
+      },
+      {
+       "match": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "15/06",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "tue",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 4
+      },
+      {
+       "match": 1,
+       "weekday": "tue",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "19/06",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "afternoon",
+     "value": 1
+    }
+   ],
+   "rounds_by_group": [
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sat",
+        "slot": "evening",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "mon",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "09/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "thu",
+        "slot": "evening",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "15/06",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "19/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 64
+       },
+       {
+        "match": 1,
+        "weekday": "mon",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 4096
+       }
+      ],
+      "date": "09/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "thu",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 64
+       },
+       {
+        "match": 1,
+        "weekday": "sat",
+        "slot": "evening",
+        "matches": 3,
+        "value": 4096
+       }
+      ],
+      "date": "15/06",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "tue",
+        "slot": "evening",
+        "matches": 3,
+        "value": 4096
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "evening",
+        "matches": 3,
+        "value": 64
+       }
+      ],
+      "date": "19/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sun",
+        "slot": "evening",
+        "matches": 3,
+        "value": 256
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 1024
+       }
+      ],
+      "date": "09/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "fri",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       },
+       {
+        "match": 1,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 1024
+       }
+      ],
+      "date": "15/06",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "matches": 3,
+        "value": 1024
+       },
+       {
+        "match": 1,
+        "weekday": "wed",
+        "slot": "evening",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "19/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 512
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "evening",
+        "matches": 3,
+        "value": 2048
+       }
+      ],
+      "date": "09/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "fri",
+        "slot": "evening",
+        "matches": 3,
+        "value": 512
+       },
+       {
+        "match": 1,
+        "weekday": "sun",
+        "slot": "evening",
+        "matches": 3,
+        "value": 2048
+       }
+      ],
+      "date": "15/06",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 512
+       },
+       {
+        "match": 1,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 2048
+       }
+      ],
+      "date": "19/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 3,
+   "rounds": [
+    {
+     "draw": {
+      "date": "20/06",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "22/06",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 1,
+     "name": 120,
+     "bits": [
+      0,
+      899,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "sat",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 64
+      },
+      {
+       "slot": 1,
+       "weekday": "sat",
+       "time": "evening",
+       "code": 3,
+       "venue": 4
+      },
+      {
+       "slot": 2,
+       "weekday": "sun",
+       "time": "evening",
+       "code": 3,
+       "venue": 128
+      },
+      {
+       "slot": 3,
+       "weekday": "sun",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 256
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "24/06",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "26/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon"
+     },
+     "home": 1,
+     "name": 130,
+     "bits": [
+      0,
+      899,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "wed",
+       "time": "evening",
+       "code": 3,
+       "venue": 64
+      },
+      {
+       "slot": 1,
+       "weekday": "wed",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 128
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "27/06",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "30/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      643,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "hosts": true
+  },
+  {
+   "from_qualifying": "uefa_euro_qualifying"
+  },
+  {
+   "default_field": [
+    "Italy",
+    "Finland",
+    "Spain",
+    "Scotland",
+    "Romania",
+    "Germany",
+    "France",
+    "Wales",
+    "England",
+    "Denmark",
+    "Austria",
+    "Croatia",
+    "Bulgaria",
+    "Norway"
+   ],
+   "replaced_by": "the qualified",
+   "source": "motor/comp/intercomp/euro_champ.rs"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": 2000,
+    "bids": [
+     [
+      "Holland",
+      "Belgium"
+     ],
+     [
+      "Italy"
+     ],
+     [
+      "Norway"
+     ]
+    ],
+    "status": "chosen:0",
+    "decision": "20/07"
+   },
+   {
+    "year": 2004,
+    "bids": [
+     [
+      "Hungary",
+      "Austria"
+     ],
+     [
+      "Portugal"
+     ],
+     [
+      "Spain"
+     ]
+    ],
+    "status": "chosen:1",
+    "decision": "20/07"
+   },
+   {
+    "year": 2008,
+    "bids": [
+     [
+      "Scotland",
+      "Wales"
+     ],
+     [
+      "Sweden"
+     ],
+     [
+      "Switzerland"
+     ]
+    ],
+    "status": "closed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2012,
+    "bids": [
+     [
+      "France"
+     ],
+     [
+      "Norway"
+     ],
+     [
+      "Denmark"
+     ]
+    ],
+    "status": "closed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2016,
+    "bids": [
+     [
+      "Republic Of Ireland"
+     ],
+     [
+      "Switzerland"
+     ],
+     [
+      "Yugoslavia"
+     ]
+    ],
+    "status": "closed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2020,
+    "bids": [
+     [
+      "Switzerland"
+     ],
+     [
+      "Belgium"
+     ],
+     [
+      "Holland"
+     ]
+    ],
+    "status": "closed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2024,
+    "bids": [
+     [
+      "Italy"
+     ],
+     [
+      "Germany"
+     ],
+     [
+      "England"
+     ]
+    ],
+    "status": "closed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2028,
+    "bids": [
+     [
+      "Greece"
+     ],
+     [
+      "Spain"
+     ],
+     [
+      "France"
+     ]
+    ],
+    "status": "closed",
+    "decision": "20/07"
+   }
+  ]
+ },
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 4,
+    "first": 2000
+   }
+  },
+  "dates": {
+   "setup": "10/01"
+  },
+  "entrants": [
+   {
+    "hosts": true
+   },
+   {
+    "places": [
+     "uefa_euro_qualifying:1",
+     "uefa_euro_qualifying:stage:0:1",
+     "uefa_euro_qualifying:stage:1:1",
+     "uefa_euro_qualifying:stage:2:1",
+     "uefa_euro_qualifying:stage:3:1",
+     "uefa_euro_qualifying:stage:4:1",
+     "uefa_euro_qualifying:stage:5:1",
+     "uefa_euro_qualifying:stage:6:1",
+     "uefa_euro_qualifying:stage:7:1",
+     "uefa_euro_qualifying:stage:8:1",
+     "uefa_euro_qualifying:stage:9:champion:1",
+     "uefa_euro_qualifying:stage:9:champion:2",
+     "uefa_euro_qualifying:stage:9:champion:3",
+     "uefa_euro_qualifying:stage:9:champion:4",
+     "uefa_euro_qualifying:stage:9:champion:5"
+    ]
+   }
+  ],
+  "deal": [
+   {
+    "sort": "reputation"
+   },
+   {
+    "shuffle_each": 4
+   },
+   {
+    "pots": 4
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf7a4",
+  "key": "KEY_CLUB_COMP_EUROPEAN_FOOTBALL_CHAMPIONSHIP",
+  "class": "EuroChamp",
+  "constructor": "0x57a890",
+  "source_file": "motor/comp/intercomp/euro_champ.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "EuroChamp": "0x57a890",
+   "set_up_team_list": "0x57bd80",
+   "update_for_date": "0x57c620",
+   "set_up_rules": "0x57b630",
+   "create_schedule": "0x57ab90",
+   "save_extra_data": "0x57c5d0",
+   "load_extra_data": "0x57c480",
+   "~EuroChamp": "0x57aad0",
+   "scalar_deleting_destructor": "0x57aab0",
+   "build_fate_news_text": "0x57b330",
+   "update_staff_records_for_status": "0x57b1d0",
+   "set_club_progress": "0x57cc30",
+   "get_qualification_status": "0x57cd30",
+   "get_qualification_status_change": "0x57cd80",
+   "add_qualified_team": "0x57c120",
+   "start_new_season": "0x57b750",
+   "seed_teams": "0x57c710",
+   "draw_groups": "0x57c320",
+   "run_group_draw": "0x57c1d0",
+   "create_group_table": "0x57b530",
+   "create_group_stage": "0x57b910",
+   "set_predicted_positions": "0x57c9f0",
+   "create_knockout_stage": "0x57bb40",
+   "advance_stage": "0x57b880",
+   "record_season_honours": "0x57b730"
+  },
+  "sources": [
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs",
+   "motor/comp/intercomp/euro_champ.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "euro_subs_9_5",
+   "label": "pack_* (9 named, 5 used)",
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  },
+  {
+   "name": "euro_champ_field",
+   "label": "euro_fix / pack_2020 (rep. 7000) / pack_2023..2026 (rep. 6000)",
+   "rule": "field",
+   "patch": null
+  },
+  {
+   "name": "euro_champ_rules",
+   "label": "pack_* (9 on the bench, 5 used)",
+   "rule": "rules",
+   "patch": null
+  },
+  {
+   "name": "euro_champ_dates",
+   "label": "pack_2020 / pack_2021",
+   "rule": "dates",
+   "patch": null
+  }
+ ],
+ "status": [
+  "presets: euro_fix, pack field reputations",
+  "presets: the patch values of euro_champ_field, euro_champ_rules, euro_champ_dates"
+ ]
+}

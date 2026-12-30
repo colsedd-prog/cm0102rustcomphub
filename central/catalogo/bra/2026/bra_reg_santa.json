@@ -1,0 +1,423 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_santa",
+ "label": "Campeonato Catarinense",
+ "about": {
+  "pt": "Primeira divisão de Santa Catarina. Em 2026 são doze clubes em dois grupos de seis, e cada um joga só contra os seis do outro grupo. Os quatro primeiros fazem as quartas dentro do grupo, e as semifinais juntam os dois grupos. Quem perde nas quartas joga a Taça ACESC, que vale o 3º lugar: os dois vencedores das eliminatórias visitam, em jogo único, quem perdeu as semifinais. Os dois últimos de cada grupo jogam um quadrangular em turno e returno, em que o melhor quinto começa com um ponto e só o primeiro se salva: caem três. De 2027 em diante são dez clubes, que se enfrentam uma vez, em nove rodadas. Os quatro primeiros vão às semifinais, em jogo único na casa do 1º e do 2º, e os dois últimos caem. Nos dois anos a final e a decisão do 3º lugar, que vale vaga na Copa do Brasil, são em ida e volta, e toda igualdade vai aos pênaltis.",
+  "en": "The first division of Santa Catarina. In 2026 there are twelve clubs in two groups of six, and each plays only the six of the other group. The first four play the quarter-finals inside the group, and the semi-finals bring the two groups together. The losers of the quarter-finals play the Taça ACESC, for third place: the two winners of its first round visit the losers of the semi-finals, in single matches. The last two of each group play a four-club group home and away, where the better fifth begins with a point and only the first stays up: three go down. From 2027 on there are ten clubs, which meet once, in nine rounds. The first four go to the semi-finals, single matches at the ground of the 1st and the 2nd, and the last two go down. In both years the final and the decider for third place, worth a place in the Copa do Brasil, have two legs, and every tie goes to penalties.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "REC Catarinense Série A 2026 (FCF), arts. 5 a 22, 46 e 55; para 2027, o formato do conselho técnico de 23/11/2026 e a atualização de 30/11, nas datas de 2026",
+   "en": "REC of the 2026 Catarinense Série A (FCF), arts. 5 to 22, 46 and 55; for 2027, the format of the technical council of 23/11/2026 and its update of 30/11, on the 2026 dates"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os critérios de desempate e os amarelos zerados depois da primeira fase são os de 2026.",
+    "en": "The tie-breakers and the yellow cards reset after the first stage are those of 2026."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "O dinheiro é o da base do jogo, de 2001: não achei o prêmio de hoje.",
+    "en": "The money is that of the game's 2001 database: I did not find today's prize money."
+   },
+   {
+    "pt": "Na Taça ACESC a final é sempre em ida e volta (na regra, jogo único se um finalista estiver na Copa do Brasil de 2026), e o mando dela não conta a semifinal da taça.",
+    "en": "In the Taça ACESC the final always has two legs (in the regulations, a single match if a finalist is in the 2026 Copa do Brasil), and its home advantage does not count the semi-final of the cup."
+   },
+   {
+    "pt": "Com os mesmos pontos na campanha, o mando da volta nas semifinais sai do saldo e depois dos gols; na regra, o número de vitórias vem antes.",
+    "en": "With the same points in the record, home advantage in the second leg of the semi-finals goes by goal difference and then goals; in the regulations the number of wins comes first."
+   },
+   {
+    "pt": "O 5º e o 6º, e o 7º e o 8º, saem da ordem dos confrontos; no regulamento, da melhor campanha.",
+    "en": "5th and 6th, and 7th and 8th, go by the order of the ties; in the regulations, by the better record."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Santa Catarina State Championship",
+  "db_aliases": ["Campeonato Catarinense", "Campeonato Catarinense Série A", "Catarinense", "Brazilian Campeonato Catarinense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": null, "format": null}},
+ "optional": true,
+ "ranking": {
+  "seasons": 20,
+  "clubs": [
+   {"club": {"name": "Avaí Futebol Clube (SC)", "aliases": ["Avaí"]}, "points": 12},
+   {"club": {"name": "Associação Chapecoense de Futebol", "aliases": ["Chapecoense"]}, "points": 11},
+   {"club": {"name": "Camboriú FC", "aliases": ["Camboriú"]}, "points": 10},
+   {"club": {"name": "CA Carlos Renaux", "aliases": ["Carlos Renaux"]}, "points": 9},
+   {"club": {"name": "Concórdia AC", "aliases": ["Concórdia"]}, "points": 8},
+   {"club": {"name": "Barra FC", "aliases": ["Barra"]}, "points": 7},
+   {"club": {"name": "Clube Náutico Marcílio Dias (SC)", "aliases": ["Marcílio Dias"]}, "points": 6},
+   {"club": {"name": "Figueirense Futebol Clube", "aliases": ["Figueirense"]}, "points": 5},
+   {"club": {"name": "Brusque Futebol Clube (SC)", "aliases": ["Brusque"]}, "points": 4},
+   {"club": {"name": "Criciúma EC", "aliases": ["Criciúma"]}, "points": 3},
+   {"club": {"name": "Joinville Esporte Clube (SC)", "aliases": ["Joinville"]}, "points": 2},
+   {"club": {"name": "Santa Catarina Clube (SC)", "aliases": ["Santa Catarina"]}, "points": 1}
+  ]
+ },
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 11, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "tiebreaks_three": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "bra_sc_b"
+ },
+ "table": {
+  "division": "bra_reg_santa",
+  "clubs": 12,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2,
+  "order": "ranking",
+  "opponents": {"groups": 2},
+  "show": {"groups": "one"}
+ },
+ "dates": {"start": "06/01", "end": "08/03"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "07/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "11/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "18/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "phase": 0,
+   "count": 2,
+   "display_only": 1,
+   "decides": "final",
+   "label_base": 1055,
+   "places": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 8
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "sides": ["group:1:4", "group:1:1", "group:1:3", "group:1:2", "group:2:4", "group:2:1", "group:2:3", "group:2:2"],
+   "rounds": [
+    {
+     "draw": {"date": "28/01", "year": 0, "weekday": "wed"},
+     "match": {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "wipe_bookings": true
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 1,
+   "label": 1100,
+   "decides": "relegation",
+   "sides": ["best:5:1", "best:5:2", "group:1:6", "group:2:6"],
+   "legs": 2,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+   "rounds": [
+    {"date": "02/02", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+    {"date": "06/02", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "13/02", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "20/02", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "27/02", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/03", "year": 0, "weekday": "fri", "slot": "evening", "tv": []}
+   ],
+   "wipe_bookings": true,
+   "starting_points": [1, 0, 0, 0],
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "head_to_head_away_goals", "fewest_reds", "fewest_yellows", "lots"],
+   "tiebreaks_three": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:2:1", "stage:2:4", "stage:2:3", "stage:2:2"],
+   "rounds": [
+    {
+     "draw": {"date": "11/02", "year": 0, "weekday": "wed"},
+     "match": {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 8],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "after": [2],
+   "seeds": "campaign"
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 2,
+   "after": [2],
+   "label": 0,
+   "labels": {"stage": "Taça ACESC", "gender": "f"},
+   "sides": ["stage:2:5", "stage:2:8", "stage:2:7", "stage:2:6"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "11/02", "year": 0, "weekday": "wed"},
+     "match": {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 3,
+   "after": [4, 5],
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:4:1", "stage:4:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "26/02", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 125000, 50000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:4", "table:2", "table:3"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:7:1", "stage:7:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 125000, 50000]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:7:3", "stage:7:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 140,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 3,
+   "after": [4, 5],
+   "label": 0,
+   "labels": {"stage": "Taça ACESC", "gender": "f"},
+   "sides": ["stage:4:3", "stage:5:1", "stage:4:4", "stage:5:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "25/02", "year": 0, "weekday": "wed"},
+     "match": {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_santa", "bra_sc_b", "bra_sc_c", {"db": "Brazilian Santa Catarina Lower Division"}]},
+ "records": {"qualified": [0, 130, 50]},
+ "modes_params": {"progress_codes": {"best": {"2": 1, "3": 1, "4": 1}, "worst": {"1": 3, "2": 3, "4": 3}}},
+ "variants": [
+  {"until": 2025, "stages": {"2": {"places": {"relegated": 1}}}},
+  {
+   "from": 2027,
+   "dates": {"start": "10/01", "end": "08/03"},
+   "table": {"clubs": 10, "opponents": null, "show": null, "order": null},
+   "rules": {"promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 2}, "tiebreaks_three": null},
+   "calendar": {
+    "rounds": [
+     {
+      "date": "11/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "18/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "25/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "01/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "08/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "15/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {
+    "0": {"made": false},
+    "1": {"made": false},
+    "2": {"made": false},
+    "3": {"made": false},
+    "4": {"made": false},
+    "5": {"made": false},
+    "6": {"made": true},
+    "7": {"made": true},
+    "8": {"made": true},
+    "9": {"made": false}
+   }
+  }
+ ],
+ "presets": []
+}

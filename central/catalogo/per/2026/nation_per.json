@@ -1,0 +1,72 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "per",
+ "playable": true,
+ "like": "arg",
+ "about": {
+  "pt": "O Peru joga de janeiro a dezembro: a Liga 1 com dois torneios e play-offs pelo título, a Liga 2 em grupos por região, a Copa de la Liga com clubes das duas e a Recopa no começo do ano. Um clube pode ter sete estrangeiros, e todos podem jogar. O mercado abre em janeiro, até o meio de março, e de julho ao começo de agosto.",
+  "en": "Peru plays from January to December: the Liga 1 with two tournaments and play-offs for the title, the Liga 2 in groups by region, the Copa de la Liga with clubs of both and the Recopa at the start of the year. A club may have seven foreigners, and all of them may play. The transfer market opens in January, up to the middle of March, and from July to the start of August.",
+  "regulation": {"pt": "Liga 1 e Liga 2 do Peru, 2026", "en": "Peru Liga 1 and Liga 2, 2026"},
+  "not_as_real": [
+   {
+    "pt": "A cota de minutos dos jogadores sub-20 e o sub-23 obrigatório em campo não existem no jogo.",
+    "en": "The minutes quota for under-20 players and the compulsory under-23 on the pitch do not exist in the game."
+   },
+   {
+    "pt": "Os cartões seguem a regra mais comum da América do Sul (um jogo a cada 5 amarelos): a do regulamento não foi lida.",
+    "en": "Cards follow the most common rule in South America (one match for every 5 yellows): the one in the regulations was not read."
+   }
+  ]
+ },
+ "identity": {"db": "Peru", "continent": "south_america"},
+ "roles": {"top_league": "per_liga_1", "main_cup": null, "league_cup": "per_league_cup", "super_cup": "per_super_cup"},
+ "competitions": [{"id": "per_liga_1"}, {"id": "per_liga_2"}, {"id": "per_league_cup"}, {"id": "per_super_cup"}],
+ "season": {"start": "16/01", "start_weekday": "fri", "end": "13/12", "end_weekday": "sun", "end_day": "10/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "05/01", "open_moves_to": null, "close": "15/03", "close_moves_to": null},
+   {"open": "01/07", "open_moves_to": null, "close": "11/08", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": 7,
+  "non_eu_squad": null,
+  "foreigners_named": {"reserve": null, "default": 7},
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 5, "reserve_fixtures": true}
+}

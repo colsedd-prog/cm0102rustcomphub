@@ -1,0 +1,77 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fra_super",
+ "label": "Trophée des Champions",
+ "about": {
+  "pt": "Um jogo só, no fim de julho, entre o campeão da liga e o vencedor da Copa da França, em campo neutro. Se os dois são o mesmo clube, entra o vice da liga. O empate vai direto aos pênaltis. Em 2010 o jogo foi na Tunísia.",
+  "en": "One match, at the end of July, between the champion of the league and the winner of the French Cup, on neutral ground. When both are the same club, the runner-up of the league plays. A draw goes straight to penalties. In 2010 it was played in Tunisia.",
+  "model": "super_cup",
+  "regulation": "Trophée des Champions 2010",
+  "not_as_real": [
+   {
+    "pt": "O jogo de 2010 foi em Radès, na Tunísia; numa base que não tem esse estádio, é em campo neutro na França, como o dos outros anos.",
+    "en": "The 2010 match was in Radès, Tunisia; in a database without that stadium, it is on neutral ground in France, like those of the other years."
+   },
+   {
+    "pt": "O banco de sete e as três trocas não foram achados: eram os mais comuns na época.",
+    "en": "The bench of seven and the three substitutions were not found: they were the most common at the time."
+   }
+  ]
+ },
+ "source": "2010/11",
+ "engine": "data",
+ "identity": {"db": "French Champions Trophy", "db_aliases": ["Trophée des Champions"], "nation": "fra", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": null},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 12, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "28/07", "end": "28/07"},
+ "generator": {"weekdays": ["wed"], "midweek": [], "draw_days": 23},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 8,
+     "name": 0,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [60000, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "fra_first", "winner": true}, {"from": "fra_cup", "winner": true}, {"from": "fra_first", "runner_up": true}],
+ "variants": [
+  {
+   "from": 2010,
+   "until": 2010,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "05/07", "year": 0, "weekday": "mon"},
+       "match": {"date": "28/07", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 8,
+       "venue": {"stadium": "Stade Olympique de Radès", "town": "Radès", "nation": "Tunisia", "capacity": 60000, "aliases": ["Stade de Radès"]},
+       "name": 0,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [60000, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_go_acesso",
+ "label": "Campeonato Goiano Divisão de Acesso",
+ "about": {
+  "pt": "Segundo nível de Goiás, só com pontos corridos. Dez clubes jogam em turno e returno, em 18 rodadas, sem mata-mata. O primeiro é o campeão. Os dois primeiros sobem, e os dois últimos caem para a Terceira Divisão.",
+  "en": "The second level in Goiás, a plain round robin. Ten clubs meet home and away, in 18 rounds, with no knockout. The first is the champion. The first two go up, and the last two go down to the Terceira Divisão.",
+  "model": "round_robin",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Goiano da Divisão de Acesso 2026 (FGF), arts. 5 a 8",
+   "en": "Regulations of the 2026 Campeonato Goiano Divisão de Acesso (FGF), arts. 5 to 8"
+  },
+  "not_as_real": [
+   {"pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12.", "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12."},
+   {"pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.", "en": "The championship pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Goiás Divisão de Acesso",
+  "db_aliases": ["Campeonato Goiano Divisão de Acesso", "Campeonato Goiano Segunda Divisão", "Brazilian Campeonato Goiano Divisão de Acesso"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Goiás Divisão de Acesso", "short_name": "Goiás Divisão de Acesso", "abbreviation": "GO2", "reputation": 5},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_reg_goias"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 12, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_reg_goias",
+  "league_below": "bra_go_terceira"
+ },
+ "table": {"division": "bra_go_acesso", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "26/07", "end": "11/10"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ }
+}

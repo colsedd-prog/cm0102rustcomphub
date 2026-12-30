@@ -1,0 +1,105 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "dom_cup",
+ "engine": "data",
+ "identity": {"db": "Dominican Republic Cup", "nation": "dom"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "12 clubes em 1 grupo; 4 passam ao mata-mata.",
+  "en": "12 clubs in 1 group; 4 go on to the knockout.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 01/09 a 29/05.", "en": "The dates were not found: here they run from 01/09 to 29/05."},
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Dominican Republic Cup", "short_name": "Dominican Republic Cup", "abbreviation": "DRC", "reputation": 3},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 12, "prize_fund": 5000},
+ "dates": {"start": "01/09", "end": "29/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 12,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 4,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "30/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "20/01", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "10/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "17/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "14/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 5000,
+   "sides": ["table:1", "table:4", "table:2", "table:3"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "29/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "05/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "dom_first", "class": 2},
+  {"from": {"nation": "dom", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 3, "class": 1}
+ ],
+ "deal": [{"sort": "reputation"}, {"pots": 1}]
+}

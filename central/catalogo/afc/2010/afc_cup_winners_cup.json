@@ -1,0 +1,251 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_cup_winners_cup",
+ "about": {
+  "pt": "É a segunda copa da Ásia, para os países que ficam fora da Liga dos Campeões. São 32 clubes em oito grupos de quatro, cinco do Oeste e três do Leste, em turno e returno. Cinco deles chegam da repescagem da Liga dos Campeões, e uma vaga é decidida antes, num jogo só. Os dois primeiros de cada grupo vão às oitavas, em jogo único na casa do primeiro do grupo. As quartas e a semifinal são em ida e volta, com o gol fora de casa, e a final é um jogo na casa de um dos finalistas.",
+  "en": "It is the second cup of Asia, for the countries that are not in the Champions League. There are 32 clubs in eight groups of four, five of the West and three of the East, home and away. Five of them come from the play-off of the Champions League, and one place is decided before, in a single match. The first two of each group reach the round of 16, a single match on the ground of the group winner. The quarter-finals and the semi-finals have two legs, with away goals, and the final is one match on the ground of one of the finalists.",
+  "model": "continental_groups",
+  "regulation": "2010",
+  "not_as_real": [
+   {
+    "pt": "Em 2010 o Iraque foi suspenso: os dois clubes dele saíram, a repescagem entre Catar e Uzbequistão não foi jogada e um grupo ficou com três. Aqui vale o que estava previsto.",
+    "en": "In 2010 Iraq was suspended: both of its clubs dropped out, the play-off between Qatar and Uzbekistan was not played and one group was left with three. Here what had been planned applies."
+   },
+   {
+    "pt": "As vagas de cada país são as de 2010, e o clube é o de maior reputação ainda sem copa.",
+    "en": "Each country's places are those of 2010, and the club is the one with the highest reputation that has no cup place yet."
+   },
+   {
+    "pt": "Os potes dos grupos não foram encontrados: são suposição, sem dois clubes do mesmo país num grupo.",
+    "en": "The group pots were not found: they are a guess, with no two clubs from the same country in a group."
+   },
+   {
+    "pt": "Os prêmios de 2010 não foram encontrados: são os de 2024/25, na proporção do fundo do jogo original.",
+    "en": "The 2010 prize money was not found: it is that of 2024/25, in proportion to the fund of the original game."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Asian Cup Winners Cup",
+  "db_aliases": ["Asian Cup Winners' Cup", "AFC Cup"],
+  "nation": null,
+  "confederation": "afc",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "game", "discipline": 41, "importance": 15, "stages": 10},
+ "rules": {"club_type": 2, "bench": 7, "subs": 3},
+ "table": {"clubs": 28, "prize_fund": 0},
+ "mark": true,
+ "dates": {"setup": "11/01", "start": "23/01", "end": "06/11"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "12/01", "year": 0, "weekday": "tue"},
+     "match": {"date": "23/01", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 515, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 4],
+   "count": 5,
+   "size": 4,
+   "legs": 2,
+   "sides": {
+    "drawn": [
+     ["entrant:3", "entrant:4", "entrant:5", "entrant:1", "entrant:16"],
+     ["entrant:2", "entrant:6", "afc_champions_cup:6", "afc_champions_cup:stage:0:4", "table:1"],
+     ["entrant:15", "entrant:8", "entrant:9", "entrant:7", "entrant:17"],
+     ["entrant:10", "entrant:11", "entrant:12", "entrant:13", "entrant:14"]
+    ],
+    "apart": ["nation"]
+   },
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 2,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 1,
+   "label_base": 1055,
+   "prize_on_entry": 25000,
+   "rounds": [
+    {"date": "24/02", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "17/03", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/04", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "21/04", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [5, 7],
+   "count": 3,
+   "size": 4,
+   "legs": 2,
+   "sides": {
+    "drawn": [
+     ["entrant:18", "entrant:19", "entrant:20"],
+     ["entrant:22", "afc_champions_cup:4", "afc_champions_cup:5"],
+     ["entrant:24", "entrant:23", "entrant:21"],
+     ["afc_champions_cup:stage:0:3", "entrant:25", "entrant:26"]
+    ],
+    "apart": ["nation"]
+   },
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 2,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 1,
+   "label_base": 1055,
+   "prize_on_entry": 25000,
+   "rounds": [
+    {"date": "24/02", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "17/03", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/04", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "21/04", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 2,
+   "tree": true,
+   "sides": [
+    "stage:0:1", "stage:2:2", "stage:2:1", "stage:0:2", "stage:1:1", "stage:3:2", "stage:3:1", "stage:1:2", "stage:4:1", "stage:6:2", "stage:6:1", "stage:4:2",
+    "stage:5:1", "stage:7:2", "stage:7:1", "stage:5:2"
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "30/04", "year": 0, "weekday": "fri"},
+     "match": {"date": "11/05", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [6500, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 3,
+   "pots": [["stage:8:1", "stage:8:2", "stage:8:3", "stage:8:4", "stage:8:5", "stage:8:6", "stage:8:7", "stage:8:8"]],
+   "apart": ["nation"],
+   "rounds": [
+    {
+     "draw": {"date": "24/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/09", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 3],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [13000, 0, 0]
+    },
+    {
+     "draw": {"date": "24/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/10", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 3],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [20000, 0, 0]
+    },
+    {
+     "draw": {"date": "21/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/11", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 205000, 82500]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "Syria"}, "order": "reputation", "count": 2, "round": 2},
+  {"from": {"nation": "Kuwait"}, "order": "reputation", "count": 3, "round": 2},
+  {"from": {"nation": "Jordan"}, "order": "reputation", "count": 2, "round": 2},
+  {"from": {"nation": "Oman"}, "order": "reputation", "count": 2, "round": 2},
+  {"from": {"nation": "Yemen"}, "order": "reputation", "count": 2, "round": 2},
+  {"from": {"nation": "Lebanon"}, "order": "reputation", "count": 2, "round": 2},
+  {"from": {"nation": "India"}, "order": "reputation", "count": 1, "round": 2},
+  {"from": {"nation": "Bahrain"}, "order": "reputation", "count": 1, "round": 2},
+  {"from": {"nation": "Iraq"}, "order": "reputation", "count": 2, "round": 2},
+  {
+   "from": {
+    "nation": [
+     "Saudi Arabia", "Iran", "United Arab Emirates", "Qatar", "Uzbekistan", "Iraq", "Syria", "Kuwait", "Jordan", "Bahrain", "Oman", "Lebanon", "Yemen", "India",
+     "Palestine"
+    ]
+   },
+   "order": "reputation",
+   "fill_to": 17,
+   "round": 2
+  },
+  {"from": {"nation": "Thailand"}, "order": "reputation", "count": 1, "round": 2},
+  {"from": {"nation": "Vietnam"}, "order": "reputation", "count": 1, "round": 2},
+  {"from": {"nation": "Hong Kong"}, "order": "reputation", "count": 2, "round": 2},
+  {"from": {"nation": "Singapore"}, "order": "reputation", "count": 1, "round": 2},
+  {"from": {"nation": "Malaysia"}, "order": "reputation", "count": 1, "round": 2},
+  {"from": {"nation": "Indonesia"}, "order": "reputation", "count": 1, "round": 2},
+  {"from": {"nation": "Maldives"}, "order": "reputation", "count": 2, "round": 2},
+  {
+   "from": {
+    "nation": [
+     "Japan", "South Korea", "China PR", "China", "Australia", "Thailand", "Vietnam", "Indonesia", "Singapore", "Malaysia", "Hong Kong", "Maldives",
+     "The Philippines", "Macau"
+    ]
+   },
+   "order": "reputation",
+   "fill_to": 26,
+   "round": 2
+  },
+  {"from": {"nation": "Qatar"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "Uzbekistan"}, "order": "reputation", "count": 1, "class": 0},
+  {
+   "from": {
+    "nation": [
+     "Saudi Arabia", "Iran", "United Arab Emirates", "Qatar", "Uzbekistan", "Iraq", "Syria", "Kuwait", "Jordan", "Bahrain", "Oman", "Lebanon", "Yemen", "India",
+     "Palestine"
+    ]
+   },
+   "order": "reputation",
+   "fill_to": 28
+  }
+ ],
+ "variants": [],
+ "presets": [],
+ "new_competition": {"name": "AFC Cup", "short_name": "AFC Cup", "gender": "f", "abbreviation": "AFC", "reputation": 8}
+}

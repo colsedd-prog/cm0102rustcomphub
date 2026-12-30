@@ -1,0 +1,426 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ecu_serie_a",
+ "engine": "data",
+ "identity": {
+  "db": "Ecuadorian Serie A",
+  "db_aliases": ["LigaPro Serie A", "Serie A de Ecuador", "Ecuadorian First Division", "Ecuadorian LigaPro Serie A"],
+  "nation": "ecu",
+  "roles": ["nation.top_league"]
+ },
+ "new_competition": {"name": "Ecuadorian Serie A", "short_name": "Ecuadorian A", "abbreviation": "ESA", "reputation": 10},
+ "about": {
+  "pt": "Os 16 clubes se enfrentam em turno e returno, em 30 rodadas. Depois a tabela se divide em três grupos, e cada clube leva todos os pontos e gols. Do 1º ao 6º, disputam o título; do 7º ao 10º, uma vaga na Sul-Americana; do 11º ao 16º, fogem da queda. Dentro de cada grupo há outro turno e returno. O primeiro do hexagonal de cima é o campeão, sem final. Os dois últimos do de baixo caem para a Serie B.",
+  "en": "The 16 clubs meet home and away, in 30 rounds. Then the table splits into three groups, and each club keeps all of its points and goals. The 1st to the 6th play for the title; the 7th to the 10th, for a place in the Copa Sudamericana; the 11th to the 16th, to stay up. Inside each group they meet home and away again. The first of the top six is the champion, without a final. The last two of the bottom six go down to the Serie B.",
+  "model": "split_table",
+  "regulation": {"pt": "Regulamento da LigaPro Serie A 2026.", "en": "Regulations of the LigaPro Serie A 2026."},
+  "not_as_real": [
+   {
+    "pt": "Para 2027 foi aprovado outro formato (mata-mata pelo título e um quadrangular pela permanência), que não está neste arquivo.",
+    "en": "Another format was approved for 2027 (a knockout for the title and a four-team group for staying up), which is not in this file."
+   },
+   {
+    "pt": "Não achei os prêmios: os valores são proporcionais aos do exemplo do Chile de 2002.",
+    "en": "I did not find the prize money: the amounts are proportional to those of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "league"},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "away_goals", "head_to_head", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "ecu_serie_b",
+  "bench": "nation",
+  "subs": "nation",
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "division": "ecu_serie_a",
+  "clubs": 16,
+  "prize_share": 35000,
+  "tv": 220000,
+  "prize_mode": 1,
+  "lines": [
+   {"places": 6, "name": {"pt": "Grupo do título", "en": "Championship group"}, "color": "blue"},
+   {"places": 4, "name": {"pt": "Grupo da Sul-Americana", "en": "Sudamericana group"}, "color": "cyan"}
+  ]
+ },
+ "dates": {"start": "22/02", "end": "13/12"},
+ "generator": {
+  "weekdays": ["sun", "sat"],
+  "midweek": ["wed"],
+  "breaks": [{"from": "23/03", "to": "03/04"}, {"from": "01/06", "to": "03/07"}, {"from": "21/09", "to": "09/10"}, {"from": "09/11", "to": "19/11"}],
+  "tv": [
+   {"weekday": "fri", "slot": "evening", "matches": 1},
+   {"weekday": "sat", "slot": "afternoon", "matches": 1},
+   {"weekday": "mon", "slot": "evening", "matches": 1}
+  ]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "22/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "01/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "08/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "15/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {"date": "18/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "22/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "05/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "12/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "19/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {"date": "22/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "26/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "03/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "10/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "17/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "24/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "31/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "05/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "12/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {"date": "15/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "19/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "26/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "02/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "09/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "16/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "23/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {
+    "date": "30/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "06/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {"weekday": "fri", "slot": "evening", "matches": 1},
+     {"weekday": "sat", "slot": "afternoon", "matches": 1},
+     {"weekday": "mon", "slot": "evening", "matches": 1}
+    ]
+   },
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1099,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "legs": 2,
+   "rounds": [
+    {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+    {"places": {"cup": "conmebol_libertadores", "round": 4}, "name": "Libertadores", "mark": "L", "color": "blue"},
+    {"places": {"cup": "conmebol_libertadores"}, "name": {"pt": "Pré-Libertadores", "en": "Libertadores, first rounds"}, "mark": "PL", "color": "cyan"},
+    {"places": {"cup": "conmebol_sudamericana"}, "name": {"pt": "Sul-Americana", "en": "Sudamericana"}, "mark": "S", "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1098,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": ["table:7", "table:8", "table:9", "table:10"],
+   "legs": 2,
+   "rounds": [
+    {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": {"cup": "conmebol_libertadores", "round": 4}, "name": "Libertadores", "mark": "L", "color": "blue"},
+    {"places": {"cup": "conmebol_libertadores"}, "name": {"pt": "Pré-Libertadores", "en": "Libertadores, first rounds"}, "mark": "PL", "color": "cyan"},
+    {"places": {"cup": "conmebol_sudamericana"}, "name": {"pt": "Sul-Americana", "en": "Sudamericana"}, "mark": "S", "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 1100,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "sides": ["table:11", "table:12", "table:13", "table:14", "table:15", "table:16"],
+   "legs": 2,
+   "rounds": [
+    {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}]},
+    {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [{"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}]
+  }
+ ],
+ "turnover": {"ladder": ["ecu_serie_a", "ecu_serie_b", {"db": "A Lower Division"}], "feeder": {"picks": 8, "b_teams": "never"}}
+}

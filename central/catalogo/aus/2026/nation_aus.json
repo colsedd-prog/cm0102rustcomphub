@@ -1,0 +1,92 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "aus",
+ "about": {
+  "pt": "A Austrália joga de julho a junho. A temporada abre com a Copa da Austrália, em julho; a A-League vai de outubro a junho, no verão de lá, e no fim do ano os clubes das ligas estaduais disputam o Campeonato Australiano. Ninguém sobe nem cai. Cada clube tem até cinco jogadores com visto; os da Nova Zelândia não contam como estrangeiros. O mercado abre de 24 de junho a 15 de setembro e de 12 de janeiro a 8 de fevereiro. O país joga as copas da Ásia desde 2006.",
+  "en": "Australia plays from July to June. The season opens with the Australia Cup, in July; the A-League goes from October to June, in the southern summer, and at the end of the year the clubs of the state leagues play the Australian Championship. Nobody goes up or down. A club has up to five players on a visa; those from New Zealand do not count as foreigners. The market is open from 24 June to 15 September and from 12 January to 8 February. The country has played in the Asian cups since 2006.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "A regra dos cartões amarelos não foi encontrada: fica a do jogo original (o quinto dá um jogo, e depois um a cada dois).",
+    "en": "The yellow card rule was not found: that of the original game stays (the fifth gives one match, and then one every two)."
+   }
+  ]
+ },
+ "identity": {"db": "Australia", "continent": "asia"},
+ "roles": {"top_league": "aus_nsl", "main_cup": "aus_cup", "league_cup": null, "super_cup": null},
+ "season": {
+  "start": "10/07",
+  "start_weekday": "fri",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "12/06",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "10/07",
+   "start_next_year": false,
+   "start_weekday": "fri",
+   "end": "12/06",
+   "end_next_year": false,
+   "end_weekday": "sat",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 2,
+  "windows": [
+   {"open": "24/06", "open_moves_to": null, "close": "15/09", "close_moves_to": null},
+   {"open": "12/01", "open_moves_to": null, "close": "08/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 5,
+  "non_eu_squad": null,
+  "foreigners_named": 5,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_counted": null,
+  "not_foreign": ["New Zealand"]
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "australia",
+   "rule_set": 34,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 34, "cup": 255, "continental": 35},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 2, "matches": 1},
+    "amount": "at_ban",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null, "more_from_red": {"red": 3, "matches": 1}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true}
+}

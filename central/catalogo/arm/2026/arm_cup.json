@@ -1,0 +1,102 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "arm_cup",
+ "engine": "data",
+ "identity": {"db": "Armenian Cup", "nation": "arm"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Vinte e dois clubes: doze jogam uma rodada preliminar e dez clubes da Premier League entram com os seis vencedores nas oitavas.",
+  "en": "Twenty-two clubs: twelve play a preliminary round, then ten Premier League clubs join the six winners in a round of 16.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "Quantos jogos tem cada confronto não foi achado: aqui, jogo único.", "en": "How many matches each tie has was not found: here, a single match."},
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Armenian Cup", "short_name": "Armenian Cup", "abbreviation": "AC", "reputation": 5},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 22, "prize_fund": 15000},
+ "dates": {"start": "24/08", "end": "22/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "15/12", "to": "15/02"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [12, 6, 12, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 10, 12],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "arm_first", "order": "last_season", "count": 10, "round": 2, "class": 3},
+  {"from": "arm_first", "round": 1, "class": 3},
+  {"from": "arm_second", "order": "last_season", "count": 7, "round": 1, "class": 2},
+  {"from": {"nation": "arm", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 3, "round": 1, "class": 1}
+ ]
+}

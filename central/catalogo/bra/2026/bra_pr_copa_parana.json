@@ -1,0 +1,139 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_pr_copa_parana",
+ "label": "Copa Paraná",
+ "about": {
+  "pt": "Copa do segundo semestre para os clubes do Paraná. Oito clubes jogam uma vez entre si, numa tabela só. O 1º e o 2º vão direto às semifinais; do 3º ao 6º jogam antes uma rodada em jogo único, na casa do mais bem colocado. Semifinais e final são em ida e volta. A igualdade vai aos pênaltis. O campeão escolhe entre a Copa do Brasil e a Copa Sul-Sudeste, e o vice fica com a outra vaga.",
+  "en": "A cup of the second half of the year for the clubs of Paraná. Eight clubs meet once, in one table. The 1st and the 2nd go straight to the semi-finals; the 3rd to the 6th play a round before, single matches at the ground of the better placed. Semi-finals and final have two legs. A level tie goes to penalties. The winner chooses between the Copa do Brasil and the Copa Sul-Sudeste, and the runner-up takes the other place.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "REC Copa Paraná 2026 (FPF-PR), arts. 7 a 15", "en": "REC Copa Paraná 2026 (FPF-PR), arts. 7 to 15"},
+  "not_as_real": [
+   {
+    "pt": "Quem quer se inscreve, até da primeira divisão do país; aqui entram os oito de maior reputação das duas primeiras divisões do estado, fora das Séries A e B.",
+    "en": "Anyone who wants can enter, even from the country's top division; here the eight highest-reputation clubs of the state's top two divisions, outside Séries A and B, take part."
+   },
+   {"pt": "Não achei a data da final de 2026: aqui ela é em 14 de novembro.", "en": "I did not find the date of the 2026 final: here it is on 14 November."},
+   {
+    "pt": "Os amarelos da rodada do 3º ao 6º também são zerados antes das semifinais; na regra, só os da primeira fase.",
+    "en": "The yellow cards from the round of the 3rd to 6th placed are also wiped before the semi-finals; in the rule, only those of the first stage."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o campeonato do estado paga no jogo.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the state championship pays in the game."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Paraná", "db_aliases": ["Copa Paraná de Futebol", "Taça FPF", "Brazilian Copa Parana"], "nation": "bra", "roles": []},
+ "new_competition": {"name": "Copa Paraná", "short_name": "Copa Paraná", "abbreviation": "CPR", "reputation": 6},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "needs": ["bra_pr_segunda"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 3},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 8, "prize_fund": 0},
+ "dates": {"start": "29/08", "end": "14/11"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "entrants": [
+  {
+   "from": {"nation": "bra", "divisions": {"not": ["bra_nat_first", "bra_nat_second"]}},
+   "section": ["bra_reg_parana", "bra_pr_segunda"],
+   "order": "reputation",
+   "count": 8
+  },
+  {"from": {"nation": "bra"}, "section": ["bra_reg_parana", "bra_pr_segunda"], "order": "reputation", "fill_to": 8}
+ ],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 8,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 6,
+   "bits": 40,
+   "label": 1074,
+   "rounds": [
+    {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:5", "table:3", "table:6"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "12/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "table:1", "stage:0:2", "table:2"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 18000, 9000]
+    }
+   ]
+  }
+ ]
+}

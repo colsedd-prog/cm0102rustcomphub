@@ -1,0 +1,481 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nir_prm",
+ "source": "3.9.68",
+ "identity": {
+  "db": "northern ireland premier division",
+  "db_aliases": [
+   "irish league premier division",
+   "northern irish league premier division"
+  ],
+  "nation": "nir",
+  "key": "KEY_CLUB_COMP_NORTHERN_IRELAND_PREMIER_DIVISION",
+  "tier": 1,
+  "roles": [
+   "nation.top_league"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "turnover": "pyramid_chain"
+  }
+ },
+ "constructor": {
+  "discipline": 36,
+  "importance": 20,
+  "stages": 0,
+  "year": "game"
+ },
+ "rules": {
+  "legs": 4,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "head_to_head"
+  ],
+  "promotion": {
+   "direct": 0,
+   "playoff_up": 0,
+   "playoff_down": 1,
+   "relegated": 1
+  },
+  "league_above": null,
+  "league_below": "nir_first",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 3,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 10,
+  "division": "nir_prm",
+  "prize_share": 500,
+  "tv": 0,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "12/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "30/08",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "09/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/09",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "16/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "23/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/09",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "30/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "14/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "21/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "09/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/12",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ],
+  "christmas": {
+   "reference": 19,
+   "adjust": 13,
+   "cases": {
+    "0": [
+     {
+      "date": "23/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "30/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "1": [
+     {
+      "date": "23/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "30/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "2": [
+     {
+      "date": "23/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "27/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "3": [
+     {
+      "date": "23/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "27/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "4": [
+     {
+      "date": "20/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "27/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "5": [
+     {
+      "date": "20/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "27/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     }
+    ],
+    "6": [
+     {
+      "date": "20/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "23/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ],
+    "default": [
+     {
+      "date": "20/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "23/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   },
+   "error_box": false
+  },
+  "after_christmas": [
+   {
+    "date": "06/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/01",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "10/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "24/02",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "31/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/04",
+    "year": 1,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "14/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "21/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {
+  "ladder": [
+   "nir_prm",
+   "nir_first"
+  ]
+ },
+ "exe": {
+  "vtable": "0x96dccc",
+  "id": "0x9cf8b0",
+  "key": "KEY_CLUB_COMP_NORTHERN_IRELAND_PREMIER_DIVISION",
+  "constructor": "0x78e070",
+  "entry_year": "EntryYear::Current(0)",
+  "extra_division": false,
+  "calendar": "0x78e330",
+  "table": "0x78ec60",
+  "rules": "0x78ed80",
+  "turnover": "0x78ee30",
+  "source": "0xa696d0",
+  "routines": {
+   "set_club_progress": "0x78efe0"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete",
+ "modes_params": {
+  "progress_codes": {
+   "best": {
+    "9": 8
+   },
+   "worst": {
+    "9": 10
+   }
+  }
+ }
+}

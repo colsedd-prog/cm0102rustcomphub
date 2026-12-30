@@ -1,0 +1,110 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "oma_first",
+ "engine": "data",
+ "identity": {"db": "Oman Professional League", "nation": "oma"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Catorze clubes, ida e volta (26 rodadas, 182 jogos). Caem 2.",
+  "en": "Fourteen clubs, home and away (26 rounds, 182 matches). 2 go down.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 28/08 a 22/05.", "en": "The dates were not found: here they run from 28/08 to 22/05."},
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Oman Professional League", "short_name": "Oman Professional League", "abbreviation": "OPL", "reputation": 7},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "oma_first",
+  "clubs": 14,
+  "prize_share": 3000,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [
+   {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+   {
+    "places": {"cup": "afc_champions_cup"},
+    "name": {"pt": "Liga dos Campeões da Ásia", "en": "AFC Champions League"},
+    "mark": {"pt": "LC", "en": "CL"},
+    "color": "blue"
+   },
+   {
+    "places": {"cup": "afc_cup_winners_cup"},
+    "name": {"pt": "Liga dos Campeões 2", "en": "Champions League Two"},
+    "mark": {"pt": "L2", "en": "CL2"},
+    "color": "orange"
+   },
+   {"places": {"cup": "afc_challenge_league"}, "name": "Challenge League", "mark": "CH", "color": "green"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "28/08", "end": "22/05"},
+ "generator": {
+  "weekdays": ["fri", "sat"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "28/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "06/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "08/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {"ladder": ["oma_first", {"db": "A Lower Division"}], "feeder": {"picks": 6, "b_teams": "never"}}
+}

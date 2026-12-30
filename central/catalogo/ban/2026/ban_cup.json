@@ -1,0 +1,91 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ban_cup",
+ "engine": "data",
+ "identity": {"db": "Federation Cup", "nation": "ban"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "Dez clubes em dois grupos de cinco, um jogo cada. Os dois primeiros de cada grupo vão a uma rodada de qualificação: os campeões dos grupos se enfrentam e o vencedor vai direto à final; os vices se enfrentam e o vencedor joga contra o perdedor do primeiro confronto pela outra vaga na final. Todos os jogos eliminatórios são em campo neutro.",
+  "en": "Ten clubs in two groups of five, one match each. The first and second of each group go to a qualification round: the group winners play each other and the winner goes straight to the final; the runners-up play each other and the winner plays the loser of the first tie for the other place in the final. All knockout matches are on neutral ground.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   }
+  ]
+ },
+ "new_competition": {"name": "Federation Cup", "short_name": "Federation Cup", "abbreviation": "FC", "reputation": 2},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 10, "prize_fund": 5000},
+ "dates": {"start": "23/09", "end": "22/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 5,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "23/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "27/01", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 5000,
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "08/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "14/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "ban_first", "order": "last_season", "count": 10, "class": 4}],
+ "deal": [{"sort": "reputation"}, {"pots": 2}]
+}

@@ -1,0 +1,119 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_rj_b2",
+ "label": "Campeonato Carioca Série B2",
+ "about": {
+  "pt": "Quarto nível do Rio de Janeiro. Doze clubes, com os que acabam de subir da Série C, jogam uma vez entre si, em 11 rodadas, que valem a Taça Maracanã. Os quatro primeiros vão às semifinais, em ida e volta, e na igualdade passam o 1º e o 2º. A final também é em ida e volta, com pênaltis. Os dois finalistas sobem para a Série B1, e os dois últimos caem para a Série C.",
+  "en": "The fourth level in Rio de Janeiro. Twelve clubs, with the ones that have just come up from Série C, meet once, in 11 rounds, for the Taça Maracanã. The first four go to the semi-finals, over two legs, and when level the 1st and the 2nd go through. The final has two legs too, with penalties. Both finalists go up to Série B1, and the last two go down to Série C.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "Regulamento da Série B2 2026 (FERJ), arts. 2 a 11", "en": "Regulamento da Série B2 2026 (FERJ), arts. 2 to 11"},
+  "not_as_real": [
+   {
+    "pt": "O melhor da primeira fase escolhe em qual jogo recebe; aqui o segundo jogo é na casa dele.",
+    "en": "The best club of the first stage chooses which match it hosts; here the second match is at its home."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o jogo paga na primeira divisão do estado.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the game pays in the state's top division."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Rio de Janeiro Série B2",
+  "db_aliases": ["Campeonato Carioca Série B2", "Carioca Série B2", "Campeonato Carioca da Série B2", "Brazilian Campeonato Carioca Série B2"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Rio de Janeiro Série B2", "short_name": "Rio Série B2", "abbreviation": "RJ4", "reputation": 4},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_rj_b1"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 12, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_rj_b1",
+  "league_below": "bra_rj_c"
+ },
+ "table": {"division": "bra_rj_b2", "clubs": 12, "label": "Taça Maracanã", "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "30/08", "end": "29/11"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "seeds": [4, 1, 3, 2],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "17/11", "year": 0, "weekday": "tue"},
+     "match": {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 10000, 4000]
+    }
+   ]
+  }
+ ]
+}

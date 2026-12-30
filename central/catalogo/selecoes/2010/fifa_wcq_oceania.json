@@ -1,0 +1,199 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_oceania",
+ "label": "World Cup qualifying, Oceania",
+ "engine": "data",
+ "identity": {"db": "World Cup Oceania Qualifying Section", "confederation": "ofc", "roles": ["world_cup_family"]},
+ "about": {
+  "pt": "A Oceania disputa uma vaga na repescagem contra a Ásia. Os Jogos do Pacífico Sul, em Samoa, são a primeira fase: dez seleções em dois grupos de cinco, em turno único, com semifinais e disputa do bronze. As três medalhistas se juntam à melhor da Oceania, que esperava, num quadrangular em turno e returno. A primeira vai à repescagem.",
+  "en": "Oceania plays for one place in the play-offs against Asia. The South Pacific Games, in Samoa, are the first round: ten national teams in two groups of five, who meet once, with semi-finals and a match for the bronze medal. The three medallists join the best of Oceania, who waited, in a group of four, home and away. The first one goes to the play-offs.",
+  "model": "qualifying_stages",
+  "regulation": {"pt": "Eliminatórias da OFC para a Copa de 2010 (2007 e 2008)", "en": "OFC qualifiers for the 2010 World Cup (2007 and 2008)"},
+  "not_as_real": [
+   {
+    "pt": "As datas são as das janelas da FIFA de 2010/11, as mesmas dos países desta época, e não os dias exatos daquelas eliminatórias.",
+    "en": "The dates are those of the FIFA windows of 2010/11, the same as for the countries of this era, and not the exact days of those qualifiers."
+   },
+   {
+    "pt": "A final dos Jogos não é jogada: as duas finalistas já estão no quadrangular.",
+    "en": "The final of the Games is not played: the two finalists are already in the four-team group."
+   },
+   {
+    "pt": "O quadrangular de 2008 valeu também como Copa das Nações da Oceania; aqui a Copa das Nações é jogada à parte, no formato de 2012.",
+    "en": "The 2008 four-team group also counted as the Oceania Nations Cup; here the Nations Cup is played separately, in the 2012 format."
+   },
+   {
+    "pt": "Com a Austrália ainda na Oceania (a base original), é ela que espera o quadrangular, e a pior das outras onze não joga.",
+    "en": "With Australia still in Oceania (the original database), it is Australia that waits for the four-team group, and the worst of the other eleven does not play."
+   },
+   {
+    "pt": "Depois do confronto direto, a FIFA podia marcar um jogo de desempate em campo neutro; aqui decide o sorteio.",
+    "en": "After head-to-head, FIFA could schedule a tie-breaker match on neutral ground; here the draw decides."
+   }
+  ]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 10, "stages": 4},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 7,
+  "subs": 3,
+  "legs": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null,
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "table": {"clubs": 11, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2007}},
+ "dates": {"setup": "15/07"},
+ "hosts": {
+  "mode": "bid_table",
+  "editions": [{"year": null, "bids": [["Samoa"]], "status": "fixed", "decision": null}],
+  "bidding": null,
+  "decision_jitter_days": null,
+  "source": null
+ },
+ "entrants": [
+  {
+   "from": {"confederation": "ofc"},
+   "order": "reputation",
+   "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}, {"from": {"confederation": "ofc"}, "order": "reputation", "count": 1}],
+   "fill_to": 10
+  },
+  {"from": {"confederation": "ofc"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 1}
+ ],
+ "deal": [{"entries": [1, 10], "sort": "reputation"}, {"entries": [1, 10], "shuffle_each": 2}, {"pots": 2}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "phase": 0,
+   "count": 2,
+   "size": 5,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1056,
+   "labels": {
+    "stage": {"pt": "Jogos do Pacífico Sul", "en": "South Pacific Games"},
+    "gender": "m",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}]
+   },
+   "legs": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 1, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 1, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 2, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 3, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 3, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 4, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 4, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 1, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 1, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 2, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 3, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 3, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 4, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 4, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4}
+    ]
+   ],
+   "rounds": [
+    {"date": "25/08", "year": 0, "weekday": "sat", "slot": "evening", "value": 1, "tv": []},
+    {"date": "27/08", "year": 0, "weekday": "mon", "slot": "evening", "value": 1, "tv": []},
+    {"date": "29/08", "year": 0, "weekday": "wed", "slot": "evening", "value": 1, "tv": []},
+    {"date": "01/09", "year": 0, "weekday": "sat", "slot": "evening", "value": 1, "tv": []},
+    {"date": "03/09", "year": 0, "weekday": "mon", "slot": "evening", "value": 1, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Semifinais dos Jogos", "en": "Semi-finals of the Games"}, "gender": "f"},
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "04/09", "year": 0, "weekday": "tue"},
+     "match": {"date": "05/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "wed", "time": "afternoon", "code": 3, "venue": 4},
+      {"slot": 1, "weekday": "wed", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Disputa do bronze", "en": "Bronze medal match"}, "gender": "f"},
+   "sides": ["stage:1:3", "stage:1:4"],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "06/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "07/09", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 4,
+     "name": 160,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": 3,
+   "phase": 3,
+   "count": 1,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1052,
+   "labels": {"stage": {"pt": "Quadrangular final", "en": "Final group"}, "gender": "m", "groups": [{"pt": "Grupo A", "en": "Group A"}]},
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "bits": 36,
+   "places": {"playoff_up": 1},
+   "sides": ["entrant:11", "stage:1:1", "stage:1:2", "stage:2:1"],
+   "rounds": [
+    {"date": "12/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "29/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "03/09", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/09", "year": 1, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  }
+ ],
+ "variants": []
+}

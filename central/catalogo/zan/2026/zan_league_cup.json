@@ -1,0 +1,94 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "zan_league_cup",
+ "engine": "data",
+ "identity": {"db": "Zanzibar Invitational Cup", "nation": "zan"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "Copa Mapinduzi, torneio por convite em janeiro: fase de grupos, depois semifinais e final.",
+  "en": "Mapinduzi Cup, an invitational tournament in January: a group stage, then semi-finals and a final.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Os grupos não foram descritos: aqui são 2, de 5 clubes.", "en": "The groups were not described: here there are 2, of 5 clubs."},
+   {"pt": "As datas não foram achadas: aqui vão de 15/09 a 30/01.", "en": "The dates were not found: here they run from 15 September to 30 January."}
+  ]
+ },
+ "new_competition": {"name": "Zanzibar Invitational Cup", "short_name": "Zanzibar Invitational Cup", "abbreviation": "ZIC", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 10, "prize_fund": 2000},
+ "dates": {"start": "15/09", "end": "30/01"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "01/01", "to": "20/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 5,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 2000,
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "24/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "30/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/01", "year": 1, "weekday": "sun"},
+     "match": {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "zan_first", "order": "last_season", "count": 10, "class": 2}],
+ "deal": [{"sort": "reputation"}, {"pots": 2}]
+}

@@ -1,0 +1,148 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_rn_potiguar",
+ "label": "Campeonato Potiguar",
+ "about": {
+  "pt": "Oito clubes se enfrentam uma vez, em sete rodadas, de janeiro a fevereiro. O 1º e o 2º vão direto às semifinais; do 3º ao 6º há uma fase antes. Na semifinal o 1º enfrenta o pior dos dois classificados. Todo o mata-mata é em ida e volta, com o segundo jogo na casa do melhor e pênaltis na igualdade. Os dois últimos caem para a segunda divisão.",
+  "en": "Eight clubs meet once, in seven rounds, from January to February. The 1st and the 2nd go straight to the semi-finals; the 3rd to the 6th play a round before. In the semi-finals the 1st meets the worse of the two that came through. The whole knockout has two legs, the second at the ground of the better club, with penalties when level. The last two go down to the second division.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "REC Campeonato Potiguar 2026 (FNF), lido em novembro de 2026", "en": "REC of the 2026 Campeonato Potiguar (FNF), read in November 2026"},
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Nordeste do jogo original, que não existe na realidade, para os clubes do Rio Grande do Norte.",
+    "en": "It takes the place of the original game's Northeast Championship, which does not exist in reality, for the clubs of Rio Grande do Norte."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os oito potiguares de maior reputação que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the eight Potiguar clubs of highest reputation that it has play."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Rio Grande do Norte State Championship",
+  "db_aliases": ["Campeonato Potiguar", "Campeonato Potiguar Primeira Divisão", "Brazilian Campeonato Potiguar"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 4, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "bra_rn_segunda"
+ },
+ "table": {"division": "bra_rn_potiguar", "clubs": 8, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "11/01", "end": "21/03"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "11/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:6", "table:3", "table:5", "table:4"],
+   "rounds": [
+    {
+     "draw": {"date": "09/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["table:1", "table:2", "stage:0:1", "stage:0:2"],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "05/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "08/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "16/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 50000, 25000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "América Futebol Clube (RN)", "ABC Futebol Clube", "Associação Cultural e Desportiva Potiguar", "Alecrim Futebol Clube", "São Gonçalo Futebol Clube",
+    "Associação Esportiva Clube Baraúnas", "Atlético Clube Coríntians", "Sociedade Esportiva Pauferrense"
+   ],
+   "if": {"not": {"from": {"nation": "bra"}, "section": ["bra_rn_potiguar", "bra_rn_segunda"]}}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_rn_potiguar", "bra_rn_segunda"]},
+ "records": {"qualified": [0, 130, 50]},
+ "new_competition": {"name": "Brazilian Rio Grande do Norte State Championship", "short_name": "Rio Grande Norte State", "abbreviation": "RN1", "reputation": 7}
+}

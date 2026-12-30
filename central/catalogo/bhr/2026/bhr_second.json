@@ -1,0 +1,104 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bhr_second",
+ "engine": "data",
+ "identity": {"db": "Bahrain First Division", "nation": "bhr"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Doze clubes, começando em 13 de setembro. Sobem 2.",
+  "en": "Twelve clubs, starting 13 September. 2 go up.",
+  "model": "round_robin_playoffs",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "Não se achou divisão de baixo nem rebaixamento: ninguém cai.", "en": "No lower division or relegation was found: nobody goes down."},
+   {"pt": "Quantos jogos tem a repescagem não foi achado: aqui, ida e volta.", "en": "How many matches the play-off has was not found: here, two legs."},
+   {"pt": "O último dia não foi achado: aqui é 29/05.", "en": "The last day was not found: here it is 29/05."},
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Bahrain First Division", "short_name": "Bahrain First Division", "abbreviation": "BFD", "reputation": 3},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 2, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+  "league_above": "bhr_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "bhr_second", "clubs": 12, "prize_share": 75, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "13/09", "end": "29/05"},
+ "generator": {"weekdays": ["fri", "sat"], "midweek": ["wed", "tue"], "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "06/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "07/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:playoff_up:1", "bhr_first:playoff_down:2", "table:playoff_up:2", "bhr_first:playoff_down:1"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "04/06", "year": 1, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "02/06", "end": "08/06"},
+   "generator": {"weekdays": ["fri", "sat", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

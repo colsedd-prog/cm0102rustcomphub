@@ -1,0 +1,114 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "arg_cup",
+ "engine": "data",
+ "about": {
+  "pt": "Sessenta e quatro clubes em seis fases de jogo único, sempre em campo neutro, de fevereiro a dezembro. O empate vai aos pênaltis, sem prorrogação. Entram os 30 da primeira divisão do ano anterior, 15 da Primera Nacional, 5 da Primera B, 10 do Federal A e 4 da Primera C. Na primeira fase os da primeira divisão não se enfrentam, e um só sorteio faz a chave até a final. O campeão vai à Libertadores e à Supercopa Argentina.",
+  "en": "Sixty-four clubs in six rounds of one match, always on a neutral ground, from February to December. A draw goes to penalties, with no extra time. The 30 of the first division of the year before come in, with 15 of the Primera Nacional, 5 of the Primera B, 10 of the Federal A and 4 of the Primera C. In the first round the ones of the first division do not meet, and one draw makes the bracket to the final. The winner goes to the Libertadores and to the Supercopa Argentina.",
+  "model": "cup_single",
+  "regulation": "Copa Argentina 2026",
+  "not_as_real": [
+   {
+    "pt": "Os quatro da Primera C, que não é jogada, são os de maior reputação fora das ligas.",
+    "en": "The four from the Primera C, which is not played, are those with the highest reputation outside the leagues."
+   },
+   {"pt": "Os rivais históricos podem se cruzar antes da final.", "en": "Historic rivals may meet before the final."},
+   {
+    "pt": "Cada fase real leva semanas: aqui é jogada num dia só, dentro do período de 2026.",
+    "en": "Each real stage takes weeks: here it is played in a single day, within the 2026 period."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {"pt": "O dinheiro é estimado pelo de copas do mesmo tamanho no jogo.", "en": "The money is estimated from that of cups of the same size in the game."}
+  ]
+ },
+ "identity": {"db": "Copa Argentina", "db_aliases": ["Argentine Cup"], "nation": "arg", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 3, "importance": 20},
+ "rules": {"match_category": 4, "club_type": 1, "bench": 9, "subs": 5},
+ "table": {"clubs": 64, "prize_fund": 600000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "02/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 10,
+     "bits": [0, 1025, 0],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "26/02", "year": 0, "weekday": "thu"},
+     "match": {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 20,
+     "bits": [0, 513, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 40,
+     "bits": [0, 513, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 120,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "arg_prm", "last_season": true, "class": 2},
+  {"from": "arg_second", "last_season": true, "order": "last_season", "count": 15, "class": 1},
+  {"from": "arg_primera_b", "last_season": true, "order": "last_season", "count": 5, "class": 1},
+  {"from": "arg_federal_a", "last_season": true, "order": "last_season", "count": 10, "class": 1},
+  {"from": {"nation": "arg", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "count": 4, "class": 1}
+ ],
+ "new_competition": {"name": "Copa Argentina", "short_name": "Copa Argentina", "abbreviation": "CAR", "reputation": 13}
+}

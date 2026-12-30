@@ -1,0 +1,156 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "bra",
+ "about": {
+  "pt": "O Brasil do jogo original, com a Copa do Brasil dos primeiros anos. O ano começa pelos campeonatos estaduais, e o Campeonato Brasileiro vai de agosto a dezembro, com três divisões, como em 2001. A copa é jogada de março a junho, no meio da semana. As regras de contratações, estrangeiros e cartões são as do jogo original.",
+  "en": "The Brazil of the original game, with the Copa do Brasil of the early years. The year begins with the state championships, and the national championship goes from August to December, with three divisions, as in 2001. The cup is played from March to June, in midweek. The rules on signings, foreigners and cards are the ones of the original game.",
+  "regulation": {"pt": "Regras do jogo original, com a copa de 1989 a 1994.", "en": "Rules of the original game, with the cup from 1989 to 1994."},
+  "not_as_real": []
+ },
+ "identity": {"db": "Brazil", "key": "KEY_NATION_BRAZIL", "key_text": "BRAZIL", "continent": "south_america"},
+ "roles": {"top_league": "bra_nat_first", "main_cup": "bra_cup", "league_cup": null, "super_cup": null},
+ "competitions": [
+  {"id": "bra_nat_first"},
+  {"id": "bra_nat_second"},
+  {"id": "bra_nat_third"},
+  {"id": "bra_reg_bahia"},
+  {"id": "bra_reg_central"},
+  {"id": "bra_reg_gaucho"},
+  {"id": "bra_reg_goias"},
+  {"id": "bra_reg_minas_gerais"},
+  {"id": "bra_reg_north"},
+  {"id": "bra_reg_northeast"},
+  {"id": "bra_reg_parana"},
+  {"id": "bra_reg_pern"},
+  {"id": "bra_reg_rio"},
+  {"id": "bra_reg_santa"},
+  {"id": "bra_reg_sp"},
+  {"id": "bra_cup"},
+  {"id": "bra_champ_cup"}
+ ],
+ "menu": [
+  {"comp": "bra_nat_first", "label": "Série A"},
+  {"comp": "bra_nat_second", "label": "Série B"},
+  {"comp": "bra_nat_third", "label": "Série C"},
+  "-",
+  {"comp": "bra_cup", "label": "Copa do Brasil"},
+  {"comp": "bra_champ_cup", "label": "Copa dos Campeões"},
+  {
+   "menu": {"pt": "Campeonatos estaduais", "en": "State championships"},
+   "items": [
+    {"comp": "bra_reg_bahia", "label": "Campeonato Baiano"},
+    {"comp": "bra_reg_rio", "label": "Campeonato Carioca"},
+    {"comp": "bra_reg_santa", "label": "Campeonato Catarinense"},
+    {"comp": "bra_reg_gaucho", "label": "Campeonato Gaúcho"},
+    {"comp": "bra_reg_goias", "label": "Campeonato Goiano"},
+    {"comp": "bra_reg_minas_gerais", "label": "Campeonato Mineiro"},
+    {"comp": "bra_reg_parana", "label": "Campeonato Paranaense"},
+    {"comp": "bra_reg_sp", "label": "Campeonato Paulista"},
+    {"comp": "bra_reg_pern", "label": "Campeonato Pernambucano"},
+    {"comp": "bra_reg_north", "label": {"pt": "Estados do Norte", "en": "States of the North"}},
+    {"comp": "bra_reg_northeast", "label": {"pt": "Outros estados do Nordeste", "en": "Other states of the Northeast"}},
+    {"comp": "bra_reg_central", "label": {"pt": "Estados do Centro-Oeste", "en": "States of the Central-West"}}
+   ]
+  }
+ ],
+ "season": {
+  "start": "18/01",
+  "start_weekday": "sun",
+  "start_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "end": "14/12",
+  "end_weekday": "sun",
+  "end_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "end_day": "12/01",
+  "season_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": true,
+  "unselected": {
+   "start": "18/01",
+   "start_next_year": true,
+   "start_weekday": null,
+   "end": "14/12",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "01/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 4,
+  "windows": [{"open": "11/12", "open_moves_to": "thu", "close": "08/11", "close_moves_to": "sat"}],
+  "loans": {"mode": "always"},
+  "loan_end": "any_time",
+  "loan_period": "month_plus_3",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 3,
+  "non_eu_squad": null,
+  "foreigners_named": {"reserve": null, "default": 2},
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "every_competition", "except": ["friendly", "reserve"], "code": 4},
+  "late_signing": null,
+  "contract_type_5_plays": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "brazil_national",
+   "rule_set": 6,
+   "scale": 5,
+   "slot": "league",
+   "rules": {"league": 6, "cup": 7, "continental": 2},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": false,
+    "when": "exact",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1, "take_off": 3},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 7, "from_red": 2}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "regional",
+   "name": "brazil_regional",
+   "rule_set": 7,
+   "scale": 5,
+   "slot": "cup",
+   "rules": {"league": 6, "cup": 7, "continental": 2},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": false,
+    "when": "exact",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1, "take_off": 3},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 7, "from_red": 2}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "callups_ignored": true
+ },
+ "key_row": 11
+}

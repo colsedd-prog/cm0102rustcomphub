@@ -1,0 +1,492 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_gaucho",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Brazilian Gaúcho State Championship",
+  "nation": "bra",
+  "roles": [
+   "nation.state_league"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "class": "BraRegGaucho",
+  "modes": {
+   "turnover": "state_pairs",
+   "entry": "state_reserve_division",
+   "format": "league_and_knockout"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "year": "start_plus4_weeks",
+  "discipline": 7,
+  "importance": 15,
+  "stages": 1,
+  "ground_capacity": null,
+  "ground_seated": null
+ },
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": [
+   "wins",
+   "goal_difference"
+  ],
+  "promotion": {
+   "direct": 4,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 2
+  },
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {
+  "division": "bra_reg_gaucho",
+  "clubs": 17,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "11/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "18/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "evening",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "21/02",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "25/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "04/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "11/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "18/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "25/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "01/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "08/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "15/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "22/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "25/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "06/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "13/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     },
+     {
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "20/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "21/05",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "27/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      512,
+      2052
+     ],
+     "match_category": 8,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "04/06",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "10/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      2052
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      250000,
+      100000
+     ]
+    }
+   ],
+   "label": 0,
+   "stage": 0,
+   "sides": [
+    "table:1",
+    "table:4",
+    "table:2",
+    "table:3"
+   ],
+   "decides": "title",
+   "by_order": true,
+   "seeds": [
+    0,
+    3,
+    1,
+    2
+   ]
+  }
+ ],
+ "entrants": [],
+ "exe": {
+  "id": "0x9cf9c8",
+  "key": "KEY_CLUB_COMP_BRAZILIAN_GAUCHO_STATE_CHAMPIONSHIP",
+  "constructor": "0x4317c0",
+  "size": "0xee",
+  "turnover": "0x432370",
+  "table": "0x4321d0",
+  "rules": "0x4322d0",
+  "calendar": "0x431ac0",
+  "routines": {
+   "BraRegGaucho::BraRegGaucho": "0x4317c0",
+   "BraRegGaucho::scalar_deleting_destructor": "0x4319e0",
+   "BraRegGaucho::~BraRegGaucho": "0x431a00",
+   "BraRegGaucho::create_schedule": "0x431ac0",
+   "BraRegGaucho::load_region_clubs": "0x4321d0",
+   "BraRegGaucho::set_up_rules": "0x4322d0",
+   "BraRegGaucho::start_new_season": "0x432370",
+   "BraRegGaucho::advance_stage": "0x432520",
+   "BraRegGaucho::create_knockout_stage": "0x4325b0",
+   "BraRegGaucho::build_fate_news_text": "0x432770",
+   "BraRegGaucho::record_season_honours": "0x432970",
+   "BraRegGaucho::set_predicted_positions": "0x432980",
+   "BraRegGaucho::set_club_progress": "0x432af0"
+  },
+  "vtable": "0x96811c",
+  "source": "0x98ae50"
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete",
+ "modes_params": {
+  "progress_codes": {
+   "best": {
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "worst": {
+    "1": 3,
+    "2": 3,
+    "4": 3
+   }
+  }
+ },
+ "records": {
+  "qualified": [
+   0,
+   130,
+   50
+  ]
+ }
+}

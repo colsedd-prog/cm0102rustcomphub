@@ -1,0 +1,127 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_to_tocantinense",
+ "label": "Campeonato Tocantinense",
+ "about": {
+  "pt": "Oito clubes se enfrentam uma vez, em sete rodadas, de janeiro a março. Os quatro primeiros vão às semifinais. Semifinais e final são em ida e volta, com o segundo jogo na casa do melhor colocado. Os dois últimos caem e jogam a segunda divisão ainda no mesmo ano.",
+  "en": "Eight clubs meet once, in seven rounds, from January to March. The first four go to the semi-finals. Semi-finals and final have two legs, the second at the ground of the better placed. The last two go down and play the second division later in the same year.",
+  "model": "table_and_finals",
+  "regulation": "Campeonato Tocantinense 2026 (FTF)",
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Centro do jogo original, que não existe na realidade, para os clubes do Tocantins.",
+    "en": "It takes the place of the original game's Central Championship, which does not exist in reality, for the clubs of Tocantins."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os cinco tocantinenses que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the five Tocantins clubs that it has play."
+   },
+   {
+    "pt": "O que decide o mata-mata depois do saldo de gols não foi lido: aqui são os pênaltis.",
+    "en": "What decides the knockout after goal difference was not read: here it is penalties."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Tocantins State Championship",
+  "db_aliases": ["Campeonato Tocantinense", "Campeonato Tocantinense Primeira Divisão", "Brazilian Campeonato Tocantinense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "lots"],
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "bra_to_segunda"
+ },
+ "table": {"division": "bra_to_tocantinense", "clubs": 8, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "17/01", "end": "05/04"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "17/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "08/03", "year": 0, "weekday": "sun"},
+     "match": {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "22/03", "year": 0, "weekday": "sun"},
+     "match": {"date": "02/04", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 15000, 8000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": ["Palmas Futebol e Regatas", "Tocantinópolis Esporte Clube", "Interporto Futebol Clube", "Gurupi Esporte Clube", "Intercap Esporte Clube"],
+   "if": {"not": {"from": {"nation": "bra"}, "section": "bra_to_tocantinense"}}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_to_tocantinense", "bra_to_segunda"], "same_year": true},
+ "records": {"qualified": [0, 130, 50]},
+ "new_competition": {"name": "Brazilian Tocantins State Championship", "short_name": "Tocantins State", "abbreviation": "TO1", "reputation": 4}
+}

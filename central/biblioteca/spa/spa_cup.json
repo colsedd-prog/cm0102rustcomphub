@@ -1,0 +1,443 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "spa_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Spanish Cup",
+  "nation": "spa",
+  "roles": [
+   "nation.main_cup"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 27,
+  "discipline_name": "spain_cup",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 83,
+  "prize_fund": 1000000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "18/08",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "30/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 230,
+     "bits": [
+      3,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      38,
+      19,
+      38,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "08/09",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "13/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      3,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      64,
+      32,
+      45,
+      38
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "15/12",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "03/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      3,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "05/01",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "10/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      3,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "19/01",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "31/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      3,
+      0,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "23/02",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "11/04",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      3,
+      0,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "26/04",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "26/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": "spa"
+   },
+   "continental": [
+    "uefa_champions_league",
+    "uefa_cup"
+   ],
+   "exclude": "b_teams",
+   "max": 7
+  },
+  {
+   "from": {
+    "nation": "spa",
+    "divisions": [
+     "spa_first"
+    ]
+   },
+   "last_season": true,
+   "exclude": "b_teams",
+   "read": 20,
+   "order": "reverse",
+   "in_front": true
+  },
+  {
+   "from": {
+    "nation": "spa",
+    "divisions": [
+     "spa_second"
+    ]
+   },
+   "last_season": true,
+   "exclude": "b_teams",
+   "read": 22,
+   "order": "reverse",
+   "in_front": true
+  },
+  {
+   "from": {
+    "nation": "spa",
+    "divisions": [
+     "spa_second_b",
+     {
+      "db": "Spanish Second Division B1"
+     },
+     {
+      "db": "Spanish Second Division B2"
+     },
+     {
+      "db": "Spanish Second Division B3"
+     },
+     {
+      "db": "Spanish Second Division B4"
+     }
+    ]
+   },
+   "last_season": true,
+   "exclude": [
+    "b_teams",
+    "european"
+   ],
+   "read": 120,
+   "order": "position",
+   "fill_to": 83,
+   "in_front": true,
+   "if": "lower_divisions_loaded"
+  },
+  {
+   "from": {
+    "nation": "spa",
+    "divisions": [
+     "spa_second_b",
+     {
+      "db": "Spanish Second Division B1"
+     },
+     {
+      "db": "Spanish Second Division B2"
+     },
+     {
+      "db": "Spanish Second Division B3"
+     },
+     {
+      "db": "Spanish Second Division B4"
+     }
+    ]
+   },
+   "last_season": true,
+   "exclude": [
+    "b_teams",
+    "european"
+   ],
+   "fill_to": 83,
+   "in_front": true
+  },
+  {
+   "from": {
+    "nation": "spa",
+    "divisions": [
+     "none",
+     {
+      "db": "A Lower Division"
+     },
+     {
+      "db": "Spanish Lower Division"
+     }
+    ]
+   },
+   "last_season": true,
+   "exclude": [
+    "b_teams",
+    "european"
+   ],
+   "fill_to": 83,
+   "in_front": true
+  }
+ ],
+ "exe": {
+  "vtable": "0x96f9c8",
+  "id": "0x9cf740",
+  "key": "KEY_CLUB_COMP_SPANISH_CUP",
+  "constructor": "0x84cf50",
+  "routines": {
+   "create_round_table": "0x84d220",
+   "start_new_season": "0x84df70",
+   "constructor": "0x84cf50",
+   "collect_entrants": "0x84d910",
+   "~SpaCup": "0x84d150",
+   "scalar_deleting_destructor": "0x84d130"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "built when the UEFA seeding reaches the year"
+ },
+ "status": [
+  "presets: option pack Spanish Copa del Rey fixture reschedule (the Copa del Rey's new dates)"
+ ],
+ "dates": {
+  "setup": "22/06"
+ }
+}

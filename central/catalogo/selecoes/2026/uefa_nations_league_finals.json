@@ -1,0 +1,138 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_nations_league_finals",
+ "label": "UEFA Nations League Finals",
+ "engine": "data",
+ "identity": {"db": "UEFA Nations League", "confederation": "uefa"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "O mata-mata da Liga A da Liga das Nações, que dá o campeão. Os quatro vencedores de grupo enfrentam os quatro segundos nas quartas de final, em março, em ida e volta, com a volta na casa do vencedor. Em junho os quatro que passam jogam semifinais, terceiro lugar e final em jogo único. Empate leva à prorrogação e aos pênaltis; o terceiro lugar vai direto aos pênaltis. De 2029 em diante, com três grupos na Liga A, entram também os dois melhores terceiros. Numa base que já tem a Liga das Nações, os campeões dela ficam aqui.",
+  "en": "The knockout of League A of the Nations League, which gives the champion. The four group winners meet the four seconds in the quarter-finals, in March, over two legs, with the second at home of the winner. In June the four who go through play semi-finals, third place and final in single matches. A draw goes to extra time and penalties; the match for the third place goes straight to penalties. From 2029 on, with three groups in League A, the two best thirds come in too. In a database that has the Nations League already, its past winners are kept here.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "2026/27; de 2028/29 em diante, o formato anunciado", "en": "2026/27; from 2028/29 onwards, the announced format"},
+  "not_as_real": [
+   {
+    "pt": "Nas quartas de final cada vencedor é sorteado entre dois dos segundos dos outros grupos, e na realidade entre os três. De 2029 em diante, o terceiro do segundo grupo, se passa, pega sempre o vencedor do primeiro.",
+    "en": "In the quarter-finals each winner is drawn against one of two of the runners-up of the other groups, and in reality among the three. From 2029 onwards, the third-placed team of the second group, if it goes through, always gets the winner of the first."
+   },
+   {
+    "pt": "Os amarelos zerados aqui são zerados também nas outras competições de seleções em andamento: o jogo tem uma conta só para todas.",
+    "en": "Yellow cards reset here are also reset in the other national-team competitions in progress: the game has a single count for all of them."
+   },
+   {
+    "pt": "As finais de junho são todas num país só, o de uma das quatro; aqui cada partida é em campo neutro no país da seleção citada primeiro.",
+    "en": "The June finals are all in a single country, that of one of the four; here each match is on neutral ground in the country of the team named first."
+   },
+   {"pt": "A liga e as finais são uma competição só no regulamento.", "en": "The league and the finals are a single competition in the regulations."}
+  ]
+ },
+ "new_competition": {"name": "UEFA Nations League Finals", "short_name": "Nations League Finals", "gender": "f", "abbreviation": "NLF", "reputation": 18},
+ "constructor": {"importance": 18},
+ "rules": {"match_category": 10, "club_type": 4, "bench": 9, "subs": 5},
+ "table": {"clubs": 8, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 2, "first": 2027}},
+ "dates": {"setup": "20/11"},
+ "entrants": [
+  {"until": 2028, "places": ["uefa_nations_league:stage:1:2", "uefa_nations_league:stage:2:2"], "order": "drawn", "count": 1},
+  {"until": 2028, "places": ["uefa_nations_league:1"]},
+  {"until": 2028, "places": ["uefa_nations_league:stage:1:2", "uefa_nations_league:stage:2:2"], "order": "drawn", "count": 1},
+  {"until": 2028, "places": ["uefa_nations_league:stage:0:1"]},
+  {"until": 2028, "places": ["uefa_nations_league:2", "uefa_nations_league:stage:0:2"], "order": "drawn", "count": 1},
+  {"until": 2028, "places": ["uefa_nations_league:stage:1:1"]},
+  {"until": 2028, "places": ["uefa_nations_league:2", "uefa_nations_league:stage:0:2"], "order": "drawn", "count": 1},
+  {"until": 2028, "places": ["uefa_nations_league:stage:2:1"]},
+  {"from_year": 2029, "places": ["uefa_nations_league_2028:stage:0:3"], "exclude": [{"places": ["uefa_nations_league_2028:stage:8:3"]}]},
+  {
+   "from_year": 2029,
+   "places": ["uefa_nations_league_2028:stage:1:2", "uefa_nations_league_2028:stage:1:3"],
+   "exclude": [{"places": ["uefa_nations_league_2028:stage:8:3"]}],
+   "order": "drawn",
+   "fill_to": 1
+  },
+  {"from_year": 2029, "places": ["uefa_nations_league_2028:1"]},
+  {
+   "from_year": 2029,
+   "places": ["uefa_nations_league_2028:2", "uefa_nations_league_2028:3"],
+   "exclude": [{"places": ["uefa_nations_league_2028:stage:8:3"]}],
+   "order": "drawn",
+   "count": 1
+  },
+  {"from_year": 2029, "places": ["uefa_nations_league_2028:stage:1:1"]},
+  {
+   "from_year": 2029,
+   "places": ["uefa_nations_league_2028:2", "uefa_nations_league_2028:stage:1:2", "uefa_nations_league_2028:3", "uefa_nations_league_2028:stage:1:3"],
+   "exclude": [{"places": ["uefa_nations_league_2028:stage:8:3"]}],
+   "order": "drawn",
+   "count": 1
+  },
+  {"from_year": 2029, "places": ["uefa_nations_league_2028:stage:0:1"]},
+  {
+   "from_year": 2029,
+   "places": ["uefa_nations_league_2028:2", "uefa_nations_league_2028:stage:1:2", "uefa_nations_league_2028:3", "uefa_nations_league_2028:stage:1:3"],
+   "exclude": [{"places": ["uefa_nations_league_2028:stage:8:3"]}],
+   "order": "drawn",
+   "count": 1
+  },
+  {"from_year": 2029, "places": ["uefa_nations_league_2028:stage:0:2"]}
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "21/11", "year": -1, "weekday": null},
+     "match": {"date": "25/03", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 516, 7],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "01/06", "year": 0, "weekday": null},
+     "match": {"date": "09/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 10,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "wipe_bookings": true,
+     "match_days": [
+      {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 32},
+      {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 32},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "11/06", "year": 0, "weekday": "fri"},
+     "match": {"date": "13/06", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 32,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "11/06", "year": 0, "weekday": "fri"},
+     "match": {"date": "13/06", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 32,
+     "name": 140,
+     "bits": [0, 1, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

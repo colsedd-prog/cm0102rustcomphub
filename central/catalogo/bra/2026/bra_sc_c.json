@@ -1,0 +1,90 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_sc_c",
+ "label": "Campeonato Catarinense Série C",
+ "about": {
+  "pt": "Terceiro e último nível de Santa Catarina. Em 2026 foram só quatro clubes, em turno e returno, num total de seis rodadas. Os dois primeiros fazem a final, em ida e volta, com o segundo jogo na casa do 1º, e só o campeão sobe para a Série B. A igualdade vai aos pênaltis. Ninguém cai.",
+  "en": "The third and last level in Santa Catarina. In 2026 there were only four clubs, home and away, in six rounds. The first two play the final, over two legs, the second at the ground of the 1st, and only the champion goes up to Série B. A level tie goes to penalties. Nobody goes down.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Campeonato Catarinense Série C 2026 (FCF); acesso pelos arts. 11 a 14 do REC da Série B 2026",
+   "en": "Campeonato Catarinense Série C 2026 (FCF); promotion by arts. 11 to 14 of the REC of the 2026 Série B"
+  },
+  "not_as_real": [
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.", "en": "The championship pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Santa Catarina Série C",
+  "db_aliases": ["Campeonato Catarinense Série C", "Catarinense Série C"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Santa Catarina Série C", "short_name": "Santa Catarina Série C", "abbreviation": "SC3", "reputation": 3},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_sc_b"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 10, "stages": 1, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_sc_b",
+  "league_below": null
+ },
+ "table": {"division": "bra_sc_c", "clubs": 4, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "20/09", "end": "08/11"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "title",
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": ["table:2", "table:1"],
+   "rounds": [
+    {
+     "draw": {"date": "26/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

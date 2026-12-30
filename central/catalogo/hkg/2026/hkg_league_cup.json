@@ -1,0 +1,81 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hkg_league_cup",
+ "engine": "data",
+ "identity": {"db": "Hong Kong Senior Challenge Shield", "db_aliases": ["Hong Kong Senior Shield"], "nation": "hkg"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "O Senior Shield, a copa local mais antiga, ocupa a vaga de copa da liga: mesmo formato da FA Cup, 11 clubes da Premier League, três jogos na primeira fase, quartas, semis e final, jogo único, antes da FA Cup.",
+  "en": "The Senior Shield, the oldest local cup, is the league-cup slot: same shape as the FA Cup, 11 Premier League clubs, three first-round ties, quarter-finals, semi-finals and final, single matches, played before the FA Cup.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": []
+ },
+ "new_competition": {"name": "Hong Kong Senior Shield", "short_name": "Hong Kong Senior Shield", "abbreviation": "HKS", "reputation": 2},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 11, "prize_fund": 5000},
+ "dates": {"start": "19/09", "end": "06/02"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "13/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [6, 3, 6, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "12/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 5, 6],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "23/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "31/01", "year": 1, "weekday": "sun"},
+     "match": {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "hkg_first", "order": "last_season", "count": 5, "round": 2, "class": 2}, {"from": "hkg_first", "round": 1, "class": 2}]
+}

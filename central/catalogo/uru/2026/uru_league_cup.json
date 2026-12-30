@@ -1,0 +1,97 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uru_league_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Uruguayan League Cup", "db_aliases": ["Copa de la Liga AUF"], "nation": "uru", "roles": ["nation.league_cup"]},
+ "new_competition": {"name": "Uruguayan League Cup", "short_name": "Copa de la Liga", "abbreviation": "ULC", "reputation": 5},
+ "about": {
+  "pt": "Torneio de verão criado em 2026: os 16 clubes da primeira divisão jogam um mata-mata de jogo único em janeiro, antes da temporada. Os dois mais fortes só podem se encontrar na final. Empate vai aos pênaltis. O título não dá vaga em nada.",
+  "en": "A summer tournament created in 2026: the 16 clubs of the first level play a knockout of single matches in January, before the season. The two strongest can only meet in the final. A draw goes to penalties. The title gives no place in anything.",
+  "model": "cup_single",
+  "regulation": "Copa de la Liga AUF 2026.",
+  "prize_real": {"pt": "Campeão: 100 mil dólares, para obras (2026).", "en": "Champion: 100,000 dollars, for building works (2026)."},
+  "not_as_real": [
+   {
+    "pt": "Os dois separados são os de maior reputação; no regulamento, Nacional e Peñarol.",
+    "en": "The two kept apart are those with the highest reputation; in the regulations, Nacional and Peñarol."
+   },
+   {
+    "pt": "Os mandos e a regra do empate não foram encontrados: o mando é do sorteio, e o empate vai aos pênaltis.",
+    "en": "Home advantage and the tie rule were not found: home advantage is decided by the draw, and a tie goes to penalties."
+   },
+   {
+    "pt": "Foi um torneio amistoso, com até 11 trocas por jogo; aqui conta como oficial, com cinco.",
+    "en": "It was a friendly tournament, with up to 11 substitutions per match; here it counts as official, with five."
+   },
+   {
+    "pt": "Se a final reunisse os clubes da Supercopa, um jogo decidiria as duas taças: aqui são sempre dois.",
+    "en": "If the final brought together the Super Cup clubs, one match would decide both trophies: here there are always two."
+   },
+   {
+    "pt": "Em 2027 o nome passa ao torneio que toma o lugar do Intermedio.",
+    "en": "In 2027 the name passes to the tournament that takes the place of the Intermedio."
+   }
+  ]
+ },
+ "class": {"type": "cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 8},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 16, "prize_fund": 40000},
+ "dates": {"start": "14/01", "end": "29/01"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "10/01", "year": 0, "weekday": "sat"},
+     "match": {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1025, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/01", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1025, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "19/01", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/01", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1025, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/01", "year": 0, "weekday": "sun"},
+     "match": {"date": "29/01", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "uru_premier", "order": "reputation", "count": 2, "class": 1}, {"from": "uru_premier"}]
+}

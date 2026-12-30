@@ -1,0 +1,112 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "arg_cup",
+ "engine": "data",
+ "about": {
+  "pt": "Na fase final da edição de 2014/15 são 64 clubes: os da primeira divisão e da B Nacional do ano anterior, e os que passaram pelas eliminatórias das divisões de baixo. Todas as fases são em jogo único, e o empate vai aos pênaltis. A final foi em 4 de novembro. O campeão joga a Supercopa Argentina.",
+  "en": "The final stage of the edition of 2014/15 has 64 clubs: the ones of the first division and of the B Nacional of the year before, and the ones who came through the qualifying rounds of the lower divisions. Every round is one match, and a draw goes to penalties. The final was on 4 November. The winner plays the Supercopa Argentina.",
+  "model": "cup_single",
+  "regulation": "Copa Argentina 2014/15",
+  "not_as_real": [
+   {
+    "pt": "As eliminatórias das divisões de baixo não são jogadas: os lugares delas são dos clubes de maior reputação.",
+    "en": "The knockouts of the lower divisions are not played: their places go to the clubs with the highest reputation."
+   },
+   {"pt": "Fora a final, as datas são estimadas.", "en": "Apart from the final, the dates are estimated."},
+   {
+    "pt": "O sorteio é livre em cada fase, e os campos são neutros: as regras de 2015 para isso não foram achadas.",
+    "en": "The draw is open at each stage, and the grounds are neutral: the 2015 rules for this were not found."
+   },
+   {"pt": "O número de reservas no banco não foi conferido: aqui são 7.", "en": "The number of substitutes on the bench was not checked: here it is 7."},
+   {"pt": "O dinheiro é estimado pelo de copas do mesmo tamanho no jogo.", "en": "The money is estimated from that of cups of the same size in the game."}
+  ]
+ },
+ "identity": {"db": "Copa Argentina", "db_aliases": ["Argentine Cup"], "nation": "arg", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 3, "importance": 20},
+ "rules": {"match_category": 4, "club_type": 1, "bench": 7, "subs": 3},
+ "table": {"clubs": 64, "prize_fund": 600000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/03", "year": 0, "weekday": "fri"},
+     "match": {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/05", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 40,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "arg_prm", "last_season": true},
+  {"from": "arg_second", "last_season": true},
+  {"from": {"nation": "arg", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "fill_to": 64}
+ ],
+ "new_competition": {"name": "Copa Argentina", "short_name": "Copa Argentina", "abbreviation": "CAR", "reputation": 13}
+}

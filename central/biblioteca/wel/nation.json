@@ -1,0 +1,236 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "wel",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Wales",
+  "key": "KEY_NATION_WALES",
+  "key_text": "WALES",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "wel_first",
+  "main_cup": "wel_cup",
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "wel_first"
+  },
+  {
+   "id": "wel_cup"
+  },
+  {
+   "id": "wel_lge_cup"
+  },
+  {
+   "id": "wel_prm_cup"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 4
+ },
+ "season": {
+  "start": "19/08",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "06/05",
+  "end_weekday": "sat",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "19/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "06/05",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 26,
+  "windows": [
+   {
+    "open": "07/05",
+    "open_moves_to": "mon",
+    "close": "20/03",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": "db_region_uk_and_ireland",
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 30,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": [
+   "eng",
+   "sco",
+   "wel",
+   "nir",
+   "ire"
+  ],
+  "naturalisation": {
+   "years": 5,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 5,
+  "subs_used": 3,
+  "subs_source": "wel_first"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "wales",
+   "rule_set": 40,
+   "scale": 8,
+   "slot": "league",
+   "rules": {
+    "league": 40,
+    "cup": 255,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 5,
+     "every": 5,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ef34",
+    "constructor": "0x7e43c0",
+    "source": "ruling_body/rb_wales.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "partner_calendar": "eng"
+ },
+ "key_row": 34,
+ "exe": {
+  "key": "0x9cf510",
+  "create": "0x8383b0",
+  "create_fn": "create_welsh_comps",
+  "create_spec": "WELSH_COMPS",
+  "setup_row": "0x384c",
+  "transfer_rules": "0x90f080",
+  "transfer_rules_slot": 26
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "01/02",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "comp_wales",
+   "label": "Welsh league rules",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "02/05",
+       "open_moves_to": "mon",
+       "close": "20/03",
+       "close_moves_to": null
+      }
+     ]
+    },
+    "squad": {
+     "non_eu_named": 3
+    }
+   },
+   "note": "also: no Welsh Premier Cup (competition side)"
+  }
+ ],
+ "status": "complete"
+}

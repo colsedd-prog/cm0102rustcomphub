@@ -1,0 +1,577 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_euro_qualifying",
+ "source": "3.9.68",
+ "identity": {
+  "db": "European Championship Qualifying",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": [
+   "international_tournament"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "entrants": "continent_minus_hosts",
+   "draw": "seeded_pots_by_reputation",
+   "runners_up": "best_runners_up"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 258,
+  "discipline": 0,
+  "importance": 15,
+  "stages": 10,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "club_type": 4,
+  "bench": 7,
+  "subs": 3,
+  "bits": 36
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 4
+  },
+  "setup": "create_other_int_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    7
+   ],
+   "count": 9,
+   "size": "5 or 6",
+   "first_in_table": true,
+   "qualify": 1,
+   "draw": "seeded_pots_by_reputation",
+   "rounds": [
+    {
+     "tv": [],
+     "date": "02/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "06/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "11/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "24/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "28/03",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "06/06",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "02/09",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "06/09",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/10",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "type": "playoff",
+   "name": "playoff",
+   "stage": 9,
+   "teams": "6 or 8",
+   "rounds": [
+    {
+     "draw": {
+      "date": "11/10",
+      "year": 1,
+      "weekday": "wed"
+     },
+     "match": {
+      "date": "11/11",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 160,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": null,
+     "pairing": [
+      0,
+      2,
+      4
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "when": "group_format_1",
+     "teams": [
+      6,
+      3,
+      6,
+      0
+     ]
+    },
+    {
+     "when": "group_format_2",
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continent": "Europe",
+   "count": 51,
+   "minus": "hosts",
+   "source": "motor/comp/intercomp/euro_champ_qual.rs 0x57ce10"
+  }
+ ],
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 4,
+    "first": 1998
+   }
+  },
+  "dates": {
+   "setup": "10/03"
+  },
+  "rules": {
+   "points_win": 3,
+   "points_draw": 1,
+   "legs": 2,
+   "match_category": 10,
+   "bits": 36,
+   "tiebreaks": [
+    "goal_difference",
+    "goals_for",
+    "head_to_head",
+    "away_goals"
+   ],
+   "promotion": {
+    "direct": 1,
+    "playoff_up": 1,
+    "playoff_down": 0,
+    "relegated": 0
+   }
+  },
+  "entrants": [
+   {
+    "from": {
+     "confederation": "uefa"
+    },
+    "order": "reputation",
+    "exclude": [
+     {
+      "hosts": {
+       "of": "uefa_euro",
+       "years": 2
+      }
+     }
+    ]
+   }
+  ],
+  "deal": [
+   {
+    "shuffle_each": 10
+   },
+   {
+    "pots": 10
+   }
+  ],
+  "stages": [
+   {
+    "type": "groups",
+    "name": "groups",
+    "stage": [
+     -1,
+     8
+    ],
+    "count": 10,
+    "size": [
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "legs": 2,
+    "best_against": 4,
+    "label_base": 1001,
+    "qualify": 1,
+    "rounds": [
+     {
+      "tv": [],
+      "date": "02/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "06/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "11/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "24/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "28/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "06/06",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "02/09",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "06/09",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/10",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "type": "knockout",
+    "name": "playoff",
+    "stage": 9,
+    "decides": "promotion",
+    "sides": [
+     "table:2",
+     "stage:0:2",
+     "stage:1:2",
+     "stage:2:2",
+     "stage:3:2",
+     "stage:4:2",
+     "stage:5:2",
+     "stage:6:2",
+     "stage:7:2",
+     "stage:8:2"
+    ],
+    "rounds": [
+     {
+      "draw": {
+       "date": "11/10",
+       "year": 1,
+       "weekday": "wed"
+      },
+      "match": {
+       "date": "11/11",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon"
+      },
+      "home": 0,
+      "name": 160,
+      "bits": [
+       0,
+       0,
+       3
+      ],
+      "match_category": 10,
+      "teams": [
+       10,
+       5,
+       10,
+       0
+      ],
+      "pairing": [
+       0,
+       2,
+       4
+      ],
+      "prizes": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "first_round": "draw",
+    "variants": [
+     {
+      "when": "two_or_more_exempt",
+      "sides": [
+       "best:2:1",
+       "best:2:2",
+       "best:2:3",
+       "best:2:4",
+       "best:2:5",
+       "best:2:6",
+       "best:2:7",
+       "best:2:8"
+      ],
+      "rounds": [
+       {
+        "draw": {
+         "date": "11/10",
+         "year": 1,
+         "weekday": "wed"
+        },
+        "match": {
+         "date": "11/11",
+         "year": 1,
+         "weekday": "sat",
+         "slot": "afternoon"
+        },
+        "home": 0,
+        "name": 160,
+        "bits": [
+         0,
+         0,
+         3
+        ],
+        "match_category": 10,
+        "teams": [
+         8,
+         4,
+         8,
+         0
+        ],
+        "pairing": [
+         0,
+         2,
+         4
+        ],
+        "prizes": [
+         0,
+         0,
+         0
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf784",
+  "key": "KEY_CLUB_COMP_EUROPEAN_CHAMPIONSHIP_QUALIFYING",
+  "class": "EuroChampQual",
+  "constructor": "0x57ce10",
+  "source_file": "motor/comp/intercomp/euro_champ_qual.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "draw_groups": "0x57dab0",
+   "EuroChampQual": "0x57ce10",
+   "collect_entrants": "0x57f600",
+   "set_predicted_positions": "0x5806d0",
+   "create_schedule": "0x57d190",
+   "create_group_stage": "0x57ed10",
+   "update_for_date": "0x57fd60",
+   "load_extra_data": "0x580130",
+   "save_extra_data": "0x580410",
+   "create_runners_up_stage": "0x57f920",
+   "update_runners_up_table": "0x57fa10",
+   "create_groups_and_results": "0x580bd0",
+   "add_historic_fixture": "0x582ef0",
+   "~EuroChampQual": "0x57d0a0",
+   "scalar_deleting_destructor": "0x57d080",
+   "write_progress_text": "0x57e9d0",
+   "add_result": "0x57ffd0",
+   "update_positions_and_status": "0x580010",
+   "set_club_progress": "0x580980",
+   "advance_stage": "0x57ec60",
+   "create_playoff_stage": "0x57ef50",
+   "mark_qualified_teams": "0x580040",
+   "update_staff_records_for_status": "0x57d5b0",
+   "build_fate_news_text": "0x57d700",
+   "get_qualification_status_change": "0x580b80",
+   "start_new_season": "0x57eb20",
+   "skip_season_reset": "0x57eb10",
+   "get_finals_comp": "0x57d060"
+  },
+  "sources": [
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "comp_san_marino_euro",
+   "label": "San Marino in Euro quals (NickPatcher)",
+   "patch": {
+    "rules": {
+     "bench": 9
+    }
+   }
+  },
+  {
+   "name": "euro_champ_qual_entrants",
+   "label": "comp_san_marino_euro (every European nation of the database)",
+   "rule": "entrants",
+   "patch": null
+  },
+  {
+   "name": "euro_champ_qual_rules",
+   "label": "comp_san_marino_euro (9 on the bench), pack_* (9 and 5)",
+   "rule": "rules",
+   "patch": null
+  },
+  {
+   "name": "euro_champ_qual_playoff",
+   "label": "saturn_v8, comp_san_marino_euro",
+   "rule": "playoff",
+   "patch": null
+  }
+ ],
+ "status": [
+  "rules: the group rule fields (euro_champ_qual.rs set_up_rules) as a vector",
+  "variants: the 1998 draw and the 2000 campaign",
+  "presets: the patch values of euro_champ_qual_entrants, euro_champ_qual_rules, euro_champ_qual_playoff"
+ ]
+}

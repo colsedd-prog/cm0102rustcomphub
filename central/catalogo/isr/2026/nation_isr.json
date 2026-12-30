@@ -1,0 +1,58 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "isr",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Israel", "continent": "europe"},
+ "about": {
+  "pt": "Temporada de agosto a maio. Três divisões, de 14, 16 e 32 clubes. Também estão aqui: Copa de Israel, Copa da Liga Israelense e Supercopa de Israel.",
+  "en": "The season goes from August to May. Three divisions, of 14, 16 and 32 clubs. Also here: Israel State Cup, Israel Toto Cup and Israel Super Cup.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As janelas de transferências são as usuais da confederação: as do país não foram procuradas.",
+    "en": "The transfer windows are the usual ones of the confederation: those of the country were not looked up."
+   },
+   {
+    "pt": "Os cartões são como na Croácia do jogo original, o país mais parecido na temporada.",
+    "en": "Cards are as in Croatia in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {
+    "pt": "As divisões pedem 62 clubes: numa base com menos clubes do país, as de baixo jogam com os que sobram, ou descansam.",
+    "en": "The divisions need 62 clubs: in a database with fewer clubs from the country, the lower ones play with the ones left over, or rest."
+   }
+  ]
+ },
+ "roles": {"top_league": "isr_first", "main_cup": "isr_cup", "league_cup": "isr_league_cup", "super_cup": "isr_super"},
+ "competitions": [{"id": "isr_first"}, {"id": "isr_second"}, {"id": "isr_third"}, {"id": "isr_cup"}, {"id": "isr_league_cup"}, {"id": "isr_super"}],
+ "season": {"start": "07/08", "start_weekday": null, "end": "01/06", "end_weekday": null, "end_day": "20/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null},
+   {"open": "18/01", "open_moves_to": null, "close": "15/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": 8,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ }
+}

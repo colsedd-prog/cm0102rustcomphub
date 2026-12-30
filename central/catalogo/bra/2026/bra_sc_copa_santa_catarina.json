@@ -1,0 +1,113 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_sc_copa_santa_catarina",
+ "label": "Copa Santa Catarina",
+ "about": {
+  "pt": "Copa do segundo semestre para os clubes de Santa Catarina. Em 2026 nove clubes jogaram uma vez entre si, numa tabela só, com uma folga por rodada. Os quatro primeiros vão às semifinais. Semifinais e final são em ida e volta, com o segundo jogo na casa do mais bem colocado e pênaltis na igualdade. O campeão e o vice dividem uma vaga na Copa do Brasil e uma na Série D.",
+  "en": "A cup of the second half of the year for the clubs of Santa Catarina. In 2026 nine clubs met once, in one table, with one club resting in each round. The first four go to the semi-finals. Semi-finals and final have two legs, the second at the ground of the better placed, with penalties when level. The winner and the runner-up share a place in the Copa do Brasil and one in Série D.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "REC Copa Santa Catarina 2026 (FCF), arts. 2 a 27", "en": "REC Copa Santa Catarina 2026 (FCF), arts. 2 to 27"},
+  "not_as_real": [
+   {
+    "pt": "Quem quer se inscreve; aqui entram os nove de maior reputação das duas primeiras divisões do estado, fora das Séries A e B.",
+    "en": "Any club that wants to can enter; here the nine clubs of highest reputation in the state's top two divisions take part, outside Séries A and B."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o campeonato do estado paga no jogo.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the state championship pays in the game."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Santa Catarina", "db_aliases": ["Copa Santa Catarina de Futebol", "Brazilian Copa Santa Catarina"], "nation": "bra", "roles": []},
+ "new_competition": {"name": "Copa Santa Catarina", "short_name": "Copa Santa Catarina", "abbreviation": "CSC", "reputation": 6},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "needs": ["bra_sc_b"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 2},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 9, "prize_fund": 0},
+ "dates": {"start": "29/08", "end": "29/11"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "entrants": [
+  {
+   "from": {"nation": "bra", "divisions": {"not": ["bra_nat_first", "bra_nat_second"]}},
+   "section": ["bra_reg_santa", "bra_sc_b"],
+   "order": "reputation",
+   "count": 9
+  },
+  {"from": {"nation": "bra"}, "section": ["bra_reg_santa", "bra_sc_b"], "order": "reputation", "fill_to": 9}
+ ],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 9,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 4,
+   "bits": 40,
+   "label": 1074,
+   "rounds": [
+    {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 13000, 5000]
+    }
+   ]
+  }
+ ]
+}

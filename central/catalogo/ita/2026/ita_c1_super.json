@@ -1,0 +1,62 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_c1_super",
+ "label": "Supercopa da Série C",
+ "engine": "data",
+ "source": "2026/27",
+ "about": {
+  "pt": "Um triangular em maio entre os vencedores dos três grupos da Série C, logo depois do fim da fase de grupos. Cada clube joga uma vez contra os outros dois, um jogo em casa e um fora, em três sábados: em cada um há um jogo, e o terceiro clube folga. Ganha quem faz mais pontos; no empate valem o saldo, os gols marcados, os gols fora de casa e o sorteio.",
+  "en": "Three clubs, the winners of the three groups of the Serie C, meet in May, right after the end of the groups. Each one plays the other two once, one match at home and one away, on three Saturdays: on each there is one match and the third club rests. The one with most points wins; when level, goal difference, goals scored, away goals and a draw of lots count.",
+  "model": "round_robin",
+  "regulation": {"pt": "Edição de 2026/27", "en": "2026/27 edition"},
+  "not_as_real": [
+   {
+    "pt": "A ordem dos três jogos é a do calendário. No regulamento, na segunda rodada folga quem venceu a primeira ou, se houve empate, quem jogou fora.",
+    "en": "The order of the three matches is that of the calendar. In the regulation, in the second round the side that won the first rests or, if it was a draw, the one that played away."
+   },
+   {
+    "pt": "As datas de 2027 ainda não foram publicadas. Aqui o triangular começa uma semana mais tarde do que em 2026, para que os grupos já tenham acabado em qualquer ano.",
+    "en": "The 2027 dates have not been published yet. Here the triangular starts a week later than in 2026, so that the groups have already finished in any year."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; na Itália são mais.",
+    "en": "The bench has 9 substitutes, the maximum the game accepts; in Italy there are more."
+   }
+  ]
+ },
+ "identity": {"db": "italian c1 super cup", "nation": "ita", "roles": []},
+ "optional": true,
+ "class": {"type": "group_cup", "modes": {}},
+ "constructor": {"year": "game", "discipline": 17, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 3, "prize_fund": 0},
+ "dates": {"setup": "02/05", "start": "08/05", "end": "22/05", "year": 1},
+ "generator": {"weekdays": ["sat"], "midweek": [], "slot": "afternoon"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 3,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "lots"],
+   "qualify": 1,
+   "match_category": 6,
+   "rounds": [
+    {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ita_ser_c1a", "places": ["ita_ser_c1a:1", "ita_ser_c1a:stage:0:1", "ita_ser_c1a:stage:1:1"], "order": "position", "count": 3},
+  {"from": "ita_ser_c1a", "order": "position", "fill_to": 3}
+ ],
+ "notes": null,
+ "variants": []
+}

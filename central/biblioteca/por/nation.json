@@ -1,0 +1,262 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "por",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Portugal",
+  "key": "KEY_NATION_PORTUGAL",
+  "key_text": "PORTUGAL",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "por_prm",
+  "main_cup": "por_cup",
+  "league_cup": null,
+  "super_cup": "por_super"
+ },
+ "competitions": [
+  {
+   "id": "por_prm"
+  },
+  {
+   "id": "por_second"
+  },
+  {
+   "id": "por_second_b",
+   "extra_division": true
+  },
+  {
+   "id": "por_cup"
+  },
+  {
+   "id": "por_super"
+  }
+ ],
+ "competition_count": {
+  "mode": "extra_division",
+  "without": 4,
+  "with": 5,
+  "guard": "nation_flag"
+ },
+ "season": {
+  "start": "25/08",
+  "start_weekday": "sun",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "08/06",
+  "end_weekday": "sun",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "25/08",
+   "start_next_year": false,
+   "start_weekday": "sun",
+   "end": "08/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 19,
+  "windows": [
+   {
+    "open": "01/06",
+    "open_moves_to": null,
+    "close": "01/09",
+    "close_moves_to": null
+   },
+   {
+    "open": "15/12",
+    "open_moves_to": null,
+    "close": "15/01",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "always"
+  },
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 30,
+  "foreigners_named": null,
+  "non_eu_named": {
+   "por_second_b": 3,
+   "default": 4
+  },
+  "non_eu_squad_by_division": {
+   "por_prm": 6,
+   "por_second": 5,
+   "default": 4
+  },
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": true,
+  "b_team_joint_squad": 48,
+  "reserve_squads": false,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": 2,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "naturalisation_by_contract": {
+   "weeks_at_club": 100,
+   "brazilians": "always",
+   "others": "1_in_3",
+   "non_eu_contract_before": "01/01/1998"
+  },
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "por_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "portugal",
+   "rule_set": 23,
+   "scale": 8,
+   "slot": "league",
+   "rules": {
+    "league": 23,
+    "cup": 255,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 5,
+     "every": 5,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": {
+     "in": {
+      "por_second_b": {
+       "from": 2,
+       "every": 3
+      }
+     }
+    }
+   },
+   "exe": {
+    "vtable": "0x96edb4",
+    "constructor": "0x7e1a60",
+    "source": "ruling_body/rb_portugal.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true
+ },
+ "key_row": 26,
+ "exe": {
+  "key": "0x9cf434",
+  "create": "0x8366e0",
+  "create_fn": "create_portuguese_comps",
+  "create_spec": "PORTUGUESE_COMPS",
+  "setup_row": "0x3612",
+  "transfer_rules": "0x7d3d80",
+  "transfer_rules_slot": 19
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "01/02",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "24/06",
+     "end": "08/06"
+    }
+   }
+  },
+  {
+   "name": "foreign_portugal",
+   "label": "No Portugal limits",
+   "patch": {
+    "squad": {
+     "non_eu_named": null,
+     "non_eu_squad_by_division": null
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

@@ -1,0 +1,107 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "den",
+ "label": "Dinamarca",
+ "about": {
+  "pt": "As regras do futebol dinamarquês em 2026/27. A temporada vai do fim de julho ao começo de junho, com uma pausa de dezembro a fevereiro. São quatro divisões nacionais e uma copa; não há supercopa nem copa da liga. Os clubes contratam do meio de junho ao começo de setembro e em janeiro.",
+  "en": "The rules of Danish football in 2026/27. The season runs from the end of July to the beginning of June, with a break from December to February. There are four national divisions and one cup; there is no super cup and no league cup. Clubs sign players from the middle of June to the beginning of September and in January.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Nenhum limite de estrangeiros foi achado para hoje: aqui não há nenhum. O jogo também não tem a cota de jogadores formados no país.",
+    "en": "No limit on foreign players was found for today: here there is none. The game also does not have the quota of home-grown players."
+   },
+   {
+    "pt": "Os cartões e as suspensões são os do jogo original: a regra de hoje não foi achada.",
+    "en": "The cards and suspensions are those of the original game: today's rule was not found."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "identity": {"db": "Denmark", "continent": "europe"},
+ "roles": {"top_league": "den_prm", "main_cup": "den_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "den_prm"}, {"id": "den_first"}, {"id": "den_second"}, {"id": "den_third"}, {"id": "den_cup"}],
+ "menu": [
+  {"comp": "den_prm", "label": "Superliga"},
+  {"comp": "den_first", "label": "1. division"},
+  {"comp": "den_second", "label": "2. division"},
+  {"comp": "den_third", "label": "3. division"},
+  "-",
+  {"comp": "den_cup", "label": "DBU Pokalen"}
+ ],
+ "season": {
+  "start": "24/07",
+  "start_weekday": "fri",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "05/06",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "24/07",
+   "start_next_year": false,
+   "start_weekday": "fri",
+   "end": "05/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "15/06", "close": "02/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "02/01", "close": "02/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "naturalisation": {"years": 9, "eu_too": false, "country_of": "club", "by_origin": [{"nations": ["nordic"], "years": 2}]}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "denmark",
+   "rule_set": 8,
+   "scale": 1,
+   "slot": "league",
+   "rules": {"league": 8, "cup": 255, "continental": 1},
+   "mode": "points",
+   "params": {
+    "booking_points": {"by_offence": [{"from": 0, "value": 3}, {"from": 4, "value": 4}, {"from": 7, "value": 6}]},
+    "when": "crossed",
+    "bans": [{"at": 15, "matches": 1}],
+    "then": {"from": 30, "every": 14, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 0, "offence_ban": {"starts": {"day_of_month": 24}}, "points": {"by_bookings": [24, 24, 9, 24]}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "variants": []
+}

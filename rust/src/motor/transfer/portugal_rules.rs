@@ -1,0 +1,220 @@
+use super::*;
+
+/// the Portugal rule (19): two windows, from 1 June to 1 September; from 15 December to 15 January
+/// Original: `PORTUGAL_RULES::init_transfer_windows` (0x7d3df0, portugal_rules.cpp, thiscall, ret 0).
+pub(crate) unsafe extern "thiscall" fn portugal_rules_init_transfer_windows(this: u32) {
+    covered!("cqn_1 portugal");
+    set_transfer_windows(this, 2, &PORTUGAL_TRANSFER_WINDOWS, 0xa78844, 0x4f);
+}
+
+/// Builds Portugal's transfer rules: two windows, the base limits.
+///
+/// `PORTUGAL_RULES::PORTUGAL_RULES(a1..a5)`, once, when the transfer manager builds its rules. The base with the five
+/// arguments, the vtable 0x96e9c0 and the two windows (`portugal_rules_init_transfer_windows`). Returns the object.
+/// Original: `PORTUGAL_RULES::PORTUGAL_RULES` (0x7d3d80, portugal_rules.cpp, thiscall, ret 0x14).
+pub(crate) unsafe extern "thiscall" fn construct_portugal_rules(this: u32, a1: u32, a2: u32, a3: u32, a4: u32, a5: u32) -> u32 {
+    covered!("sx21_8 portugal rules");
+    construct_country_rules(this, [a1, a2, a3, a4, a5], 0x96e9c0, portugal_rules_init_transfer_windows); // sx21_8: the Portugal vtable
+    this
+}
+
+/// Comparer for `construct_portugal_rules` (`compare_transfer_rules_ctor`).
+pub(crate) unsafe extern "thiscall" fn compare_construct_portugal_rules(this: u32, a1: u32, a2: u32, a3: u32, a4: u32, a5: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32) -> u32>(IDX_CONSTRUCT_PORTUGAL_RULES as u32);
+    let mut r = 0u32;
+    compare_transfer_rules_ctor("construct_portugal_rules", this, || r = o(this, a1, a2, a3, a4, a5), |s| {
+        construct_portugal_rules(s, a1, a2, a3, a4, a5);
+    });
+    r
+}
+
+/// Portugal's squad limits of a match: the non-EU players (byte +3): three in the Second Division B, four elsewhere.
+///
+/// `PORTUGAL_RULES::fill_squad_restrictions(fixture, out)`: the 42-byte record at 0xff and byte +3 [inference: a non-EU
+/// limit] 3 when the id of the fixture's `competition()` is `KEY_CLUB_COMP_PORTUGUESE_SECOND_DIVISION_B`, else 4 (also
+/// without a fixture).
+/// Original: `PORTUGAL_RULES::fill_squad_restrictions` (0x7d43c0, portugal_rules.cpp, thiscall, ret 8).
+pub(crate) unsafe extern "thiscall" fn portugal_rules_fill_squad_restrictions(_this: u32, fixture: u32, out: u32) {
+    covered!("sx21_16 portugal squad limits");
+    let lower = fixture != 0 && read_u32(Fixture(fixture).competition().addr()) == read_u32(KEY_CLUB_COMP_PORTUGUESE_SECOND_DIVISION_B);
+    // option foreign_portugal (Portugal_No_Restrictions): the limit goes into byte +1, which no limit reads
+    let at = if option_on!("foreign_portugal") {
+        fixed!("option foreign_portugal", "Portuguese match without the non-EU limit");
+        1
+    } else {
+        3
+    };
+    fill_squad_restrictions_with(out, &[(at, if lower { 3 } else { 4 })]); // sx21_16: three in the Second Division B
+}
+
+/// Comparer for `portugal_rules_fill_squad_restrictions`.
+pub(crate) unsafe extern "thiscall" fn compare_portugal_rules_fill_squad_restrictions(this: u32, fixture: u32, out: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_PORTUGAL_RULES_FILL_SQUAD_RESTRICTIONS as u32);
+    compare_squad_restrictions("portugal_rules_fill_squad_restrictions", o, portugal_rules_fill_squad_restrictions, this, fixture, out);
+}
+
+/// Whether a club may sign a player under the Portuguese rules: outside the windows no (9); a non-EU foreigner that
+/// would take the squad past the division's non-EU limit no (0x15); otherwise the base rules.
+///
+/// `PORTUGAL_RULES::can_sign_player(club, player, seller, date, reason)`, the vtable slot
+/// `transfer_rules_vtable::CAN_SIGN_PLAYER` of Portugal. No window open on `date` (`exe::transfer_rules_find_open_window`):
+/// reason 9. A player who is a non-EU foreigner for the club's `nation()` (`portugal_non_eu`): counting him and the
+/// squad's non-EU foreigners (from 1), above the limit (`portugal_non_eu_limit`): reason 0x15. Otherwise the base
+/// answer (`transfer_rules_can_sign_player`).
+/// Original: `PORTUGAL_RULES::can_sign_player` (0x7d3ef0, portugal_rules.cpp, thiscall, ret 0x14).
+pub(crate) unsafe extern "thiscall" fn portugal_rules_can_sign_player(this: u32, club: u32, player: u32, seller: u32, date: u32, reason: *mut u16) -> u32 {
+    let mut window = 0u32;
+    if exe::transfer_rules_find_open_window(this, date, &mut window as *mut u32 as u32 as u32) == 0 {
+        if !reason.is_null() {
+            *reason = 9;
+        }
+        return 0;
+    }
+    let c = Club(club);
+    let limit = portugal_non_eu_limit(c);
+    if player != 0 && portugal_non_eu(player, c.nation().addr()) && portugal_squad_passes(c, 1, limit, |p| portugal_non_eu(p, c.nation().addr())) {
+        covered!("sx21_28 portugal non-EU signing refused");
+        if !reason.is_null() {
+            *reason = 0x15; // sx21_28: over the non-EU limit
+        }
+        return 0;
+    }
+    transfer_rules_can_sign_player(this, club, player, seller as u32, date, reason)
+}
+
+/// Comparer for `portugal_rules_can_sign_player` (`compare_rule_check`).
+pub(crate) unsafe extern "thiscall" fn compare_portugal_rules_can_sign_player(this: u32, club: u32, player: u32, seller: u32, date: u32, reason: *mut u16) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, *mut u16) -> u32>(IDX_PORTUGAL_RULES_CAN_SIGN_PLAYER as u32);
+    compare_rule_check("portugal_rules_can_sign_player", reason, || o(this, club, player, seller, date, reason), || portugal_rules_can_sign_player(this, club, player, seller, date, reason), || format!("rules {:#x}, club {:#x}, player {:#x}, seller {:#x}", this, club, player, seller))
+}
+
+/// Whether a club may take part in an offer under the Portuguese rules: outside the windows no (9); a move that would
+/// pass the non-EU limit no (0x15); otherwise the base rules.
+///
+/// `PORTUGAL_RULES::can_make_offer(offer, club, date, reason)`, the vtable slot `transfer_rules_vtable::CAN_MAKE_OFFER` of
+/// Portugal. The target (`staff_at(offer.target_staff_id())`), his club (the club of his contract, kept in
+/// `G_CONTRACT_LOOKUP_RESULT`), the buyer (`club_at(offer.buyer_club_id())`) and the exchange players that are non-EU
+/// foreigners for the club's `nation()` (counted always, walked with `exe::llist_get_next` from the head). The buyer:
+/// no window open: reason 9; a non-EU target: 1 less the exchange count, when positive, counted with the buyer's non-EU
+/// squad players against the buyer's limit (`portugal_non_eu_limit`): above it, reason 0x15. The seller without exchange
+/// players: the base answer. The seller with them: no window open: reason 9; the exchange count, less one when the
+/// target is a non-EU foreigner for his club's nation, when positive, counted against the seller's limit with one more
+/// for each non-EU foreigner of the target's club squad: above it, reason 0x15. Otherwise the base answer
+/// (`transfer_rules_can_make_offer`).
+/// Repaired: for the seller, the original's squad loop (0x7d42ec) tests the target instead of each squad player, and the
+/// limit is the buyer's division's.
+/// Original: `PORTUGAL_RULES::can_make_offer` (0x7d4040, portugal_rules.cpp, thiscall, ret 0x10).
+pub(crate) unsafe extern "thiscall" fn portugal_rules_can_make_offer(this: u32, offer: u32, club: u32, date: u32, reason: *mut u16) -> u32 {
+    let o = Offer(offer);
+    let target = staff_at(o.target_staff_id() as i32).addr();
+    let seller = game_club_of_contract(game_get_contract_and_store(target));
+    let buyer = club_at(o.buyer_club_id() as i32);
+    let list = o.exchange_players().addr();
+    let mut count: i8 = 0;
+    if list != 0 {
+        write_u32(list + llist::CURSOR, read_u32(list + llist::HEAD));
+        loop {
+            let d = exe::llist_get_next(list);
+            if d == 0 {
+                break;
+            }
+            if portugal_non_eu(staff_at(read_i32(d) as i32).addr(), Club(club).nation().addr()) {
+                count = count.wrapping_add(1);
+            }
+        }
+    }
+    let refuse = |code: u16| {
+        if !reason.is_null() {
+            *reason = code;
+        }
+        0
+    };
+    let mut window = 0u32;
+    if club == buyer.addr() {
+        if exe::transfer_rules_find_open_window(this, date, &mut window as *mut u32 as u32 as u32) == 0 {
+            return refuse(9);
+        }
+        if portugal_non_eu(target, Club(club).nation().addr()) {
+            let limit = portugal_offer_limit(buyer);
+            let start = 1i8.wrapping_sub(count);
+            if start > 0 && portugal_squad_passes(buyer, start, limit, |p| portugal_non_eu(p, Club(club).nation().addr())) {
+                covered!("sx21_28 portugal buyer over the non-EU limit");
+                return refuse(0x15); // sx21_28: the buyer over the non-EU limit
+            }
+        }
+    } else if list != 0 {
+        if exe::transfer_rules_find_open_window(this, date, &mut window as *mut u32 as u32 as u32) == 0 {
+            return refuse(9);
+        }
+        let mut start = count;
+        if portugal_non_eu(target, seller.nation().addr()) {
+            start = start.wrapping_sub(1);
+        }
+        if start > 0 {
+            let limit = portugal_offer_limit(seller);
+            if portugal_squad_passes(seller, start, limit, |p| portugal_non_eu(p, seller.nation().addr())) {
+                covered!("sx21_28 portugal seller over the non-EU limit");
+                return refuse(0x15);
+            }
+        }
+    }
+    transfer_rules_can_make_offer(this, offer, club, date, reason)
+}
+
+/// Comparer for `portugal_rules_can_make_offer` (`compare_rule_check`).
+pub(crate) unsafe extern "thiscall" fn compare_portugal_rules_can_make_offer(this: u32, offer: u32, club: u32, date: u32, reason: *mut u16) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, *mut u16) -> u32>(IDX_PORTUGAL_RULES_CAN_MAKE_OFFER as u32);
+    compare_rule_check("portugal_rules_can_make_offer", reason, || o(this, offer, club, date, reason), || portugal_rules_can_make_offer(this, offer, club, date, reason), || format!("rules {:#x}, offer {:#x}, club {:#x}", this, offer, club))
+}
+
+/// The Portuguese non-EU limit of a club by its division: 6 in the Premier Division
+/// (`KEY_CLUB_COMP_PORTUGUESE_PREMIER_DIVISION`), 5 in the Second Division (`KEY_CLUB_COMP_PORTUGUESE_SECOND_DIVISION`),
+/// 4 elsewhere or without a division.
+pub(crate) unsafe fn portugal_non_eu_limit(club: Club) -> i8 {
+    let d = club.division().addr();
+    portugal_hub_limit(club, if d != 0 && read_u32(d) == read_u32(KEY_CLUB_COMP_PORTUGUESE_PREMIER_DIVISION) {
+        6 // sx21_28: six in the Premier Division
+    } else if d != 0 && read_u32(d) == read_u32(KEY_CLUB_COMP_PORTUGUESE_SECOND_DIVISION) {
+        5
+    } else {
+        4
+    })
+}
+
+/// The non-EU limit of a club by the nation's file, over the code's.
+unsafe fn portugal_hub_limit(club: Club, code: u8) -> i8 {
+    central_transfers::club_limit(club, "squad.non_eu_squad_by_division", code).min(100) as i8 // no limit: more than a squad
+}
+
+/// The non-EU limit of `can_make_offer`: `portugal_non_eu_limit`, or 50 with option foreign_portugal
+/// (Portugal_No_Restrictions changes only the copy of the limit inside `PORTUGAL_RULES::can_make_offer`, not the one of
+/// `can_sign_player`).
+pub(crate) unsafe fn portugal_offer_limit(club: Club) -> i8 {
+    if option_on!("foreign_portugal") {
+        fixed!("option foreign_portugal", "Portuguese offer: non-EU limit 50");
+        return portugal_hub_limit(club, 50);
+    }
+    portugal_non_eu_limit(club)
+}
+
+/// Whether a person is a non-EU foreigner for a club of `nation` (`exe::database_is_staff_foreign(p, nation, 1)` and
+/// not `exe::database_is_staff_eu_national(p, 0)`).
+pub(crate) unsafe fn portugal_non_eu(p: u32, nation: u32) -> bool {
+    exe::database_is_staff_foreign(p, nation, 1) != 0 && !central_people::as_of_the_union(Staff(p), Nation(nation), exe::database_is_staff_eu_national(p, 0u32) != 0)
+}
+
+/// Counts a squad on top of `start` (the 50 slots of `club.squad()`, ids below `G_STAFF_COUNT`, those for whom
+/// `counted` holds): true as soon as the count passes `limit`.
+pub(crate) unsafe fn portugal_squad_passes(club: Club, start: i8, limit: i8, counted: impl Fn(u32) -> bool) -> bool {
+    let mut count = start;
+    for k in 0..50u32 {
+        let p = club.squad(k);
+        if p != 0 && read_i32(p) < read_i32(G_STAFF_COUNT) && counted(p) {
+            count = count.wrapping_add(1);
+            if count > limit {
+                return true;
+            }
+        }
+    }
+    false
+}

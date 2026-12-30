@@ -1,0 +1,149 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "per_league_cup",
+ "engine": "data",
+ "about": {
+  "pt": "Copa criada em 2026 para os 18 clubes da Liga 1 e 16 da Liga 2, sem filiais. São dez grupos regionais em turno único, quatro de quatro clubes e seis de três, todos com clubes das duas divisões. Passam os dois primeiros dos grupos de quatro, os líderes dos de três e os dois melhores segundos destes. Oitavas e quartas em jogo único, semifinais em ida e volta e final única em campo neutro. O empate vai aos pênaltis; só na final há prorrogação.",
+  "en": "A cup created in 2026 for the 18 clubs of the Liga 1 and 16 of the Liga 2, without second teams. There are ten regional groups that meet once, four of four clubs and six of three, all of them with clubs of both divisions. The first two of the groups of four go on, with the winners of the ones of three and the two best seconds of these. The round of 16 and the quarter-finals are one match, the semi-finals two legs, and the final one match on a neutral ground. A draw goes to penalties; only the final has extra time.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "Copa de la Liga de 2026 (Peru)", "en": "Copa de la Liga 2026 (Peru)"},
+  "not_as_real": [
+   {
+    "pt": "Da Liga 2 ficam fora os clubes mais ao norte: como os 16 são escolhidos não foi achado.",
+    "en": "From Liga 2 the northernmost clubs are left out: how the 16 are chosen was not found."
+   },
+   {"pt": "A chave é a de 2026: a regra dela não foi achada.", "en": "The bracket is that of 2026: its rule was not found."},
+   {
+    "pt": "Os pontos que o campeão e o vice ganham na Liga 1 seguinte (2 e 1) não entram.",
+    "en": "The points the champion and runner-up get in the following Liga 1 (2 and 1) do not count."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "O dinheiro é estimado pelo de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {"db": "Copa de la Liga del Perú", "db_aliases": ["Peruvian League Cup"], "nation": "per", "roles": ["nation.league_cup"]},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {"match_category": 4, "club_type": 1, "bench": "nation", "subs": "nation"},
+ "table": {"clubs": 34, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 8],
+   "count": 10,
+   "size": [4, 3, 3, 3, 4, 4, 3, 3, 3, 4],
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "goals_against", "head_to_head", "fewest_cards"],
+   "bits": 40,
+   "match_category": 4,
+   "label_base": 1056,
+   "qualify": 1,
+   "best_runners_up": 6,
+   "rounds": [
+    {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 9,
+   "phase": 1,
+   "label": 1020,
+   "sides": ["stage:0:2", "stage:1:2", "stage:2:2", "stage:5:2", "stage:6:2", "stage:7:2"],
+   "carry": "sum",
+   "bits": 8,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 2,
+   "label": 0,
+   "sides": [
+    "table:1", "stage:9:1", "stage:1:1", "stage:0:1", "stage:2:1", "table:2", "stage:7:1", "stage:8:2", "stage:8:1", "stage:9:2", "stage:3:1", "stage:5:1",
+    "stage:4:1", "stage:3:2", "stage:6:1", "stage:4:2"
+   ],
+   "first_round": "set_up",
+   "tree": true,
+   "prize_fund": 80000,
+   "rounds": [
+    {
+     "draw": {"date": "01/07", "year": 0, "weekday": "wed"},
+     "match": {"date": "10/07", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 512, 5],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "12/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "per_liga_1", "order": "latitude", "count": 2},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 2},
+  {"from": "per_liga_1", "order": "latitude", "count": 2},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 1},
+  {"from": "per_liga_1", "order": "latitude", "count": 1},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 2},
+  {"from": "per_liga_1", "order": "latitude", "count": 2},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 1},
+  {"from": "per_liga_1", "order": "latitude", "count": 2},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 2},
+  {"from": "per_liga_1", "order": "latitude", "count": 2},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 2},
+  {"from": "per_liga_1", "order": "latitude", "count": 2},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 1},
+  {"from": "per_liga_1", "order": "latitude", "count": 1},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 2},
+  {"from": "per_liga_1", "order": "latitude", "count": 2},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 1},
+  {"from": "per_liga_1", "order": "latitude", "count": 2},
+  {"from": "per_liga_2", "exclude": "b_teams", "order": "latitude", "count": 2}
+ ],
+ "new_competition": {"name": "Copa de la Liga del Perú", "short_name": "Copa de la Liga", "abbreviation": "CLP", "reputation": 8}
+}

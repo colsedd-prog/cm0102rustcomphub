@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hol_super",
+ "label": "Johan Cruijff Schaal",
+ "engine": "data",
+ "about": {
+  "pt": "Um jogo só, uma semana antes da liga: o campeão holandês, em casa, contra o vencedor da copa. Quando o mesmo clube ganhou os dois, o adversário é o vice da liga. O empate depois de 90 minutos vai direto para os pênaltis. Em 2026 o AZ, vencedor da copa, ganhou de 4 a 0 do PSV em Eindhoven.",
+  "en": "One match, a week before the league starts: the champion of the Netherlands, at home, against the winner of the cup. When one club won both, the other side is the runner-up of the league. A draw after 90 minutes goes straight to penalties. In 2026 AZ, the cup winners, won 4–0 away to PSV in Eindhoven.",
+  "model": "super_cup",
+  "regulation": "KNVB, 2026",
+  "not_as_real": [
+   {
+    "pt": "O que acontece no empate não foi achado: aqui vai direto para os pênaltis.",
+    "en": "What happens on a draw was not found: here it goes straight to penalties."
+   },
+   {"pt": "O prêmio não foi achado: aqui não há nenhum.", "en": "The prize money was not found: here there is none."},
+   {"pt": "O banco de verdade tem doze jogadores; o jogo guarda no máximo nove.", "en": "The real bench has twelve players; the game keeps at most nine."}
+  ]
+ },
+ "identity": {
+  "db": "Dutch Super Cup",
+  "db_aliases": ["Dutch Johan Cruyff Schaal", "Dutch Johan Cruijff Schaal"],
+  "nation": "hol",
+  "roles": ["nation.super_cup"]
+ },
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"discipline": 15, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "hol_prm", "winner": true, "class": 1},
+  {"from": "hol_cup", "winner": true, "class": 0},
+  {"if_same_club": {"from": "hol_prm", "runner_up": true, "class": 0}}
+ ],
+ "variants": [],
+ "presets": []
+}

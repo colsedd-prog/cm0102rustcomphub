@@ -1,0 +1,249 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_auto_cup",
+ "label": "EFL Trophy",
+ "about": {
+  "pt": "A copa da League One e da League Two: os 48 clubes delas e 16 equipes sub-21 da Premier League, em 16 grupos de quatro, oito no sul e oito no norte, com uma equipe convidada, que joga sempre fora, em cada um. O empate vai aos pênaltis, e quem os vence leva dois pontos, contra um do outro. Cada clube faz três jogos, e os dois primeiros passam. No mata-mata, em jogo único, os vencedores de grupo recebem os segundos colocados da mesma metade do país; o norte e o sul só se encontram a partir das semifinais. A final é no estádio nacional, em abril.",
+  "en": "The cup of League One and League Two: their 48 clubs and 16 under-21 sides of the Premier League, in 16 groups of four, eight in the south and eight in the north, with one guest, always away, in each. A draw goes to penalties, and who wins them has two points against one. Every club plays three matches, and the first two go through. In the knockout, of single matches, the group winners host the second placed of the same half of the country; north and south meet only from the semi-finals on. The final is at the national stadium, in April.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "EFL Trophy, temporada 2026/27", "en": "EFL Trophy, 2026/27 season"},
+  "prize_real": {
+   "pt": "Em 2025/26: £20.000 por clube, £10.000 por vitória e £5.000 por empate nos grupos; £20.000 na primeira fase do mata-mata, £40.000 na segunda, £50.000 nas quartas; campeão £100.000, vice £50.000",
+   "en": "In 2025/26: £20,000 per club, £10,000 per win and £5,000 per draw in the groups; £20,000 in the first knockout round, £40,000 in the second, £50,000 in the quarter-finals; champion £100,000, runner-up £50,000"
+  },
+  "not_as_real": [
+   {
+    "pt": "Numa base sem as equipes sub-21, entram no lugar delas os 16 clubes mais bem colocados da National League.",
+    "en": "In a database without the under-21 teams, the 16 best-placed National League clubs take their place."
+   },
+   {
+    "pt": "Não foi confirmado que dois clubes do mesmo grupo não se cruzam na primeira fase do mata-mata; aqui não se cruzam.",
+    "en": "It was not confirmed that two clubs from the same group do not meet in the first knockout round; here they do not meet."
+   },
+   {"pt": "O banco não foi confirmado num regulamento.", "en": "The bench was not confirmed in any regulations."},
+   {
+    "pt": "As datas da segunda fase do mata-mata às semifinais não foram achadas: são semanas sem rodada das duas ligas.",
+    "en": "The dates from the second knockout round to the semi-finals were not found: they are weeks without a round in either league."
+   }
+  ]
+ },
+ "optional": true,
+ "engine": "data",
+ "identity": {
+  "db": "English Autoglass Trophy",
+  "db_aliases": ["English Vans Trophy", "English Football League Trophy", "English EFL Trophy", "Football League Trophy", "EFL Trophy"],
+  "nation": "eng",
+  "roles": []
+ },
+ "class": {"type": "group_cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 15, "stages": 18},
+ "rules": {
+  "bench": 7,
+  "subs": 5,
+  "club_type": 1,
+  "word_ab": 1,
+  "points_shootout": 2,
+  "promotion": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0}
+ },
+ "table": {"clubs": 64, "prize_fund": 400000},
+ "dates": {"start": "22/09", "end": "11/04"},
+ "generator": {"weekdays": ["tue"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [-1, 14],
+   "count": 16,
+   "size": 4,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for"],
+   "places": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+   "match_rules": 1,
+   "games_per_club": 3,
+   "opponents": {"guests": 1},
+   "match_category": 4,
+   "bits": 40,
+   "label_base": 1001,
+   "labels": {
+    "stage": {"pt": "Fase de grupos", "en": "Group stage"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Sul, grupo A", "en": "Southern Group A"},
+     {"pt": "Sul, grupo B", "en": "Southern Group B"},
+     {"pt": "Sul, grupo C", "en": "Southern Group C"},
+     {"pt": "Sul, grupo D", "en": "Southern Group D"},
+     {"pt": "Sul, grupo E", "en": "Southern Group E"},
+     {"pt": "Sul, grupo F", "en": "Southern Group F"},
+     {"pt": "Sul, grupo G", "en": "Southern Group G"},
+     {"pt": "Sul, grupo H", "en": "Southern Group H"},
+     {"pt": "Norte, grupo A", "en": "Northern Group A"},
+     {"pt": "Norte, grupo B", "en": "Northern Group B"},
+     {"pt": "Norte, grupo C", "en": "Northern Group C"},
+     {"pt": "Norte, grupo D", "en": "Northern Group D"},
+     {"pt": "Norte, grupo E", "en": "Northern Group E"},
+     {"pt": "Norte, grupo F", "en": "Northern Group F"},
+     {"pt": "Norte, grupo G", "en": "Northern Group G"},
+     {"pt": "Norte, grupo H", "en": "Northern Group H"}
+    ]
+   },
+   "rounds": [
+    {"date": "22/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "10/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 15,
+   "phase": 1,
+   "label": 1054,
+   "pots": [
+    ["table:1", "stage:0:1", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1", "stage:5:1", "stage:6:1"],
+    ["table:2", "stage:0:2", "stage:1:2", "stage:2:2", "stage:3:2", "stage:4:2", "stage:5:2", "stage:6:2"]
+   ],
+   "apart": ["group"],
+   "seeds": "places",
+   "prize_fund": 120000,
+   "rounds": [
+    {
+     "draw": {"date": "25/11", "year": 0, "weekday": "wed"},
+     "match": {"date": "08/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [16, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/12", "year": 0, "weekday": "wed"},
+     "match": {"date": "12/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/01", "year": 1, "weekday": "wed"},
+     "match": {"date": "02/02", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 16,
+   "phase": 1,
+   "label": 1053,
+   "pots": [
+    ["stage:7:1", "stage:8:1", "stage:9:1", "stage:10:1", "stage:11:1", "stage:12:1", "stage:13:1", "stage:14:1"],
+    ["stage:7:2", "stage:8:2", "stage:9:2", "stage:10:2", "stage:11:2", "stage:12:2", "stage:13:2", "stage:14:2"]
+   ],
+   "apart": ["group"],
+   "seeds": "places",
+   "prize_fund": 120000,
+   "rounds": [
+    {
+     "draw": {"date": "25/11", "year": 0, "weekday": "wed"},
+     "match": {"date": "08/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [16, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/12", "year": 0, "weekday": "wed"},
+     "match": {"date": "12/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/01", "year": 1, "weekday": "wed"},
+     "match": {"date": "02/02", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 17,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Fase final", "en": "Final stage"}, "gender": "f"},
+   "prize_fund": 160000,
+   "sides": ["stage:15:1", "stage:15:2", "stage:16:1", "stage:16:2"],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "03/02", "year": 1, "weekday": "wed"},
+     "match": {"date": "23/02", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/02", "year": 1, "weekday": "wed"},
+     "match": {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["eng_second", "eng_third"], "order": "latitude", "count": 24},
+  {"from": {"db": "English Premier League 2", "db_aliases": ["Premier League 2"]}, "order": "latitude", "count": 8},
+  {"from": "eng_conf", "came_from": "eng_conf", "positions": "..18", "order": "latitude", "fill_to": 32},
+  {"from": "eng_conf", "order": "reputation", "fill_to": 32},
+  {"from": ["eng_second", "eng_third"], "count": 24},
+  {"from": {"db": "English Premier League 2", "db_aliases": ["Premier League 2"]}, "order": "reputation", "fill_to": 64},
+  {"from": "eng_conf", "came_from": "eng_conf", "positions": "..18", "order": "latitude", "fill_to": 64},
+  {"from": "eng_conf", "order": "reputation", "fill_to": 64}
+ ],
+ "deal": [
+  {"entries": [1, 24], "shuffle": true},
+  {"entries": [25, 32], "shuffle": true},
+  {"entries": [33, 56], "shuffle": true},
+  {"entries": [57, 64], "shuffle": true},
+  {"pots": 8}
+ ],
+ "variants": [],
+ "presets": []
+}

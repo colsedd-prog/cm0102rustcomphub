@@ -1,0 +1,167 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "col_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Colombian Cup", "db_aliases": ["Copa Colombia", "Copa BetPlay Dimayor"], "nation": "col", "roles": ["nation.main_cup"]},
+ "new_competition": {"name": "Colombian Cup", "short_name": "Copa Colombia", "abbreviation": "CCO", "reputation": 9},
+ "about": {
+  "pt": "Jogam os 36 clubes das duas divisões, e a tabela do Apertura diz por onde cada um entra. Os que ficaram fora da fase final, do 9º lugar para baixo, jogam em maio quatro grupos de cinco, em turno único, e passam os dois primeiros. Os oito primeiros da Primera A enfrentam os oito primeiros da Primera B em ida e volta, 1º com 8º, 2º com 7º e assim por diante. Os 16 que restam seguem uma chave fixa: oitavas e quartas em jogo único, na casa do clube da B, e semifinais e final em ida e volta. Todo empate se decide nos pênaltis.",
+  "en": "The 36 clubs of the two divisions take part, and the table of the Apertura says where each one enters. Those who missed its final stage, from the 9th place down, play in May four groups of five, meeting once, and the first two go on. The first eight of the Primera A meet the first eight of the Primera B over two legs, 1st against 8th, 2nd against 7th and so on. The 16 left follow a fixed bracket: the round of 16 and the quarter-finals in one match, at the ground of the Primera B club, and the semi-finals and the final over two legs. Every tie that ends level goes to penalties.",
+  "model": "cup_groups_in_the_middle",
+  "regulation": {
+   "pt": "Regulamento da Copa BetPlay Dimayor 2026, com a mudança de 19/08/2026 (oitavas e quartas em jogo único).",
+   "en": "Regulations of the Copa BetPlay Dimayor 2026, with the change of 19 August 2026 (round of 16 and quarter-finals as single matches)."
+  },
+  "not_as_real": [
+   {
+    "pt": "Na primeira temporada da carreira, sem Apertura jogado, os clubes entram pela temporada anterior ou pela ordem da base.",
+    "en": "In the first season of the career, with no Apertura played, clubs enter by the previous season or by database order."
+   },
+   {
+    "pt": "Nas semifinais e na final, decidiria em casa o mais bem colocado do primeiro semestre: aqui vale a ordem da chave.",
+    "en": "In the semi-finals and the final, the better-placed club of the first half of the year would host the decider: here the bracket order applies."
+   },
+   {
+    "pt": "A final está em 19 e 22/12, como no plano, para não cair na semana da final da liga; em 2026 foi em 15 e 19/12.",
+    "en": "The final is on 19 and 22 December, as in the plan, so as not to fall in the week of the league final; in 2026 it was on 15 and 19 December."
+   },
+   {
+    "pt": "Não achei os prêmios: o fundo é proporcional ao do exemplo do Chile de 2002.",
+    "en": "I did not find the prize money: the fund is proportional to that of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 5},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 36},
+ "dates": {"setup": "30/04", "start": "06/05", "end": "22/12"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 5,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "goals_against", "away_goals_against", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1055,
+   "rounds": [
+    {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "27/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "prize_fund": 60000,
+   "sides": [
+    "entrant:21", "entrant:29", "entrant:22", "entrant:30", "entrant:23", "entrant:31", "entrant:24", "entrant:32", "entrant:25", "entrant:33", "entrant:26",
+    "entrant:34", "entrant:27", "entrant:35", "entrant:28", "entrant:36"
+   ],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "01/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 4, 1],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "prize_fund": 160000,
+   "tree": true,
+   "sides": [
+    "stage:3:8", "stage:2:2", "stage:3:6", "stage:0:2", "stage:3:2", "stage:0:1", "stage:3:4", "stage:2:1", "stage:3:7", "stage:1:2", "stage:3:5", "table:2",
+    "stage:3:1", "table:1", "stage:3:3", "stage:1:1"
+   ],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "31/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 513, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 516, 1],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 516, 1],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "places": [
+    "col_primera_a:9", "col_primera_a:10", "col_primera_a:11", "col_primera_a:12", "col_primera_a:13", "col_primera_a:14", "col_primera_a:15",
+    "col_primera_a:16", "col_primera_a:17", "col_primera_a:18", "col_primera_a:19", "col_primera_a:20", "col_primera_b:12", "col_primera_b:11",
+    "col_primera_b:10", "col_primera_b:9", "col_primera_b:16", "col_primera_b:15", "col_primera_b:14", "col_primera_b:13"
+   ]
+  },
+  {
+   "places": [
+    "col_primera_a:1", "col_primera_a:2", "col_primera_a:3", "col_primera_a:4", "col_primera_a:5", "col_primera_a:6", "col_primera_a:7", "col_primera_a:8",
+    "col_primera_b:8", "col_primera_b:7", "col_primera_b:6", "col_primera_b:5", "col_primera_b:4", "col_primera_b:3", "col_primera_b:2", "col_primera_b:1"
+   ]
+  },
+  {"from": "col_primera_a", "order": "worst", "count": 12},
+  {"from": "col_primera_b", "order": "worst", "count": 8},
+  {"from": "col_primera_a", "order": "last_season"},
+  {"from": "col_primera_b", "order": "worst"}
+ ],
+ "deal": [{"pots": 4}]
+}

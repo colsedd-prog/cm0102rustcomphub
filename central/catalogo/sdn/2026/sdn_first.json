@@ -1,0 +1,134 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sdn_first",
+ "engine": "data",
+ "identity": {"db": "Sudan Premier League", "nation": "sdn"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "33 clubes em 3 grupos se enfrentam em turno e returno. O título sai numa fase final de 3 clubes. A guerra atrapalha a liga: Al-Hilal e Al-Merrikh jogam com os times principais em Ruanda e inscrevem reservas. Caem 3, um de cada grupo.",
+  "en": "33 clubs in 3 groups meet home and away. A final table of 3 clubs decides the title. The war disrupts the league: Al-Hilal and Al-Merrikh play their first teams in Rwanda and enter reserves. 3 go down, one from each group.",
+  "model": "groups_then_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "Os grupos não foram descritos: aqui são 3.", "en": "The groups were not described: here there are 3."},
+   {
+    "pt": "Como se decide o título não foi achado: aqui os vencedores dos grupos jogam por ele.",
+    "en": "How the title is decided was not found: here the group winners play for it."
+   },
+   {"pt": "Na realidade caem 2 no total; aqui caem 3, um de cada grupo.", "en": "In reality 2 go down in total; here 3 do, one from each group."},
+   {
+    "pt": "Os grupos são sorteados a cada temporada: não se achou como são montados.",
+    "en": "The groups are drawn every season: how they are made up was not found."
+   },
+   {
+    "pt": "Quantas vezes os clubes se enfrentam não foi achado em todas as fases: aqui vai o mais comum.",
+    "en": "How many times the clubs play each other was not found for every stage: here the most common is used."
+   },
+   {
+    "pt": "Os desempates não foram achados: valem o saldo, os gols e o confronto direto.",
+    "en": "The tie-breakers were not found: goal difference, goals and head-to-head apply."
+   }
+  ]
+ },
+ "new_competition": {"name": "Sudan Premier League", "short_name": "Sudan Premier League", "abbreviation": "SPL", "reputation": 7},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": null,
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "sdn_first",
+  "clubs": 11,
+  "clubs_per": "group",
+  "label": 1000,
+  "order": "drawn",
+  "prize_share": 3000,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [{"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}]
+ },
+ "dates": {"start": "01/08", "end": "31/05"},
+ "generator": {
+  "weekdays": ["fri", "sat"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "28/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "30/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "08/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 11, "label": 1001, "legs": 2, "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}},
+  {"type": "league", "stage": 1, "phase": 0, "size": 11, "label": 1002, "legs": 2, "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}},
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 1099,
+   "sides": ["table:1", "stage:0:1", "stage:1:1"],
+   "legs": 2,
+   "decides": "title",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "02/04", "end": "30/05"},
+   "generator": {
+    "weekdays": ["fri", "sat"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   },
+   "rounds": [
+    {"date": "02/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "16/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "23/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["sdn_first", {"db": "A Lower Division"}], "feeder": {"picks": 9, "b_teams": "never"}}
+}

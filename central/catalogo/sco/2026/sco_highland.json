@@ -1,0 +1,224 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_highland",
+ "label": "Scottish Highland League",
+ "about": {
+  "pt": "Dezoito clubes do norte se enfrentam em turno e returno, em 34 rodadas. O campeão não sobe direto: joga com o vencedor das duas Lowland Leagues, e quem passar enfrenta o último da League Two por um lugar nela. O 18º também não cai direto: enfrenta o melhor de dois clubes das ligas de baixo, e fica se vencer.",
+  "en": "Eighteen clubs of the north meet home and away, over 34 rounds. The champion does not go up directly: it plays the winner of the two Lowland Leagues, and whoever goes through meets the last of League Two for its place. The 18th does not go down directly either: it plays the better of two clubs from the leagues below, and stays if it wins.",
+  "model": "round_robin_playoffs",
+  "regulation": {"pt": "Highland Football League, temporada 2026/27", "en": "Highland Football League, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "Com três ligas no quinto nível desde 2026/27, não se sabe como os campeões da Lowland East e da West chegam à decisão: aqui eles se enfrentam, e o vencedor joga com o campeão da Highland.",
+    "en": "With three leagues at the fifth level since 2026/27, it is not known how the champions of the Lowland East and West reach the decider: here they play each other, and the winner plays the Highland champion."
+   },
+   {
+    "pt": "A cada temporada as três ligas são refeitas pelo mapa, para quem cai ou sobe jogar na sua região. No real cada clube escolhe, e os outros não mudam.",
+    "en": "Each season the three leagues are redrawn from the map, so that relegated or promoted clubs play in their own region. In reality each club chooses, and the others do not change."
+   },
+   {
+    "pt": "O banco e as substituições desta liga não foram confirmados: são os da SPFL.",
+    "en": "The bench and substitutions of this league were not confirmed: they are those of the SPFL."
+   },
+   {
+    "pt": "O começo e o fim da temporada são os reais; os dias das outras rodadas saíram do gerador.",
+    "en": "The start and end of the season are the real ones; the days of the other rounds came from the generator."
+   },
+   {
+    "pt": "Os dois clubes que tentam entrar são os mais conhecidos de fora das ligas; no real são os campeões da North Caledonian League e da North of Scotland League, e só com licença.",
+    "en": "The two clubs trying to get in are the best known from outside the leagues; in reality they are the champions of the North Caledonian League and the North of Scotland League, and only with a licence."
+   },
+   {
+    "pt": "O número de jogos do mata-mata da permanência não foi achado: um jogo na primeira etapa, ida e volta na decisão.",
+    "en": "The number of matches in the survival knockout was not found: one match in the first stage, two legs in the decider."
+   },
+   {
+    "pt": "As datas do mata-mata são prováveis: ficam entre o fim das ligas e as decisões da SPFL.",
+    "en": "The dates of the knockout are probable: they fall between the end of the leagues and the SPFL deciders."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Scottish Highland League",
+  "db_aliases": ["Scottish Highland Football League", "Highland Football League", "Highland League"],
+  "nation": "sco",
+  "tier": 5,
+  "roles": []
+ },
+ "new_competition": {"name": "Scottish Highland League", "short_name": "Highland League", "abbreviation": "SHL", "reputation": 1},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"discipline": 24, "importance": 20, "stages": 4, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 1, "playoff_down": 1, "relegated": 0},
+  "league_above": "sco_third",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"clubs": 18, "division": "sco_highland", "prize_share": null, "tv": 0, "prize_mode": 2, "b_teams": "barred"},
+ "dates": {"start": "25/07", "end": "10/04"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed", "tue"], "slot": "afternoon"},
+ "calendar": {
+  "rounds": [
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "sides": ["sco_lowland_west:1", "sco_lowland:1"],
+   "label": 1112,
+   "first_round": "draw",
+   "decides": "final",
+   "rounds": [
+    {
+     "draw": {"date": "19/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "20/04", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "sides": [
+    {
+     "from": {"nation": "sco", "divisions": {"not": ["sco_prm", "sco_first", "sco_second", "sco_third", "sco_highland", "sco_lowland", "sco_lowland_west"]}},
+     "exclude": "b_teams",
+     "order": "reputation",
+     "shuffle_best": 4,
+     "count": 2
+    },
+    "table:18"
+   ],
+   "label": 1106,
+   "decides": "relegation",
+   "rounds": [
+    {
+     "draw": {"date": "19/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "21/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 230,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "22/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 1, 2],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2, "after": [0],
+   "phase": 2,
+   "sides": ["stage:0:1", "table:1"],
+   "label": 1112,
+   "first_round": "draw",
+   "decides": "final",
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "sides": [{"first_of": ["stage:2:1", "sco_lowland:1", "sco_lowland_west:1"]}, "sco_third:10"],
+   "label": 1112,
+   "by_order": true,
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "03/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 240,
+     "bits": [16, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

@@ -1,0 +1,176 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_africa",
+ "label": "World Cup qualifying, Africa",
+ "engine": "data",
+ "identity": {
+  "db": "World Cup African Qualifying Section",
+  "db_aliases": ["World Cup African Qualifying", "FIFA World Cup Qualifying - CAF"],
+  "confederation": "caf",
+  "roles": ["world_cup_family"]
+ },
+ "class": {"type": "cup", "modes": null},
+ "about": {
+  "pt": "As seleções da África disputam cinco vagas na Copa, em três fases ao longo de dois anos. As 24 piores no ranking da FIFA jogam ida e volta em novembro, e as doze vencedoras se juntam às 28 melhores em dez grupos de 4, em turno e returno. As dez vencedoras de grupo jogam cinco confrontos de ida e volta, em outubro e novembro do ano anterior à Copa, e cada um vale uma vaga. A soma empatada é decidida pelos gols fora de casa, depois pela prorrogação e pelos pênaltis.",
+  "en": "The national teams of Africa play for five places in the World Cup, in three stages over two years. The 24 lowest in the FIFA ranking play two legs in November, and the twelve winners join the 28 best in ten groups of 4, home and away. The ten group winners play five ties of two legs, in October and November of the year before the World Cup, each for one place. Level ties are settled by away goals, then by extra time and penalties.",
+  "model": "qualifying_stages",
+  "regulation": {"pt": "Copa de 2014 (2011 a 2013)", "en": "2014 World Cup (2011 to 2013)"},
+  "not_as_real": [
+   {
+    "pt": "O regulamento da Copa de 2010 era outro, e valia também para a Copa Africana, que aqui tem as eliminatórias dela.",
+    "en": "The 2010 World Cup regulations were different, and also applied to the Africa Cup of Nations, whose qualifiers are here."
+   },
+   {
+    "pt": "As datas são as das janelas da FIFA de 2010/11, as mesmas dos países desta época, e não os dias exatos.",
+    "en": "The dates are those of the FIFA windows of 2010/11, the same as for the countries of this era, and not the exact days."
+   },
+   {
+    "pt": "Numa base com mais de 52 seleções africanas, as piores ficam de fora.",
+    "en": "In a database with more than 52 African national teams, the worst are left out."
+   },
+   {
+    "pt": "Depois do confronto direto, a FIFA podia marcar um jogo de desempate em campo neutro; aqui decide o sorteio.",
+    "en": "After head-to-head, FIFA could schedule a tie-breaker match on neutral ground; here the draw decides."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 10, "stages": 11},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 7,
+  "subs": 3,
+  "legs": null,
+  "promotion": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2011}},
+ "dates": {"setup": "01/08"},
+ "entrants": [
+  {"from": {"rank": [1, 256], "of": "caf"}, "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 28, "round": 2, "class": 0},
+  {"from": {"rank": [1, 256], "of": "caf"}, "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 12, "class": 0},
+  {"from": {"rank": [1, 256], "of": "caf"}, "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 12, "class": 1}
+ ],
+ "deal": null,
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "phase": 0,
+   "rounds": [
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": null},
+     "match": {"date": "12/11", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 1024, 3],
+     "match_category": 10,
+     "teams": [24, 12, 24, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 9],
+   "phase": 1,
+   "count": 10,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1055,
+   "labels": {
+    "stage": {"pt": "Segunda fase", "en": "Second round"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Grupo A", "en": "Group A"},
+     {"pt": "Grupo B", "en": "Group B"},
+     {"pt": "Grupo C", "en": "Group C"},
+     {"pt": "Grupo D", "en": "Group D"},
+     {"pt": "Grupo E", "en": "Group E"},
+     {"pt": "Grupo F", "en": "Group F"},
+     {"pt": "Grupo G", "en": "Group G"},
+     {"pt": "Grupo H", "en": "Group H"},
+     {"pt": "Grupo I", "en": "Group I"},
+     {"pt": "Grupo J", "en": "Group J"}
+    ]
+   },
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "qualify": 1,
+   "bits": 40,
+   "sides": {
+    "drawn": [
+     ["entrant:1", "entrant:2", "entrant:3", "entrant:4", "entrant:5", "entrant:6", "entrant:7", "entrant:8", "entrant:9", "entrant:10"],
+     ["entrant:11", "entrant:12", "entrant:13", "entrant:14", "entrant:15", "entrant:16", "entrant:17", "entrant:18", "entrant:19", "entrant:20"],
+     ["entrant:21", "entrant:22", "entrant:23", "entrant:24", "entrant:25", "entrant:26", "entrant:27", "entrant:28", "table:1", "table:2"],
+     ["table:3", "table:4", "table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11", "table:12"]
+    ]
+   },
+   "rounds": [
+    {"date": "03/06", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "11/06", "year": 1, "weekday": "sat", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "25/03", "year": 2, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "03/06", "year": 2, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/06", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "03/09", "year": 2, "weekday": "fri", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 2,
+   "decides": "promotion",
+   "labels": {"stage": {"pt": "Terceira fase", "en": "Third round"}, "gender": "f"},
+   "sides": [
+    {
+     "from": {"rank": [1, 256], "of": "caf"},
+     "exclude": [
+      {"hosts": {"of": "fifa_world_cup", "years": 3}},
+      {
+       "places": [
+        "fifa_wcq_africa:stage:0:2", "fifa_wcq_africa:stage:0:3", "fifa_wcq_africa:stage:0:4", "fifa_wcq_africa:stage:1:2", "fifa_wcq_africa:stage:1:3",
+        "fifa_wcq_africa:stage:1:4", "fifa_wcq_africa:stage:2:2", "fifa_wcq_africa:stage:2:3", "fifa_wcq_africa:stage:2:4", "fifa_wcq_africa:stage:3:2",
+        "fifa_wcq_africa:stage:3:3", "fifa_wcq_africa:stage:3:4", "fifa_wcq_africa:stage:4:2", "fifa_wcq_africa:stage:4:3", "fifa_wcq_africa:stage:4:4",
+        "fifa_wcq_africa:stage:5:2", "fifa_wcq_africa:stage:5:3", "fifa_wcq_africa:stage:5:4", "fifa_wcq_africa:stage:6:2", "fifa_wcq_africa:stage:6:3",
+        "fifa_wcq_africa:stage:6:4", "fifa_wcq_africa:stage:7:2", "fifa_wcq_africa:stage:7:3", "fifa_wcq_africa:stage:7:4", "fifa_wcq_africa:stage:8:2",
+        "fifa_wcq_africa:stage:8:3", "fifa_wcq_africa:stage:8:4", "fifa_wcq_africa:stage:9:2", "fifa_wcq_africa:stage:9:3", "fifa_wcq_africa:stage:9:4",
+        "fifa_wcq_africa:13", "fifa_wcq_africa:14", "fifa_wcq_africa:15", "fifa_wcq_africa:16", "fifa_wcq_africa:17", "fifa_wcq_africa:18",
+        "fifa_wcq_africa:19", "fifa_wcq_africa:20", "fifa_wcq_africa:21", "fifa_wcq_africa:22", "fifa_wcq_africa:23", "fifa_wcq_africa:24"
+       ]
+      }
+     ],
+     "count": 5
+    },
+    {"first_of": ["stage:0:1", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1", "stage:5:1", "stage:6:1", "stage:7:1", "stage:8:1", "stage:9:1"]},
+    {"first_of": ["stage:0:1", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1", "stage:5:1", "stage:6:1", "stage:7:1", "stage:8:1", "stage:9:1"]},
+    {"first_of": ["stage:0:1", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1", "stage:5:1", "stage:6:1", "stage:7:1", "stage:8:1", "stage:9:1"]},
+    {"first_of": ["stage:0:1", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1", "stage:5:1", "stage:6:1", "stage:7:1", "stage:8:1", "stage:9:1"]},
+    {"first_of": ["stage:0:1", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1", "stage:5:1", "stage:6:1", "stage:7:1", "stage:8:1", "stage:9:1"]}
+   ],
+   "seeds": [1, 1, 1, 1, 1, 0, 0, 0, 0, 0],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "16/09", "year": 2, "weekday": null},
+     "match": {"date": "08/10", "year": 2, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1024, 3],
+     "match_category": 10,
+     "teams": [10, 5, 10, 0],
+     "pairing": [0, 2, 35],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

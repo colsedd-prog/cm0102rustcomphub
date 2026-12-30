@@ -1,0 +1,461 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_champ_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Brazilian Champions Cup",
+  "nation": "bra",
+  "roles": []
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {
+   "entrants": "state_champions",
+   "draw": "fixed"
+  }
+ },
+ "optional": true,
+ "needs": [
+  "bra_reg_bahia",
+  "bra_reg_central",
+  "bra_reg_gaucho",
+  "bra_reg_goias",
+  "bra_reg_minas_gerais",
+  "bra_reg_north",
+  "bra_reg_northeast",
+  "bra_reg_parana",
+  "bra_reg_pern",
+  "bra_reg_rio",
+  "bra_reg_santa",
+  "bra_reg_sp"
+ ],
+ "constructor": {
+  "discipline": 6,
+  "discipline_name": "brazil_national",
+  "importance": 12,
+  "stages": 3,
+  "entry_year": "EntryYear::StartPlus4Weeks"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 9,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "preliminary",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "wins",
+    "goal_difference",
+    "goals_for",
+    "head_to_head"
+   ],
+   "qualify": 2,
+   "match_category": 23,
+   "bits": 8,
+   "note": "the 1st goes to group A, the 2nd to group B (create_group_stages 0x426470)",
+   "rounds": [
+    {
+     "date": "19/06",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "26/06",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "03/07",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "count": 1,
+   "size": 3,
+   "stage": -1
+  },
+  {
+   "type": "groups",
+   "name": "groups",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "wins",
+    "goal_difference",
+    "goals_for",
+    "head_to_head"
+   ],
+   "qualify": 2,
+   "match_category": 23,
+   "bits": 8,
+   "rounds": [
+    {
+     "date": "09/07",
+     "year": 0,
+     "weekday": "mon",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "16/07",
+     "year": 0,
+     "weekday": "mon",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "20/07",
+     "year": 0,
+     "weekday": "fri",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "count": 2,
+   "size": 4,
+   "stage": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "21/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "23/07",
+      "year": 0,
+      "weekday": "mon",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      512,
+      1
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      2
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "26/07",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "27/07",
+      "year": 0,
+      "weekday": "fri",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      1
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      3
+     ],
+     "prizes": [
+      0,
+      800000,
+      400000
+     ]
+    }
+   ],
+   "stage": 2
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    {
+     "club": {
+      "name": "Associação Desportiva Vasco da Gama"
+     },
+     "slot": 0
+    },
+    {
+     "club": {
+      "name": "Vila Nova Futebol Clube"
+     },
+     "slot": 0
+    },
+    {
+     "club": {
+      "name": "Clube Náutico Capibaribe"
+     },
+     "slot": 1
+    },
+    {
+     "club": {
+      "name": "São Raimundo Esporte Clube (AM)"
+     },
+     "slot": 2
+    },
+    {
+     "club": {
+      "name": "América Futebol Clube (MG)"
+     },
+     "slot": 3
+    },
+    {
+     "club": {
+      "name": "Grêmio Foot-Ball Porto-Alegrense",
+      "aliases": [
+       "Gremio Foot Ball Porto Alegre",
+       "Grêmio Foot Ball Porto-Alegrense"
+      ]
+     },
+     "slot": 4
+    },
+    {
+     "club": {
+      "name": "Clube de Regatas do Flamengo",
+      "aliases": [
+       "Clube de Regatas Flamengo"
+      ]
+     },
+     "slot": 5
+    },
+    {
+     "club": {
+      "name": "Clube Atlético Paranaense"
+     },
+     "slot": 6
+    },
+    {
+     "club": {
+      "name": "Sport Club Corinthians Paulista"
+     },
+     "slot": 7
+    },
+    {
+     "club": {
+      "name": "Esporte Clube Bahia"
+     },
+     "slot": 8
+    }
+   ],
+   "season": "first",
+   "note": "10 names for 9 slots (Vasco and Vila Nova share slot 0)"
+  },
+  {
+   "mode": "state_places",
+   "season": "first",
+   "when": "slot_empty",
+   "states": [
+    {
+     "state": "bra_reg_bahia",
+     "slot": 8
+    },
+    {
+     "state": "bra_reg_central",
+     "slot": 0
+    },
+    {
+     "state": "bra_reg_gaucho",
+     "slot": 6
+    },
+    {
+     "state": "bra_reg_goias",
+     "slot": 1
+    },
+    {
+     "state": "bra_reg_minas_gerais",
+     "slot": 5
+    },
+    {
+     "state": "bra_reg_north",
+     "slot": 0
+    },
+    {
+     "state": "bra_reg_northeast",
+     "slot": 0
+    },
+    {
+     "state": "bra_reg_parana",
+     "slot": 7
+    },
+    {
+     "state": "bra_reg_pern",
+     "slot": 2
+    },
+    {
+     "state": "bra_reg_rio",
+     "slot": 3
+    },
+    {
+     "state": "bra_reg_santa",
+     "slot": 1
+    },
+    {
+     "state": "bra_reg_sp",
+     "slot": 4
+    }
+   ],
+   "order": "reputation"
+  },
+  {
+   "mode": "state_champions",
+   "season": "after_first",
+   "states": [
+    "bra_reg_sp",
+    "bra_reg_rio",
+    "bra_reg_minas_gerais",
+    "bra_reg_parana",
+    "bra_reg_central",
+    "bra_reg_pern",
+    "bra_reg_bahia",
+    "bra_reg_santa",
+    "bra_reg_goias",
+    "bra_reg_north",
+    "bra_reg_northeast",
+    "bra_reg_gaucho"
+   ],
+   "slots": {
+    "3": "Rio",
+    "4": "Sao Paulo",
+    "5": "Minas Gerais",
+    "6": "Gaucho",
+    "7": "Parana",
+    "0": "the better of North and Northeast by points per game if strictly better than Central, else Central",
+    "1": "Goias if strictly better than Santa Catarina, else Santa Catarina",
+    "8": "the strictly better of Bahia and Pernambuco",
+    "2": "the other one"
+   },
+   "when": "all twelve state leagues complete",
+   "written_by": "bra_nat_first_fill_champions_cup_entrants (0x42bba0, bra_nat_first.cpp)"
+  }
+ ],
+ "exe": {
+  "vtable": "0x967c44",
+  "id": "0x9cf9b8",
+  "key": "KEY_CLUB_COMP_BRAZILIAN_CHAMPIONS_CUP",
+  "constructor": "0x4259a0",
+  "routines": {
+   "create_schedule": "0x425c10",
+   "set_up_rules": "0x426230",
+   "constructor": "0x4259a0",
+   "select_entrants": "0x426d80",
+   "set_predicted_positions": "0x426ab0",
+   "create_preliminary_table": "0x426130",
+   "start_preliminary_stage": "0x427320",
+   "advance_stage": "0x4263c0",
+   "create_group_stages": "0x426470",
+   "create_semi_final_stage": "0x426720",
+   "start_new_season": "0x4262c0",
+   "update_staff_records_for_status": "0x426900",
+   "set_club_progress": "0x426c20",
+   "build_fate_news_text": "0x425fd0",
+   "~BraChampCup": "0x425b50",
+   "scalar_deleting_destructor": "0x425b30"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "subs_brazil_9",
+   "label": "Subs: 9 Brazil (where 7 are named)",
+   "patch": {
+    "rules": {
+     "bench": 9
+    }
+   }
+  }
+ ],
+ "notes": {
+  "layout": {
+   "preliminary": [
+    "slot 0",
+    "slot 1",
+    "slot 2"
+   ],
+   "group_a": [
+    "preliminary:1",
+    "slot 3",
+    "slot 4",
+    "slot 5"
+   ],
+   "group_b": [
+    "preliminary:2",
+    "slot 6",
+    "slot 7",
+    "slot 8"
+   ],
+   "semi_finals": [
+    [
+     "A:1",
+     "B:2"
+    ],
+    [
+     "A:2",
+     "B:1"
+    ]
+   ]
+  },
+  "predicted_positions": [
+   1,
+   2,
+   3,
+   3,
+   5,
+   5,
+   7,
+   7,
+   9
+  ]
+ },
+ "status": "complete"
+}

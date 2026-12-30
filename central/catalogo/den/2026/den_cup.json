@@ -1,0 +1,132 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "den_cup",
+ "label": "DBU Pokalen",
+ "about": {
+  "pt": "A Copa da Dinamarca tem 104 clubes e sete fases, de agosto a maio. Os 56 clubes que passaram das eliminatórias regionais começam com os das três divisões de baixo. Seis clubes da Superliga entram na segunda fase, e os seis primeiros da última temporada, só na terceira; o campeão da copa toma o lugar do sexto quando não é um deles. O sorteio das duas primeiras fases é por região. Até as oitavas é jogo único, na casa do clube da divisão mais baixa, com prorrogação e pênaltis; as quartas e as semifinais são em ida e volta. A final é no Parken, em Copenhague, na quinta-feira da Ascensão, e o vencedor vai à Liga Europa.",
+  "en": "The Danish Cup has 104 clubs and seven rounds, from August to May. The 56 clubs that came through the regional qualifiers start with those of the three lower divisions. Six Superliga clubs enter at the second round, and the first six of last season only at the third; the holder takes the place of the sixth when it is not one of them. The first two rounds are drawn by region. Until the round of 16 each tie is one match at the ground of the club of the lower division, with extra time and penalties; the quarter-finals and the semi-finals are over two legs. The final is at Parken, in Copenhagen, on Ascension Thursday, and the winner goes to the Europa League.",
+  "model": "cup_mixed",
+  "regulation": "DBU Pokalen 2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os 56 clubes das eliminatórias regionais são sorteados entre os que estão fora das quatro divisões.",
+    "en": "The 56 clubs of the regional qualifiers are drawn from those outside the four divisions."
+   },
+   {
+    "pt": "Não se achou quantas são as chaves geográficas da primeira fase: aqui são seis.",
+    "en": "It was not found how many geographic brackets there are in the first stage: here there are six."
+   },
+   {
+    "pt": "Não se achou se o gol fora desempata as quartas e as semifinais: aqui ele não vale.",
+    "en": "It was not found whether away goals break ties in the quarter-finals and semi-finals: here they do not count."
+   },
+   {"pt": "O banco de sete é o da final de 2025.", "en": "The bench of seven is that of the 2025 final."}
+  ]
+ },
+ "source": "2026/27",
+ "engine": "data",
+ "identity": {"db": "Danish Cup", "db_aliases": ["DBU Pokalen", "Betano Pokalen", "Dong Cup"], "nation": "den", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "game", "discipline": 8, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 104, "prize_fund": 800000},
+ "dates": {"start": "05/08", "end": "03/06"},
+ "generator": {"weekdays": ["wed"], "midweek": ["sun", "thu"], "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "03/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [92, 46, 92, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 2, "latitude": 3}
+    },
+    {
+     "draw": {"date": "07/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [52, 26, 6, 92],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 2}
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 6, 98],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 11],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/02", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 17],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "easter+39", "year": 1, "weekday": null, "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "den_cup", "winner": true, "round": 3, "class": 1},
+  {"from": "den_prm", "came_from": "den_prm", "positions": "..6", "order": "position", "fill_to": 6, "round": 3, "class": 1},
+  {"from": "den_prm", "order": "last_season", "count": 6, "round": 2, "class": 1},
+  {"from": ["den_prm", "den_first", "den_second", "den_third"]},
+  {"from": {"nation": "den", "outside_divisions": true}, "order": "reputation", "shuffle_best": true, "fill_to": 104}
+ ],
+ "variants": []
+}

@@ -1,0 +1,68 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "arg_champions_trophy",
+ "engine": "data",
+ "about": {
+  "pt": "Jogo único em dezembro, em campo neutro, entre o campeão do Apertura e o do Clausura do mesmo ano, com prorrogação e pênaltis. Se for o mesmo clube, os dois vices jogam antes pela outra vaga. O vencedor joga a Supercopa Argentina e a Supercopa Internacional do ano seguinte.",
+  "en": "One match in December, on a neutral ground, between the champions of the Apertura and of the Clausura of the same year, with extra time and penalties. If it is one club, the two runners-up play for the other place first. The winner plays the Supercopa Argentina and the Supercopa Internacional of the next year.",
+  "model": "super_cup",
+  "regulation": "Trofeo de Campeones 2026",
+  "not_as_real": [
+   {
+    "pt": "O primeiro é o do segundo ano da carreira: o do ano em que ela começa não tem de onde tirar os clubes.",
+    "en": "The first is the one in the second year of the career: the one in the year it starts has nowhere to take the clubs from."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Trofeo de Campeones de la Liga Profesional",
+  "db_aliases": ["Trofeo de Campeones", "Argentine Champions Trophy"],
+  "nation": "arg",
+  "roles": []
+ },
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 3, "importance": 20},
+ "rules": {"match_category": 6, "club_type": 1, "bench": 9, "subs": 5},
+ "table": {"prize_fund": 0},
+ "dates": {"setup": "14/12"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "14/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": null,
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "17/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": null,
+     "pairing": [0, 1, 0],
+     "prizes": [0, 100000, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "arg_prm", "places": ["arg_prm:stage:3:1"], "round": 2},
+  {"from": "arg_prm", "places": ["arg_prm:stage:0:1"], "round": 2},
+  {"if_same_club": {"from": "arg_prm", "places": ["arg_prm:stage:0:2", "arg_prm:stage:3:2"]}}
+ ],
+ "needs": ["arg_prm"],
+ "new_competition": {"name": "Trofeo de Campeones de la Liga Profesional", "short_name": "Trofeo de Campeones", "abbreviation": "TCA", "reputation": 11}
+}

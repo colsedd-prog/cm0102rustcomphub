@@ -1,0 +1,103 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "arg",
+ "about": {
+  "pt": "Em 2015 a temporada argentina passou a caber no ano, de fevereiro a dezembro, com 30 clubes na primeira divisão e 22 na segunda. A Copa Argentina reúne clubes de todas as divisões, e o campeão dela joga a Supercopa com o da liga no começo do ano seguinte.",
+  "en": "In 2015 the Argentine season came to fit in the year, from February to December, with 30 clubs in the first division and 22 in the second. The Copa Argentina brings clubs of every division together, and its winner plays the Supercopa against the champion of the league at the start of the next year.",
+  "regulation": {"pt": "AFA, temporada de 2015", "en": "AFA, 2015 season"},
+  "not_as_real": [
+   {
+    "pt": "As datas do mercado são estimadas, e o limite de estrangeiros é o do jogo original: 4 por jogo.",
+    "en": "The market dates are estimated, and the limit on foreign players is that of the original game: 4 per match."
+   },
+   {"pt": "A terceira divisão não é jogada.", "en": "The third division is not played."}
+  ]
+ },
+ "identity": {"db": "Argentina", "continent": "south_america"},
+ "roles": {"top_league": "arg_prm", "main_cup": "arg_cup", "league_cup": null, "super_cup": "arg_super_cup"},
+ "competitions": [{"id": "arg_prm"}, {"id": "arg_second"}, {"id": "arg_cup"}, {"id": "arg_super_cup"}],
+ "season": {
+  "start": "30/01",
+  "start_weekday": "fri",
+  "start_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "end": "06/12",
+  "end_weekday": "sun",
+  "end_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "end_day": "10/01",
+  "season_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": true,
+  "unselected": {
+   "start": "30/01",
+   "start_next_year": true,
+   "start_weekday": null,
+   "end": "06/12",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "10/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 1,
+  "windows": [
+   {"open": "28/12", "open_moves_to": null, "close": "19/02", "close_moves_to": null},
+   {"open": "01/07", "open_moves_to": null, "close": "31/07", "close_moves_to": null}
+  ],
+  "loans": {"mode": "always"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 20,
+  "non_eu_squad": null,
+  "foreigners_named": 4,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "not_counted": null,
+  "not_foreign": null,
+  "naturalisation": null,
+  "clubs_sign_only": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "arg_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "argentina",
+   "rule_set": 3,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 3, "cup": 255, "continental": 2},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 5, "reserve_fixtures": true}
+}

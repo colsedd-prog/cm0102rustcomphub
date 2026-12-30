@@ -1,0 +1,247 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "chi_primera_b",
+ "engine": "data",
+ "identity": {"db": "Chilean Second Division", "db_aliases": ["Chilean Primera B", "Primera B de Chile", "Primera B"], "nation": "chi"},
+ "new_competition": {"name": "Chilean Second Division", "short_name": "Chilean Second", "abbreviation": "CPB", "reputation": 7},
+ "about": {
+  "pt": "Os 14 clubes jogam primeiro em duas zonas de sete, a do norte e a do sul do país, onde cada par se enfrenta quatro vezes. Os quatro primeiros de cada zona vão à fase final, um grupo de oito em turno e returno que começa do zero, com um bônus pela colocação na zona: três, dois, um e nenhum ponto. O 1º é o campeão e sobe com o 2º; o 3º e o 4º jogam a promoção contra o 16º e o 15º da primeira divisão. Dois clubes empatados em pontos por uma dessas posições a decidem num jogo. Os últimos das duas zonas se enfrentam em ida e volta, e quem perde cai.",
+  "en": "The 14 clubs first play in two zones of seven, the north and the south of the country, where each pair meets four times. The first four of each zone go to the final stage, a group of eight, home and away, that begins from zero, with a bonus for the place in the zone: three, two, one and no points. The 1st is the champion and goes up with the 2nd; the 3rd and the 4th play the promotion ties against the 16th and the 15th of the first division. Two clubs level on points for one of these places decide it in one match. The last clubs of the two zones meet over two legs, and the loser goes down.",
+  "model": "groups_then_groups",
+  "regulation": {"pt": "Bases do Campeonato Nacional de Primera B 2010 (ANFP).", "en": "Regulations of the Campeonato Nacional de Primera B 2010 (ANFP)."},
+  "not_as_real": [
+   {
+    "pt": "O jogo pelo 4º lugar, o único que aconteceu, foi em 08/12: aqui é na véspera, para não cair no dia da final da Copa Chile.",
+    "en": "The match for 4th place, the only one that took place, was on 8 December: here it is the day before, so as not to fall on the day of the Copa Chile final."
+   },
+   {
+    "pt": "Os jogos pelo título e pela 2ª vaga são no campo do mais bem colocado, como aquele, e as datas, 07/12 e 10/12, são prováveis.",
+    "en": "The matches for the title and for the 2nd place are at the ground of the better-placed club, like that one, and the dates, 7 December and 10 December, are probable."
+   },
+   {
+    "pt": "Quem cai dá lugar a um clube de fora das ligas: a Tercera A não é jogada.",
+    "en": "A relegated club gives way to a club from outside the leagues: the Tercera A is not played."
+   },
+   {
+    "pt": "Não achei os prêmios de 2010: os valores são os do exemplo do Chile de 2002.",
+    "en": "I did not find the 2010 prize money: the amounts are those of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "league"},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 4,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "away_goals", "fewest_reds", "fewest_yellows", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "chi_primera",
+  "league_below": null,
+  "bench": "nation",
+  "subs": "nation",
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "division": "chi_primera_b",
+  "clubs": 7,
+  "prize_share": 15000,
+  "tv": 50000,
+  "prize_mode": 1,
+  "label": 0,
+  "clubs_per": "group",
+  "order": "latitude",
+  "labels": {"stage": {"pt": "Fase por zonas", "en": "Zonal stage"}, "gender": "f", "groups": ["Zona Sur", "Zona Norte"]},
+  "zones": {"direct": 4, "playoff_up": 0, "playoff_down": 1, "relegated": 0}
+ },
+ "dates": {"start": "31/01", "end": "18/12"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "breaks": [{"from": "27/02", "to": "12/03"}, {"from": "10/06", "to": "10/07"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "31/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 0, "legs": 4, "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1106,
+   "decides": "relegation",
+   "seeds": "campaign",
+   "sides": ["table:7", "stage:0:7"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "20/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [8, 0, 3],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 6],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "labels": {"stage": {"pt": "Fase final", "en": "Final stage"}, "gender": "f"},
+   "starting_points": [3, 3, 2, 2, 1, 1, 0, 0],
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+   "sides": ["table:1", "stage:0:1", "table:2", "stage:0:2", "table:3", "stage:0:3", "table:4", "stage:0:4"],
+   "legs": 2,
+   "rounds": [
+    {"date": "19/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "29/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "10/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "14/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "05/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "label": 0,
+   "labels": {"stage": {"pt": "Jogo pelo título", "en": "Title decider"}, "gender": "m"},
+   "decides": "title",
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "within_points": 0,
+   "sides": ["stage:2:1", "stage:2:2"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "06/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "label": 0,
+   "labels": {"stage": {"pt": "Jogo pelo 4º lugar", "en": "Decider for the 4th place"}, "gender": "m"},
+   "within_points": 0,
+   "sides": ["stage:2:4", "stage:2:5"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "06/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/12", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 3,
+   "label": 0,
+   "labels": {"stage": {"pt": "Jogo pelo 2º lugar", "en": "Decider for the 2nd place"}, "gender": "m"},
+   "decides": "promotion",
+   "within_points": 0,
+   "sides": ["stage:3:2", "stage:2:3"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "09/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "10/12", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 4,
+   "label": 1112,
+   "decides": "promotion",
+   "sides": ["stage:4:1", "chi_primera:15", "stage:5:2", "chi_primera:16"],
+   "first_round": "set_up",
+   "rounds": [
+    {
+     "draw": {"date": "11/12", "year": 0, "weekday": "sat"},
+     "match": {"date": "12/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 3],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 6],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ukr",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Ukraine", "continent": "europe"},
+ "about": {
+  "pt": "Temporada de julho a junho. Três divisões, de 16, 16 e 18 clubes. Também estão aqui: Copa da Ucrânia.",
+  "en": "The season goes from July to June. Three divisions, of 16, 16 and 18 clubs. Also here: Ukrainian Cup.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As janelas de transferências são as usuais da confederação: as do país não foram procuradas.",
+    "en": "The transfer windows are the usual ones of the confederation: those of the country were not looked up."
+   },
+   {
+    "pt": "Os cartões são como na Croácia do jogo original, o país mais parecido na temporada.",
+    "en": "Cards are as in Croatia in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {
+    "pt": "As divisões pedem 50 clubes: numa base com menos clubes do país, as de baixo jogam com os que sobram, ou descansam.",
+    "en": "The divisions call for 50 clubs: in a database with fewer clubs from the country, the lower ones play with those left over, or rest."
+   }
+  ]
+ },
+ "roles": {"top_league": "ukr_first", "main_cup": "ukr_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "ukr_first"}, {"id": "ukr_second"}, {"id": "ukr_third"}, {"id": "ukr_cup"}],
+ "season": {"start": "21/07", "start_weekday": null, "end": "25/06", "end_weekday": null, "end_day": "26/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null},
+   {"open": "18/01", "open_moves_to": null, "close": "15/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": 7,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ofc_nations_cup_qualifying",
+ "label": "OFC Nations Cup qualifying",
+ "engine": "data",
+ "identity": {"db": "OFC Nations Cup Qualifying", "db_aliases": ["OFC Men's Nations Cup Qualifying"], "confederation": "ofc"},
+ "new_competition": {"name": "OFC Nations Cup Qualifying", "short_name": "OFC Nations Cup Quals", "gender": "f", "abbreviation": "OCQ", "reputation": 5},
+ "about": {
+  "pt": "As quatro seleções mais fracas da Oceania jogam em turno único, em março, nas Ilhas Cook. Cada uma faz três jogos, em uma semana. A primeira fica com a oitava vaga na Copa das Nações da Oceania, que é em julho do mesmo ano.",
+  "en": "The four weakest national teams of Oceania meet once each, in March, in the Cook Islands. Each one plays three matches, in one week. The first one gets the eighth place in the OFC Nations Cup, which is in July of the same year.",
+  "model": "qualifying_groups",
+  "regulation": {"pt": "2024 (em Tonga); a sede é a de 2028", "en": "2024 (in Tonga); the host is that of 2028"},
+  "not_as_real": [
+   {
+    "pt": "A OFC anunciou a sede da eliminatória de 2028 e a única vaga, sem a data: aqui ela é em março, como a de 2024.",
+    "en": "The OFC announced the host of the 2028 qualifier and the single place, without the date: here it is in March, like that of 2024."
+   }
+  ]
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"discipline": 0, "importance": 8, "stages": 0},
+ "rules": {"club_type": 4, "match_category": 10, "bench": 9, "subs": 5, "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0}},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2028}},
+ "dates": {"setup": "15/01"},
+ "hosts": {"mode": "bid_table", "editions": [{"year": null, "bids": [["Cook Islands"]], "status": "fixed", "decision": null}]},
+ "entrants": [
+  {
+   "from": {"confederation": "ofc"},
+   "order": "reputation",
+   "exclude": [{"hosts": {"of": "ofc_nations_cup", "years": 0}}, {"from": {"confederation": "ofc"}, "order": "reputation", "count": 7}],
+   "count": 4
+  },
+  {"from": {"confederation": "ofc"}, "order": "reputation", "exclude": [{"hosts": {"of": "ofc_nations_cup", "years": 0}}]}
+ ],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "phase": 0,
+   "count": 1,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1056,
+   "legs": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+   "qualify": 1,
+   "bits": 36,
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 1, "match": 0, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 1, "match": 1, "weekday": "fri", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 2, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4}
+    ]
+   ],
+   "rounds": [
+    {"date": "23/03", "year": 0, "weekday": "tue", "slot": "evening", "value": 1, "tv": []},
+    {"date": "26/03", "year": 0, "weekday": "fri", "slot": "evening", "value": 1, "tv": []},
+    {"date": "29/03", "year": 0, "weekday": "mon", "slot": "evening", "value": 1, "tv": []}
+   ]
+  }
+ ]
+}

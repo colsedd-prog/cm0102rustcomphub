@@ -1,0 +1,249 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cze_second",
+ "engine": "data",
+ "identity": {"db": "Czech Second Division", "db_aliases": ["Czech National Football League"], "nation": "cze"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dezesseis clubes em turno e returno, 30 rodadas. O primeiro sobe direto. O segundo e o terceiro jogam ida e volta, no começo de junho, contra o 15º e o 14º da primeira divisão, e quem vence joga a primeira divisão. Os dois últimos caem para a terceira, que tem uma liga na Boêmia e outra na Morávia e na Silésia. Os times B jogam, mas não podem subir.",
+  "en": "Sixteen clubs meet home and away, 30 rounds. The first goes straight up. The second and the third play two legs, at the start of June, against the 15th and the 14th of the first division, and the winners play in the first division. The last two go down to the third level, which has one league in Bohemia and another in Moravia and Silesia. B teams play here, but may not go up.",
+  "model": "round_robin_playoffs",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "O mando do play-off não foi achado: aqui o clube da segunda divisão joga em casa no primeiro jogo, e o gol fora não conta.",
+    "en": "The home advantage in the play-off was not found: here the second division club plays at home in the first match, and away goals do not count."
+   },
+   {
+    "pt": "A terceira divisão da Boêmia tem dois grupos; aqui sobe um clube de lá e um da Morávia, sorteados entre os mais conhecidos. A região de quem cai é medida pela distância até Zlín, e alguns clubes do leste da Boêmia vão para a da Morávia.",
+    "en": "The third division of Bohemia has two groups; here one club from there and one from Moravia are promoted, drawn from the best known. The region of a relegated club is measured by the distance to Zlín, and some clubs from eastern Bohemia go to the Moravian one."
+   },
+   {
+    "pt": "O dia da pausa de inverno não foi achado: aqui vai de 30/11 a 26/02.",
+    "en": "The day of the winter break was not found: here it runs from 30/11 to 26/02."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições, como na Bundesliga da Áustria: nesta competição não foram conferidos.",
+    "en": "A bench of nine and five substitutions, as in the Austrian Bundesliga: they were not checked for this competition."
+   },
+   {
+    "pt": "Os prêmios e a TV são uma estimativa pelo tamanho da liga em 2001: não se achou quanto ela paga hoje.",
+    "en": "The prize money and TV money are an estimate from the size of the league in 2001: how much it pays today was not found."
+   }
+  ]
+ },
+ "new_competition": {"name": "Czech National League", "short_name": "Czech National League", "abbreviation": "CNL", "reputation": 7},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "lots"],
+  "promotion": {"direct": 1, "playoff_up": 2, "playoff_down": 0, "relegated": 2},
+  "league_above": "cze_first",
+  "league_below": {"db": "Czech Third Division CFL", "db_aliases": ["Bohemian Football League"]},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "cze_second", "clubs": 16, "b_teams": "barred", "prize_share": 10000, "prize_mode": 1, "tv": 20000},
+ "dates": {"start": "24/07", "end": "29/05"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}, {"from": "30/11", "to": "26/02"}, {"from": "22/03", "to": "31/03"}],
+  "min_rest_days": 2,
+  "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "25/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "08/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "22/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "05/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {
+    "date": "12/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "10/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {
+    "date": "17/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {
+    "date": "24/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "07/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "28/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "13/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {
+    "date": "20/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {
+    "date": "03/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {
+    "date": "10/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {
+    "date": "17/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "01/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {
+    "date": "08/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "morning", "matches": 1}]},
+   {
+    "date": "22/05",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": [{"weekday": "fri", "slot": "evening", "matches": 1}, {"weekday": "sun", "slot": "morning", "matches": 1}]
+   },
+   {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 1,
+   "tie_matches": {"between": ["title", "promotion", "playoff_up", "relegation"], "level": "all"},
+   "rounds": [
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "01/06", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "sides": ["table:playoff_up:1", "cze_first:stage:2:playoff_down:2", "table:playoff_up:2", "cze_first:stage:2:playoff_down:1"],
+   "decides": "promotion",
+   "label": 160,
+   "rounds": [
+    {
+     "draw": {"date": "31/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "03/06", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 516, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": []
+}

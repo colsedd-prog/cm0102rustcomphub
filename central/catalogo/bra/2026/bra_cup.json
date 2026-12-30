@@ -1,0 +1,544 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_cup",
+ "label": "Copa do Brasil",
+ "about": {
+  "pt": "A copa de todo o país: 126 clubes em nove fases, de fevereiro a dezembro. As quatro primeiras são em jogo único, com pênaltis no empate. Os 102 clubes dos 27 estados começam nelas: os 28 mais fracos na 1ª fase e os outros na 2ª. Na 3ª entram os campeões da Copa do Nordeste, da Copa Verde, da Série C e da Série D. Os 20 da Série A só jogam a partir da 5ª fase, já em ida e volta, até a final em jogo único e campo neutro. Em 2027 são 128 clubes, e todo campeão estadual começa na 2ª fase.",
+  "en": "The cup of the whole country: 126 clubs in nine rounds, from February to December. The first four are single matches, with penalties when level. The 102 clubs of the 27 states begin there: the 28 weakest in the 1st round and the others in the 2nd. In the 3rd come the winners of the Copa do Nordeste, the Copa Verde, Série C and Série D. The 20 of Série A only play from the 5th round on, over two legs, up to a single final on neutral ground. In 2027 there are 128 clubs, and every state champion begins in the 2nd round.",
+  "model": "cup_mixed",
+  "regulation": {
+   "pt": "Regulamento Específico da CBF para 2026, artigos 2 e 10 a 25, e anexo B; números e calendário de 2027 pelo anúncio da CBF de 09/10/2026.",
+   "en": "CBF Specific Regulations for 2026, articles 2 and 10 to 25, and annex B; 2027 numbers and calendar from the CBF announcement of 9 October 2026."
+  },
+  "prize_real": {
+   "pt": "2023: campeão R$ 70 milhões, vice R$ 30 milhões, semifinal R$ 9 milhões, quartas R$ 4,3 milhões, oitavas R$ 3,3 milhões, 3ª fase R$ 2,1 milhões, 1ª fase de R$ 0,75 a 1,4 milhão",
+   "en": "2023: champion R$ 70 million, runner-up R$ 30 million, semi-final R$ 9 million, quarter-finals R$ 4.3 million, round of 16 R$ 3.3 million, 3rd stage R$ 2.1 million, 1st stage R$ 0.75 to 1.4 million"
+  },
+  "not_as_real": [
+   {
+    "pt": "A CBF escolhe quem começa na 1ª fase pelo Ranking Nacional de Clubes; o jogo não tem esse ranking: começam nela os segundos e terceiros dos 13 estados menores, e em 2027 também o último de cada um dos outros.",
+    "en": "The CBF chooses who starts in the 1st stage by the National Club Ranking; the game has no such ranking: the second- and third-placed clubs of the 13 smaller states start in it, and in 2027 also the last-placed club of each of the others."
+   },
+   {
+    "pt": "Em 2026 os confrontos das duas primeiras fases também saem desse ranking, o mais forte contra o mais fraco; aqui o sorteio delas é livre.",
+    "en": "In 2026 the ties of the first two stages also come from that ranking, the strongest against the weakest; here their draw is open."
+   },
+   {
+    "pt": "A 5ª fase tem dois potes pelo Ranking da CBF; aqui os 16 clubes da Série A de maior reputação são os cabeças de chave.",
+    "en": "The 5th stage has two pots by the CBF Ranking; here the 16 highest-reputation Série A clubs are the seeds."
+   },
+   {
+    "pt": "Em 2027 entraram na 3ª fase o 5º e o 6º da Série B, que já tinham vaga pelos estados deles; aqui entram os dois melhores da Série B que não subiram, e São Paulo e Rio têm uma vaga a menos.",
+    "en": "In 2027 the 5th and 6th of the Série B entered the 3rd stage, having already had places through their states; here the two best Série B clubs that were not promoted enter, and São Paulo and Rio have one place fewer."
+   },
+   {
+    "pt": "As quatro primeiras fases de 2027 são sorteadas por proximidade: o tamanho das regiões é nosso, e aqui dois clubes do mesmo estado podem se enfrentar.",
+    "en": "The first four stages of 2027 are drawn by proximity: the size of the regions is our own, and here two clubs of the same state can meet."
+   },
+   {
+    "pt": "De 2027 em diante a final é num campo neutro qualquer do país: a CBF escolhe o estádio a cada ano, e só o de 2026, o Mané Garrincha, é conhecido.",
+    "en": "From 2027 onwards the final is at any neutral ground in the country: the CBF chooses the stadium each year, and only the 2026 one, the Mané Garrincha, is known."
+   },
+   {
+    "pt": "O tamanho do banco e o número de substituições são os da Série A: o regulamento desta não os diz.",
+    "en": "The size of the bench and the number of substitutions are those of the Série A: this competition's regulations do not state them."
+   },
+   {
+    "pt": "Para 2027 a CBF dá duas datas possíveis à 5ª fase e às oitavas; aqui valem as que não caem em jogo da Libertadores nem da Série A: 17/03 e 21/04, 12/05 e 02/06.",
+    "en": "For 2027 the CBF gives two possible sets of dates to the 5th stage and to the round of 16; here the ones that clash with no Libertadores or Série A match hold: 17/03 and 21/04, 12/05 and 02/06."
+   },
+   {
+    "pt": "De 2028 em diante as datas são as que tínhamos para 2027 antes de sair o calendário da CBF: o desses anos ainda não existe.",
+    "en": "From 2028 on the dates are the ones we had for 2027 before the CBF calendar came out: there is none for those years yet."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Brazilian Cup", "db_aliases": ["Copa do Brasil"], "nation": "bra", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {"entrants": null}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 126, "prize_fund": 500000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "15/02", "year": 0, "weekday": "sun"},
+     "match": {"date": "18/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [28, 14, 28, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "22/02", "year": 0, "weekday": "sun"},
+     "match": {"date": "25/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [88, 44, 74, 28],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/03", "year": 0, "weekday": "sun"},
+     "match": {"date": "11/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [48, 24, 4, 102],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/03", "year": 0, "weekday": "sun"},
+     "match": {"date": "18/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 513, 0],
+     "match_category": 4,
+     "teams": [24, 12, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 1024, 5],
+     "match_category": 6,
+     "teams": [32, 16, 20, 106],
+     "pairing": [0, 2, 21],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 60,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "17/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 512, 5],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0],
+     "wipe_bookings": true
+    },
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 1000000, 800000],
+     "venue": {"stadium": "Mané Garrincha", "aliases": ["Estádio Nacional Mané Garrincha", "Estádio Mané Garrincha"], "town": "Brasília", "capacity": 72788}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_nat_first", "order": "reputation", "count": 16, "round": 5, "seed": 1},
+  {"from": "bra_nat_first", "round": 5},
+  {
+   "from": "bra_copa_do_nordeste",
+   "winner": true,
+   "count": 1,
+   "fallback": ["bra_copa_do_nordeste", "bra_reg_bahia", "bra_reg_pern", "bra_ce_cearense"],
+   "round": 3
+  },
+  {"from": "bra_copa_verde", "winner": true, "count": 1, "fallback": ["bra_copa_verde", "bra_pa_paraense", "bra_reg_goias"], "round": 3},
+  {"from": "bra_nat_third", "winner": true, "count": 1, "fallback": "bra_nat_third", "round": 3},
+  {"from": "bra_nat_fourth", "winner": true, "count": 1, "fallback": "bra_nat_fourth", "round": 3},
+  {"from": "bra_ac_acreano", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_ap_amapaense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_df_brasiliense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_es_capixaba", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_ma_maranhense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_ms_sulmatogrossense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_pb_paraibano", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_pi_piauiense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_rn_potiguar", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_ro_rondoniense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_rr_roraimense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_se_sergipano", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_to_tocantinense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+  {"from": "bra_reg_santa", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+  {"from": "bra_sc_copa_santa_catarina", "winner": true, "count": 1, "fallback": "bra_reg_santa", "round": 2},
+  {"from": "bra_reg_pern", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+  {"from": "bra_pa_paraense", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+  {"from": "bra_pa_copa_grao_para", "winner": true, "count": 1, "fallback": "bra_pa_paraense", "round": 2},
+  {"from": "bra_mt_matogrossense", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+  {"from": "bra_mt_copa_fmf", "winner": true, "count": 1, "fallback": "bra_mt_matogrossense", "round": 2},
+  {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+  {"from": "bra_ce_cearense", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+  {"from": "bra_ce_taca_fares_lopes", "winner": true, "count": 1, "fallback": "bra_ce_cearense", "round": 2},
+  {"from": "bra_reg_bahia", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+  {"from": "bra_am_amazonense", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+  {"from": "bra_al_alagoano", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+  {"from": "bra_al_copa_alagoas", "winner": true, "count": 1, "fallback": "bra_al_alagoano", "round": 2},
+  {"from": "bra_reg_minas_gerais", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+  {"from": "bra_mg_trofeu_inconfidencia", "winner": true, "count": 1, "fallback": "bra_reg_minas_gerais", "round": 2},
+  {"from": "bra_reg_gaucho", "by": "reserve_division", "order": "position", "count": 5, "round": 2},
+  {"from": "bra_reg_parana", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+  {"from": "bra_pr_copa_parana", "winner": true, "count": 1, "fallback": "bra_reg_parana", "round": 2},
+  {"from": "bra_reg_sp", "by": "reserve_division", "order": "position", "count": 5, "round": 2},
+  {"from": "bra_sp_copa_paulista", "winner": true, "count": 1, "fallback": "bra_reg_sp", "round": 2},
+  {"from": "bra_reg_rio", "by": "reserve_division", "order": "position", "count": 5, "round": 2},
+  {"from": "bra_rj_copa_rio", "winner": true, "count": 1, "fallback": "bra_reg_rio", "round": 2},
+  {"from": "bra_ac_acreano", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ap_amapaense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_df_brasiliense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_es_capixaba", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ma_maranhense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ms_sulmatogrossense", "by": "reserve_division", "order": "position", "count": 1},
+  {"from": "bra_ms_copa_ms", "winner": true, "count": 1, "fallback": "bra_ms_sulmatogrossense"},
+  {"from": "bra_pb_paraibano", "by": "reserve_division", "order": "position", "count": 1},
+  {"from": "bra_pb_copa_paraiba", "winner": true, "count": 1, "fallback": "bra_pb_paraibano"},
+  {"from": "bra_pi_piauiense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_rn_potiguar", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_ro_rondoniense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_rr_roraimense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_se_sergipano", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_to_tocantinense", "by": "reserve_division", "order": "position", "count": 2},
+  {"from": "bra_reg_pern", "by": "reserve_division", "order": "position", "count": 1},
+  {"from": "bra_am_amazonense", "by": "reserve_division", "order": "position", "count": 1}
+ ],
+ "variants": [
+  {
+   "from": 2027,
+   "table": {"clubs": 128},
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "05/01", "year": 0, "weekday": "mon"},
+       "match": {"date": "07/01", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 10,
+       "bits": [0, 1, 0],
+       "match_category": 4,
+       "teams": [40, 20, 40, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, -1, 0],
+       "regions": {"latitude": 4, "longitude": 2}
+      },
+      {
+       "draw": {"date": "12/01", "year": 0, "weekday": "mon"},
+       "match": {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 20,
+       "bits": [0, 1, 0],
+       "match_category": 4,
+       "teams": [80, 40, 60, 40],
+       "pairing": [0, 1, 0],
+       "prizes": [0, -1, 0],
+       "regions": {"latitude": 4, "longitude": 2}
+      },
+      {
+       "draw": {"date": "30/01", "year": 0, "weekday": "fri"},
+       "match": {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 30,
+       "bits": [0, 1, 0],
+       "match_category": 4,
+       "teams": [48, 24, 8, 100],
+       "pairing": [0, 1, 0],
+       "prizes": [0, -1, 0],
+       "regions": {"latitude": 4, "longitude": 2}
+      },
+      {
+       "draw": {"date": "06/02", "year": 0, "weekday": "fri"},
+       "match": {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 40,
+       "bits": [0, 1, 0],
+       "match_category": 4,
+       "teams": [24, 12, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, -1, 0],
+       "regions": {"latitude": 4}
+      },
+      {
+       "draw": {"date": "13/02", "year": 0, "weekday": "fri"},
+       "match": {"date": "18/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 50,
+       "bits": [0, 1024, 5],
+       "match_category": 6,
+       "teams": [32, 16, 20, 108],
+       "pairing": [0, 2, 14],
+       "prizes": [0, -1, 0]
+      },
+      {
+       "draw": {"date": "16/03", "year": 0, "weekday": "mon"},
+       "match": {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 60,
+       "bits": [0, 0, 5],
+       "match_category": 6,
+       "teams": [16, 8, 0, 0],
+       "pairing": [0, 2, 28],
+       "prizes": [0, -1, 0]
+      },
+      {
+       "draw": {"date": "17/08", "year": 0, "weekday": "mon"},
+       "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 120,
+       "bits": [0, 0, 5],
+       "match_category": 6,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, -1, 0]
+      },
+      {
+       "draw": {"date": "07/09", "year": 0, "weekday": "mon"},
+       "match": {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 130,
+       "bits": [0, 512, 5],
+       "match_category": 6,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, -1, 0],
+       "wipe_bookings": true
+      },
+      {
+       "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+       "match": {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 40,
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 1000000, 800000]
+      }
+     ]
+    }
+   },
+   "entrants": [
+    {"from": "bra_nat_first", "order": "reputation", "count": 16, "round": 5, "seed": 1},
+    {"from": "bra_nat_first", "round": 5},
+    {
+     "from": "bra_copa_do_nordeste",
+     "winner": true,
+     "count": 1,
+     "fallback": ["bra_copa_do_nordeste", "bra_reg_bahia", "bra_reg_pern", "bra_ce_cearense"],
+     "round": 3
+    },
+    {"from": "bra_copa_norte", "winner": true, "count": 1, "fallback": ["bra_copa_norte", "bra_pa_paraense", "bra_am_amazonense"], "round": 3},
+    {"from": "bra_copa_centro_oeste", "winner": true, "count": 1, "fallback": ["bra_copa_centro_oeste", "bra_reg_goias", "bra_mt_matogrossense"], "round": 3},
+    {"from": "bra_copa_sul_sudeste", "winner": true, "count": 1, "fallback": ["bra_copa_sul_sudeste", "bra_reg_santa", "bra_reg_parana"], "round": 3},
+    {"from": "bra_nat_third", "winner": true, "count": 1, "fallback": "bra_nat_third", "round": 3},
+    {"from": "bra_nat_fourth", "winner": true, "count": 1, "fallback": "bra_nat_fourth", "round": 3},
+    {"from": "bra_nat_second", "came_from": "bra_nat_second", "order": "position", "count": 2, "round": 3},
+    {"from": "bra_ac_acreano", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_ap_amapaense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_df_brasiliense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_es_capixaba", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_ma_maranhense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_ms_sulmatogrossense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_pb_paraibano", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_pi_piauiense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_rn_potiguar", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_ro_rondoniense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_rr_roraimense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_se_sergipano", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_to_tocantinense", "by": "reserve_division", "order": "position", "count": 1, "round": 2},
+    {"from": "bra_reg_santa", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_reg_pern", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_pa_paraense", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_mt_matogrossense", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_ce_cearense", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_reg_bahia", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_am_amazonense", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_al_alagoano", "by": "reserve_division", "order": "position", "count": 3, "round": 2},
+    {"from": "bra_reg_minas_gerais", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+    {"from": "bra_reg_gaucho", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+    {"from": "bra_reg_parana", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+    {"from": "bra_reg_sp", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+    {"from": "bra_reg_rio", "by": "reserve_division", "order": "position", "count": 4, "round": 2},
+    {"from": "bra_ac_acreano", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_ap_amapaense", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_df_brasiliense", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_es_capixaba", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_ma_maranhense", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_ms_sulmatogrossense", "by": "reserve_division", "order": "position", "count": 1},
+    {"from": "bra_ms_copa_ms", "winner": true, "count": 1, "fallback": "bra_ms_sulmatogrossense"},
+    {"from": "bra_pb_paraibano", "by": "reserve_division", "order": "position", "count": 1},
+    {"from": "bra_pb_copa_paraiba", "winner": true, "count": 1, "fallback": "bra_pb_paraibano"},
+    {"from": "bra_pi_piauiense", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_rn_potiguar", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_ro_rondoniense", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_rr_roraimense", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_se_sergipano", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_to_tocantinense", "by": "reserve_division", "order": "position", "count": 2},
+    {"from": "bra_sc_copa_santa_catarina", "winner": true, "count": 1, "fallback": "bra_reg_santa"},
+    {"from": "bra_reg_pern", "by": "reserve_division", "order": "position", "count": 1},
+    {"from": "bra_pa_copa_grao_para", "winner": true, "count": 1, "fallback": "bra_pa_paraense"},
+    {"from": "bra_mt_copa_fmf", "winner": true, "count": 1, "fallback": "bra_mt_matogrossense"},
+    {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 1},
+    {"from": "bra_ce_taca_fares_lopes", "winner": true, "count": 1, "fallback": "bra_ce_cearense"},
+    {"from": "bra_reg_bahia", "by": "reserve_division", "order": "position", "count": 1},
+    {"from": "bra_am_amazonense", "by": "reserve_division", "order": "position", "count": 1},
+    {"from": "bra_al_copa_alagoas", "winner": true, "count": 1, "fallback": "bra_al_alagoano"},
+    {"from": "bra_mg_trofeu_inconfidencia", "winner": true, "count": 1, "fallback": "bra_reg_minas_gerais"},
+    {"from": "bra_reg_gaucho", "by": "reserve_division", "order": "position", "count": 1},
+    {"from": "bra_pr_copa_parana", "winner": true, "count": 1, "fallback": "bra_reg_parana"},
+    {"from": "bra_sp_copa_paulista", "winner": true, "count": 1, "fallback": "bra_reg_sp"},
+    {"from": "bra_rj_copa_rio", "winner": true, "count": 1, "fallback": "bra_reg_rio"}
+   ]
+  },
+  {
+   "from": 2027,
+   "until": 2027,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "05/01", "year": 0, "weekday": "tue"},
+       "match": {"date": "06/01", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 10,
+       "bits": [0, 1, 0],
+       "match_category": 4,
+       "teams": [40, 20, 40, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, -1, 0],
+       "regions": {"latitude": 4, "longitude": 2}
+      },
+      {
+       "draw": {"date": "12/01", "year": 0, "weekday": "tue"},
+       "match": {"date": "27/01", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 20,
+       "bits": [0, 1, 0],
+       "match_category": 4,
+       "teams": [80, 40, 60, 40],
+       "pairing": [0, 1, 0],
+       "prizes": [0, -1, 0],
+       "regions": {"latitude": 4, "longitude": 2}
+      },
+      {
+       "draw": {"date": "29/01", "year": 0, "weekday": "fri"},
+       "match": {"date": "03/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 30,
+       "bits": [0, 1, 0],
+       "match_category": 4,
+       "teams": [48, 24, 8, 100],
+       "pairing": [0, 1, 0],
+       "prizes": [0, -1, 0],
+       "regions": {"latitude": 4, "longitude": 2}
+      },
+      {
+       "draw": {"date": "05/02", "year": 0, "weekday": "fri"},
+       "match": {"date": "10/02", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 40,
+       "bits": [0, 1, 0],
+       "match_category": 4,
+       "teams": [24, 12, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, -1, 0],
+       "regions": {"latitude": 4}
+      },
+      {
+       "draw": {"date": "15/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "17/03", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 50,
+       "bits": [0, 1024, 5],
+       "match_category": 6,
+       "teams": [32, 16, 20, 108],
+       "pairing": [0, 2, 35],
+       "prizes": [0, -1, 0]
+      },
+      {
+       "draw": {"date": "26/04", "year": 0, "weekday": "mon"},
+       "match": {"date": "12/05", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 60,
+       "bits": [0, 0, 5],
+       "match_category": 6,
+       "teams": [16, 8, 0, 0],
+       "pairing": [0, 2, 21],
+       "prizes": [0, -1, 0]
+      },
+      {
+       "draw": {"date": "07/06", "year": 0, "weekday": "mon"},
+       "match": {"date": "22/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 120,
+       "bits": [0, 0, 5],
+       "match_category": 6,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, -1, 0]
+      },
+      {
+       "draw": {"date": "06/09", "year": 0, "weekday": "mon"},
+       "match": {"date": "31/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 130,
+       "bits": [0, 512, 5],
+       "match_category": 6,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, -1, 0],
+       "wipe_bookings": true
+      },
+      {
+       "draw": {"date": "29/11", "year": 0, "weekday": "mon"},
+       "match": {"date": "05/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 40,
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 1000000, 800000]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

@@ -1,0 +1,7 @@
+[build]
+# 32 bits, as the game and the other crates of the hub: the screens are to move into the game.
+target = "i686-pc-windows-msvc"
+
+[target.i686-pc-windows-msvc]
+# Static CRT: the program needs no installed runtime.
+rustflags = ["-C", "target-feature=+crt-static"]

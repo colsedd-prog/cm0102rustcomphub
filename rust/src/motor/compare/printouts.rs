@@ -1,0 +1,38 @@
+use super::*;
+
+// The comparers of the routines in ../printouts.rs.
+
+/// Comparer for `pick_random_pundit`.
+pub(crate) unsafe extern "thiscall" fn compare_pick_random_pundit(this: u32, club: u32, kind: u32, nation: i32) -> i32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, i32) -> i32>(IDX_PICK_RANDOM_PUNDIT as u32);
+    let mut regions = Vec::new();
+    for l in [read_usize(this), read_usize(this + 4)] {
+        if l != 0 {
+            regions.push((l, 0xe));
+        }
+    }
+    regions.extend(crate::rng::STATE_REGIONS);
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(
+        &regions,
+        || o(this, club, kind, nation),
+        || crate::rng::without_counting(|| pick_random_pundit(this, club, kind, nation)),
+    );
+    SCOREBOARD.record(igual && r == n, || format!("pick_random_pundit(club {:#x}, kind {}, nation {}) original={} {:x?} rust={} {:x?}", club, kind as i8, nation, r, mo, n, mr));
+    r
+}
+
+/// Comparer for `get_pundit_name`.
+pub(crate) unsafe extern "thiscall" fn compare_get_pundit_name(this: u32, kind: u32, id: u32, name: u32, mark: *mut u8) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, *mut u8)>(IDX_GET_PUNDIT_NAME as u32);
+    let mut regions = vec![(mark as u32, 1)];
+    if name != 0 {
+        regions.push((name, 0xd4));
+    }
+    for l in [read_usize(this), read_usize(this + 4)] {
+        if l != 0 {
+            regions.push((l, 0xe));
+        }
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&regions, || o(this, kind, id, name, mark), || get_pundit_name(this, kind, id, name, mark));
+    SCOREBOARD.record(igual, || format!("get_pundit_name(kind {}, id {}) original={:x?} rust={:x?}", kind as i8, id as i16, mo, mr));
+}

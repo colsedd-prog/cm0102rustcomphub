@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_super",
+ "label": "Supertaça Cândido de Oliveira",
+ "source": "2026/27",
+ "engine": "data",
+ "about": {
+  "pt": "Um jogo só, em campo neutro, que abre a temporada no começo de agosto: o campeão português contra o vencedor da Taça de Portugal. Se um clube ganhou as duas, entra o vice da Taça. No empate há prorrogação e, depois dela, pênaltis.",
+  "en": "A single match on neutral ground that opens the season at the start of August: the champion of Portugal against the winner of the Taça de Portugal. If one club won both, the runner-up of the Taça comes in. If it is level there is extra time and, after it, penalties.",
+  "model": "super_cup",
+  "regulation": "FPF, Supertaça Cândido de Oliveira 2026",
+  "not_as_real": [
+   {
+    "pt": "O jogo é sempre em Coimbra, onde foi em 2026; na realidade o estádio muda de um ano para o outro.",
+    "en": "The match is always in Coimbra, where it was played in 2026; in reality the stadium changes from one year to the next."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Portuguese Super Cup",
+  "db_aliases": ["Supertaça Cândido de Oliveira", "Portuguese Supertaça Cândido de Oliveira"],
+  "nation": "por",
+  "roles": ["nation.super_cup"]
+ },
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"discipline": 23, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 0,
+     "draw": {"date": "06/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/08", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 8,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Estádio Cidade de Coimbra", "aliases": ["Cidade de Coimbra", "Estádio Municipal de Coimbra"]}
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "por_prm", "winner": true}, {"from": "por_cup", "winner": true}, {"if_same_club": {"from": "por_cup", "runner_up": true}}],
+ "variants": [],
+ "presets": []
+}

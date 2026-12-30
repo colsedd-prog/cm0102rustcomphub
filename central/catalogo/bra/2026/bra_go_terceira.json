@@ -1,0 +1,72 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_go_terceira",
+ "label": "Campeonato Goiano Terceira Divisão",
+ "about": {
+  "pt": "Terceiro e último nível de Goiás. Em 2026 foram sete clubes, que jogaram uma vez entre si, em sete rodadas, com uma folga cada um. Não há mata-mata. O primeiro é o campeão, e os dois primeiros sobem para a Divisão de Acesso. Ninguém cai. Cada clube tem de levar a cada jogo ao menos 12 jogadores de até 23 anos.",
+  "en": "The third and last level in Goiás. In 2026 there were seven clubs, which met once, in seven rounds, each resting in one of them. There is no knockout. The first is the champion, and the first two go up to the Divisão de Acesso. Nobody goes down. Each club has to name at least 12 players of up to 23 for every match.",
+  "model": "round_robin",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Goiano da Terceira Divisão 2026 (FGF), arts. 4 a 8",
+   "en": "Regulations of the 2026 Campeonato Goiano Terceira Divisão (FGF), arts. 4 to 8"
+  },
+  "not_as_real": [
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O campeonato não paga prêmio aqui: não achei nenhum valor.", "en": "The championship pays no prize money here: I did not find any figure."},
+   {
+    "pt": "A regra pede ao menos 12 jogadores de até 23 anos entre os relacionados, que lá são 23 e aqui 20: ficou como no máximo oito mais velhos.",
+    "en": "The rule asks for at least 12 players of up to 23 among those named, who are 23 there and 20 here: it became at most eight older ones."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Goiás Terceira Divisão",
+  "db_aliases": ["Campeonato Goiano Terceira Divisão", "Goiano Terceira Divisão", "Brazilian Campeonato Goiano Terceira Divisão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Goiás Terceira Divisão", "short_name": "Goiás Terceira", "abbreviation": "GO3", "reputation": 3},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_go_acesso"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 10, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_go_acesso",
+  "league_below": null
+ },
+ "squad": {"age_rule": {"age": 23, "by": "year", "over": 8}},
+ "table": {"division": "bra_go_terceira", "clubs": 7, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "11/10", "end": "22/11"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ }
+}

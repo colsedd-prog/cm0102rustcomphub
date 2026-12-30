@@ -1,0 +1,94 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bel_third",
+ "label": "Division 1 VV",
+ "about": {
+  "pt": "A terceira divisão da Bélgica são duas ligas, uma de cada lado da língua. Esta é a flamenga: dezesseis clubes em turno e returno, 30 rodadas, sem play-off. O campeão sobe para a Challenger Pro League, e caem para a Divisão 2 os dois últimos e mais um para cada clube flamengo que vem da segunda divisão. Os times sub-23 também jogam.",
+  "en": "The third division of Belgium is two leagues, one for each side of the language border. This is the Flemish one: sixteen clubs that play each other home and away, 30 rounds, without play-offs. The champion goes up to the Challenger Pro League, and the last two go down to Division 2, with one more for each Flemish club that comes down from the second division. Under-23 teams play in it too.",
+  "model": "round_robin",
+  "regulation": "Eerste nationale VV 2026/27",
+  "not_as_real": [
+   {
+    "pt": "Quem separa os clubes é a federação de cada um, pela língua; o jogo os reparte de novo a cada temporada pela latitude do estádio, os do sul para o lado francófono.",
+    "en": "The federation of each club separates them, by language; the game splits them again every season by the latitude of the stadium, those in the south to the French-speaking side."
+   },
+   {
+    "pt": "O banco de sete e as cinco trocas não foram achados para esta divisão: são os mais comuns.",
+    "en": "The bench of seven and the five substitutions were not found for this division: they are the most common."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "engine": "data",
+ "identity": {
+  "db": "Belgian Third Division",
+  "db_aliases": ["Belgian Third Division A", "Belgian Division 1 VV", "Eerste nationale VV"],
+  "nation": "bel",
+  "roles": [],
+  "tier": 3
+ },
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "game", "discipline": 4, "importance": 20, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "away_goals"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "keeps_size": true,
+  "league_above": "bel_second",
+  "league_below": "bel_fourth_vv",
+  "bench": 7,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 67,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "bel_third", "clubs": 16, "prize_share": null, "prize_mode": 2, "tv": 0, "section": null, "label": null},
+ "dates": {"start": "30/08", "end": "25/04"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "afternoon", "breaks": [{"from": "14/12", "to": "08/01"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "variants": [],
+ "turnover": null
+}

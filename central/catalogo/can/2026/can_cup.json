@@ -1,0 +1,89 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "can_cup",
+ "engine": "data",
+ "identity": {"db": "Canadian Cup", "db_aliases": ["Canadian Championship"], "nation": "can"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Quinze clubes: três da MLS, oito da CPL e quatro campeões regionais. Rodada preliminar em jogo único, quartas e semifinais em ida e volta, final em jogo único.",
+  "en": "Fifteen clubs: three MLS, eight CPL and four regional champions. Preliminary round in one match, quarter-finals and semi-finals in two legs, and a one-match final.",
+  "model": "cup_mixed",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Canadian Cup", "short_name": "Canadian Cup", "abbreviation": "CC", "reputation": 6},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 15, "prize_fund": 30000},
+ "dates": {"start": "05/05", "end": "24/10"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/11", "to": "31/03"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "30/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [14, 7, 14, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 4, 7],
+     "match_category": 4,
+     "teams": [8, 4, 1, 14],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "can_first", "order": "last_season", "count": 1, "round": 2, "class": 2},
+  {"from": "can_first", "round": 1, "class": 2},
+  {"from": {"nation": "can", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 7, "round": 1, "class": 1}
+ ]
+}

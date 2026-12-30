@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ecu",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Ecuador"},
+ "about": {
+  "pt": "O futebol do Equador em 2026: a Serie A com 16 clubes, que se divide em três grupos no fim, a Serie B com 12, a Copa Ecuador, em que entram também clubes da terceira divisão e amadores, e a Supercopa. A Copa de la Liga, que começa em 2027, vem desligada. Cada clube inscreve até oito estrangeiros. A cada cinco cartões amarelos na liga, o jogador fica fora de um jogo.",
+  "en": "Ecuadorian football in 2026: the Serie A with 16 clubs, which splits into three groups at the end, the Serie B with 12, the Copa Ecuador, with clubs of the third level and amateurs too, and the Supercopa. The Copa de la Liga, which begins in 2027, comes switched off. Each club may register eight foreigners. Every five yellow cards in the league keep a player out of one match.",
+  "regulation": {
+   "pt": "Regulamento da LigaPro para 2026, pelas enciclopédias que o citam e pela imprensa; janelas de inscrição da FIFA para 2026.",
+   "en": "LigaPro regulations for 2026, from the encyclopaedias that cite them and from the press; FIFA registration windows for 2026."
+  },
+  "not_as_real": [
+   {
+    "pt": "A suspensão a cada cinco amarelos não foi confirmada para o Equador: é a dos vizinhos.",
+    "en": "The suspension at every five yellows was not confirmed for Ecuador: it is the neighbours' rule."
+   },
+   {
+    "pt": "A Segunda Categoría, a terceira divisão, não é jogada: quem cai da Serie B dá lugar a um clube de fora das ligas.",
+    "en": "The Segunda Categoría, the third division, is not played: a club relegated from the Serie B gives its place to a club from outside the leagues."
+   }
+  ]
+ },
+ "roles": {"top_league": "ecu_serie_a", "main_cup": "ecu_cup", "league_cup": "ecu_league_cup", "super_cup": "ecu_super_cup"},
+ "competitions": [{"id": "ecu_serie_a"}, {"id": "ecu_serie_b"}, {"id": "ecu_cup"}, {"id": "ecu_league_cup"}, {"id": "ecu_super_cup"}],
+ "season": {"start": "20/02", "start_weekday": "fri", "end": "13/12", "end_weekday": "sun", "end_day": "08/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "20/01", "open_moves_to": null, "close": "16/03", "close_moves_to": null},
+   {"open": "30/06", "open_moves_to": null, "close": "24/08", "close_moves_to": null}
+  ],
+  "free_transfer": false
+ },
+ "squad": {"subs_named": 9, "subs_used": 5, "foreigners_squad": 8, "foreigners_named": 8, "non_eu_squad": null, "non_eu_named": null},
+ "discipline": [
+  {
+   "id": "national",
+   "mode": "per_yellows",
+   "scale": 10,
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "b_teams": {"pairs": [["Independiente del Valle", "Independiente Juniors"]], "never_above": "first_team", "in_cups": true}
+}

@@ -1,0 +1,106 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "cze",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Czech Republic", "db_aliases": ["Czechia"], "continent": "europe"},
+ "about": {
+  "pt": "A primeira liga, de 16 clubes, que se parte em três no fim, a segunda, também de 16, e a copa, de 158. A temporada vai do fim de julho ao começo de junho, com a pausa de inverno de meados de dezembro ao fim de janeiro. Cada clube pode relacionar até cinco jogadores de fora da União Europeia num jogo; não contam os da Islândia, de Liechtenstein, da Noruega e da Suíça nem os dos países candidatos à União, como a Sérvia, a Turquia e a Ucrânia. As janelas de transferências vão de 21 de junho a 8 de setembro e de 16 de janeiro a 12 de fevereiro. A cada quatro cartões amarelos o jogador fica um jogo fora.",
+  "en": "The first league, of 16 clubs, which breaks into three at the end, the second, of 16 too, and the cup, of 158. The season goes from the end of July to the start of June, with a winter break from the middle of December to the end of January. Each club may name up to five players from outside the European Union in a match; those from Iceland, Liechtenstein, Norway and Switzerland and from the countries that are candidates to join the Union, such as Serbia, Turkey and Ukraine, do not count. The transfer windows go from the 21st of June to the 8th of September and from the 16th of January to the 12th of February. Every fourth yellow card costs a player one match.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "A suspensão a cada quatro amarelos é a que se conhece da liga; o regulamento disciplinar não foi lido.",
+    "en": "The suspension at every four yellows is the one known from the league; the disciplinary regulations were not read."
+   },
+   {
+    "pt": "Na regra o limite é de quem joga a partida; aqui ele vale para os relacionados, titulares e reservas.",
+    "en": "In the rule the limit is on those who play in the match; here it holds for those named, starters and substitutes."
+   }
+  ]
+ },
+ "roles": {"top_league": "cze_first", "main_cup": "cze_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "cze_first"}, {"id": "cze_second"}, {"id": "cze_cup"}],
+ "season": {"start": "24/07", "start_weekday": "fri", "end": "06/06", "end_weekday": "sun", "end_day": "20/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "21/06", "close": "08/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "16/01", "close": "12/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "free_transfer": true
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_named": null,
+  "non_eu_named": 5,
+  "naturalisation": {"years": 5, "eu_too": true, "country_of": "club", "by_origin": [{"nations": ["eu"], "years": 3}]},
+  "not_counted": {
+   "non_eu": [
+    "efta",
+    "Albania",
+    "Bosnia-Herzegovina",
+    "Georgia",
+    "Moldova",
+    "Montenegro",
+    {"db": "FYR of Macedonia", "aliases": ["North Macedonia", "Macedonia"]},
+    {"db": "Yugoslavia", "aliases": ["Serbia", "Serbia and Montenegro"]},
+    "Turkey",
+    "Ukraine"
+   ]
+  }
+ },
+ "b_teams": {
+  "pairs": [
+   [{"name": "AC Sparta Prague", "aliases": ["AC Sparta Praha"]}, {"name": "AC Sparta Prague B", "aliases": ["AC Sparta Praha B"]}],
+   [{"name": "SK Slavia Prague", "aliases": ["SK Slavia Praha"]}, {"name": "SK Slavia Prague B", "aliases": ["SK Slavia Praha B"]}],
+   [{"name": "FC Banik Ostrava"}, {"name": "FC Banik Ostrava B"}],
+   [{"name": "FC Viktoria Plzen"}, {"name": "FC Viktoria Plzen B"}],
+   [{"name": "SK Sigma Olomouc"}, {"name": "SK Sigma Olomouc B"}],
+   [{"name": "FC Slovan Liberec"}, {"name": "FC Slovan Liberec B"}],
+   [{"name": "FK Teplice"}, {"name": "FK Teplice B"}],
+   [{"name": "FK Mlada Boleslav"}, {"name": "FK Mlada Boleslav B"}],
+   [{"name": "FK Jablonec 97", "aliases": ["FK Jablonec"]}, {"name": "Jablonec B", "aliases": ["FK Jablonec B"]}],
+   [{"name": "SK Hradec Kralove", "aliases": ["FC Hradec Kralove"]}, {"name": "SK Hradec Kralove B", "aliases": ["FC Hradec Kralove B"]}],
+   [{"name": "FK Atlantik Slovan Pardubice", "aliases": ["FK Pardubice"]}, {"name": "FK Atlantik Slovan Pardubice B", "aliases": ["FK Pardubice B"]}],
+   [{"name": "1.FC Synot", "aliases": ["1.FC Slovacko"]}, {"name": "1.FC Synot B", "aliases": ["1.FC Slovacko B"]}],
+   [{"name": "FC Stavo Artikel Brno", "aliases": ["FC Zbrojovka Brno"]}, {"name": "FC Stavo Artikel Brno B", "aliases": ["FC Zbrojovka Brno B"]}],
+   [{"name": "FK Zlin", "aliases": ["FC Zlin"]}, {"name": "FK Zlin B", "aliases": ["FC Zlin B"]}],
+   [{"name": "CU Bohemians Prague", "aliases": ["Bohemians Prague 1905"]}, {"name": "CU Bohemians Prague B", "aliases": ["Bohemians Prague 1905 B"]}],
+   [{"name": "FC Dukla Prague", "aliases": ["FK Dukla Prague"]}, {"name": "FC Dukla Prague B", "aliases": ["FK Dukla Prague B"]}],
+   [{"name": "FC Karvina", "aliases": ["MFK Karvina"]}, {"name": "FC Karvina B", "aliases": ["MFK Karvina B"]}],
+   [{"name": "FC Marila Pribram", "aliases": ["FK Pribram"]}, {"name": "FC Marila Pribram B", "aliases": ["FK Pribram B"]}],
+   [{"name": "SK Ceske Budejovice", "aliases": ["SK Dynamo Ceske Budejovice"]}, {"name": "SK Ceske Budejovice B", "aliases": ["SK Dynamo Ceske Budejovice B"]}],
+   [{"name": "SK Artis Brno"}, {"name": "SK Artis Brno B"}],
+   [{"name": "FC Vysocina Jihlava"}, {"name": "Jihlava B", "aliases": ["FC Vysocina Jihlava B"]}],
+   [{"name": "FK Viktoria Zizkov"}, {"name": "FK Viktoria Zizkov B"}],
+   [{"name": "FK Drnovice"}, {"name": "FK Drnovice B"}]
+  ],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "mode": "per_yellows",
+   "scale": 10,
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 4, "every": 4, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ]
+}

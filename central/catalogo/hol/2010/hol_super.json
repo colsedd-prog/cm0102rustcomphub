@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hol_super",
+ "label": "Johan Cruijff Schaal",
+ "engine": "data",
+ "about": {
+  "pt": "Um jogo só, no fim de julho, uma semana antes da liga: o campeão holandês contra o vencedor da copa, em Amsterdã. Quando o mesmo clube ganhou os dois, o adversário é o vice da liga. O empate depois de 90 minutos vai direto para os pênaltis. Em 2010 o campeão Twente ganhou de 1 a 0 do Ajax.",
+  "en": "One match, at the end of July, a week before the league starts: the champion of the Netherlands against the winner of the cup, in Amsterdam. When one club won both, the other side is the runner-up of the league. A draw after 90 minutes goes straight to penalties. In 2010 the champions, Twente, beat Ajax 1–0.",
+  "model": "super_cup",
+  "regulation": "KNVB, 2010",
+  "not_as_real": [
+   {
+    "pt": "O que acontecia no empate não foi achado: aqui vai direto para os pênaltis.",
+    "en": "What happened on a draw was not found: here it goes straight to penalties."
+   },
+   {"pt": "O prêmio não foi achado: aqui não há nenhum.", "en": "The prize money was not found: here there is none."}
+  ]
+ },
+ "identity": {
+  "db": "Dutch Super Cup",
+  "db_aliases": ["Dutch Johan Cruyff Schaal", "Dutch Johan Cruijff Schaal"],
+  "nation": "hol",
+  "roles": ["nation.super_cup"]
+ },
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"discipline": 15, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "31/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 0,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Amsterdam ArenA", "aliases": ["Johan Cruijff ArenA", "Johan Cruyff Arena"], "town": "Amsterdam", "capacity": 54990}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "hol_prm", "winner": true, "class": 1},
+  {"from": "hol_cup", "winner": true, "class": 0},
+  {"if_same_club": {"from": "hol_prm", "runner_up": true, "class": 0}}
+ ],
+ "variants": [],
+ "presets": []
+}

@@ -1,0 +1,100 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ksa_super_cup",
+ "about": {
+  "pt": "Quatro clubes decidem a Supercopa em cinco dias, em campo neutro: o campeão e o vice da liga e o campeão e o vice da Copa do Rei. Quando um clube tem duas vagas, entra o seguinte da liga. São duas semifinais e a final, em jogo único, sem terceiro lugar. O empate vai direto aos pênaltis. Em 2026 é no Kuwait, de 19 a 23 de dezembro.",
+  "en": "Four clubs decide the Super Cup in five days, on neutral ground: the champion and the runner-up of the league and the winner and the runner-up of the King's Cup. When a club has two places, the next one of the league comes in. There are two semi-finals and the final, single matches, with no match for third place. A draw goes straight to penalties. In 2026 it is in Kuwait, from 19 to 23 December.",
+  "model": "super_cup_four",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "A sede muda a cada ano: aqui é sempre a de 2026, no Kuwait. Uma base sem o estádio de lá põe um campo neutro da Arábia no lugar.",
+    "en": "The venue changes every year: here it is always that of 2026, in Kuwait. A database without the stadium there puts a neutral ground in Saudi Arabia in its place."
+   },
+   {
+    "pt": "A regra escrita dos cruzamentos não foi encontrada: o campeão da liga pega o vice da copa, e o da copa, o vice da liga.",
+    "en": "The written rule for the pairings was not found: the league champion meets the cup runner-up, and the cup winner the league runner-up."
+   },
+   {
+    "pt": "Os prêmios e a TV do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prizes and TV money in the file are an estimate on the game's scale (2001): the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Saudi Super Cup", "nation": "ksa", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 20, "stages": 0},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "01/12", "year": 0, "weekday": "tue"},
+     "match": {"date": "19/12", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 8,
+     "venue": {
+      "stadium": "Jaber Al-Ahmad International Stadium",
+      "town": "Kuwait City",
+      "nation": "Kuwait",
+      "capacity": 60000,
+      "aliases": ["Jaber International Stadium"]
+     },
+     "name": 130,
+     "bits": [0, 769, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "sun",
+       "time": "evening",
+       "code": 3,
+       "venue": {
+        "stadium": "Jaber Al-Ahmad International Stadium",
+        "town": "Kuwait City",
+        "nation": "Kuwait",
+        "capacity": 60000,
+        "aliases": ["Jaber International Stadium"]
+       }
+      }
+     ]
+    },
+    {
+     "draw": {"date": "21/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "23/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 8,
+     "venue": {
+      "stadium": "Jaber Al-Ahmad International Stadium",
+      "town": "Kuwait City",
+      "nation": "Kuwait",
+      "capacity": 60000,
+      "aliases": ["Jaber International Stadium"]
+     },
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 150000, 75000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ksa_premier", "winner": true},
+  {"from": "ksa_cup", "runner_up": true, "fallback": "ksa_premier"},
+  {"from": "ksa_cup", "winner": true, "fallback": "ksa_premier"},
+  {"from": "ksa_premier", "runner_up": true},
+  {"from": "ksa_premier", "order": "position", "fill_to": 4}
+ ],
+ "new_competition": {"name": "Saudi Super Cup", "short_name": "Saudi Super Cup", "abbreviation": "SSC", "reputation": 9}
+}

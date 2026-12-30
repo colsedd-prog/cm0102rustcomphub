@@ -1,0 +1,128 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ecu_serie_b",
+ "engine": "data",
+ "identity": {"db": "Ecuadorian Serie B", "db_aliases": ["LigaPro Serie B", "Serie B de Ecuador", "Ecuadorian Second Division", "Ecuadorian LigaPro Serie B"], "nation": "ecu"},
+ "new_competition": {"name": "Ecuadorian Serie B", "short_name": "Ecuadorian B", "abbreviation": "ESB", "reputation": 6},
+ "about": {
+  "pt": "Os 12 clubes se enfrentam em turno e returno, em 22 rodadas, e a tabela se divide em duas metades, que levam os pontos e os gols. Os seis de cima jogam mais dez rodadas pelo acesso, e sobem os dois primeiros; o primeiro é o campeão. Os seis de baixo jogam outras dez para não cair, e os dois últimos vão para a terceira divisão. Time B não sobe: a vaga passa ao seguinte.",
+  "en": "The 12 clubs meet home and away, in 22 rounds, and the table splits into two halves, which keep their points and goals. The top six play ten more rounds for promotion, and the first two go up; the first is the champion. The bottom six play another ten to stay up, and the last two go down to the third level. A B team does not go up: the place passes to the next club.",
+  "model": "split_table",
+  "regulation": {"pt": "Regulamento da LigaPro Serie B 2026.", "en": "Regulations of the LigaPro Serie B 2026."},
+  "not_as_real": [
+   {
+    "pt": "As rodadas são às sextas, com algumas no meio da semana; de verdade, em todos os dias da semana.",
+    "en": "The rounds are on Fridays, with some in midweek; in reality, on every day of the week."
+   },
+   {
+    "pt": "Quem cai dá lugar a um clube de fora das ligas: a Segunda Categoría não é jogada.",
+    "en": "A relegated club gives its place to a club from outside the leagues: the Segunda Categoría is not played."
+   },
+   {
+    "pt": "Não achei os prêmios: os valores são proporcionais aos do exemplo do Chile de 2002.",
+    "en": "I did not find the prize money: the amounts are proportional to those of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "league"},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "away_goals", "head_to_head", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "ecu_serie_a",
+  "league_below": null,
+  "bench": "nation",
+  "subs": "nation",
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {"division": "ecu_serie_b", "clubs": 12, "prize_share": 9000, "tv": 30000, "prize_mode": 1, "b_teams": "barred"},
+ "dates": {"start": "20/03", "end": "25/10"},
+ "generator": {"weekdays": ["fri", "sat"], "midweek": ["tue", "wed"], "breaks": [{"from": "11/06", "to": "02/07"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "20/03", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/03", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "03/04", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "10/04", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "17/04", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "24/04", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/05", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "08/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/06", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "10/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "03/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "10/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "17/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "24/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "31/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "07/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1080,
+   "carry": "all",
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "head_to_head", "place_before"],
+   "decides": "places",
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "legs": 2,
+   "rounds": [
+    {"date": "28/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1100,
+   "carry": "all",
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "head_to_head", "place_before"],
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "legs": 2,
+   "rounds": [
+    {"date": "28/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  }
+ ]
+}

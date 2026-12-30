@@ -1,0 +1,204 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ger_cup",
+ "label": "DFB-Pokal",
+ "engine": "data",
+ "about": {
+  "pt": "Sessenta e quatro clubes em seis fases de jogo único; o empate vai à prorrogação e aos pênaltis. Entram os 36 das duas Bundesligas da temporada passada, os quatro melhores da 3. Liga e 24 das copas regionais: o vencedor de cada uma das 21 federações e um segundo clube da Baviera, da Baixa Saxônia e da Vestfália. Na 1ª fase há dois potes: os regionais, os da 3. Liga e os quatro últimos da 2. Bundesliga recebem em casa os outros 32. A 2ª fase ainda separa amadores e profissionais. Depois o sorteio é livre, mas o clube da 3. Liga para baixo sempre recebe o profissional. A final é em Berlim, no fim de maio.",
+  "en": "Sixty-four clubs in six rounds of one match; a draw goes to extra time and penalties. The 36 of the two Bundesligas of last season enter, with the best four of the 3. Liga and 24 of the regional cups: the winner of each of the 21 associations and a second club of Bavaria, Lower Saxony and Westphalia. The first round has two pots: the regional clubs, the ones of the 3. Liga and the last four of the 2. Bundesliga are at home to the other 32. The second round still keeps amateurs and professionals apart. After that the draw is open, but a club of the 3. Liga or below is always at home to a professional one. The final is in Berlin, at the end of May.",
+  "model": "cup_single",
+  "regulation": "DFB, 2026/27",
+  "prize_real": {
+   "pt": "Em euros, por clube, por chegar à fase (2026/27): 1ª fase 228.189; 2ª fase 456.377; oitavas 912.755; quartas 1.825.509; semifinal 3.651.019; vice 4.024.234; campeão 6.036.350.",
+   "en": "In euros, per club, for reaching the stage (2026/27): 1st stage 228,189; 2nd stage 456,377; round of 16 912,755; quarter-finals 1,825,509; semi-final 3,651,019; runner-up 4,024,234; champion 6,036,350."
+  },
+  "not_as_real": [
+   {
+    "pt": "As copas regionais não são jogadas. As vagas delas são sorteadas entre os clubes de maior reputação de cada grupo da Regionalliga e os da 3. Liga que subiram dele: 5 no Norte, 6 no Nordeste, 4 no Oeste, 7 no Sudoeste e 2 na Baviera. De 2028/29 em diante, com grupos sem região certa, as 24 são de clubes sorteados entre os 72 de maior reputação da 3. Liga para baixo.",
+    "en": "The regional cups are not played. Their places are drawn among the clubs with the highest reputation in each Regionalliga group and the 3. Liga clubs that came up from it: 5 in the North, 6 in the Northeast, 4 in the West, 7 in the Southwest and 2 in Bavaria. From 2028/29 onwards, with groups with no fixed region, the 24 are clubs drawn from the 72 with the highest reputation from the 3. Liga down."
+   },
+   {
+    "pt": "A 1ª fase vai de sexta a segunda, de 21 a 24/08, e os dois clubes da Supercopa jogam a deles em 01 e 02/09; aqui é toda na segunda, dois dias depois da Supercopa.",
+    "en": "The 1st stage runs from Friday to Monday, from 21 to 24 August, and the two Super Cup clubs play theirs on 1 and 2 September; here it is all on a Monday, two days after the Super Cup."
+   },
+   {
+    "pt": "As quartas de final levam duas semanas; aqui são uma terça e uma quarta-feira.",
+    "en": "The quarter-finals take two weeks; here they are on one Tuesday and one Wednesday."
+   },
+   {
+    "pt": "Na 2ª fase, os últimos da 2. Bundesliga e os que acabam de subir para ela continuam no pote dos amadores; no regulamento passam ao dos profissionais. O mando já é o certo.",
+    "en": "In the 2nd stage, the bottom clubs of the 2. Bundesliga and those just promoted to it stay in the amateur pot; in the regulation they move to the professional one. Home advantage is already correct."
+   }
+  ]
+ },
+ "identity": {"db": "German Cup", "db_aliases": ["German DFB-Pokal"], "nation": "ger", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {"home": "lower_division_at_home"}},
+ "constructor": {"discipline": 14, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 64, "prize_fund": 1000000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "10/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "24/08", "year": 0, "weekday": "mon", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 1027, 0],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "06/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1283, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 5, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 6, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 7, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 259, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "06/12", "year": 0, "weekday": "sun"},
+     "match": {"date": "03/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 259, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "14/02", "year": 1, "weekday": "sun"},
+     "match": {"date": "21/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [1, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [{"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}]
+    },
+    {
+     "draw": {"date": "22/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "Olympiastadion", "aliases": ["Olympiastadion Berlin", "Olympiastadion (Berlin)"], "town": "Berlin", "capacity": 74475}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ger_first", "last_season": true, "class": 1},
+  {"from": "ger_second", "last_season": true, "positions": "..14", "class": 1},
+  {"from": "ger_second", "last_season": true, "positions": "15..", "class": 2},
+  {"from": "ger_third", "last_season": true, "exclude": "b_teams", "order": "position", "count": 4, "class": 2},
+  {"from": ["ger_first", "ger_second"], "class": 1},
+  {
+   "from": ["ger_third", "ger_regional"],
+   "section": {"db": "German Regional Division North", "db_aliases": ["German Regionalliga Nord", "Regionalliga Nord"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 5,
+   "class": 2,
+   "until": 2027
+  },
+  {
+   "from": ["ger_third", "ger_regional"],
+   "section": {"db": "German Regional Division East", "db_aliases": ["German Regionalliga Nordost", "Regionalliga Nordost"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 6,
+   "class": 2,
+   "until": 2027
+  },
+  {
+   "from": ["ger_third", "ger_regional"],
+   "section": {"db": "German Regional Division West/Southwest", "db_aliases": ["German Regionalliga West", "Regionalliga West"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 4,
+   "class": 2,
+   "until": 2027
+  },
+  {
+   "from": ["ger_third", "ger_regional"],
+   "section": {"db": "German Regional Division South", "db_aliases": ["German Regionalliga Südwest", "Regionalliga Südwest"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 7,
+   "class": 2,
+   "until": 2027
+  },
+  {
+   "from": ["ger_third", "ger_regional"],
+   "section": {"db": "German Regionalliga Bayern", "db_aliases": ["Regionalliga Bayern", "German Regional"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "count": 2,
+   "class": 2,
+   "until": 2027
+  },
+  {
+   "from": {"nation": "ger", "divisions": ["ger_third", "ger_regional", {"db": "A Lower Division"}, "none"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": 24,
+   "fill_to": 64,
+   "class": 2
+  }
+ ],
+ "variants": [],
+ "presets": []
+}

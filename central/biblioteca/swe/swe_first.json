@@ -1,0 +1,368 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "swe_first",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Swedish First Division",
+  "db_aliases": [
+   "Swedish First Division North"
+  ],
+  "nation": "swe",
+  "key": "KEY_CLUB_COMP_SWEDISH_FIRST_DIVISION",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "stages": "promotion_playoff"
+  }
+ },
+ "constructor": {
+  "discipline": 28,
+  "importance": 20,
+  "stages": 1,
+  "year": "start(0)"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for"
+  ],
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 1,
+   "playoff_down": 0,
+   "relegated": 3
+  },
+  "league_above": "swe_prm",
+  "league_below": {
+   "id": "swe_second",
+   "if": "lower_divisions_loaded"
+  },
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 5,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 16,
+  "division": "swe_first",
+  "prize_share": null,
+  "tv": 0
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "06/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/06",
+    "year": 0,
+    "weekday": "tue",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "07/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "09/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "23/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/08",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "30/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/09",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "20/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "30/09",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "04/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "21/10",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "25/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "31/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "09/11",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "15/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 160,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 5,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": 0,
+   "sides": [
+    "table:playoff_up:1",
+    "swe_prm:playoff_down:1"
+   ],
+   "decides": "promotion",
+   "progress_codes": {
+    "own": {
+     "1": 1,
+     "2": 3
+    },
+    "upper": {
+     "1": 1,
+     "2": 2
+    }
+   }
+  }
+ ],
+ "entrants": [],
+ "exe": {
+  "vtable": "0x9700e4",
+  "id": "0x9cf5f0",
+  "key": "KEY_CLUB_COMP_SWEDISH_FIRST_DIVISION",
+  "constructor": "0x88e5e0",
+  "entry_year": "EntryYear::Start(0)",
+  "extra_division": false,
+  "calendar": "0x88e8e0",
+  "table": "0x88ef90",
+  "rules": "0x88f090",
+  "turnover": "0x88f150",
+  "source": "0xa8b53c",
+  "routines": {
+   "advance_stage": "0x88f310",
+   "create_play_off_stage": "0x88f3e0",
+   "update_staff_records_for_status": "0x88f600",
+   "build_fate_news_text": "0x88f7f0",
+   "set_club_progress": "0x88fa10"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete",
+ "modes_params": {
+  "progress_codes": {
+   "best": {
+    "3": 1
+   }
+  }
+ }
+}

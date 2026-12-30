@@ -1,0 +1,200 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "spa_cup",
+ "label": "Copa del Rey",
+ "source": "2026/27",
+ "engine": "data",
+ "about": {
+  "pt": "Cento e vinte e seis clubes de todas as divisões, sem times B. Vinte dos menores jogam antes uma fase prévia, em dois jogos. Dali em diante é tudo em jogo único, na casa do clube da divisão mais baixa, com prorrogação e pênaltis no empate, e as três primeiras fases são sorteadas por região. Os quatro clubes da Supercopa só entram quando restam 32. As semifinais são em dois jogos, e a final é uma só partida, em abril, na Cartuja, em Sevilha. O campeão ganha uma vaga na Europa, e os dois finalistas jogam a Supercopa seguinte.",
+  "en": "A hundred and twenty-six clubs of every division, without B teams. Twenty of the smallest first play a preliminary round of two legs. From then on every tie is a single match at the ground of the club from the lower division, with extra time and penalties if it is level, and the first three rounds are drawn by region. The four clubs of the Supercopa only come in when 32 are left. The semi-finals have two legs, and the final is one match, in April, at La Cartuja in Seville. The winner earns a place in Europe, and the two finalists play the next Supercopa.",
+  "model": "cup_mixed",
+  "regulation": "RFEF, Copa de S.M. el Rey 2026/27",
+  "not_as_real": [
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; no regulamento são 12.",
+    "en": "The bench has 9 substitutes, the most the game accepts; in the regulations it is 12."
+   },
+   {
+    "pt": "Os campeões regionais, os da Tercera Federación e os semifinalistas da Copa Federación são clubes de fora das ligas do jogo: entram pela reputação, sorteados entre os melhores.",
+    "en": "The regional champions, those of the Tercera Federación and the semi-finalists of the Copa Federación are clubs outside the game's leagues: they come in by reputation, drawn from among the best."
+   },
+   {
+    "pt": "As regiões do sorteio são partes do mapa, iguais até a primeira fase; na realidade a federação as forma. Na segunda são 36 clubes ao norte e 20 ao sul, como na realidade.",
+    "en": "The regions of the draw are parts of the map, equal ones up to the first round; in reality the federation makes them. In the second they are 36 clubs in the north and 20 in the south, as in reality."
+   }
+  ]
+ },
+ "identity": {"db": "Spanish Cup", "db_aliases": ["Copa del Rey", "Spanish Copa del Rey"], "nation": "spa", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup"},
+ "constructor": {"discipline": 27, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 126, "prize_fund": 1000000},
+ "dates": {"setup": "22/06"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 230,
+     "draw": {"date": "18/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 0, 7],
+     "match_category": 4,
+     "teams": [20, 10, 20, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "name": 10,
+     "draw": {"date": "09/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [112, 56, 102, 20],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "name": 20,
+     "draw": {"date": "06/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [56, 28, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": [10, 18]}
+    },
+    {
+     "name": 30,
+     "draw": {"date": "07/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 4, 122],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 40,
+     "draw": {"date": "21/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 120,
+     "draw": {"date": "08/01", "year": 1, "weekday": "fri"},
+     "match": {"date": "13/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 1027, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 130,
+     "draw": {"date": "18/01", "year": 1, "weekday": "mon"},
+     "match": {"date": "10/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 0, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, -1, 0],
+     "wipe_bookings": true
+    },
+    {
+     "name": 150,
+     "draw": {"date": "05/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "24/04", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 8,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {
+      "stadium": "Estadio de La Cartuja",
+      "aliases": ["La Cartuja", "Estadio La Cartuja", "Estadio Olímpico de la Cartuja", "Estadio Olímpico de Sevilla"],
+      "town": "Sevilla",
+      "capacity": 71374
+     }
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "spa_cup", "winner": true, "round": 4, "class": 6},
+  {"from": "spa_cup", "runner_up": true, "count": 1, "round": 4, "class": 6},
+  {"from": "spa_first", "last_season": true, "order": "position", "fill_to": 4, "round": 4, "class": 6},
+  {"from": "spa_first", "last_season": true, "round": 2, "class": 5},
+  {"from": "spa_second", "last_season": true, "exclude": "b_teams", "round": 2, "class": 4},
+  {
+   "from": [
+    "spa_second_b",
+    {"db": "Spanish Second Division B1"},
+    {"db": "Spanish Second Division B2"},
+    {"db": "Spanish Second Division B3"},
+    {"db": "Spanish Second Division B4"}
+   ],
+   "last_season": true,
+   "exclude": "b_teams",
+   "order": "position",
+   "count": 11,
+   "round": 2,
+   "class": 3
+  },
+  {
+   "from": [
+    "spa_second_b",
+    {"db": "Spanish Second Division B1"},
+    {"db": "Spanish Second Division B2"},
+    {"db": "Spanish Second Division B3"},
+    {"db": "Spanish Second Division B4"},
+    "spa_lower"
+   ],
+   "came_from": "spa_lower",
+   "positions": "1..8",
+   "exclude": "b_teams",
+   "order": "position",
+   "count": 25,
+   "round": 2,
+   "class": 2
+  },
+  {
+   "from": {"nation": "spa", "divisions": [{"db": "A Lower Division"}, "none"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 106,
+   "round": 2,
+   "class": 1
+  },
+  {
+   "from": {"nation": "spa", "divisions": [{"db": "A Lower Division"}, "none"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 126,
+   "round": 1,
+   "class": 0
+  }
+ ],
+ "variants": [],
+ "presets": []
+}

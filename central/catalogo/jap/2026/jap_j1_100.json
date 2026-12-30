@@ -1,0 +1,125 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_j1_100",
+ "about": {
+  "pt": "O torneio que ligou o calendário antigo ao novo, jogado uma vez só, de fevereiro a junho de 2026. Os 20 clubes da J1 formam dois grupos de dez, Leste e Oeste, em turno e returno. Não há empate: a igualdade vai aos pênaltis, com dois pontos para quem ganha e um para quem perde. No fim cada clube enfrenta em ida e volta o de mesma posição do outro grupo. O jogo dos primeiros vale o título, e ninguém cai.",
+  "en": "The tournament that joined the old calendar to the new one, played only once, from February to June 2026. The 20 clubs of the J1 form two groups of ten, East and West, home and away. There are no draws: a level match goes to penalties, with two points for the winner and one for the loser. At the end each club meets the one with the same place in the other group over two legs. The tie of the first two is for the title, and nobody goes down.",
+  "model": "groups_and_finals",
+  "regulation": {"pt": "2026 (fevereiro a junho)", "en": "2026 (February to June)"},
+  "prize_real": {
+   "pt": "campeão 150 milhões de ienes, vice 60 milhões, terceiro 30 milhões; 2 milhões por ponto nos grupos (2026)",
+   "en": "champion 150 million yen, runner-up 60 million, third place 30 million; 2 million per point in the groups (2026)"
+  },
+  "not_as_real": [
+   {
+    "pt": "O torneio ocupa os meses da segunda metade da liga, por isso vem desligado; ligado junto com ela, os dois calendários se atropelam.",
+    "en": "The tournament takes up the months of the second half of the league, so it comes switched off; switched on together with it, the two calendars collide."
+   },
+   {
+    "pt": "Os grupos saem da posição dos estádios no mapa: o Oeste tem os dez clubes mais a oeste, e o Leste, os dez mais a leste.",
+    "en": "The groups come from the position of the stadiums on the map: the West has the ten westernmost clubs, and the East the ten easternmost."
+   },
+   {
+    "pt": "O jogo guarda quem ganhou cada confronto de posição, mas não a lista final do primeiro ao vigésimo.",
+    "en": "The game keeps who won each position tie, but not the final list from first to twentieth."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "J1 100 Year Vision League", "nation": "jap", "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 20, "stages": 3},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1, "word_ab": 1, "points_shootout": 2},
+ "table": {"clubs": 20, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 10,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_rules": 1,
+   "match_category": 4,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "qualify": 10,
+   "bits": 40,
+   "labels": {"stage": {"pt": "Fase regional", "en": "Regional round"}, "gender": "f", "groups": [{"pt": "Oeste", "en": "West"}, {"pt": "Leste", "en": "East"}]},
+   "rounds": [
+    {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/04", "year": 1, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "05/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "sides": [
+    "table:2", "stage:0:2", "table:3", "stage:0:3", "table:4", "stage:0:4", "table:5", "stage:0:5", "table:6", "stage:0:6", "table:7", "stage:0:7", "table:8",
+    "stage:0:8", "table:9", "stage:0:9", "table:10", "stage:0:10"
+   ],
+   "tree": true,
+   "first_round": "set_up",
+   "labels": {"stage": {"pt": "Play-off do 3º ao 20º lugar", "en": "Play-off for 3rd to 20th place"}},
+   "rounds": [
+    {
+     "draw": {"date": "24/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [18, 9, 18, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "sides": ["table:1", "stage:0:1"],
+   "tree": true,
+   "first_round": "set_up",
+   "labels": {"stage": {"pt": "Play-off do título", "en": "Play-off for the title"}},
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "24/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 150000, 60000]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "jap_j1"}],
+ "deal": [{"sort": "longitude"}],
+ "new_competition": {"name": "J1 100 Year Vision League", "short_name": "J1 100 Year Vision", "abbreviation": "J1V", "reputation": 10}
+}

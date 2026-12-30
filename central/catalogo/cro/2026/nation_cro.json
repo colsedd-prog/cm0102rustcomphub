@@ -1,0 +1,102 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "cro",
+ "label": "Croácia",
+ "about": {
+  "pt": "As três divisões nacionais da Croácia, a Copa e a Supercopa. A temporada vai do fim de julho ao começo de junho, com uma pausa no inverno. Há duas janelas de transferência: de 27 de junho a 7 de setembro e de 10 de janeiro a 17 de fevereiro. Um clube pode ter quantos estrangeiros quiser, mas relaciona no máximo seis de fora da União Europeia num jogo, e cinco na Copa.",
+  "en": "The three national divisions of Croatia, the Cup and the Super Cup. The season goes from the end of July to the beginning of June, with a winter break. There are two transfer windows: from the 27th of June to the 7th of September and from the 10th of January to the 17th of February. A club may have as many foreigners as it likes, but names at most six players from outside the European Union for a match, and five in the Cup.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os cartões e as suspensões são os do jogo original: um jogo fora a cada três amarelos.",
+    "en": "The cards and suspensions are those of the original game: one match out for every three yellows."
+   },
+   {
+    "pt": "O limite de seis jogadores de fora da União Europeia na liga não foi achado num texto de 2026/27; o de cinco na Copa, sim.",
+    "en": "The limit of six players from outside the European Union in the league was not found in a 2026/27 text; the one of five in the Cup was."
+   },
+   {
+    "pt": "Na Copa a regra fala dos cinco que estão em campo; o jogo conta os relacionados, titulares e reservas.",
+    "en": "In the Cup the rule speaks of the five on the pitch; the game counts those named, starters and substitutes."
+   }
+  ]
+ },
+ "identity": {"db": "Croatia", "continent": "europe"},
+ "roles": {"top_league": "cro_a1", "main_cup": "cro_cup", "league_cup": null, "super_cup": "cro_super_cup"},
+ "competitions": [{"id": "cro_a1"}, {"id": "cro_a2a"}, {"id": "cro_2_nl"}, {"id": "cro_cup"}, {"id": "cro_super_cup"}],
+ "menu": ["cro_a1", "cro_a2a", "cro_2_nl", "-", "cro_cup", "cro_super_cup"],
+ "season": {
+  "start": "25/07",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "29/05",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "25/07",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "29/05",
+   "end_next_year": false,
+   "end_weekday": "sat",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "27/06", "close": "07/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "10/01", "close": "17/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": {"cro_cup": 5, "default": 6},
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_foreign": null,
+  "naturalisation": {"years": 8}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "croatia",
+   "rule_set": 33,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 33, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true}
+}

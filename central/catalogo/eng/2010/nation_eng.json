@@ -1,0 +1,155 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "eng",
+ "label": "England",
+ "about": {
+  "pt": "As regras da Inglaterra em 2010/11: sete divisões em seis níveis, a FA Cup, a Football League Cup, a Community Shield e as duas copas dos clubes menores. As janelas de transferência são duas, em julho e agosto e em janeiro. Não há limite de estrangeiros no elenco nem no jogo.",
+  "en": "The rules of England in 2010/11: seven divisions on six levels, the FA Cup, the Football League Cup, the Community Shield and the two cups of the smaller clubs. There are two transfer windows, in July and August and in January. There is no limit of foreigners in the squad or in the match.",
+  "regulation": {"pt": "Temporada 2010/11", "en": "Season 2010/11"},
+  "not_as_real": [
+   {"pt": "Os cartões, as suspensões e os empréstimos são os do jogo original.", "en": "The cards, suspensions and loans are those of the original game."},
+   {
+    "pt": "O período de empréstimos de emergência, que os clubes da Football League tinham fora das janelas, não existe aqui.",
+    "en": "The emergency loan period, which Football League clubs had outside the windows, does not exist here."
+   }
+  ]
+ },
+ "identity": {"db": "England", "continent": "europe"},
+ "roles": {"top_league": "eng_prm", "main_cup": "eng_fa_cup", "league_cup": "eng_cc_cup", "super_cup": "eng_charity"},
+ "competitions": [
+  {"id": "eng_prm"},
+  {"id": "eng_first"},
+  {"id": "eng_second"},
+  {"id": "eng_third"},
+  {"id": "eng_conf", "extra_division": true},
+  {"id": "eng_conf_north", "extra_division": true},
+  {"id": "eng_conf_south", "extra_division": true},
+  {"id": "eng_fa_cup"},
+  {"id": "eng_cc_cup"},
+  {"id": "eng_auto_cup"},
+  {"id": "eng_charity"},
+  {"id": "eng_fa_trophy", "extra_division": true}
+ ],
+ "menu": [
+  "eng_prm",
+  "eng_first",
+  "eng_second",
+  "eng_third",
+  "eng_conf",
+  {"menu": {"pt": "Sexto nível", "en": "Sixth level"}, "items": ["eng_conf_north", "eng_conf_south"]},
+  "-",
+  "eng_fa_cup",
+  "eng_cc_cup",
+  "eng_charity",
+  "eng_auto_cup",
+  "eng_fa_trophy"
+ ],
+ "season": {
+  "start": "01/08",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "31/05",
+  "end_weekday": null,
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "01/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "31/05",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 7,
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "01/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "england", "per_season": 5, "season_reset": "20/06", "max_other_on_loan": 1, "same_division": {"eng_prm": false, "default": true}},
+  "loan_end": "any_time",
+  "loan_period": {"mode": "england", "months": 3, "after": "19/06", "under_age": 24, "then": "next_month_to_season_end"},
+  "free_transfer": true,
+  "work_permit": "db_region_uk_and_ireland",
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "listed", "competitions": ["eng_fa_cup", "eng_cc_cup"], "code": 1},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "not_foreign": ["eng", "sco", "wel", "nir", "ire"],
+  "naturalisation": {"years": 5},
+  "clubs_sign_only": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "eng_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "england",
+   "rule_set": 9,
+   "scale": 5,
+   "slot": "league",
+   "rules": {"league": 9, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [
+     {"at": 5, "matches": 1, "before": {"date": "01/03", "year": 1}},
+     {"at": 10, "matches": 2, "until": {"nth": 2, "weekday": "sun", "month": 4, "year": 1}},
+     {"at": 15, "matches": 3},
+     {"at": 20, "matches": 4},
+     {"at": 25, "matches": 5}
+    ],
+    "then": null,
+    "wraps_from": 15,
+    "amount": "after_match",
+    "starts": 14,
+    "red": {"matches": {"by_offence": [{"from": -1, "value": 1}, {"from": 9, "value": 3}, {"from": 12, "value": 4}]}, "offence_ban": null, "per_earlier_red": 1},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": {"matches": 1, "up_to": 19, "by_table": true, "silent": {"under": 5, "from": "12/04", "to": "20/06"}}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "national_team_dates": [
+  {"from": "03/09", "to": "07/09"},
+  {"from": "08/10", "to": "12/10"},
+  {"date": "17/11", "weekday": "wed"},
+  {"date": "09/02", "weekday": "wed"},
+  {"from": "25/03", "to": "29/03"}
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "partner_calendar": "wel"
+ },
+ "key_row": 14,
+ "variants": [],
+ "presets": []
+}

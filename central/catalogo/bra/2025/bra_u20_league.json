@@ -1,0 +1,151 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_u20_league",
+ "label": "Campeonato Brasileiro Sub-20",
+ "about": {
+  "pt": "Vinte times sub-20 se enfrentam uma vez, em 19 rodadas, de março a julho. Os oito primeiros vão ao mata-mata: quartas e semifinais em jogo único na casa de quem tem a melhor campanha, com pênaltis no empate, e a final em ida e volta, em agosto. Os três últimos caem. Foi o primeiro ano com rebaixamento.",
+  "en": "Twenty under-20 teams meet once, in 19 rounds, from March to July. The first eight go to the knockout: quarter-finals and semi-finals are single matches at the team with the best record, with penalties when level, and the final is over two legs, in August. The last three go down. It was the first year with relegation.",
+  "model": "table_and_finals",
+  "regulation": {"pt": "Edição de 2025.", "en": "2025 edition."},
+  "not_as_real": [
+   {
+    "pt": "Precisa de times sub-20 na base, e a do jogo original não tem nenhum: cada um é um clube à parte, com a divisão do Brasileiro Sub-20 ou, para os outros, \"Brazilian Under 20 Lower Division\". Por isso ela só existe quando se marca \"Sub-20\" ao lado do Brasil, na escolha das ligas.",
+    "en": "It needs under-20 teams in the database, and the original game's has none: each one is a separate club, with the Brazilian Under-20 division or, for the others, \"Brazilian Under 20 Lower Division\". That is why it only exists when \"Sub-20\" is ticked next to Brazil, in the league selection."
+   },
+   {
+    "pt": "A segunda divisão da categoria, criada em 2025, não está neste conjunto: os três que caem dão lugar a três times sub-20 de fora, sorteados entre os de maior reputação.",
+    "en": "The category's second division, created in 2025, is not in this set: the three relegated teams are replaced by three under-20 teams from outside, drawn from those of highest reputation."
+   },
+   {
+    "pt": "O tamanho do banco e o número de substituições não foram encontrados: ficam os do profissional.",
+    "en": "The size of the bench and the number of substitutions were not found: those of the senior competition are kept."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Under 20 First Division",
+  "db_aliases": ["Campeonato Brasileiro Sub-20", "Campeonato Brasileiro Sub-20 Série A"],
+  "nation": "bra",
+  "roles": []
+ },
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 5, "stages": 3},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 8, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": null,
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "squad": {"age_rule": {"age": 20, "by": "year", "over": 0}},
+ "table": {"division": "bra_u20_league", "clubs": 20, "prize_share": null, "tv": 0, "prize_mode": 2},
+ "dates": {"start": "12/03", "end": "16/07"},
+ "generator": {"weekdays": ["wed"], "midweek": []},
+ "calendar": {
+  "rounds": [
+   {"date": "12/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "19/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "26/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "02/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "09/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "16/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "23/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "30/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "14/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "21/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "28/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "04/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "11/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "18/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "25/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "02/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "09/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "16/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:8", "table:4", "table:5", "table:2", "table:7", "table:3", "table:6"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "21/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "30/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "01/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "15/08", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "17/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "20/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "optional": true,
+ "turnover": {"ladder": ["bra_u20_league", {"db": "Brazilian Under 20 Lower Division"}], "feeder": {"picks": 9}},
+ "new_competition": {"name": "Brazilian Under 20 First Division", "short_name": "Under 20 First Division", "abbreviation": "U20", "reputation": 5}
+}

@@ -1,0 +1,320 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nir_lge_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "northern irish league cup",
+  "nation": "nir",
+  "roles": []
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 36,
+  "discipline_name": "northern_ireland",
+  "importance": 12,
+  "stages": 4,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 20,
+  "prize_fund": 100000
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "goal_difference",
+    "goals_for",
+    "head_to_head"
+   ],
+   "qualify": 2,
+   "match_category": 4,
+   "bits": 40,
+   "label_base": 1001,
+   "rounds": [
+    {
+     "date": "29/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "12/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "26/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "10/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "24/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "count": 4,
+   "size": 5,
+   "stage": [
+    -1,
+    2
+   ]
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "25/10",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "31/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      515,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "01/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "14/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      4,
+      7
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "22/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "28/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "sides": [
+    "table:1",
+    "table:2",
+    "stage:0:1",
+    "stage:0:2",
+    "stage:1:1",
+    "stage:1:2",
+    "stage:2:1",
+    "stage:2:2"
+   ],
+   "first_round": "draw",
+   "stage": 3
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": "nir"
+   },
+   "section": {
+    "db": "Northern Irish Group A"
+   },
+   "count": 5
+  },
+  {
+   "from": {
+    "nation": "nir"
+   },
+   "section": "none",
+   "fill_to": 5
+  },
+  {
+   "from": {
+    "nation": "nir"
+   },
+   "section": {
+    "db": "Northern Irish Group B"
+   },
+   "count": 5
+  },
+  {
+   "from": {
+    "nation": "nir"
+   },
+   "section": "none",
+   "fill_to": 10
+  },
+  {
+   "from": {
+    "nation": "nir"
+   },
+   "section": {
+    "db": "Northern Irish Group C"
+   },
+   "count": 5
+  },
+  {
+   "from": {
+    "nation": "nir"
+   },
+   "section": "none",
+   "fill_to": 15
+  },
+  {
+   "from": {
+    "nation": "nir"
+   },
+   "section": {
+    "db": "Northern Irish Group D"
+   },
+   "count": 5
+  },
+  {
+   "from": {
+    "nation": "nir"
+   },
+   "section": "none",
+   "fill_to": 20
+  }
+ ],
+ "exe": {
+  "vtable": "0x96dc18",
+  "id": "0x9cf8c8",
+  "key": "KEY_CLUB_COMP_NORTHERN_IRISH_LEAGUE_CUP",
+  "constructor": "0x78c780",
+  "routines": {
+   "create_group_stage": "0x78d3c0",
+   "update_staff_records_for_status": "0x78d9c0",
+   "set_predicted_positions": "0x78dcd0",
+   "create_knockout_stage": "0x78d600",
+   "collect_entrants": "0x78d800",
+   "create_schedule": "0x78cad0",
+   "constructor": "0x78c780",
+   "create_table": "0x78cfd0",
+   "set_up_rules": "0x78d0d0",
+   "advance_stage": "0x78d330",
+   "start_new_season": "0x78d160",
+   "load_extra_data": "0x78db10",
+   "~NirLgeCup": "0x78c9f0",
+   "scalar_deleting_destructor": "0x78c9d0",
+   "build_fate_news_text": "0x78ceb0",
+   "set_club_progress": "0x78df40"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "knockout_from_groups": "the first 2 of each group"
+ },
+ "status": [
+  "presets: option pack Northern Irish League Cup (the Northern Irish League Cup semi-finals in one leg)"
+ ]
+}

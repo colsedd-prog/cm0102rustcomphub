@@ -1,0 +1,122 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "usa",
+ "source": "2010",
+ "about": {
+  "pt": "As regras dos Estados Unidos em 2010. A temporada cabe num ano, de março a novembro. O mercado abre de 21 de janeiro a 15 de abril e de 15 de julho a 14 de agosto, e os empréstimos só são feitos com ele aberto. Cada clube tem oito vagas para estrangeiros. As suspensões por cartões são as do jogo original, por pontos. Só a MLS é disputada: não há acesso nem queda.",
+  "en": "The rules of the United States in 2010. The season is of one year, from March to November. The transfer market is open from 21 January to 15 April and from 15 July to 14 August, and loans are made only while it is open. Each club has eight places for foreigners. The bans for cards are the ones of the original game, by points. Only the MLS is played: there is no promotion or relegation.",
+  "regulation": "2010 (MLS)",
+  "not_as_real": [
+   {
+    "pt": "A primeira janela é a de 2011 (de 21 de janeiro a 15 de abril): a de 2010 não foi achada.",
+    "en": "The first window is the 2011 one (21 January to 15 April): the 2010 one was not found."
+   },
+   {
+    "pt": "As oito vagas de estrangeiro por clube são as de 2008, e podiam ser negociadas entre os clubes: aqui são oito para cada um.",
+    "en": "The eight foreign player places per club are those of 2008, and could be traded between clubs: here it is eight for each."
+   },
+   {
+    "pt": "As suspensões por cartões são as de 2001: as de 2010 não foram achadas.",
+    "en": "Suspensions for cards are those of 2001: the 2010 ones were not found."
+   },
+   {
+    "pt": "O teto salarial, os jogadores designados e o draft não existem no jogo.",
+    "en": "The salary cap, the designated players and the draft do not exist in the game."
+   }
+  ]
+ },
+ "identity": {"db": "United States", "key": "KEY_NATION_UNITED_STATES", "key_text": "UNITED_STATES", "continent": "north_america"},
+ "roles": {"top_league": "usa_mls", "main_cup": "usa_open_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "usa_mls"}, {"id": "usa_open_cup"}, {"id": "usa_mls_all_stars"}],
+ "competition_count": {"mode": "fixed", "count": 3},
+ "season": {
+  "start": "27/03",
+  "start_weekday": "sat",
+  "start_year": {"base": "start_date", "offset": 0},
+  "end": "21/11",
+  "end_weekday": "sun",
+  "end_year": {"base": "start_date", "offset": 0},
+  "end_day": "10/01",
+  "season_year": {"base": "start_date", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "27/03",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "21/11",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "10/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 25,
+  "windows": [
+   {"open": "21/01", "open_moves_to": null, "close": "15/04", "close_moves_to": null},
+   {"open": "15/07", "open_moves_to": null, "close": "14/08", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 8,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_foreign": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "usa_mls",
+  "naturalisation": {"years": 5}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "usa",
+   "rule_set": 30,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 30, "cup": 255, "continental": 255},
+   "mode": "points",
+   "params": {
+    "booking_points": {"by_offence": [{"from": 0, "value": 1}, {"from": 4, "value": 2}, {"from": 7, "value": 4}]},
+    "when": "highest_held",
+    "bans": [{"at": 21, "matches": 1}, {"at": 32, "matches": 1, "take_off": 11, "amount": 11}],
+    "then": null,
+    "amount": "at_ban",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": {"up_to": 20}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "all_stars_break": "usa_mls_all_stars"
+ },
+ "key_row": 33,
+ "variants": []
+}

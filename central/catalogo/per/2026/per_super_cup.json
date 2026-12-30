@@ -1,0 +1,51 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "per_super_cup",
+ "engine": "data",
+ "about": {
+  "pt": "Jogo único no começo do ano entre o campeão da Liga 1 e o da Copa de la Liga do ano anterior. Se for o mesmo clube, entra o vice da copa. A primeira é a de 2027, porque a copa nasceu em 2026.",
+  "en": "One match at the start of the year between the champion of the Liga 1 and the winner of the Copa de la Liga of the year before. If it is one club, the runner-up of the cup comes in. The first one is of 2027, for the cup began in 2026.",
+  "model": "super_cup",
+  "regulation": {"pt": "Recopa de la Liga 1 de 2027 (Peru)", "en": "Recopa de la Liga 1 2027 (Peru)"},
+  "not_as_real": [
+   {
+    "pt": "A data, o estádio e o desempate não foram publicados: aqui, o fim de janeiro, na casa do campeão da liga, com pênaltis.",
+    "en": "The date, stadium and tie-breaker were not published: here, the end of January, at the league champion's ground, with penalties."
+   }
+  ]
+ },
+ "identity": {"db": "Recopa Peruana", "db_aliases": ["Supercopa Peruana", "Peruvian Super Cup"], "nation": "per", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {"match_category": 6, "club_type": 1, "bench": "nation", "subs": "nation"},
+ "table": {"prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "17/01", "year": 0, "weekday": "sat"},
+     "match": {"date": "24/01", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 513, 0],
+     "match_category": 6,
+     "teams": null,
+     "pairing": [0, 1, 0],
+     "prizes": [0, 30000, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "per_liga_1", "winner": true, "class": 2},
+  {"from": "per_league_cup", "winner": true, "class": 1},
+  {"if_same_club": {"from": "per_league_cup", "runner_up": true, "class": 1}}
+ ],
+ "needs": ["per_league_cup"],
+ "new_competition": {"name": "Recopa Peruana", "short_name": "Recopa Peruana", "abbreviation": "RCP", "reputation": 7}
+}

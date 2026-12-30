@@ -1,0 +1,170 @@
+use super::*;
+
+// The comparers of the routines in ../comp/stadium.rs.
+
+/// Comparer for `find_available_venue`.
+pub(crate) unsafe extern "thiscall" fn compare_find_available_venue(this: u32, marks: u32, count: u32, nation: u32, data: u32, home: u32, away: u32, fixture: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32, u32, u32) -> u32>(IDX_FIND_AVAILABLE_VENUE as u32);
+    let Some((r, m)) = stadium_choice_regions(this, None) else {
+        // simplification: the reserve may allocate the list; original only
+        return o(this, marks, count, nation, data, home, away, fixture);
+    };
+    let (ro, rr, igual, mo, mr) = crate::comparison::side_by_side(&r[..m as usize], || o(this, marks, count, nation, data, home, away, fixture), || {
+        crate::rng::without_counting(|| find_available_venue(this, marks, count, nation, data, home, away, fixture))
+    });
+    SCOREBOARD.record(igual && ro == rr, || format!("find_available_venue(marks {:x}, nation {:x}, count {:x}): original {:x} rust {:x} {:x?} x {:x?}", marks, nation, count, ro, rr, mo, mr));
+    ro
+}
+
+/// Comparer for `set_fixture_venue`.
+pub(crate) unsafe extern "thiscall" fn compare_set_fixture_venue(this: u32, marks: u32, fixture: u32, stadium: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32)>(IDX_SET_FIXTURE_VENUE as u32);
+    if fixture == 0 {
+        return o(this, marks, fixture, stadium);
+    }
+    let Some((r, m)) = stadium_choice_regions(this, Some((fixture, 0x44))) else {
+        // simplification: the reserve may allocate the list; original only
+        return o(this, marks, fixture, stadium);
+    };
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&r[..m as usize], || o(this, marks, fixture, stadium), || crate::rng::without_counting(|| set_fixture_venue(this, marks, fixture, stadium)));
+    SCOREBOARD.record(igual, || format!("set_fixture_venue(marks {:x}, comp {:x}): {:x?} x {:x?}", marks, read_usize(fixture), mo, mr));
+}
+
+/// Comparer for `calculate_match_attendance`.
+pub(crate) unsafe extern "thiscall" fn compare_calculate_match_attendance(this: u32, game: u32, out: *mut i32) -> i32 {
+    let game = Fixture(game);
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, *mut i32) -> i32>(IDX_CALCULATE_MATCH_ATTENDANCE as u32);
+    if game.is_null() {
+        return o(this, game.addr(), out);
+    }
+    let mut reg = crate::rng::STATE_REGIONS.to_vec();
+    if !out.is_null() {
+        reg.push((out as u32, 12));
+    }
+    if game.stadium() != 0 {
+        reg.push((game.stadium() + stadium::CAPACITY, 4));
+    }
+    let (r, n, igual, mo, mr) = crate::comparison::side_by_side(&reg, || o(this, game.addr(), out), || crate::rng::without_counting(|| calculate_match_attendance(this, game.addr(), out)));
+    SCOREBOARD.record(igual && r == n, || format!("calculate_match_attendance(comp {:x}, kind {}): original {} rust {} {:x?} x {:x?}", read_usize(game.addr()), game.category(), r, n, mo, mr));
+    r
+}
+
+/// Comparer for `score_venue_for_fixture`.
+pub(crate) unsafe extern "thiscall" fn compare_score_venue_for_fixture(this: u32, est: u32, marks: u32, home: u32, away: u32, game: u32) -> i32 {
+    original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, u32, u32) -> i32>(IDX_SCORE_VENUE_FOR_FIXTURE as u32)(this, est, marks, home, away, game)
+}
+
+/// Comparer for `get_travel_distance_factor`.
+pub(crate) unsafe extern "thiscall" fn compare_get_travel_distance_factor(this: u32, game: u32, cid_est: u32, cid_club: u32, base: f64) -> f64 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32, u32, f64) -> f64>(IDX_GET_TRAVEL_DISTANCE_FACTOR as u32)(this, game, cid_est, cid_club, base);
+    let n = get_travel_distance_factor(this, game, cid_est, cid_club, base);
+    SCOREBOARD.record(r.to_bits() == n.to_bits(), || format!("get_travel_distance_factor(game {:x}, base {}) {} x {}", game, base, r, n));
+    r
+}
+
+/// Comparer for `stadium_daily_update`.
+///
+/// On day 0 of the year (it rebuilds the stadium list, which allocates) only the original routine runs.
+///
+/// On the other days, side by side on the header (0x1c bytes), the reservations, [0xa835a4], England's national
+/// stadium, the national team's home and the seats of the closed stadium.
+pub(crate) unsafe extern "thiscall" fn compare_stadium_daily_update(this: u32, today: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32)>(IDX_STADIUM_DAILY_UPDATE as u32);
+    if read_u16(today) == 0 {
+        return o(this, today);
+    }
+    let mut regions = [(0u32, 0u32); 6];
+    let mut m = 0;
+    regions[m] = (this, 0x1c);
+    m += 1;
+    let n = read_usize(this + 4) as i32;
+    if read_usize(this) != 0 && n > 0 {
+        regions[m] = (read_usize(this), n as u32 * 12);
+        m += 1;
+    }
+    regions[m] = (G_STADIUM_STASHED_VENUE_ID, 4);
+    m += 1;
+    let nation = Nation(england_nation());
+    regions[m] = (nation.addr() + nation::NATIONAL_STADIUM, 4);
+    m += 1;
+    let s = Club(nation_national_team(nation.addr()));
+    if !s.is_null() {
+        regions[m] = (s.addr() + club::STADIUM, 4);
+        m += 1;
+    }
+    if read_usize(G_STADIUM_STASHED_VENUE_ID) as i32 != -1 {
+        regions[m] = (stadium_by_id(read_usize(G_STADIUM_STASHED_VENUE_ID)) + stadium::CAPACITY, 8);
+        m += 1;
+    }
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&regions[..m], || o(this, today), || stadium_daily_update(this, today));
+    SCOREBOARD.record(igual, || format!("stadium_daily_update(day {}, year {}) {:x?} x {:x?}", read_u16(today) as i16, read_u16(today + 2), mo, mr));
+}
+
+/// Comparer for `add_booking`.
+pub(crate) unsafe extern "thiscall" fn compare_add_booking(this: u32, stadium: u32, data: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_ADD_BOOKING as u32);
+    let n = read_usize(this + 4);
+    if stadium == 0 || data == 0 || read_usize(this) == 0 || n == read_usize(this + 8) {
+        return o(this, stadium, data);
+    }
+    let regions = [(this, 0xc), (read_usize(this), (n + 1) * 12)];
+    let (_, _, igual, mo, mr) = crate::comparison::side_by_side(&regions, || o(this, stadium, data), || add_booking(this, stadium, data));
+    SCOREBOARD.record(igual, || format!("add_booking(stadium {:x}, reservas {}) {:x?} x {:x?}", stadium, n, mo, mr));
+}
+
+/// Comparer for `is_stadium_free_on_date`.
+pub(crate) unsafe extern "thiscall" fn compare_is_stadium_free_on_date(this: u32, stadium: u32, data: u32) -> u32 {
+    let r = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_IS_STADIUM_FREE_ON_DATE as u32)(this, stadium, data);
+    let n = is_stadium_free_on_date(this, stadium, data);
+    SCOREBOARD.record(r == n, || format!("is_stadium_free_on_date(stadium {:x}) original={} rust={}", stadium, r, n));
+    r
+}
+
+/// Comparer for `stadium_compare_bookings`.
+pub(crate) unsafe extern "C" fn compare_stadium_compare_bookings(a: u32, b: u32) -> i32 {
+    let r = original_fn::<unsafe extern "C" fn(u32, u32) -> i32>(IDX_STADIUM_COMPARE_BOOKINGS as u32)(a, b);
+    let n = stadium_compare_bookings(a, b);
+    SCOREBOARD.record(r == n, || format!("stadium_compare_bookings({:#x}, {:#x}) original={} rust={}", a, b, r, n));
+    r
+}
+
+/// Comparer for `build_venue_list`.
+///
+/// Side by side by hand: the original routine on the caller's object, the copy on a scratch object with the same 0x20
+/// bytes as before and the old list zeroed (the original has already released it); the fields (except the pointer +0xc)
+/// and the lists must be equal (the scratch object's list is released).
+///
+/// Without the HostCountry (the error box): only the original.
+pub(crate) unsafe extern "thiscall" fn compare_build_venue_list(this: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32)>(IDX_BUILD_VENUE_LIST as u32);
+    if read_u32(G_HOST_COUNTRY) == 0 {
+        return o(this);
+    }
+    let mut s = [0u8; 0x20];
+    core::ptr::copy_nonoverlapping(this as *const u8, s.as_mut_ptr(), 0x20);
+    s[0xc..0x18].fill(0);
+    o(this);
+    let r = s.as_mut_ptr() as u32;
+    build_venue_list(r);
+    let a = core::slice::from_raw_parts(this as *const u8, 0x20);
+    let fields = a[..0xc] == s[..0xc] && a[0x10..0x20] == s[0x10..0x20];
+    let (la, lb) = (read_u32(this + stadium_obj::VENUES) as u32, read_u32(r + stadium_obj::VENUES) as u32);
+    let n = (read_u32(this + stadium_obj::VENUE_COUNT) as i32).max(0) as u32 * 16;
+    let lists = if la != 0 && lb != 0 {
+        core::slice::from_raw_parts(la as *const u8, n as usize) == core::slice::from_raw_parts(lb as *const u8, n as usize)
+    } else {
+        la == lb
+    };
+    if lb != 0 {
+        exe::crt_free(lb);
+    }
+    SCOREBOARD.record(fields && lists, || format!("build_venue_list: fields {} lists {} (contas {} e {})", fields, lists, read_u32(this + stadium_obj::VENUE_COUNT) as i32, read_u32(r + stadium_obj::VENUE_COUNT) as i32));
+}
+
+/// Comparer for `stadium_compare_venues_by_capacity`.
+pub(crate) unsafe extern "C" fn compare_stadium_compare_venues_by_capacity(a: u32, b: u32) -> i32 {
+    let r = original_fn::<unsafe extern "C" fn(u32, u32) -> i32>(IDX_STADIUM_COMPARE_VENUES_BY_CAPACITY as u32)(a, b);
+    let n = stadium_compare_venues_by_capacity(a, b);
+    SCOREBOARD.record(r == n, || format!("stadium_compare_venues_by_capacity({:#x}, {:#x}) original={} rust={}", a, b, r, n));
+    r
+}

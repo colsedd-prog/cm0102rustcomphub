@@ -1,0 +1,158 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cze_cup",
+ "engine": "data",
+ "identity": {"db": "Czech FA Cup", "db_aliases": ["Czech Cup", "Pohár FACR"], "nation": "cze"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Cento e cinquenta e oito clubes em oito fases de jogo único. Os menores jogam uma fase preliminar no fim de julho. A segunda divisão entra na primeira fase, os clubes da primeira divisão que não estão numa copa europeia entram na segunda, e os que estão, só na terceira. Nas duas fases do começo o empate vai direto aos pênaltis; depois há prorrogação. A final é em maio, e o campeão vai à Liga Europa.",
+  "en": "One hundred and fifty-eight clubs in eight rounds of single matches. The smallest play a preliminary round at the end of July. The second division comes in at the first round, the clubs of the first division that are not in a European cup at the second, and the ones that are only at the third. In the two opening rounds a draw goes straight to penalties; after them there is extra time. The final is in May, and the winner goes to the Europa League.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Quem completa os 26 que entram na primeira fase não foi achado: aqui são os da segunda divisão e os mais bem colocados da terceira.",
+    "en": "Who completes the 26 that enter the first stage was not found: here they are those from the second division and the best placed of the third."
+   },
+   {
+    "pt": "O mando não foi achado: aqui o clube da divisão mais baixa joga em casa até as oitavas, e depois decide o sorteio. A final é em campo neutro, como em 2026.",
+    "en": "The home advantage was not found: here the club from the lower division plays at home up to the round of 16, and after that the draw decides. The final is on neutral ground, as in 2026."
+   },
+   {
+    "pt": "Numa base com menos clubes tchecos as primeiras fases ficam menores ou somem.",
+    "en": "In a database with fewer Czech clubs the early stages get smaller or disappear."
+   },
+   {
+    "pt": "Os cartões da copa contam à parte, e a suspensão vem a cada dois jogos com amarelo, a regra simples do jogo: a do regulamento não foi achada.",
+    "en": "The cup's cards are counted separately, and suspension comes every two matches with a yellow, the game's simple rule: the one in the regulations was not found."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições, como na Bundesliga da Áustria: nesta competição não foram conferidos.",
+    "en": "A bench of nine and five substitutions, as in the Austrian Bundesliga: they were not checked for this competition."
+   },
+   {
+    "pt": "O prêmio é uma estimativa pelo tamanho da copa em 2001: não se achou quanto ela paga hoje.",
+    "en": "The prize money is an estimate from the size of the cup in 2001: how much it pays today was not found."
+   }
+  ]
+ },
+ "new_competition": {"name": "Czech Cup", "short_name": "Czech Cup", "abbreviation": "CZC", "reputation": 8},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 158, "prize_fund": 100000},
+ "dates": {"setup": "01/07", "start": "24/07", "end": "12/05"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "17/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 210,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [116, 58, 116, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [84, 42, 26, 116],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [52, 26, 10, 142],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 6, 152],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "21/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "12/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "cze_second", "exclude": "b_teams", "round": 2},
+  {
+   "from": [
+    {"db": "Czech Third Division CFL", "db_aliases": ["Bohemian Football League"]},
+    {"db": "Czech Third Division MSFL", "db_aliases": ["Moravian-Silesian Football League"]}
+   ],
+   "exclude": "b_teams",
+   "order": "last_season",
+   "fill_to": 26,
+   "round": 2
+  },
+  {"from": "cze_first", "continental": {"not": "none"}, "round": 4},
+  {"from": "cze_first", "round": 3},
+  {"from": {"nation": "cze", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "fill_to": 158}
+ ]
+}

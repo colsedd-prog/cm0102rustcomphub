@@ -1,0 +1,170 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nor_first",
+ "label": "1. divisjon",
+ "about": {
+  "pt": "Dezesseis clubes jogam em casa e fora, 30 rodadas, de abril a novembro. Os dois primeiros sobem para a Eliteserien. Do terceiro ao sexto há uma escada de jogos únicos, na casa do mais bem colocado: o quinto contra o sexto, quem passa contra o quarto, e depois contra o terceiro. Quem sobra enfrenta o 14º da Eliteserien, em ida e volta, por mais uma vaga. Os dois últimos caem, e o 14º defende o lugar contra um clube da 2. divisjon.",
+  "en": "Sixteen clubs play home and away, 30 rounds, from April to November. The first two go up to the Eliteserien. From the third to the sixth there is a ladder of single matches at the ground of the better placed: the fifth against the sixth, the winner against the fourth, and then against the third. The one left meets the 14th of the Eliteserien, over two legs, for one more place. The last two go down, and the 14th defends its place against a club of the 2. divisjon.",
+  "model": "round_robin_playoffs",
+  "regulation": "OBOS-ligaen 2026",
+  "not_as_real": [
+   {
+    "pt": "As datas da pausa de verão não foram achadas: aqui ela vai de 22 de junho a 10 de julho.",
+    "en": "The dates of the summer break were not found: here it runs from 22 June to 10 July."
+   },
+   {
+    "pt": "Não se achou o que decide o empate na escada: aqui há prorrogação e pênaltis, como na decisão contra o clube da Eliteserien.",
+    "en": "What decides a draw in the ladder was not found: here there is extra time and penalties, as in the decider against the Eliteserien club."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates."
+   },
+   {
+    "pt": "O banco de nove e as cinco substituições são os da final da copa de 2025; o regulamento da liga não foi lido.",
+    "en": "The bench of nine and the five substitutions are those of the 2025 cup final; the league regulation was not read."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {"db": "Norwegian First Division", "db_aliases": ["Norwegian 1st Division", "OBOS-ligaen"], "nation": "nor", "roles": [], "tier": 2},
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 21, "importance": 20, "stages": 2},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 2, "playoff_up": 4, "playoff_down": 1, "relegated": 2},
+  "league_above": "nor_prm",
+  "league_below": "nor_second",
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "nor_first", "clubs": 16, "prize_share": null, "prize_mode": 2, "tv": 0},
+ "dates": {"start": "06/04", "end": "08/11"},
+ "generator": {
+  "weekdays": ["sun", "sat", "mon"],
+  "midweek": ["wed"],
+  "slot": "afternoon",
+  "breaks": [{"from": "22/06", "to": "10/07"}],
+  "min_rest_days": 2,
+  "tv": []
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "06/04", "year": 0, "weekday": "mon", "slot": "afternoon", "tv": []},
+   {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:playoff_up:4", "table:playoff_up:3", "table:playoff_up:2", "table:playoff_up:1"],
+   "seeds": [1, 2, 3, 4],
+   "decides": "final",
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "23/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 1, 2],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 1, 3],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 1080,
+   "sides": ["stage:0:1", "nor_prm:playoff_down:1"],
+   "seeds": [2, 1],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "14/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/12", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": [],
+ "modes_params": null,
+ "by_club_count": null
+}

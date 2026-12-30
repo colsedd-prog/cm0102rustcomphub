@@ -1,0 +1,694 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "caf_african_nations_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "African Cup of Nations",
+  "nation": null,
+  "confederation": "caf",
+  "roles": [
+   "international_finals",
+   "international_tournament"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "entrants": "hosts_plus_reputation",
+   "draw": "seeded_pots_by_reputation"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 244,
+  "discipline": 0,
+  "importance": 15,
+  "stages": 4,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "points_win": 3,
+  "subs": 3,
+  "legs": 1,
+  "points_draw": 1,
+  "match_category": 10,
+  "bench": 7,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "club_type": 4,
+  "bits": 40
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 2
+  },
+  "setup": "create_other_int_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    2
+   ],
+   "count": 4,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 2,
+   "label_base": 1001,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "08/02",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "12/02",
+     "year": 0,
+     "weekday": "thu",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [],
+     "date": "16/02",
+     "year": 0,
+     "weekday": "mon",
+     "slot": "afternoon",
+     "value": 1
+    }
+   ],
+   "group_matches": [
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "mon",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "thu",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "thu",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "mon",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 4
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "mon",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "thu",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "mon",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "matches": 3,
+      "value": 64
+     }
+    ],
+    [
+     {
+      "round": 0,
+      "match": 0,
+      "weekday": "mon",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 0,
+      "match": 1,
+      "weekday": "tue",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 1,
+      "match": 0,
+      "weekday": "fri",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 1,
+      "match": 1,
+      "weekday": "fri",
+      "slot": "evening",
+      "matches": 3,
+      "value": 128
+     },
+     {
+      "round": 2,
+      "match": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 64
+     },
+     {
+      "round": 2,
+      "match": 1,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "matches": 3,
+      "value": 128
+     }
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 3,
+   "rounds": [
+    {
+     "draw": {
+      "date": "18/02",
+      "year": 0,
+      "weekday": "wed"
+     },
+     "match": {
+      "date": "21/02",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 1,
+     "name": 120,
+     "bits": [
+      0,
+      771,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "fri",
+       "time": "evening",
+       "code": 3,
+       "venue": 128
+      },
+      {
+       "slot": 1,
+       "weekday": "sat",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 4
+      },
+      {
+       "slot": 2,
+       "weekday": "sat",
+       "time": "evening",
+       "code": 3,
+       "venue": 64
+      },
+      {
+       "slot": 3,
+       "weekday": "sun",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 64
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "23/02",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "25/02",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon"
+     },
+     "home": 1,
+     "name": 130,
+     "bits": [
+      0,
+      771,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "wed",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 4
+      },
+      {
+       "slot": 1,
+       "weekday": "wed",
+       "time": "evening",
+       "code": 3,
+       "venue": 128
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "26/02",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "28/02",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      515,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "26/02",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "27/02",
+      "year": 0,
+      "weekday": "fri",
+      "slot": "evening"
+     },
+     "home": 64,
+     "name": 140,
+     "bits": [
+      0,
+      515,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "hosts": true
+  },
+  {
+   "continent": "Africa",
+   "order": "reputation",
+   "count": 16,
+   "source": "motor/comp/intercomp/african_nations.rs 0x401000"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": 2000,
+    "bids": [
+     [
+      "Ghana",
+      "Nigeria"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2002,
+    "bids": [
+     [
+      "Egypt"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2004,
+    "bids": [
+     [
+      "Sudan"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2006,
+    "bids": [
+     [
+      "Tunisia"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2008,
+    "bids": [
+     [
+      "Cameroon"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2010,
+    "bids": [
+     [
+      "Nigeria"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2012,
+    "bids": [
+     [
+      "Morocco"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2014,
+    "bids": [
+     [
+      "Algeria"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   }
+  ]
+ },
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 2,
+    "first": 2002
+   }
+  },
+  "dates": {
+   "setup": "05/10"
+  },
+  "entrants": [
+   {
+    "hosts": true
+   },
+   {
+    "from": {
+     "confederation": "caf"
+    },
+    "order": "reputation"
+   }
+  ],
+  "deal": [
+   {
+    "sort": "reputation"
+   },
+   {
+    "shuffle_each": 4
+   },
+   {
+    "pots": 4
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf7ac",
+  "key": "KEY_CLUB_COMP_AFRICAN_CUP_OF_NATIONS",
+  "class": "AfricanNations",
+  "constructor": "0x401000",
+  "source_file": "motor/comp/intercomp/african_nations.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "advance_stage": "0x401e10",
+   "init_group_a_table": "0x4019c0",
+   "record_season_honours": "0x401b90",
+   "update_staff_records_for_status": "0x401ba0",
+   "create_schedule": "0x4012e0",
+   "set_up_rules": "0x401ab0",
+   "AfricanNations": "0x401000",
+   "set_predicted_positions": "0x4027d0",
+   "set_club_progress": "0x4029c0",
+   "~AfricanNations": "0x401220",
+   "scalar_deleting_destructor": "0x401200",
+   "start_new_season": "0x401d20"
+  },
+  "sources": [
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/goldcup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "african_nations_format",
+   "label": "pack_2020 / pack_2021 / saturn_v4",
+   "rule": "format",
+   "patch": null
+  }
+ ],
+ "status": [
+  "presets: the patch values of african_nations_format"
+ ]
+}

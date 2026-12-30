@@ -1,0 +1,97 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ind_league_cup",
+ "engine": "data",
+ "identity": {"db": "Durand Cup", "nation": "ind"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "Copa de pré-temporada em julho e agosto: 24 clubes (ISL, segunda divisão e times militares, mais convidados) em seis grupos de quatro, depois os campeões dos grupos e os dois melhores segundos em mata-mata de jogo único.",
+  "en": "Pre-season cup played in July and August: 24 clubs (ISL, second-level and army sides, plus invited teams) in six groups of four, then the group winners and the two best second places in single-leg knockouts.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": []
+ },
+ "new_competition": {"name": "Durand Cup", "short_name": "Durand Cup", "abbreviation": "DC", "reputation": 4},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 24, "prize_fund": 15000},
+ "dates": {"start": "25/07", "end": "22/08"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 4],
+   "count": 6,
+   "size": 4,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 1,
+   "bits": 40,
+   "label_base": 1056,
+   "best_runners_up": 2,
+   "rounds": [
+    {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 15000,
+   "sides": ["table:1", "best:2:2", "stage:2:1", "stage:3:1", "stage:0:1", "best:2:1", "stage:1:1", "stage:4:1"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "06/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "20/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "ind_first", "class": 4}, {"from": "ind_second", "class": 3}, {"from": "ind_third", "order": "last_season", "count": 1, "class": 2}],
+ "deal": [{"sort": "reputation"}, {"pots": 6}]
+}

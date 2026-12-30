@@ -1,0 +1,137 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ms_sulmatogrossense",
+ "label": "Campeonato Sul-Mato-Grossense",
+ "about": {
+  "pt": "Primeira divisão de Mato Grosso do Sul. Dez clubes jogam uma vez entre si, em nove rodadas. O 1º e o 2º vão direto às semifinais; do 3º ao 6º jogam antes as quartas. Todo o mata-mata é em ida e volta, com o segundo jogo na casa de quem tem a melhor campanha e pênaltis na igualdade. Os dois últimos caem para a Série B.",
+  "en": "The first division of Mato Grosso do Sul. Ten clubs meet once, in nine rounds. The 1st and the 2nd go straight to the semi-finals; the 3rd to the 6th play the quarter-finals before. The whole knockout has two legs, the second at the ground of the club with the better record, with penalties when level. The last two go down to Série B.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Campeonato Sul-Mato-Grossense 2026 (FFMS), formato mantido em 2027 pelo conselho técnico (A Crítica e Correio do Estado)",
+   "en": "Campeonato Sul-Mato-Grossense 2026 (FFMS), format kept in 2027 by the technical council (A Crítica and Correio do Estado)"
+  },
+  "prize_real": {
+   "pt": "Em 2025: R$ 50.000 ao campeão e R$ 30.000 ao vice; o valor varia conforme a fonte.",
+   "en": "In 2025: R$ 50,000 to the champion and R$ 30,000 to the runner-up; the figure varies by source."
+  },
+  "not_as_real": [
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Mato Grosso do Sul State Championship",
+  "db_aliases": ["Campeonato Sul-Mato-Grossense", "Campeonato Sul-Mato-Grossense Série A", "Brazilian Campeonato Sul-Mato-Grossense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Mato Grosso do Sul State Championship", "short_name": "Mato Grosso Sul C'ship", "abbreviation": "MS", "reputation": 6},
+ "class": {"type": "league"},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 6, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "bra_ms_b"
+ },
+ "table": {"division": "bra_ms_sulmatogrossense", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "18/01", "end": "02/04"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "15/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:5", "table:4", "table:6", "table:3"],
+   "rounds": [
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "08/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "table:1", "stage:0:2", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "12/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "19/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 12],
+     "prizes": [0, 7000, 4000]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_ms_sulmatogrossense", "bra_ms_b"]},
+ "records": {"qualified": [0, 120, 50]}
+}

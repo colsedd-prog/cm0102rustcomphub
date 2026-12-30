@@ -1,0 +1,310 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_lge_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Irish League Cup",
+  "nation": "ire",
+  "roles": []
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 16,
+  "discipline_name": "ireland",
+  "importance": 12,
+  "stages": 8,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 26,
+  "prize_fund": 100000
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "goal_difference",
+    "goals_for",
+    "head_to_head"
+   ],
+   "qualify": 1,
+   "match_category": 4,
+   "bits": 40,
+   "note": "the clubs come from the database groups A-E (six each in A, B and C, four each in D and E)",
+   "label_base": 1001,
+   "rounds": [
+    {
+     "date": "20/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "24/09",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "27/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "count": 8,
+   "size": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+   ],
+   "stage": [
+    -1,
+    6
+   ]
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "28/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "08/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "09/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "29/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "30/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "24/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      7
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      21
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "sides": [
+    "table:1",
+    "stage:0:1",
+    "stage:1:1",
+    "stage:2:1",
+    "stage:3:1",
+    "stage:4:1",
+    "stage:5:1",
+    "stage:6:1"
+   ],
+   "first_round": "draw",
+   "stage": 7
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "section": {
+    "db": "Irish Group A"
+   },
+   "count": 6,
+   "pots_of": 6
+  },
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "section": {
+    "db": "Irish Group B"
+   },
+   "count": 6,
+   "pots_of": 6
+  },
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "section": {
+    "db": "Irish Group C"
+   },
+   "count": 6,
+   "pots_of": 6
+  },
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "section": {
+    "db": "Irish Group D"
+   },
+   "count": 4
+  },
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "section": {
+    "db": "Irish Group E"
+   },
+   "count": 4
+  },
+  {
+   "from": {
+    "nation": "ire"
+   },
+   "order": "reputation",
+   "shuffle_best": 20,
+   "fill_to": 26,
+   "note": "in the original each in the group of its regional league"
+  }
+ ],
+ "exe": {
+  "vtable": "0x96be20",
+  "id": "0x9cf83c",
+  "key": "KEY_CLUB_COMP_IRISH_LEAGUE_CUP",
+  "constructor": "0x636dd0",
+  "routines": {
+   "create_group_stage": "0x6379c0",
+   "update_staff_records_for_status": "0x638110",
+   "set_predicted_positions": "0x638420",
+   "create_knockout_stage": "0x637c00",
+   "collect_entrants": "0x637dd0",
+   "create_schedule": "0x637120",
+   "constructor": "0x636dd0",
+   "create_table": "0x6375c0",
+   "set_up_rules": "0x6376c0",
+   "advance_stage": "0x637930",
+   "start_new_season": "0x637760",
+   "load_extra_data": "0x638260",
+   "~IreLgeCup": "0x637040",
+   "scalar_deleting_destructor": "0x637020",
+   "build_fate_news_text": "0x6374a0",
+   "set_club_progress": "0x638690"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "knockout_from_groups": "the group winners"
+ },
+ "status": [
+  "presets: option pack Irish League Cup (the Irish League Cup final in one leg)",
+  "presets: option pack Ireland - Russia swap (the League of Ireland Cup from March to September)"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_super",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Japanese Xerox Super Cup",
+  "nation": "jap",
+  "roles": [
+   "nation.super_cup"
+  ],
+  "db_aliases": [
+   "Japanese Super Cup",
+   "Japanese Winners Cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 20,
+  "discipline_name": "japan_cup",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Start(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "01/02",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "04/03",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 0,
+     "bits": [
+      0,
+      1,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      150000,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "jap_j1",
+   "winner": true
+  },
+  {
+   "from": "jap_emp_cup",
+   "winner": true
+  },
+  {
+   "if_same_club": {
+    "from": "jap_emp_cup",
+    "runner_up": true
+   }
+  }
+ ],
+ "exe": {
+  "vtable": "0x96cc48",
+  "id": "0x9cf66c",
+  "key": "KEY_CLUB_COMP_JAPANESE_XEROX_SUPER_CUP",
+  "constructor": "0x665d70",
+  "routines": {
+   "create_round_table": "0x666020",
+   "select_teams": "0x666160",
+   "start_new_season": "0x6664e0",
+   "constructor": "0x665d70",
+   "~JapSuper": "0x665f50",
+   "scalar_deleting_destructor": "0x665f30"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "a club without a nation gives its place to the runner-up; double: the Emperor runner-up, then the J1 one"
+ },
+ "status": "complete"
+}

@@ -1,0 +1,67 @@
+use super::*;
+
+/// Constructs the South Korea transfer rules (rule 27): one window, from 25 November (moved to the Monday) to 25 July;
+/// +0x13 = 7 (base default 50) [inference: the foreign limit].
+///
+/// `KOREA_RULES::KOREA_RULES`; SEH frame only for the `new`, no destructor on the normal path: the transfer rules of
+/// South Korea (rule 27): the base (`exe::new_transfer_rules`), the vtable 0x96cfec, 1 window from `SOUTH_KOREA_TRANSFER_WINDOWS`; +0x13
+/// = 7 (the base default is 50) [inference: the foreign player limit]. Returns the object.
+/// Original: `KOREA_RULES::KOREA_RULES` (0x66e630, korea_rules.cpp, thiscall, ret 0x14).
+pub(crate) unsafe extern "thiscall" fn construct_korea_rules(this: u32, a1: u32, a2: u32, a3: u32, a4: u32, a5: u32) -> u32 {
+    covered!("cqn_1 korea");
+    // option china_for_korea (chinapatch, 0x66e684..0x66e738): China's two windows and a limit of 4
+    if option_on!("china_for_korea") {
+        construct_nation_rules(this, [a1, a2, a3, a4, a5], 0x96cfec, 2, &CHINA_TRANSFER_WINDOWS, 0x9eb20c, 0x51);
+        write_u8(this + transfer_rules::FOREIGN_PLAYER_LIMIT, 4);
+        return this;
+    }
+    construct_nation_rules(this, [a1, a2, a3, a4, a5], 0x96cfec, 1, &SOUTH_KOREA_TRANSFER_WINDOWS, 0x9eb20c, 0x51);
+    write_u8(this + transfer_rules::FOREIGN_PLAYER_LIMIT, 7);
+    this
+}
+
+/// South Korea's squad limits of a match: three foreign players (byte +0) in every competition.
+///
+/// `KOREA_RULES::fill_squad_restrictions(fixture, out)`: the 42-byte record at 0xff and byte +0 [inference: the foreign
+/// limit] 3. The fixture is not read.
+/// Original: `KOREA_RULES::fill_squad_restrictions` (0x66e750, korea_rules.cpp, thiscall, ret 8).
+pub(crate) unsafe extern "thiscall" fn korea_rules_fill_squad_restrictions(_this: u32, _fixture: u32, out: u32) {
+    covered!("sx21_15 korea squad limits");
+    // Packs: 2020 "PlayerRestrictions" (every yearly pack): South Korea: four foreign players, not three.
+    let pr = opt_packs::pack_on(opt_packs::YEARS);
+    if pr {
+        fixed!("option pack PlayerRestrictions", "South Korea: four foreign players, not three");
+    }
+    fill_squad_restrictions_with(out, &[(0, if pr { 4 } else { 3 })]); // sx21_15: three foreign players in South Korea
+}
+
+/// Comparer for `korea_rules_fill_squad_restrictions`.
+pub(crate) unsafe extern "thiscall" fn compare_korea_rules_fill_squad_restrictions(this: u32, fixture: u32, out: u32) {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32)>(IDX_KOREA_RULES_FILL_SQUAD_RESTRICTIONS as u32);
+    compare_squad_restrictions("korea_rules_fill_squad_restrictions", o, korea_rules_fill_squad_restrictions, this, fixture, out);
+}
+
+/// Why a player may not play a South Korean match: the base rules, unchanged.
+///
+/// `KOREA_RULES::get_ineligibility_code(player, fixture)`: passes both straight to the base answer
+/// (`base_ineligibility_code`) and returns its code.
+/// Original: `KOREA_RULES::get_ineligibility_code` (0x66e770, korea_rules.cpp, thiscall, ret 8, al).
+pub(crate) unsafe extern "thiscall" fn korea_rules_get_ineligibility_code(this: u32, player: u32, fixture: u32) -> u32 {
+    covered!("sx21_15 korea eligibility");
+    base_ineligibility_code(this, player, fixture) // sx21_15: the base answer
+}
+
+/// Comparer for `korea_rules_get_ineligibility_code` (`compare_ineligibility`).
+pub(crate) unsafe extern "thiscall" fn compare_korea_rules_get_ineligibility_code(this: u32, player: u32, fixture: u32) -> u32 {
+    let o = original_fn::<unsafe extern "thiscall" fn(u32, u32, u32) -> u32>(IDX_KOREA_RULES_GET_INELIGIBILITY_CODE as u32);
+    compare_ineligibility("korea_rules_get_ineligibility_code", o, korea_rules_get_ineligibility_code, this, player, fixture)
+}
+
+/// China's transfer windows (option china_for_korea, chinapatch 0x66e701): two windows, 1 January to 28 February and
+/// 1 July to 31 July.
+pub(crate) const CHINA_TRANSFER_WINDOWS: [[u8; 6]; 4] = [
+    [0x1b, 0x00, 0xff, 0x01, 0x00, 0x01],
+    [0x1b, 0x00, 0xff, 0x1c, 0x01, 0x00],
+    [0x1b, 0x01, 0xff, 0x01, 0x06, 0x01],
+    [0x1b, 0x01, 0xff, 0x1f, 0x06, 0x00],
+];

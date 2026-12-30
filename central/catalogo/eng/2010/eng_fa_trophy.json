@@ -1,0 +1,133 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_fa_trophy",
+ "label": "FA Trophy",
+ "about": {
+  "pt": "A copa dos clubes do quinto ao oitavo nível, com sorteio livre. O empate leva a outro jogo, na casa do adversário, com prorrogação e pênaltis. Aqui ela começa na terceira fase classificatória, com 80 clubes, entre eles os da Conference North e da South; os 24 da Conference Premier entram na rodada seguinte, em dezembro. As semifinais são em ida e volta, e a final é em maio, no estádio nacional.",
+  "en": "The cup of the clubs from the fifth to the eighth level, with an open draw. A draw leads to a replay at the other club, with extra time and penalties. Here it begins with the third qualifying round, of 80 clubs, those of the Conference North and South among them; the 24 of the Conference Premier come in in the next round, in December. The semi-finals are over two legs, and the final is in May, at the national stadium.",
+  "model": "cup_replays",
+  "regulation": {"pt": "FA Trophy, temporada 2010/11", "en": "FA Trophy, 2010/11 season"},
+  "prize_real": {
+   "pt": "Por vitória: 3ª fase classificatória £4.000, 1ª rodada £5.000, 2ª £6.000, 3ª £7.000, 4ª £8.000, semifinal £16.000; campeão £50.000, vice £25.000",
+   "en": "Per win: 3rd qualifying round £4,000, 1st round £5,000, 2nd £6,000, 3rd £7,000, 4th £8,000, semi-final £16,000; champion £50,000, runner-up £25,000"
+  },
+  "not_as_real": [
+   {
+    "pt": "A copa real teve 265 clubes e mais três fases antes destas; os 36 que viriam delas são sorteados entre os 180 mais conhecidos de fora das divisões.",
+    "en": "The real cup had 265 clubs and three more stages before these; the 36 that would come from them are drawn from the 180 best known outside the divisions."
+   },
+   {
+    "pt": "Não foi confirmado se o gol fora contava nas semifinais; aqui não conta.",
+    "en": "It was not confirmed whether away goals counted in the semi-finals; here they do not count."
+   },
+   {
+    "pt": "Os cinco reservas e as três substituições não foram conferidos no regulamento daquela temporada.",
+    "en": "The five substitutes and the three changes were not checked against that season's regulations."
+   }
+  ]
+ },
+ "optional": true,
+ "engine": "data",
+ "identity": {"db": "English FA Trophy", "db_aliases": ["FA Trophy"], "nation": "eng", "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 20, "stages": 0},
+ "rules": {"bench": 5, "subs": 3, "club_type": 1},
+ "table": {"clubs": 104, "prize_fund": 300000},
+ "dates": {"start": "20/11", "end": "07/05"},
+ "generator": {"weekdays": ["sat"], "midweek": [], "draw_days": 12},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "08/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "20/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 270,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [80, 40, 80, 0],
+     "pairing": [1, 1, 3],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "11/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [64, 32, 24, 80],
+     "pairing": [1, 1, 3],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "15/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [1, 1, 3],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "20/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "05/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 0, 3],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [1, 1, 3],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "10/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "26/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 0, 3],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [1, 1, 3],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/03", "year": 1, "weekday": "thu"},
+     "match": {"date": "12/03", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 3],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "21/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "07/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "eng_conf", "round": 2},
+  {"from": ["eng_conf_north", "eng_conf_south"]},
+  {"from": {"nation": "eng", "outside_divisions": true}, "exclude": ["b_teams", "second_teams"], "order": "reputation", "shuffle_best": 60, "fill_to": 104}
+ ],
+ "variants": [],
+ "presets": []
+}

@@ -1,0 +1,188 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_asian_cup_qualifying",
+ "label": "AFC Asian Cup qualifying",
+ "engine": "data",
+ "identity": {"db": "Asian Cup Qualifying", "db_aliases": ["AFC Asian Cup Qualifiers", "Asian Cup Qualifiers"], "confederation": "afc"},
+ "new_competition": {"name": "Asian Cup Qualifying", "short_name": "Asian Cup Quals", "gender": "f", "abbreviation": "ACQ", "reputation": 11},
+ "about": {
+  "pt": "As duas primeiras fases das eliminatórias da Copa do Mundo já valem também para a Copa da Ásia: 18 seleções se classificam por elas. Aqui jogam as outras. As piores eliminadas da primeira fase fazem confrontos de ida e volta. As vencedoras, as duas melhores daquelas eliminadas e as 18 que ficaram em terceiro e quarto nos grupos da segunda fase formam seis grupos de quatro, em turno e returno. A primeira de cada grupo vai à Copa da Ásia.",
+  "en": "The first two rounds of the World Cup qualifiers count for the Asian Cup too: 18 national teams get their places in them. The others play here. The lowest losers of the first round play two-legged ties. The winners, the best two of those losers and the 18 that came third and fourth in the groups of the second round make six groups of four, home and away. The first of each group goes to the Asian Cup.",
+  "model": "qualifying_stages",
+  "regulation": {"pt": "Eliminatórias da Copa da Ásia de 2027 (2023 a 2026)", "en": "Qualifiers for the 2027 Asian Cup (2023 to 2026)"},
+  "not_as_real": [
+   {"pt": "O formato para 2032 ainda não foi publicado: este é o de 2027.", "en": "The format for 2032 has not yet been published: this is the 2027 one."},
+   {
+    "pt": "Na edição real os grupos começaram em março de 2025, com a eliminatória da Copa do Mundo ainda em curso, 22 meses antes da data marcada para a Copa da Ásia. Aqui esta competição começa quando aquela acaba, e a distância até a fase final continua a mesma.",
+    "en": "In the real edition the groups started in March 2025, with the World Cup qualifiers still under way, 22 months before the date set for the Asian Cup. Here this competition starts when that one ends, and the distance to the finals stays the same."
+   },
+   {
+    "pt": "Em 2023 uma das dez eliminadas da primeira fase desistiu: foram três direto para os grupos e seis para os confrontos. Aqui são dez, duas direto e oito nos confrontos.",
+    "en": "In 2023 one of the ten teams eliminated from the first stage withdrew: three went straight to the groups and six to the ties. Here there are ten, two straight in and eight in the ties."
+   },
+   {
+    "pt": "A sede da Copa da Ásia não joga aqui. A sede da Copa do Mundo, que não jogou aquela eliminatória, entra direto nos grupos.",
+    "en": "The host of the Asian Cup does not play here. The World Cup host, which did not play that qualifier, goes straight into the groups."
+   },
+   {
+    "pt": "Quem empata na última rodada com o confronto direto igual não decide nos pênaltis, como manda o regulamento.",
+    "en": "A team level in the last round with an equal head-to-head record is not decided on penalties, as the regulations require."
+   }
+  ]
+ },
+ "class": {"type": "cup"},
+ "constructor": {"discipline": 0, "importance": 10, "stages": 6},
+ "rules": {"club_type": 4, "match_category": 10, "bench": 9, "subs": 5},
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2030}},
+ "dates": {"setup": "01/12"},
+ "entrants": [
+  {
+   "places": [
+    "fifa_wcq_asia:stage:0:3", "fifa_wcq_asia:stage:1:3", "fifa_wcq_asia:stage:2:3", "fifa_wcq_asia:stage:3:3", "fifa_wcq_asia:stage:4:3",
+    "fifa_wcq_asia:stage:5:3", "fifa_wcq_asia:stage:6:3", "fifa_wcq_asia:stage:7:3", "fifa_wcq_asia:stage:8:3", "fifa_wcq_asia:stage:0:4",
+    "fifa_wcq_asia:stage:1:4", "fifa_wcq_asia:stage:2:4", "fifa_wcq_asia:stage:3:4", "fifa_wcq_asia:stage:4:4", "fifa_wcq_asia:stage:5:4",
+    "fifa_wcq_asia:stage:6:4", "fifa_wcq_asia:stage:7:4", "fifa_wcq_asia:stage:8:4"
+   ],
+   "exclude": [{"hosts": {"of": "afc_asian_cup", "years": 2}}],
+   "order": "reputation",
+   "round": 2
+  },
+  {"hosts": {"of": "fifa_world_cup", "years": 0}, "from": {"confederation": "afc"}, "exclude": [{"hosts": {"of": "afc_asian_cup", "years": 2}}], "round": 2},
+  {
+   "places": [
+    "fifa_wcq_asia:11", "fifa_wcq_asia:12", "fifa_wcq_asia:13", "fifa_wcq_asia:14", "fifa_wcq_asia:15", "fifa_wcq_asia:16", "fifa_wcq_asia:17",
+    "fifa_wcq_asia:18", "fifa_wcq_asia:19", "fifa_wcq_asia:20"
+   ],
+   "exclude": [{"hosts": {"of": "afc_asian_cup", "years": 2}}],
+   "order": "reputation",
+   "fill_to": 20,
+   "round": 2
+  },
+  {
+   "from": {"confederation": "afc"},
+   "order": "reputation",
+   "exclude": [
+    {"hosts": {"of": "afc_asian_cup", "years": 2}},
+    {
+     "places": [
+      "fifa_wcq_asia:stage:0:1", "fifa_wcq_asia:stage:1:1", "fifa_wcq_asia:stage:2:1", "fifa_wcq_asia:stage:3:1", "fifa_wcq_asia:stage:4:1",
+      "fifa_wcq_asia:stage:5:1", "fifa_wcq_asia:stage:6:1", "fifa_wcq_asia:stage:7:1", "fifa_wcq_asia:stage:8:1", "fifa_wcq_asia:stage:0:2",
+      "fifa_wcq_asia:stage:1:2", "fifa_wcq_asia:stage:2:2", "fifa_wcq_asia:stage:3:2", "fifa_wcq_asia:stage:4:2", "fifa_wcq_asia:stage:5:2",
+      "fifa_wcq_asia:stage:6:2", "fifa_wcq_asia:stage:7:2", "fifa_wcq_asia:stage:8:2"
+     ]
+    },
+    {"from": {"confederation": "afc"}, "order": "reputation", "count": 18}
+   ],
+   "fill_to": 20,
+   "round": 2
+  },
+  {
+   "places": [
+    "fifa_wcq_asia:11", "fifa_wcq_asia:12", "fifa_wcq_asia:13", "fifa_wcq_asia:14", "fifa_wcq_asia:15", "fifa_wcq_asia:16", "fifa_wcq_asia:17",
+    "fifa_wcq_asia:18", "fifa_wcq_asia:19", "fifa_wcq_asia:20"
+   ],
+   "exclude": [
+    {"hosts": {"of": "afc_asian_cup", "years": 2}},
+    {
+     "places": [
+      "fifa_wcq_asia:11", "fifa_wcq_asia:12", "fifa_wcq_asia:13", "fifa_wcq_asia:14", "fifa_wcq_asia:15", "fifa_wcq_asia:16", "fifa_wcq_asia:17",
+      "fifa_wcq_asia:18", "fifa_wcq_asia:19", "fifa_wcq_asia:20"
+     ],
+     "order": "reputation",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "places": [
+    "fifa_wcq_asia:11", "fifa_wcq_asia:12", "fifa_wcq_asia:13", "fifa_wcq_asia:14", "fifa_wcq_asia:15", "fifa_wcq_asia:16", "fifa_wcq_asia:17",
+    "fifa_wcq_asia:18", "fifa_wcq_asia:19", "fifa_wcq_asia:20"
+   ],
+   "exclude": [{"hosts": {"of": "afc_asian_cup", "years": 2}}],
+   "order": "reputation"
+  },
+  {
+   "from": {"confederation": "afc"},
+   "order": "reputation",
+   "exclude": [
+    {"hosts": {"of": "afc_asian_cup", "years": 2}},
+    {
+     "places": [
+      "fifa_wcq_asia:stage:0:1", "fifa_wcq_asia:stage:1:1", "fifa_wcq_asia:stage:2:1", "fifa_wcq_asia:stage:3:1", "fifa_wcq_asia:stage:4:1",
+      "fifa_wcq_asia:stage:5:1", "fifa_wcq_asia:stage:6:1", "fifa_wcq_asia:stage:7:1", "fifa_wcq_asia:stage:8:1", "fifa_wcq_asia:stage:0:2",
+      "fifa_wcq_asia:stage:1:2", "fifa_wcq_asia:stage:2:2", "fifa_wcq_asia:stage:3:2", "fifa_wcq_asia:stage:4:2", "fifa_wcq_asia:stage:5:2",
+      "fifa_wcq_asia:stage:6:2", "fifa_wcq_asia:stage:7:2", "fifa_wcq_asia:stage:8:2"
+     ]
+    },
+    {"from": {"confederation": "afc"}, "order": "reputation", "count": 18}
+   ],
+   "fill_to": 28
+  }
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "phase": 0,
+   "rounds": [
+    {
+     "draw": {"date": "10/12", "year": -1, "weekday": null},
+     "match": {"date": "25/03", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 0, 7],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 5],
+   "phase": 1,
+   "count": 6,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1055,
+   "labels": {
+    "stage": {"pt": "Fase de grupos", "en": "Group stage"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Grupo A", "en": "Group A"},
+     {"pt": "Grupo B", "en": "Group B"},
+     {"pt": "Grupo C", "en": "Group C"},
+     {"pt": "Grupo D", "en": "Group D"},
+     {"pt": "Grupo E", "en": "Group E"},
+     {"pt": "Grupo F", "en": "Group F"}
+    ]
+   },
+   "legs": 2,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "bits": 36,
+   "places": {"direct": 1},
+   "sides": {
+    "drawn": [
+     ["entrant:1", "entrant:2", "entrant:3", "entrant:4", "entrant:5", "entrant:6"],
+     ["entrant:7", "entrant:8", "entrant:9", "entrant:10", "entrant:11", "entrant:12"],
+     ["entrant:13", "entrant:14", "entrant:15", "entrant:16", "entrant:17", "entrant:18"],
+     ["entrant:19", "entrant:20", "table:1", "table:2", "table:3", "table:4"]
+    ]
+   },
+   "rounds": [
+    {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "25/03", "year": 1, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "30/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  }
+ ]
+}

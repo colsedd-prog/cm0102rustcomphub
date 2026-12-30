@@ -1,0 +1,64 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mini_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": null,
+  "nation": "friendly",
+  "roles": [
+   "friendly.mini_cup"
+  ]
+ },
+ "class": {
+  "type": "friendly_cup",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 255,
+  "discipline_name": "none",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": null
+ },
+ "rules": {
+  "bench": 9,
+  "subs": 9,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 4,
+  "prize_fund": 0
+ },
+ "stages": [],
+ "entrants": [
+  {
+   "from": "organiser",
+   "count": 4
+  }
+ ],
+ "exe": {
+  "vtable": "0x96d8ac",
+  "id": null,
+  "key": null,
+  "constructor": "0x765e30",
+  "routines": {
+   "save_extra_data": "0x7664c0",
+   "load_extra_data": "0x766380",
+   "constructor": "0x765e30",
+   "~MiniCup": "0x765ea0",
+   "scalar_deleting_destructor": "0x765e10",
+   "create_round_table": "0x765f70",
+   "set_up_clubs": "0x766290"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "semi-finals (0x82) on the start day, final (0x96) and third place (0x8c) the next day, single games; the tie word comes from the organiser (+0xba), OR 0x100 in the semi-finals; the ground of the first club"
+ },
+ "status": [
+  "calendar: relative to the start date (MINI_CUP_START_DATE)"
+ ]
+}

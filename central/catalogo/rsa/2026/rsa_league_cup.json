@@ -1,0 +1,75 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "rsa_league_cup",
+ "engine": "data",
+ "identity": {"db": "South African Top 8 Cup", "db_aliases": ["MTN8 Cup"], "nation": "rsa"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Os oito primeiros da Premiership da temporada anterior: quartas em jogo único (1º x 8º, 2º x 7º, 3º x 6º, 4º x 5º), semifinais em dois jogos, final em jogo único. Fundada em 1972.",
+  "en": "The top eight of the Premiership of the season before: quarter-finals in one leg (1st v 8th, 2nd v 7th, 3rd v 6th, 4th v 5th), semi-finals over two legs, one-leg final. Founded in 1972.",
+  "model": "cup_mixed",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   }
+  ]
+ },
+ "new_competition": {"name": "MTN8 Cup", "short_name": "MTN8 Cup", "abbreviation": "MC", "reputation": 6},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 8, "prize_fund": 50000},
+ "dates": {"start": "08/08", "end": "10/10"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "02/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "20/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "rsa_first", "order": "last_season", "count": 8, "class": 2}]
+}

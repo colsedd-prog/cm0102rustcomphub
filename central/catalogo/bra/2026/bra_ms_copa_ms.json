@@ -1,0 +1,110 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ms_copa_ms",
+ "label": "Copa MS",
+ "about": {
+  "pt": "Copa do fim do ano para os clubes de Mato Grosso do Sul, criada em 2026. São seis clubes em dois grupos de três, em turno e returno, com uma folga por rodada. Os dois primeiros de cada grupo vão às semifinais, o 1º de um contra o 2º do outro. Semifinais e final são em ida e volta, com pênaltis na igualdade. O campeão fica com a terceira vaga do estado na Copa do Brasil.",
+  "en": "A cup at the end of the year for the clubs of Mato Grosso do Sul, created in 2026. There are six clubs in two groups of three, home and away, with one club resting in each round. The first two of each group go to the semi-finals, the 1st of one against the 2nd of the other. Semi-finals and final have two legs, with penalties when level. The winner takes the third place of the state in the Copa do Brasil.",
+  "model": "cup_with_groups",
+  "regulation": {
+   "pt": "Copa MS 2026 (FFMS), pelo site da federação (06/12/2026) e pela A Crítica (04/11/2026)",
+   "en": "Copa MS 2026 (FFMS), by the site of the federation (06/12/2026) and A Crítica (04/11/2026)"
+  },
+  "not_as_real": [
+   {
+    "pt": "Não achei quem pode entrar: aqui são os seis de maior reputação do estado.",
+    "en": "I did not find who can enter: here it is the six highest-reputation clubs of the state."
+   },
+   {
+    "pt": "Não achei os critérios de desempate: são os do campeonato do estado.",
+    "en": "I did not find the tie-breakers: they are those of the state championship."
+   },
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "A copa não paga prêmio aqui: não achei nenhum valor.", "en": "The cup pays no prize money here: I did not find any figure."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa MS", "db_aliases": ["Copa MS de Futebol", "Brazilian Copa MS"], "nation": "bra", "roles": []},
+ "new_competition": {"name": "Copa MS", "short_name": "Copa MS", "abbreviation": "CMS", "reputation": 4},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "needs": ["bra_ms_b"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 3},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 6, "prize_fund": 0},
+ "dates": {"start": "28/10", "end": "06/12"},
+ "generator": {"weekdays": ["sun", "wed"], "midweek": []},
+ "entrants": [{"from": {"nation": "bra"}, "section": ["bra_ms_sulmatogrossense", "bra_ms_b"], "order": "reputation", "count": 6}],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 2}, {"pots": 2}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 3,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["stage:0:2", "table:1", "table:2", "stage:0:1"],
+   "rounds": [
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_oceania",
+ "label": "World Cup qualifying, Oceania",
+ "engine": "data",
+ "identity": {"db": "World Cup Oceania Qualifying Section", "confederation": "ofc", "roles": ["world_cup_family"]},
+ "about": {
+  "pt": "As onze seleções da Oceania disputam uma vaga na Copa do Mundo e uma na repescagem entre continentes. As quatro piores jogam semifinais e final em jogo único. A vencedora e as sete melhores formam dois grupos de quatro, em turno único. As duas primeiras de cada grupo jogam semifinais e final, também em jogo único, na Nova Zelândia. A campeã vai à Copa e a vice, à repescagem.",
+  "en": "The eleven national teams of Oceania play for one place in the World Cup and one in the play-offs between continents. The four lowest play semi-finals and a final of one match. The winner and the best seven make two groups of four, who meet once. The first two of each group play semi-finals and a final, of one match too, in New Zealand. The winner goes to the World Cup and the runner-up to the play-offs.",
+  "model": "qualifying_stages",
+  "regulation": {
+   "pt": "Eliminatórias da OFC para a Copa de 2026 (2024 e 2025), com as vagas que a FIFA manteve para 2030",
+   "en": "OFC qualifiers for the 2026 World Cup (2024 and 2025), with the places FIFA kept for 2030"
+  },
+  "not_as_real": [
+   {
+    "pt": "O formato para a Copa de 2030 ainda não foi publicado: este é o de 2026, com as mesmas vagas.",
+    "en": "The format for the 2030 World Cup has not yet been published: this is the 2026 one, with the same places."
+   },
+   {
+    "pt": "As datas são as das janelas da FIFA de 2026 em diante, em que setembro e outubro viraram uma só, com quatro jogos.",
+    "en": "The dates are those of the FIFA windows from 2026 onwards, in which September and October became one, with four matches."
+   },
+   {
+    "pt": "Os jogos da segunda fase foram em quatro países escolhidos; aqui cada um é na casa de uma das duas seleções. A primeira fase é sempre em Samoa e a final, na Nova Zelândia, como em 2024 e 2025.",
+    "en": "The second-stage matches were held in four chosen countries; here each is at the home of one of the two teams. The first stage is always in Samoa and the final in New Zealand, as in 2024 and 2025."
+   },
+   {
+    "pt": "Com a Austrália ainda na Oceania (a base original), cinco seleções ficam para a primeira fase, e a pior delas não joga.",
+    "en": "With Australia still in Oceania (the original database), five national teams are left for the first stage, and the worst of them does not play."
+   }
+  ]
+ },
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 10, "stages": 3},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 9,
+  "subs": 5,
+  "legs": null,
+  "promotion": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2028}},
+ "dates": {"setup": "01/08"},
+ "hosts": {
+  "mode": "bid_table",
+  "editions": [{"year": null, "bids": [["New Zealand"]], "status": "fixed", "decision": null}],
+  "bidding": null,
+  "decision_jitter_days": null,
+  "source": null
+ },
+ "entrants": [
+  {"from": {"confederation": "ofc"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 2}}], "count": 7, "round": 3},
+  {"from": {"confederation": "ofc"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 2}}], "count": 5}
+ ],
+ "deal": null,
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "phase": 0,
+   "rounds": [
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": null},
+     "match": {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening"},
+     "venue": {"stadium": "National Soccer Stadium", "aliases": ["Apia Stadium"]},
+     "name": 200,
+     "bits": [0, 259, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "thu", "time": "afternoon", "code": 3},
+      {"slot": 1, "weekday": "thu", "time": "evening", "code": 3},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "26/09", "year": 0, "weekday": "sat"},
+     "match": {"date": "29/09", "year": 0, "weekday": "tue", "slot": "evening"},
+     "venue": {"stadium": "National Soccer Stadium", "aliases": ["Apia Stadium"]},
+     "name": 210,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "phase": 1,
+   "count": 2,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1055,
+   "labels": {
+    "stage": {"pt": "Segunda fase", "en": "Second round"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}]
+   },
+   "legs": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "sides": {"drawn": [["entrant:1", "entrant:2"], ["entrant:3", "entrant:4"], ["entrant:5", "entrant:6"], ["entrant:7", "table:1"]]},
+   "rounds": [
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Fase final", "en": "Final round"}, "gender": "f"},
+   "sides": ["stage:0:1", "stage:1:2", "stage:1:1", "stage:0:2"],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "27/11", "year": 0, "weekday": null},
+     "match": {"date": "25/03", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "thu", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 1, "weekday": "thu", "time": "afternoon", "code": 3, "venue": 4},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "27/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "30/03", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 64,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": []
+}

@@ -1,0 +1,154 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nor_second",
+ "label": "2. divisjon",
+ "about": {
+  "pt": "Vinte e oito clubes em dois grupos de catorze, um do oeste e outro do leste e do norte, jogam em casa e fora: 26 rodadas, de abril ao fim de outubro. O primeiro de cada grupo sobe para a 1. divisjon. Os dois segundos jogam entre si, em ida e volta, e o vencedor enfrenta o 14º da divisão de cima, também em dois jogos. Os três últimos de cada grupo caem. É a divisão mais alta em que um time reserva pode jogar.",
+  "en": "Twenty-eight clubs in two groups of fourteen, one of the west and one of the east and the north, play home and away: 26 rounds, from April to the end of October. The first of each group goes up to the 1. divisjon. The two runners-up play each other over two legs, and the winner meets the 14th of the division above, also over two matches. The last three of each group go down. It is the highest division a reserve team may play in.",
+  "model": "parallel_divisions",
+  "regulation": "2. divisjon 2026",
+  "not_as_real": [
+   {
+    "pt": "Os grupos são refeitos a cada temporada pela longitude dos estádios; de verdade quem divide é a federação.",
+    "en": "The groups are redrawn each season by the longitude of the stadiums; in reality the federation splits them."
+   },
+   {
+    "pt": "O jogo guarda como campeão da divisão o primeiro do grupo 1; na realidade cada grupo tem o seu.",
+    "en": "The game keeps the first of group 1 as division champion; in reality each group has its own."
+   },
+   {
+    "pt": "Não se achou quem joga primeiro em casa entre os dois segundos: aqui é sorteio.",
+    "en": "Who plays first at home between the two runners-up was not found: here it is a draw."
+   },
+   {
+    "pt": "As datas da pausa de verão não foram achadas: aqui ela é o mês de julho.",
+    "en": "The dates of the summer break were not found: here it is the month of July."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates."
+   },
+   {
+    "pt": "O banco de nove e as cinco substituições são os da final da copa de 2025; o regulamento da liga não foi lido.",
+    "en": "The bench of nine and the five substitutions are those of the 2025 cup final; the league regulation was not read."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {"db": "Norwegian Second Division", "db_aliases": ["Norwegian 2nd Division"], "nation": "nor", "roles": [], "tier": 3},
+ "new_competition": {"name": "Norwegian Second Division", "short_name": "Second Division", "abbreviation": "D2", "reputation": 5},
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 21, "importance": 20, "stages": 3},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 3},
+  "league_above": "nor_first",
+  "league_below": "nor_third",
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "nor_second",
+  "clubs": 14,
+  "clubs_per": "group",
+  "section": {"db": "Norwegian Second Division Group 1"},
+  "label": 1000,
+  "b_teams": "barred",
+  "prize_share": null,
+  "prize_mode": 2,
+  "tv": 0
+ },
+ "dates": {"start": "06/04", "end": "31/10"},
+ "generator": {"weekdays": ["sat", "mon"], "midweek": ["wed"], "slot": "afternoon", "breaks": [{"from": "28/06", "to": "31/07"}], "min_rest_days": 2, "tv": []},
+ "calendar": {
+  "rounds": [
+   {"date": "06/04", "year": 0, "weekday": "mon", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1001, "sides": {"division": "nor_second", "section": {"db": "Norwegian Second Division Group 2"}}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:playoff_up:1", "stage:0:playoff_up:1"],
+   "decides": "final",
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 1112,
+   "sides": ["stage:1:1", "nor_first:playoff_down:1"],
+   "seeds": [1, 2],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

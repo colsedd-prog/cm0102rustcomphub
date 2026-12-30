@@ -1,0 +1,152 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_ser_c2a",
+ "label": "Seconda Divisione, grupo A",
+ "engine": "data",
+ "source": "2010/11",
+ "about": {
+  "pt": "O grupo A (norte) da Seconda Divisione da Lega Pro, a quarta divisão italiana de 2010/11, com 17 clubes em turno e returno. O primeiro sobe para a Prima Divisione, e do 2º ao 5º jogam um mata-mata em ida e volta por mais uma vaga: 2º contra 5º e 3º contra 4º, com a volta na casa do mais bem colocado, que passa no empate (na final, depois de uma prorrogação). O 17º cai para a Série D, e o 15º e o 16º decidem em ida e volta quem cai com ele: com mais de 5 pontos entre os dois, cai o 16º, sem jogo. Os grupos são refeitos pelo mapa a cada temporada.",
+  "en": "Group A (north) of the Seconda Divisione of the Lega Pro, the fourth Italian division of 2010/11, with 17 clubs that meet home and away. The first goes up to the Prima Divisione, and the 2nd to the 5th play off over two legs for one more place: 2nd against 5th and 3rd against 4th, with the second leg at the ground of the better placed, who goes through when level (in the final, after extra time). The 17th goes down to the Serie D, and the 15th and the 16th decide over two legs who goes with it: with more than 5 points between them the 16th goes, without a match. The groups are made again by the map every season.",
+  "model": "parallel_divisions",
+  "regulation": "2010/11"
+ },
+ "identity": {
+  "db": "Italian Serie C2/A",
+  "db_aliases": ["Italian Lega Pro Seconda Divisione A"],
+  "nation": "ita",
+  "key": "KEY_CLUB_COMP_ITALIAN_SERIE_C2_A",
+  "tier": 4,
+  "roles": []
+ },
+ "new_competition": {"name": "Italian Lega Pro Seconda Divisione A", "short_name": "Seconda Divisione A", "abbreviation": "2DA", "reputation": 6},
+ "class": {"type": "league", "modes": {"regroup": "latitude", "stages": "promotion_playoff_and_playout"}},
+ "constructor": {"year": "game", "discipline": 17, "importance": 20, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "lots"],
+  "promotion": {"direct": 1, "playoff_up": 4, "playoff_down": 2, "relegated": 1},
+  "league_above": "ita_ser_c1b",
+  "league_below": "ita_ser_c2b",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 67,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "ita_ser_c2a", "clubs": 17, "prize_share": null, "tv": 0},
+ "dates": {"start": "29/08", "end": "08/05"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "min_rest_days": 2,
+  "breaks": [{"from": "20/12", "to": "15/01"}],
+  "slot": "afternoon",
+  "midweek_slot": "evening"
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "29/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "03/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "10/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "17/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "24/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "01/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "label": 1112,
+   "phase": 1,
+   "decides": "promotion",
+   "sides": ["table:5", "table:2", "table:4", "table:3"],
+   "seeds": [5, 2, 4, 3],
+   "rounds": [
+    {
+     "draw": {"date": "16/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 512, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "05/06", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 2054],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "decides": "relegation",
+   "within_points": 5,
+   "sides": ["table:16", "table:15"],
+   "seeds": [16, 15],
+   "rounds": [
+    {
+     "draw": {"date": "16/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 512, 2052],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "modes_params": {"regroup": {"by": "latitude of the stadium city", "order": "north_to_south", "from_below": null}},
+ "variants": []
+}

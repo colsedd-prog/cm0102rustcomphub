@@ -1,0 +1,160 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ofc_nations_cup",
+ "label": "OFC Nations Cup",
+ "engine": "data",
+ "identity": {
+  "db": "oceania nations cup",
+  "db_aliases": ["OFC Nations Cup", "OFC Men's Nations Cup"],
+  "confederation": "ofc",
+  "roles": ["international_finals", "international_tournament"]
+ },
+ "about": {
+  "pt": "As oito melhores seleções da Oceania jogam a cada quatro anos, em junho, no país-sede. São dois grupos de quatro, em turno único, e as duas primeiras de cada um vão às semifinais. Há disputa de terceiro lugar e final, com prorrogação e pênaltis no empate. A campeã vai à Copa das Confederações.",
+  "en": "The best eight national teams of Oceania play every four years, in June, in the host country. There are two groups of four, who meet once, and the first two of each go to the semi-finals. There are a match for the third place and a final, with extra time and penalties after a draw. The winner goes to the Confederations Cup.",
+  "model": "finals_groups",
+  "regulation": "2012",
+  "not_as_real": [
+   {
+    "pt": "A edição de 2012 valeu também pelas eliminatórias da Copa de 2014; aqui não vale, porque as eliminatórias do pacote são as da Copa de 2010.",
+    "en": "The 2012 edition also counted for the 2014 World Cup qualifiers; here it does not, because the qualifiers in the package are those of the 2010 World Cup."
+   },
+   {
+    "pt": "A oitava vaga era de uma eliminatória entre as quatro piores; aqui todas entram pela reputação.",
+    "en": "The eighth place came from a play-off between the four worst; here all enter by reputation."
+   },
+   {
+    "pt": "As sedes são as das edições reais, e as de 2008 e 2020, que não tiveram uma, são na Nova Zelândia.",
+    "en": "The hosts are those of the real editions, and those of 2008 and 2020, which did not have one, are in New Zealand."
+   }
+  ]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 15, "stages": 2},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 9,
+  "subs": 3,
+  "legs": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null,
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "table": {"clubs": 8, "prize_fund": 0, "show": {"groups": "one"}},
+ "calendar": {"cycle": {"every": 4, "first": 2012}},
+ "dates": {"setup": "10/03"},
+ "hosts": {
+  "mode": "bid_table",
+  "editions": [
+   {"year": 2004, "bids": [["Australia"]], "status": "fixed", "decision": null},
+   {"year": 2008, "bids": [["New Zealand"]], "status": "fixed", "decision": null},
+   {"year": 2012, "bids": [["Solomon Islands"]], "status": "fixed", "decision": null},
+   {"year": 2016, "bids": [["Papua New Guinea"]], "status": "fixed", "decision": null},
+   {"year": 2020, "bids": [["New Zealand"]], "status": "fixed", "decision": null}
+  ],
+  "bidding": null,
+  "decision_jitter_days": null,
+  "source": null
+ },
+ "entrants": [{"hosts": true, "from": {"confederation": "ofc"}}, {"from": {"confederation": "ofc"}, "order": "reputation"}],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 2}, {"pots": 2}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "phase": 0,
+   "count": 2,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1056,
+   "labels": {
+    "stage": {"pt": "Fase de grupos", "en": "Group stage"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}]
+   },
+   "legs": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "fri", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 1, "match": 0, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 1, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 2, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 4}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 0, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 1, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 1, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 2, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 4}
+    ]
+   ],
+   "rounds": [
+    {"date": "01/06", "year": 0, "weekday": "fri", "slot": "evening", "value": 1, "tv": []},
+    {"date": "03/06", "year": 0, "weekday": "sun", "slot": "evening", "value": 1, "tv": []},
+    {"date": "05/06", "year": 0, "weekday": "tue", "slot": "evening", "value": 1, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Fase final", "en": "Finals"}, "gender": "f"},
+   "sides": ["table:1", "stage:0:2", "stage:0:1", "table:2"],
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "07/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "08/06", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "fri", "time": "afternoon", "code": 3, "venue": 4},
+      {"slot": 1, "weekday": "fri", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "09/06", "year": 0, "weekday": "sat"},
+     "match": {"date": "10/06", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "09/06", "year": 0, "weekday": "sat"},
+     "match": {"date": "10/06", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 140,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": []
+}

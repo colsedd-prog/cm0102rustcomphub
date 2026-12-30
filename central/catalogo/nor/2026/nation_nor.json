@@ -1,0 +1,160 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "nor",
+ "label": "Noruega",
+ "about": {
+  "pt": "As regras do futebol norueguês em 2026. A temporada cabe no ano: a liga começa em março e acaba em dezembro, com uma pausa no começo do verão, e não há jogo no dia nacional, 17 de maio. Os clubes contratam e emprestam em duas janelas, no fim do inverno e no verão. Os times reservas jogam nas divisões de baixo: nunca sobem à 1. divisjon nem passam do time principal, descem junto com ele e não jogam a copa.",
+  "en": "The rules of Norwegian football in 2026. The season fits in the year: the league starts in March and ends in December, with a break at the beginning of the summer, and nobody plays on the national day, the 17th of May. Clubs sign and loan players in two windows, at the end of the winter and in the summer. The reserve teams play in the lower divisions: they never go up to the 1. divisjon nor above the first team, they go down with it and they stay out of the cup.",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Nenhum limite de estrangeiros foi achado para hoje: aqui não há nenhum. O jogo também não tem a cota de jogadores formados no país.",
+    "en": "No limit on foreign players was found for today: here there is none. The game also does not have the quota of home-grown players."
+   },
+   {
+    "pt": "Os cartões e as suspensões são os do jogo original: a regra de hoje não foi achada.",
+    "en": "The cards and suspensions are those of the original game: today's rule was not found."
+   }
+  ]
+ },
+ "source": "2026",
+ "identity": {"db": "Norway", "continent": "europe"},
+ "roles": {"top_league": "nor_prm", "main_cup": "nor_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "nor_prm"}, {"id": "nor_first"}, {"id": "nor_second"}, {"id": "nor_third"}, {"id": "nor_cup"}],
+ "menu": [
+  {"comp": "nor_prm", "label": "Eliteserien"},
+  {"comp": "nor_first", "label": "1. divisjon"},
+  {"comp": "nor_second", "label": "2. divisjon"},
+  {"comp": "nor_third", "label": "3. divisjon"},
+  "-",
+  {"comp": "nor_cup", "label": "NM"}
+ ],
+ "b_teams": {
+  "pairs": [
+   [{"name": "Aalesunds FK", "aliases": ["Aalesund"]}, {"name": "Aalesund 2", "aliases": ["Aalesunds FK 2"]}],
+   [{"name": "SK Brann", "aliases": ["Brann"]}, {"name": "Brann 2", "aliases": ["SK Brann 2"]}],
+   [{"name": "FK Haugesund", "aliases": ["Haugesund"]}, {"name": "Haugesund 2", "aliases": ["FK Haugesund 2"]}],
+   [{"name": "KFUM-Kameratene Oslo", "aliases": ["KFUM Oslo"]}, {"name": "KFUM Oslo 2", "aliases": ["KFUM-Kameratene Oslo 2"]}],
+   [{"name": "Kongsvinger IL", "aliases": ["Kongsvinger"]}, {"name": "Kongsvinger 2", "aliases": ["Kongsvinger IL 2"]}],
+   [{"name": "Kristiansund BK", "aliases": ["Kristiansund"]}, {"name": "Kristiansund 2", "aliases": ["Kristiansund BK 2"]}],
+   [{"name": "Lillestrøm SK", "aliases": ["Lillestrøm"]}, {"name": "Lillestrøm 2", "aliases": ["Lillestrøm SK 2"]}],
+   [{"name": "Lyn Fotball", "aliases": ["Lyn"]}, {"name": "Lyn 2", "aliases": ["Lyn Fotball 2"]}],
+   [{"name": "Molde FK", "aliases": ["Molde"]}, {"name": "Molde 2", "aliases": ["Molde FK 2"]}],
+   [{"name": "Odds BK", "aliases": ["Odd"]}, {"name": "Odd 2", "aliases": ["Odds BK 2"]}],
+   [{"name": "Ranheim Fotball", "aliases": ["Ranheim"]}, {"name": "Ranheim 2", "aliases": ["Ranheim Fotball 2"]}],
+   [{"name": "Rosenborg BK", "aliases": ["Rosenborg"]}, {"name": "Rosenborg 2", "aliases": ["Rosenborg BK 2"]}],
+   [{"name": "Sandefjord Fotball", "aliases": ["Sandefjord"]}, {"name": "Sandefjord 2", "aliases": ["Sandefjord Fotball 2"]}],
+   [{"name": "Sandnes Ulf", "aliases": []}, {"name": "Sandnes Ulf 2", "aliases": []}],
+   [{"name": "Sarpsborg 08 FF", "aliases": ["Sarpsborg 08"]}, {"name": "Sarpsborg 08 2", "aliases": ["Sarpsborg 08 FF 2"]}],
+   [{"name": "Sogndal Fotball", "aliases": ["Sogndal"]}, {"name": "Sogndal 2", "aliases": ["Sogndal Fotball 2"]}],
+   [{"name": "Stabæk Fotball", "aliases": ["Stabæk"]}, {"name": "Stabæk 2", "aliases": ["Stabæk Fotball 2"]}],
+   [{"name": "Strømsgodset Toppfotball", "aliases": ["Strømsgodset"]}, {"name": "Strømsgodset 2", "aliases": ["Strømsgodset Toppfotball 2"]}],
+   [{"name": "Tromsø IL", "aliases": ["Tromsø"]}, {"name": "Tromsø 2", "aliases": ["Tromsø IL 2"]}],
+   [{"name": "Viking FK", "aliases": ["Viking"]}, {"name": "Viking 2", "aliases": ["Viking FK 2"]}],
+   [{"name": "Vålerenga Fotball", "aliases": ["Vålerenga"]}, {"name": "Vålerenga 2", "aliases": ["Vålerenga Fotball 2"]}],
+   [{"name": "Åsane Fotball", "aliases": ["Åsane"]}, {"name": "Åsane 2", "aliases": ["Åsane Fotball 2"]}],
+   [{"name": "Hamarkameratene", "aliases": ["HamKam"]}, {"name": "HamKam 2", "aliases": ["Hamarkameratene 2"]}]
+  ],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": false
+ },
+ "season": {
+  "start": "14/03",
+  "start_weekday": "sat",
+  "start_year": {"base": "start_date", "offset": 0},
+  "end": "21/12",
+  "end_weekday": "mon",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "27/12",
+  "season_year": {"base": "start_date", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "14/03",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "21/12",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "27/12"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "30/01", "close": "31/03", "open_moves_to": null, "close_moves_to": null},
+   {"open": "14/07", "close": "02/09", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9, "ai_months": [1, 12]},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "naturalisation": {"years": 8, "eu_too": false, "country_of": "club", "by_origin": [{"nations": ["nordic"], "years": 2}]}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "norway_league",
+   "rule_set": 21,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 21, "cup": 22, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": false,
+    "when": "crossed",
+    "bans": [{"at": 3, "matches": 1}],
+    "then": {"from": 5, "every": 1, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "norway_cup",
+   "rule_set": 22,
+   "scale": 10,
+   "slot": "cup",
+   "rules": {"league": 21, "cup": 22, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": false,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 2, "every": 1, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": {"up_to": 1}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}, {"date": "17/05"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "variants": []
+}

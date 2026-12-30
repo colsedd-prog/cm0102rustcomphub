@@ -1,0 +1,184 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_sp",
+ "label": "Campeonato Paulista",
+ "about": {
+  "pt": "Vinte clubes jogam uma vez entre si, em 19 rodadas. Os quatro primeiros vão às semifinais, o 1º contra o 4º e o 2º contra o 3º. Semifinais e final são em ida e volta, com o segundo jogo na casa de quem foi melhor na primeira fase. Não há pênaltis: na igualdade de saldo passa esse mesmo clube. Os quatro últimos caem para a Série A2.",
+  "en": "Twenty clubs meet once, in 19 rounds. The first four go to the semi-finals, the 1st against the 4th and the 2nd against the 3rd. Semi-finals and final have two legs, the second at the ground of the club that did better in the first stage. There are no penalties: when the goal difference is level, that same club goes through. The last four go down to Série A2.",
+  "model": "table_and_finals",
+  "regulation": "Campeonato Paulista 2010 (FPF)",
+  "not_as_real": [
+   {
+    "pt": "Os clubes do interior fora das semifinais jogavam um torneio à parte, que não está aqui.",
+    "en": "The interior clubs outside the semi-finals played a separate tournament, which is not here."
+   },
+   {"pt": "A primeira fase acabou em 07/04; aqui, em 04/04.", "en": "The first stage ended on 7 April; here, on 4 April."},
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 7 reservas e 3 trocas, o comum em 2010.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 7 substitutes and 3 substitutions, the norm in 2010."
+   },
+   {
+    "pt": "O dinheiro é o da base do jogo, de 2001: não achei o prêmio de 2010.",
+    "en": "The money is that of the game's database, from 2001: I did not find the 2010 prize money."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian São Paulo State Championship",
+  "db_aliases": ["Campeonato Paulista", "Campeonato Paulista Série A1", "Paulistão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": null, "format": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows"],
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 4},
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"division": "bra_reg_sp", "clubs": 20, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "16/01", "end": "02/05"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "17/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "20/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "24/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "27/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "31/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "03/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "07/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "10/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "14/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "28/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "07/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "14/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "28/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "04/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "seeds": [4, 1, 3, 2],
+   "rounds": [
+    {
+     "draw": {"date": "05/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "19/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 675000, 175000]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_sp", {"db": "Brazilian São Paulo Lower Division"}]},
+ "records": {"qualified": [0, 130, 50]},
+ "modes_params": {"progress_codes": {"best": {"2": 1, "3": 1, "4": 1}, "worst": {"1": 3, "2": 3, "4": 3}}},
+ "variants": [],
+ "presets": []
+}

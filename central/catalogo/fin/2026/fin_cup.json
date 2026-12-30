@@ -1,0 +1,137 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fin_cup",
+ "label": "Suomen Cup",
+ "about": {
+  "pt": "A Copa da Finlândia é aberta: em 2026 teve 417 inscritos. Aqui ela começa em abril, na terceira fase, quando os clubes das quatro divisões nacionais encontram os que passaram das eliminatórias regionais. O último campeão da copa e os primeiros da Veikkausliiga passada, quatro clubes ao todo, só entram na quinta fase. É sempre jogo único, e até as quartas de final o empate vai direto aos pênaltis. Nas duas primeiras fases daqui o sorteio é por região e joga em casa o clube da divisão mais baixa; depois o mando é sorteado. A final é em setembro, em Tampere.",
+  "en": "The Finnish Cup is open: in 2026 it had 417 entrants. Here it starts in April, at the third round, when the clubs of the four national divisions meet the ones that came through the regional qualifiers. The holder and the first of the last Veikkausliiga, four clubs in all, only enter at the fifth round. Each tie is one match, and until the quarter-finals a draw goes straight to penalties. The first two rounds here are drawn by region, and the club of the lower division is at home; after that the home side is drawn. The final is in September, in Tampere.",
+  "model": "cup_single",
+  "regulation": "Suomen Cup 2026",
+  "prize_real": {"pt": "Em 2026, 50.000 euros ao campeão e 10.000 ao vice.", "en": "In 2026, 50,000 euros to the champion and 10,000 to the runner-up."},
+  "not_as_real": [
+   {
+    "pt": "As fases antes da terceira, com mais de trezentos clubes amadores, não são jogadas: 52 clubes de fora das divisões nacionais entram direto na terceira, em vez de sessenta.",
+    "en": "The stages before the third, with more than three hundred amateur clubs, are not played: 52 clubs from outside the national divisions go straight into the third, instead of sixty."
+   },
+   {
+    "pt": "Os quatro grupos geográficos do sorteio são da federação, e na terceira fase de 2026 tinham de 11 a 21 jogos; aqui são iguais, de catorze.",
+    "en": "The four geographical groups of the draw belong to the federation, and in the third stage of 2026 they had from 11 to 21 matches; here they are equal, with fourteen each."
+   },
+   {
+    "pt": "Não se achou o que decide o empate nas semifinais e na final: aqui há prorrogação e pênaltis.",
+    "en": "What decides a draw in the semi-finals and the final was not found: here there is extra time and penalties."
+   },
+   {
+    "pt": "O banco de nove não foi confirmado num regulamento: é o das ligas vizinhas.",
+    "en": "The bench of nine was not confirmed in a regulation: it is that of the neighbouring leagues."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {"db": "Finnish Cup", "db_aliases": ["Suomen Cup"], "nation": "fin", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 11, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 116, "prize_fund": 200000},
+ "dates": {"start": "15/04", "end": "05/09"},
+ "generator": {"weekdays": ["wed"], "midweek": ["sat"], "draw_days": 8},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "01/04", "year": 0, "weekday": "wed"},
+     "match": {"date": "15/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [112, 56, 112, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "draw": {"date": "21/04", "year": 0, "weekday": "tue"},
+     "match": {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [56, 28, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "draw": {"date": "05/05", "year": 0, "weekday": "tue"},
+     "match": {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [32, 16, 4, 112],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/05", "year": 0, "weekday": "fri"},
+     "match": {"date": "27/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 60,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/06", "year": 0, "weekday": "tue"},
+     "match": {"date": "10/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "12/06", "year": 0, "weekday": "fri"},
+     "match": {"date": "01/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "03/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/09", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 40,
+     "venue": {"stadium": "Tammelan Stadion", "aliases": ["Tammela"], "town": "Tampere", "capacity": 8000},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "fin_cup", "winner": true, "round": 3},
+  {"from": "fin_prm", "came_from": "fin_prm", "positions": "..4", "order": "position", "fill_to": 4, "round": 3},
+  {"from": "fin_prm"},
+  {"from": ["fin_first", "fin_second", "fin_third"], "exclude": "b_teams"},
+  {"from": {"nation": "fin", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "fill_to": 116}
+ ],
+ "variants": []
+}

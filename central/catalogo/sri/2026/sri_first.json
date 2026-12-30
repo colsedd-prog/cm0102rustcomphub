@@ -1,0 +1,127 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sri_first",
+ "engine": "data",
+ "identity": {"db": "Sri Lanka Super League", "nation": "sri"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Dez clubes jogam uma fase de liga (jogos 1 a 60) e depois uma rodada de rebaixamento entre os clubes de baixo, do jogo 61, em 9 de outubro de 2026. A temporada 2026 começou em 11 de julho e ainda não tem data final; é a segunda temporada da Super League profissional, depois de cinco anos.",
+  "en": "Ten clubs play a league stage (matches 1 to 60), then a relegation round among the lower clubs from match 61 on 9 October 2026. The 2026 season began on 11 July and has no end date yet; it is the second season of the professional Super League after five years.",
+  "model": "split_table",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "O último dia não foi achado: aqui é 24/09.", "en": "The last day was not found: here it is 24/09."},
+   {
+    "pt": "Quantas vezes os clubes se enfrentam não foi achado em todas as fases: aqui vai o mais comum.",
+    "en": "How many times the clubs play each other was not found for every stage: here the most common is used."
+   }
+  ]
+ },
+ "new_competition": {"name": "Sri Lanka Super League", "short_name": "Sri Lanka Super League", "abbreviation": "SLS", "reputation": 3},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "sri_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "sri_first",
+  "clubs": 10,
+  "prize_share": 300,
+  "prize_mode": 1,
+  "tv": 0,
+  "lines": [{"places": 6, "name": {"pt": "Grupo do título", "en": "Championship group"}, "color": "blue"}]
+ },
+ "dates": {"start": "11/07", "end": "24/09"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1141,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "carry": "sum",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "lines": [
+    {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+    {
+     "places": {"cup": "afc_champions_cup"},
+     "name": {"pt": "Liga dos Campeões da Ásia", "en": "AFC Champions League"},
+     "mark": {"pt": "LC", "en": "CL"},
+     "color": "blue"
+    },
+    {
+     "places": {"cup": "afc_cup_winners_cup"},
+     "name": {"pt": "Liga dos Campeões 2", "en": "Champions League Two"},
+     "mark": {"pt": "L2", "en": "CL2"},
+     "color": "orange"
+    },
+    {"places": {"cup": "afc_challenge_league"}, "name": "Challenge League", "mark": "CH", "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1100,
+   "sides": ["table:7", "table:8", "table:9", "table:10"],
+   "legs": 1,
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "dates": {"start": "04/09", "end": "20/09"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   },
+   "rounds": [
+    {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [{"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["sri_first", "sri_second", {"db": "A Lower Division"}], "feeder": {"picks": 6, "b_teams": "never"}}
+}

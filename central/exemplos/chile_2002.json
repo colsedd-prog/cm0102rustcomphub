@@ -1,0 +1,1039 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "pack",
+ "id": "chile_2002",
+ "label": "Chile 2002",
+ "inactive": [],
+ "files": [
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "chi",
+   "playable": true,
+   "like": "cro",
+   "identity": {
+    "db": "Chile"
+   },
+   "roles": {
+    "top_league": "chi_primera",
+    "main_cup": "chi_copa",
+    "league_cup": null,
+    "super_cup": null
+   },
+   "competitions": [
+    {
+     "id": "chi_primera"
+    },
+    {
+     "id": "chi_primera_b"
+    },
+    {
+     "id": "chi_copa"
+    }
+   ],
+   "season": {
+    "start": "15/02",
+    "start_weekday": "fri",
+    "end": "30/11",
+    "end_weekday": "sat",
+    "end_day": "10/01",
+    "calendar_year": true
+   },
+   "transfers": {
+    "windows": [
+     {
+      "open": "01/12",
+      "open_moves_to": null,
+      "close": "15/02",
+      "close_moves_to": null
+     },
+     {
+      "open": "01/07",
+      "open_moves_to": null,
+      "close": "31/07",
+      "close_moves_to": null
+     }
+    ],
+    "free_transfer": false
+   },
+   "squad": {
+    "foreigners_squad": 5,
+    "foreigners_named": 5,
+    "non_eu_squad": null,
+    "non_eu_named": null
+   },
+   "discipline": [
+    {
+     "id": "national",
+     "mode": "per_yellows",
+     "scale": 10,
+     "params": {
+      "counted": "all",
+      "counted_with_red": true,
+      "when": "crossed",
+      "bans": [],
+      "then": {
+       "from": 5,
+       "every": 5,
+       "matches": 1
+      },
+      "amount": "after_match",
+      "starts": 0,
+      "red": {
+       "matches": 1,
+       "offence_ban": {
+        "starts": {
+         "next": "thu"
+        }
+       }
+      },
+      "reason_of_both": "red",
+      "new_season": "clear",
+      "warning": null
+     }
+    }
+   ]
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "competition",
+   "id": "chi_primera",
+   "engine": "data",
+   "identity": {
+    "db": "Chilean First Division",
+    "nation": "chi"
+   },
+   "class": {
+    "type": "league"
+   },
+   "constructor": {
+    "year": "game",
+    "discipline": "national",
+    "importance": 20
+   },
+   "rules": {
+    "legs": 2,
+    "points_win": 3,
+    "points_draw": 1,
+    "match_category": 2,
+    "club_type": 1,
+    "bench": 7,
+    "subs": 3,
+    "fixed_numbers": 2,
+    "bits": 3,
+    "word_ab": 0,
+    "word_db": 0,
+    "tiebreak_matches": 0,
+    "tiebreaks": [
+     "goal_difference",
+     "goals_for",
+     "wins"
+    ],
+    "promotion": {
+     "direct": 0,
+     "playoff_up": 0,
+     "playoff_down": 0,
+     "relegated": 2
+    },
+    "league_above": null,
+    "league_below": "chi_primera_b"
+   },
+   "table": {
+    "division": "chi_primera",
+    "clubs": 16,
+    "prize_share": 60000,
+    "tv": 400000,
+    "prize_mode": 1
+   },
+   "calendar": {
+    "rounds": [
+     {
+      "date": "24/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "03/03",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "10/03",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "17/03",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "24/03",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "07/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "14/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "21/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "05/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "12/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "19/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "26/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "07/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "14/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "21/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "04/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "11/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "18/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "25/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "08/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "15/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "22/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "29/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "13/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "20/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "27/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "03/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "10/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   },
+   "stages": [],
+   "entrants": [
+    {
+     "clubs": [
+      {
+       "id": 2658,
+       "name": "Club Social y Deportivo Colo Colo"
+      },
+      {
+       "id": 12085,
+       "name": "Club de Fútbol de la Universidad de Chile"
+      },
+      {
+       "id": 12083,
+       "name": "Club Deportivo Universidad Católica"
+      },
+      {
+       "id": 2635,
+       "name": "Club de Deportes Cobreloa"
+      },
+      {
+       "id": 2687,
+       "name": "Club de Deportes Concepción"
+      },
+      {
+       "id": 2720,
+       "name": "Club de Deportes Coquimbo Unido"
+      },
+      {
+       "id": 5179,
+       "name": "Club Deportivo Huachipato"
+      },
+      {
+       "id": 10151,
+       "name": "Club de Deportes Santiago Wanderers"
+      },
+      {
+       "id": 12051,
+       "name": "Club Deportivo Unión Española"
+      },
+      {
+       "id": 2636,
+       "name": "Club Deportivo Cobresal"
+      },
+      {
+       "id": 8530,
+       "name": "Club Deportivo Palestino"
+      },
+      {
+       "id": 10150,
+       "name": "Club de Deportes Santiago Morning"
+      },
+      {
+       "id": 1047,
+       "name": "Audax Club Sportivo Italiano"
+      },
+      {
+       "id": 9356,
+       "name": "Club de Deportes Rangers"
+      },
+      {
+       "id": 11452,
+       "name": "Club de Deportes Temuco"
+      },
+      {
+       "id": 10039,
+       "name": "Club de Deportes Unión San Felipe"
+      }
+     ]
+    }
+   ],
+   "turnover": {
+    "ladder": [
+     "chi_primera",
+     "chi_primera_b",
+     {
+      "db": "A Lower Division"
+     }
+    ],
+    "feeder": {
+     "picks": 8,
+     "b_teams": "never"
+    }
+   },
+   "new_competition": {
+    "name": "Chilean First Division",
+    "short_name": "Chilean First",
+    "abbreviation": "CPD",
+    "reputation": 11
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "competition",
+   "id": "chi_primera_b",
+   "engine": "data",
+   "identity": {
+    "db": "Chilean Second Division",
+    "nation": "chi"
+   },
+   "class": {
+    "type": "league"
+   },
+   "constructor": {
+    "year": "game",
+    "discipline": "national",
+    "importance": 20
+   },
+   "rules": {
+    "legs": 2,
+    "points_win": 3,
+    "points_draw": 1,
+    "match_category": 2,
+    "club_type": 1,
+    "bench": 7,
+    "subs": 3,
+    "fixed_numbers": 2,
+    "bits": 3,
+    "word_ab": 0,
+    "word_db": 0,
+    "tiebreak_matches": 0,
+    "tiebreaks": [
+     "goal_difference",
+     "goals_for",
+     "wins"
+    ],
+    "promotion": {
+     "direct": 2,
+     "playoff_up": 0,
+     "playoff_down": 0,
+     "relegated": 2
+    },
+    "league_above": "chi_primera",
+    "league_below": {
+     "db": "A Lower Division"
+    }
+   },
+   "table": {
+    "division": "chi_primera_b",
+    "clubs": 16,
+    "prize_share": 15000,
+    "tv": 50000,
+    "prize_mode": 1
+   },
+   "calendar": {
+    "rounds": [
+     {
+      "date": "24/02",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "03/03",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "10/03",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "17/03",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "24/03",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "07/04",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "14/04",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "21/04",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/04",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "05/05",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "12/05",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "19/05",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "26/05",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "07/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "14/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "21/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "04/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "11/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "18/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "25/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "08/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "15/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "22/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "29/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "13/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "20/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "27/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "03/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "10/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   },
+   "stages": [],
+   "entrants": [
+    {
+     "clubs": [
+      {
+       "id": 8099,
+       "name": "Club Deportivo O'Higgins"
+      },
+      {
+       "id": 3723,
+       "name": "Everton de Viña del Mar"
+      },
+      {
+       "id": 831,
+       "name": "Club de Deportes Arica"
+      },
+      {
+       "id": 8378,
+       "name": "Club Deportivo Provincial Osorno"
+      },
+      {
+       "id": 9116,
+       "name": "Club de Deportes Puerto Montt"
+      },
+      {
+       "id": 3988,
+       "name": "Arturo Fernández Vial"
+      },
+      {
+       "id": 5421,
+       "name": "Club de Deportes Iquique"
+      },
+      {
+       "id": 6953,
+       "name": "Club Deportivo Magallanes"
+      },
+      {
+       "id": 7247,
+       "name": "Club de Deportes Melipilla"
+      },
+      {
+       "id": 12086,
+       "name": "Club de Deportes Universidad de Concepción"
+      },
+      {
+       "id": 761,
+       "name": "Club de Deportes Antofagasta"
+      },
+      {
+       "id": 6285,
+       "name": "Club Deportivo Unión La Calera"
+      },
+      {
+       "id": 6303,
+       "name": "Club de Deportes La Serena"
+      },
+      {
+       "id": 8420,
+       "name": "Club de Deportes Ovalle"
+      },
+      {
+       "id": 11343,
+       "name": "Club Deportivo Talcahuano"
+      },
+      {
+       "id": 6754,
+       "name": "Club de Deportes Lota Schwager"
+      }
+     ]
+    }
+   ],
+   "new_competition": {
+    "name": "Chilean Second Division",
+    "short_name": "Chilean Second",
+    "abbreviation": "CPB",
+    "reputation": 6
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "competition",
+   "id": "chi_copa",
+   "engine": "data",
+   "identity": {
+    "db": "Chilean Cup",
+    "nation": "chi"
+   },
+   "class": {
+    "type": "cup"
+   },
+   "optional": true,
+   "constructor": {
+    "year": "game",
+    "discipline": "national",
+    "importance": 20
+   },
+   "rules": {
+    "bench": 7,
+    "subs": 3,
+    "club_type": 1
+   },
+   "table": {
+    "clubs": 32,
+    "prize_fund": 200000
+   },
+   "stages": [
+    {
+     "type": "knockout",
+     "stage": -1,
+     "rounds": [
+      {
+       "draw": {
+        "date": "15/03",
+        "year": 0,
+        "weekday": "fri"
+       },
+       "match": {
+        "date": "27/03",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 10,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 4,
+       "teams": [
+        32,
+        16,
+        32,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        14
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "12/04",
+        "year": 0,
+        "weekday": "fri"
+       },
+       "match": {
+        "date": "01/05",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 30,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 4,
+       "teams": [
+        16,
+        8,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        14
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "17/05",
+        "year": 0,
+        "weekday": "fri"
+       },
+       "match": {
+        "date": "10/07",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 120,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 4,
+       "teams": [
+        8,
+        4,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        14
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "26/07",
+        "year": 0,
+        "weekday": "fri"
+       },
+       "match": {
+        "date": "14/08",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 130,
+       "bits": [
+        0,
+        0,
+        1
+       ],
+       "match_category": 6,
+       "teams": [
+        4,
+        2,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        2,
+        14
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "30/08",
+        "year": 0,
+        "weekday": "fri"
+       },
+       "match": {
+        "date": "20/11",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 4,
+       "name": 150,
+       "bits": [
+        0,
+        3,
+        0
+       ],
+       "match_category": 6,
+       "teams": [
+        2,
+        1,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        1,
+        0
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "entrants": [
+    {
+     "from": "chi_primera_b"
+    },
+    {
+     "from": "chi_primera"
+    }
+   ],
+   "new_competition": {
+    "name": "Chilean Cup",
+    "short_name": "Chilean Cup",
+    "abbreviation": "COP",
+    "reputation": 9
+   }
+  }
+ ]
+}

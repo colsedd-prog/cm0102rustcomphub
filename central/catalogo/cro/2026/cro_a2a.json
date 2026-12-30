@@ -1,0 +1,103 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cro_a2a",
+ "label": "Prva NL",
+ "about": {
+  "pt": "A segunda divisão tem dezesseis clubes desde 2026/27; antes eram doze. Todos se enfrentam em casa e fora, 30 rodadas, do fim de agosto ao fim de maio, com uma pausa longa no inverno. O campeão sobe para a HNL e o último cai para a Druga NL. O 15º defende o lugar em dois jogos contra o vice da Druga NL. Nos pontos iguais, vale primeiro o confronto direto.",
+  "en": "The second division has sixteen clubs since 2026/27; it had twelve before. They all play each other home and away, 30 rounds, from the end of August to the end of May, with a long winter break. The champion goes up to the HNL and the last goes down to the Druga NL. The 15th defends its place over two matches against the runner-up of the Druga NL. When clubs are level on points, the matches between them come first.",
+  "model": "round_robin_playoffs",
+  "regulation": "Prva NL 2026/27",
+  "not_as_real": [
+   {
+    "pt": "O adversário do 15º e o número de jogos da repescagem de 2026/27 não foram achados: aqui é o 2º da Druga NL, em ida e volta, como na regra anterior. Ela está escrita no arquivo da Druga NL.",
+    "en": "The opponent of the 15th-placed club and the number of matches of the 2026/27 play-off were not found: here it is the 2nd of the Druga NL, over two legs, as in the previous rule. It is written in the Druga NL file."
+   },
+   {
+    "pt": "O fim da temporada e a pausa de inverno não foram achados: aqui a liga acaba em 29 de maio e para de 30 de novembro a 12 de fevereiro, como na temporada anterior.",
+    "en": "The end of the season and the winter break were not found: here the league ends on 29 May and stops from 30 November to 12 February, as in the previous season."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data, com a pausa de inverno.",
+    "en": "The day of each round is not that of the official calendar: they were spread between the first and the last date, with the winter break."
+   },
+   {
+    "pt": "Só sobe quem tem a licença da primeira divisão, e o seguinte toma o lugar de quem não a tem; aqui sobe sempre o campeão.",
+    "en": "Only a club with the first division licence is promoted, and the next one takes the place of one that does not have it; here the champion is always promoted."
+   },
+   {
+    "pt": "O banco de nove e as cinco trocas não foram conferidos no regulamento desta competição.",
+    "en": "The bench of nine and the five substitutions were not checked against this competition's regulations."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "croatian second division north",
+  "db_aliases": ["croatian second division a", "croatian a2/a division", "Croatian Prva NL", "Prva NL", "Croatian First Football League"],
+  "nation": "cro",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {"type": "league", "modes": {"turnover": "pyramid_chain", "format": null}},
+ "constructor": {"discipline": 33, "importance": 20, "stages": 0, "year": "game", "ground_capacity": 700, "ground_seated": 700},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 1, "relegated": 1},
+  "league_above": "cro_a1",
+  "league_below": "cro_2_nl",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 67,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"clubs": 16, "division": "cro_a2a", "prize_share": 10000, "tv": 20000, "prize_mode": 1},
+ "dates": {"start": "22/08", "end": "29/05"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"], "slot": "afternoon", "breaks": [{"from": "30/11", "to": "12/02"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "variants": []
+}

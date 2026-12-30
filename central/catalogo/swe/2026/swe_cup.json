@@ -1,0 +1,159 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "swe_cup",
+ "label": "Svenska Cupen",
+ "about": {
+  "pt": "A Copa da Suécia tem 96 clubes e atravessa o ano. Em junho, 64 clubes dos distritos, da Ettan para baixo, jogam a primeira fase; em agosto os vencedores recebem os 32 da Allsvenskan e da Superettan. Os 32 que passam formam oito grupos de quatro, com dois dos dezesseis mais bem colocados em cada um, entre fevereiro e março, e só o primeiro segue. Os quatro melhores primeiros jogam as quartas de final em casa; o mando das semifinais e da final é sorteado. É tudo em jogo único, com prorrogação e pênaltis, e o vencedor vai à Liga Europa.",
+  "en": "The Swedish Cup has 96 clubs and runs across the year. In June, 64 clubs of the districts, from the Ettan down, play the first round; in August the winners receive the 32 of the Allsvenskan and the Superettan. The 32 that go through make eight groups of four, with two of the sixteen best placed in each, between February and March, and only the first goes on. The best four of these play the quarter-finals at home; the home side of the semi-finals and of the final is drawn. Every tie is one match, with extra time and penalties, and the winner goes to the Europa League.",
+  "model": "cup_groups_in_the_middle",
+  "regulation": "Svenska Cupen 2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os cabeças de chave têm grupo marcado pela tabela que acaba em novembro, o primeiro com o 16º, o segundo com o 15º e assim por diante; aqui conta a posição da temporada anterior, e a companhia dos oito primeiros é sorteada entre os oito seguintes.",
+    "en": "The seeds have a group set by the table that ends in November, the first with the 16th, the second with the 15th and so on; here the position in the previous season counts, and the company of the top eight is drawn from among the next eight."
+   },
+   {
+    "pt": "As vagas dos distritos são uma estimativa: aqui entram os 32 clubes da Ettan, vinte sorteados da Division 2 e doze de baixo.",
+    "en": "The places for the districts are an estimate: here the 32 clubs of Ettan, twenty drawn from Division 2 and twelve from below come in."
+   },
+   {
+    "pt": "Na segunda fase os dezesseis clubes de baixo mais ao norte pegam os dezesseis das duas divisões de cima mais ao norte, e o mesmo no sul; aqui os 64 são divididos juntos, e às vezes dois clubes de cima se enfrentam.",
+    "en": "In the second stage the sixteen lower clubs furthest north face the sixteen from the top two divisions furthest north, and the same in the south; here the 64 are divided together, and sometimes two top clubs face each other."
+   },
+   {
+    "pt": "A primeira fase se espalha de maio a julho; aqui é toda no fim de junho.",
+    "en": "The first stage is spread from May to July; here it is all at the end of June."
+   },
+   {
+    "pt": "As datas de 2027 não foram achadas: são as da edição anterior, com a final no dia da Ascensão.",
+    "en": "The 2027 dates were not found: they are those of the previous edition, with the final on Ascension Day."
+   },
+   {
+    "pt": "O banco de nove é o visto num jogo da Allsvenskan de 2023; o regulamento de hoje não foi lido.",
+    "en": "The bench of nine is the one seen in a 2023 Allsvenskan match; today's regulations were not read."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "engine": "data",
+ "identity": {"db": "Swedish Cup", "db_aliases": ["Svenska Cupen"], "nation": "swe", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "game", "discipline": 29, "importance": 20, "stages": 9},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 96, "prize_fund": 320000},
+ "dates": {"setup": "04/06", "start": "24/06", "end": "03/06"},
+ "generator": {"weekdays": ["wed", "sun"], "midweek": ["thu"], "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "08/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 8, "longitude": 2}
+    },
+    {
+     "draw": {"date": "08/07", "year": 0, "weekday": "wed"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1027, 0],
+     "match_category": 4,
+     "teams": [64, 32, 32, 64],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2}
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 7],
+   "phase": 1,
+   "count": 8,
+   "size": 4,
+   "qualify": 1,
+   "label_base": 1000,
+   "sides": {
+    "drawn": [
+     ["table:25", "table:26", "table:27", "table:28", "table:29", "table:30", "table:31", "table:32"],
+     ["table:17", "table:18", "table:19", "table:20", "table:21", "table:22", "table:23", "table:24"],
+     ["table:1", "table:3", "table:5", "table:7", "table:9", "table:11", "table:13", "table:15"],
+     ["table:2", "table:4", "table:6", "table:8", "table:10", "table:12", "table:14", "table:16"]
+    ]
+   },
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards"],
+   "match_category": 4,
+   "rounds": [
+    {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 2,
+   "label": 0,
+   "sides": ["best:1:1", "best:1:2", "best:1:3", "best:1:4", "best:1:5", "best:1:6", "best:1:7", "best:1:8"],
+   "seeds": [2, 2, 2, 2, 1, 1, 1, 1],
+   "first_round": "draw",
+   "prize_fund": 480000,
+   "rounds": [
+    {
+     "draw": {"date": "08/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 1027, 0],
+     "match_category": 6,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "15/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "22/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "easter+39", "year": 1, "weekday": null, "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["swe_prm", "swe_first"], "order": "last_season", "in_front": true, "round": 2, "class": 1},
+  {"from": "swe_second", "exclude": "b_teams", "order": "last_season", "in_front": true},
+  {"from": "swe_third", "exclude": "b_teams", "order": "drawn", "count": 20, "in_front": true},
+  {"from": {"nation": "swe", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "fill_to": 96, "in_front": true}
+ ],
+ "variants": []
+}

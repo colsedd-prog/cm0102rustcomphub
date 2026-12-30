@@ -1,0 +1,389 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_cup_winners_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Asian Cup Winners Cup",
+  "nation": null,
+  "confederation": "afc",
+  "roles": [],
+  "db_aliases": [
+   "Asian Cup Winners' Cup"
+  ]
+ },
+ "class": {
+  "type": "continental",
+  "modes": {
+   "entrants": "zones_by_reputation",
+   "draw": "open"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 186,
+  "discipline": 41,
+  "importance": 15,
+  "stages": 2,
+  "discipline_body": "RbAsia"
+ },
+ "rules": {
+  "club_type": 2,
+  "bench": 5,
+  "subs": 3
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 4000000
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_asian_club_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "zone_qualifying",
+   "stage": [
+    -1,
+    0
+   ],
+   "zones": [
+    "east",
+    "west"
+   ],
+   "rounds": [
+    {
+     "draw": {
+      "date": "01/08",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "23/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      16,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      21
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "14/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "20/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "28/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "24/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 4,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "finals",
+   "stage": 1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "15/04",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "24/05",
+      "year": 1,
+      "weekday": "thu",
+      "slot": "evening"
+     },
+     "home": 1,
+     "name": 130,
+     "bits": [
+      0,
+      899,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      4,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "thu",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 16
+      },
+      {
+       "slot": 1,
+       "weekday": "thu",
+       "time": "evening",
+       "code": 3,
+       "venue": 16
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "25/05",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "26/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "evening"
+     },
+     "home": 16,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "25/05",
+      "year": 1,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "26/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 16,
+     "name": 140,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "zones": {
+    "east": 8,
+    "west": 8
+   },
+   "source": "motor/comp/eurocomp/asia_cup_winner.rs"
+  },
+  {
+   "from": {
+    "db": "Japanese Emperor's Cup"
+   },
+   "winner": true,
+   "source": "motor/comp/eurocomp/asia_cup_winner.rs"
+  },
+  {
+   "from": {
+    "db": "Korean FA Cup"
+   },
+   "winner": true,
+   "source": "motor/comp/eurocomp/asia_cup_winner.rs"
+  },
+  {
+   "fill": "Asian clubs by reputation, one per nation in its zone",
+   "source": "motor/comp/eurocomp/asia_cup_winner.rs"
+  }
+ ],
+ "exe": {
+  "id": "0x9cf650",
+  "key": "KEY_CLUB_COMP_ASIAN_CUP_WINNERS_CUP",
+  "class": "AsiaCupWinner",
+  "constructor": "0x40cbe0",
+  "source_file": "motor/comp/eurocomp/asia_cup_winner.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "create_round_table": "0x40cf90",
+   "create_team_entries": "0x40d4d0",
+   "update_staff_records_for_status": "0x40e260",
+   "AsiaCupWinner": "0x40cbe0",
+   "select_qualified_clubs": "0x40d830",
+   "create_zone_stage": "0x40ddf0",
+   "rank_teams": "0x40e3b0",
+   "~AsiaCupWinner": "0x40ce70",
+   "scalar_deleting_destructor": "0x40ce50",
+   "set_club_progress": "0x40e6b0",
+   "build_fate_news_text": "0x40d460",
+   "set_up_rounds": "0x40d800",
+   "start_new_season": "0x40d5b0"
+  },
+  "sources": [
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_club_champ.rs",
+   "motor/comp/eurocomp/asia_cup_winner.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "asia_cup_winner_dates",
+   "label": "saturn_v2 / pack_2022..2026",
+   "rule": "dates",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "presets: the patch values of asia_cup_winner_dates"
+ ]
+}

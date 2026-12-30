@@ -1,0 +1,158 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_cup",
+ "label": "Taça de Portugal",
+ "source": "2026/27",
+ "engine": "data",
+ "about": {
+  "pt": "Cento e quarenta e seis clubes em oito fases, todas em jogo único, com prorrogação e pênaltis no empate. Primeiro jogam os clubes das divisões de baixo. Os da Segunda Liga entram na segunda fase e os da Primeira na terceira, sempre fora de casa, e os que jogam as copas da Europa só entram na quarta. As semifinais são em campo neutro, depois do fim do campeonato, e a final é no Estádio Nacional. Times B não entram. O vencedor ganha uma vaga na Europa e joga a Supertaça.",
+  "en": "A hundred and forty-six clubs in eight rounds, all of single matches, with extra time and penalties if they are level. The clubs of the lower divisions play first. Those of the Segunda Liga come in at the second round and those of the Primeira at the third, always away, and the ones that play in Europe only at the fourth. The semi-finals are on neutral ground, after the league is over, and the final is at the National Stadium. B teams do not enter. The winner earns a place in Europe and plays the Supertaça.",
+  "model": "cup_single",
+  "regulation": "FPF, Taça de Portugal 2026/27",
+  "not_as_real": [
+   {
+    "pt": "Os 42 clubes dos distritais entram pela reputação, sorteados entre os melhores que estão fora das ligas do jogo; na realidade cada associação manda os seus.",
+    "en": "The 42 clubs from the district leagues enter by reputation, drawn from the best ones outside the game's leagues; in reality each association sends its own."
+   },
+   {
+    "pt": "O banco de 9 reservas é o das ligas; o da Taça não foi achado.",
+    "en": "The bench of 9 substitutes is that of the leagues; the Taça's own was not found."
+   },
+   {
+    "pt": "O número de clubes de cada fase muda de um ano para o outro com o número de times B e de clubes nas copas da Europa; o total fica em 146.",
+    "en": "The number of clubs in each stage changes from one year to the next with the number of second teams and of clubs in the European cups; the total stays at 146."
+   }
+  ]
+ },
+ "identity": {"db": "Portuguese Cup", "db_aliases": ["Taça de Portugal", "Portuguese Taça de Portugal"], "nation": "por", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup"},
+ "constructor": {"discipline": 23, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 146, "prize_fund": 800000},
+ "dates": {"setup": "22/06"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 10,
+     "draw": {"date": "10/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [94, 47, 94, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 20,
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [80, 40, 33, 94],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 30,
+     "draw": {"date": "24/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [54, 27, 14, 127],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 40,
+     "draw": {"date": "23/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 5, 141],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 50,
+     "draw": {"date": "27/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "16/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 120,
+     "draw": {"date": "21/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "03/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 130,
+     "draw": {"date": "05/02", "year": 1, "weekday": "fri"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 8,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [{"slot": 0, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 8}]
+    },
+    {
+     "name": 150,
+     "draw": {"date": "25/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "por"}, "continental": {"not": "none"}, "exclude": "b_teams", "round": 4},
+  {"from": "por_prm", "round": 3},
+  {"from": "por_second", "exclude": "b_teams", "round": 2},
+  {
+   "from": [
+    "por_second_b",
+    {"db": "Portuguese Second Division B South"},
+    {"db": "Portuguese Second Division B Central"},
+    {"db": "Portuguese Second Division B North"}
+   ],
+   "exclude": "b_teams",
+   "round": 1
+  },
+  {"from": "por_campeonato", "exclude": "b_teams", "round": 1},
+  {
+   "from": {"nation": "por", "divisions": [{"db": "A Lower Division"}, "none"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 146,
+   "round": 1
+  }
+ ],
+ "variants": [],
+ "presets": []
+}

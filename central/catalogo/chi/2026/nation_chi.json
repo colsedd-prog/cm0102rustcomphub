@@ -1,0 +1,66 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "chi",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Chile"},
+ "about": {
+  "pt": "O futebol do Chile em 2026: duas divisões de 16 clubes, a Copa Chile com grupos regionais, a Copa de la Liga criada naquele ano e a Supercopa de quatro clubes em janeiro. A temporada vai de janeiro a dezembro. Cada clube pode ter até cinco estrangeiros em campo. A cada cinco cartões amarelos na liga, o jogador fica fora de um jogo.",
+  "en": "Chilean football in 2026: two divisions of 16 clubs, the Copa Chile with regional groups, the Copa de la Liga created that year and the Supercopa of four clubs in January. The season goes from January to December. Each club may have up to five foreigners on the pitch. Every five yellow cards in the league keep a player out of one match.",
+  "regulation": {
+   "pt": "Bases da ANFP para 2026; janelas de inscrição da FIFA e da ANFP para 2026.",
+   "en": "ANFP regulations for 2026; FIFA and ANFP registration windows for 2026."
+  },
+  "not_as_real": [
+   {
+    "pt": "A terceira divisão profissional (Segunda División Profesional) não é jogada: quem cai da Primera B dá lugar a um clube de fora das ligas.",
+    "en": "The third professional division (Segunda División Profesional) is not played: whoever goes down from the Primera B gives way to a club from outside the leagues."
+   },
+   {
+    "pt": "O limite de seis estrangeiros no elenco não foi confirmado; o de cinco em campo, sim.",
+    "en": "The limit of six foreigners in the squad was not confirmed; the limit of five on the pitch was."
+   },
+   {
+    "pt": "O limite de estrangeiros em campo vale para os onze e o banco juntos.",
+    "en": "The limit on foreigners on the pitch applies to the eleven and the bench together."
+   },
+   {
+    "pt": "A cota de minutos dos jogadores sub-21, e os pontos perdidos por quem não a cumpre, não existem.",
+    "en": "The minutes quota for under-21 players, and the points lost by those who fail to meet it, do not exist."
+   }
+  ]
+ },
+ "roles": {"top_league": "chi_primera", "main_cup": "chi_copa", "league_cup": "chi_league_cup", "super_cup": "chi_super_cup"},
+ "competitions": [{"id": "chi_primera"}, {"id": "chi_primera_b"}, {"id": "chi_copa"}, {"id": "chi_league_cup"}, {"id": "chi_super_cup"}],
+ "season": {"start": "20/01", "start_weekday": "wed", "end": "16/12", "end_weekday": "wed", "end_day": "08/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "12/01", "open_moves_to": null, "close": "19/02", "close_moves_to": null},
+   {"open": "29/06", "open_moves_to": null, "close": "14/08", "close_moves_to": null}
+  ],
+  "free_transfer": false
+ },
+ "squad": {"subs_named": 9, "subs_used": 5, "foreigners_squad": 6, "foreigners_named": 5, "non_eu_squad": null, "non_eu_named": null},
+ "discipline": [
+  {
+   "id": "national",
+   "mode": "per_yellows",
+   "scale": 10,
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ]
+}

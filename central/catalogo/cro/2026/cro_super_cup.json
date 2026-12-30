@@ -1,0 +1,57 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cro_super_cup",
+ "label": "Hrvatski superkup",
+ "about": {
+  "pt": "Um jogo só, uma semana antes de a liga começar: o campeão da HNL recebe o vencedor da Copa da Croácia. Ele só existe quando os dois títulos são de clubes diferentes; se o mesmo clube ganhou os dois, não há Supercopa naquele ano. Se empatar, há prorrogação e pênaltis.",
+  "en": "A single match, a week before the league starts: the champion of the HNL is at home to the winner of the Croatian Cup. It is held only when the two titles belong to different clubs; if the same club won both, there is no Super Cup that year. A draw goes to extra time and penalties.",
+  "model": "super_cup",
+  "regulation": {
+   "pt": "Hrvatski nogometni superkup (em 2026 não foi disputada: o Dinamo ganhou a liga e a Copa)",
+   "en": "Hrvatski nogometni superkup (in 2026 it was not played: Dinamo won the league and the Cup)"
+  },
+  "not_as_real": [
+   {
+    "pt": "A data não foi achada: aqui é o sábado antes da primeira rodada da HNL.",
+    "en": "The date was not found: here it is the Saturday before the first round of the HNL."
+   },
+   {
+    "pt": "O banco de nove e as cinco trocas não foram conferidos no regulamento desta competição.",
+    "en": "The bench of nine and the five substitutions were not checked against this competition's regulations."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Croatian Super Cup", "db_aliases": ["Croatian Football Super Cup"], "nation": "cro", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "Croatian Super Cup", "short_name": "Croatian Super Cup", "abbreviation": "CSC", "reputation": 9},
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"discipline": 33, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 0},
+ "dates": {"start": "25/07", "end": "25/07"},
+ "generator": {"weekdays": ["sat"], "midweek": [], "slot": "evening", "breaks": [], "min_rest_days": 2},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/07", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 3, 0],
+     "match_category": 6,
+     "teams": [null, null, null, null],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "cro_a1", "winner": true, "class": 2}, {"from": "cro_cup", "winner": true, "class": 1}],
+ "variants": []
+}

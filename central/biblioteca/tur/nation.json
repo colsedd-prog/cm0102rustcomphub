@@ -1,0 +1,294 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "tur",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Turkey",
+  "key": "KEY_NATION_TURKEY",
+  "key_text": "TURKEY",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "tur_first",
+  "main_cup": "tur_cup",
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "tur_first"
+  },
+  {
+   "id": "tur_second"
+  },
+  {
+   "id": "tur_second_b"
+  },
+  {
+   "id": "tur_cup"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 4
+ },
+ "season": {
+  "start": "08/08",
+  "start_weekday": "sun",
+  "start_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "end": "21/05",
+  "end_weekday": "sun",
+  "end_year": {
+   "base": "game",
+   "offset": 1
+  },
+  "end_day": "20/06",
+  "season_year": {
+   "base": "game",
+   "offset": 0
+  },
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "08/08",
+   "start_next_year": false,
+   "start_weekday": "sun",
+   "end": "21/05",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 24,
+  "windows": [
+   {
+    "open": "01/06",
+    "open_moves_to": null,
+    "close": "31/01",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "window_only",
+   "refusal": 9
+  },
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 8,
+  "non_eu_squad": 8,
+  "foreigners_named": {
+   "tur_first": 6,
+   "tur_cup": 6,
+   "default": null
+  },
+  "non_eu_named": null,
+  "foreigners_outside_top": 0,
+  "age_rule": {
+   "reserves": {
+    "age": 21,
+    "over": 0,
+    "read_by_engine": true
+   }
+  },
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": 5,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "tur_first"
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "turkey_league",
+   "rule_set": 37,
+   "scale": 7,
+   "slot": "league",
+   "rules": {
+    "league": 37,
+    "cup": 38,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 4,
+     "every": 4,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96eef4",
+    "constructor": "0x7e3d60",
+    "source": "ruling_body/rb_turkey_league.rs"
+   }
+  },
+  {
+   "id": "cup",
+   "name": "turkey_cup",
+   "rule_set": 38,
+   "scale": 10,
+   "slot": "cup",
+   "rules": {
+    "league": 37,
+    "cup": 38,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 4,
+     "every": 4,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": 1
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96eed4",
+    "constructor": "0x7e3a10",
+    "source": "ruling_body/rb_turkey_cup.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "reserve_young_players": {
+   "competitions": "all",
+   "min_under_22": 15
+  }
+ },
+ "key_row": 32,
+ "exe": {
+  "key": "0x9cf4dc",
+  "create": "0x837d70",
+  "create_fn": "create_turkish_comps",
+  "create_spec": "TURKISH_COMPS",
+  "setup_row": "0x37c9",
+  "transfer_rules": "0x9020a0",
+  "transfer_rules_slot": 24
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "01/07",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "01/01",
+       "open_moves_to": null,
+       "close": "01/02",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "fitness_fiestita",
+   "label": "Fitness: Fiestita",
+   "patch": {
+    "season": {
+     "start": "24/06",
+     "end": "31/05"
+    }
+   }
+  },
+  {
+   "name": "rules_turkey",
+   "label": "Turkey: subs, foreigners",
+   "patch": {
+    "squad": {
+     "foreigners_squad": 14,
+     "foreigners_named": {
+      "tur_first": 11,
+      "tur_cup": 11,
+      "tur_second_b": 0,
+      "default": 5
+     },
+     "foreigners_outside_top": {
+      "tur_second_b": 0,
+      "default": 10
+     }
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

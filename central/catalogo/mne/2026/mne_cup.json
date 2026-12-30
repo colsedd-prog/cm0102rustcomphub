@@ -1,0 +1,102 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mne_cup",
+ "engine": "data",
+ "identity": {"db": "Montenegrin Cup", "nation": "mne"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Trinta clubes: os 20 das duas primeiras divisões e 8 semifinalistas das copas regionais começam numa fase de 28; o campeão e o vice anteriores entram nas oitavas. Jogos únicos com prorrogação e pênaltis; a final de 2026 foi em 28 de maio. O campeão joga a primeira fase prévia da Liga Conferência.",
+  "en": "Thirty clubs: the 20 of the first two levels and 8 semifinalists of the regional cups start in a round of 28; the previous winner and finalist join at the round of 16. Single matches with extra time and penalties; the final was on 28 May in 2026. The winner plays the Conference League first qualifying round.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 25/08 a 29/05.", "en": "The dates were not found: here they run from 25/08 to 29/05."}
+  ]
+ },
+ "new_competition": {"name": "Montenegrin Cup", "short_name": "Montenegrin Cup", "abbreviation": "MC", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 30, "prize_fund": 15000},
+ "dates": {"start": "25/08", "end": "29/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "16/12", "to": "31/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "20/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [28, 14, 28, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "22/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 2, 28],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "10/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "23/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "mne_first", "order": "last_season", "count": 2, "round": 2, "class": 4},
+  {"from": "mne_first", "round": 1, "class": 4},
+  {"from": "mne_second", "round": 1, "class": 3},
+  {"from": "mne_third", "order": "last_season", "count": 10, "round": 1, "class": 2}
+ ]
+}

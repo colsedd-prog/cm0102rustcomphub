@@ -1,0 +1,121 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ce_c",
+ "label": "Campeonato Cearense Série C",
+ "about": {
+  "pt": "Terceira e última divisão do Ceará, aberta a quem se inscreve: em 2026 foram sete clubes. Todos se enfrentam uma vez, e os quatro primeiros vão às semifinais, em ida e volta. Os dois vencedores sobem para a Série B e decidem o título num jogo só, na casa de quem tem a melhor campanha. A igualdade vai aos pênaltis. Ninguém cai.",
+  "en": "The third and last level in Ceará, open to whoever signs up: in 2026 there were seven clubs. All of them meet once, and the first four go to the semi-finals, over two legs. The two winners go up to Série B and play for the title in one match, at the ground of the club with the better record. A level tie goes to penalties. Nobody goes down.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "Campeonato Cearense Série C 2026 (FCF), pelo Diário do Nordeste e pela tabela de resultados",
+   "en": "Campeonato Cearense Série C 2026 (FCF), by Diário do Nordeste and the table of results"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os critérios de desempate são os da Série B, e os pênaltis nas semifinais não foram confirmados.",
+    "en": "The tie-breakers are those of the Série B, and penalties in the semi-finals were not confirmed."
+   },
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Ceará Série C",
+  "db_aliases": ["Campeonato Cearense Série C", "Campeonato Cearense Terceira Divisão", "Brazilian Campeonato Cearense Série C"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_ce_b"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 10, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_ce_b",
+  "league_below": null
+ },
+ "table": {"division": "bra_ce_c", "clubs": 7, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "25/07", "end": "27/09"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["table:4", "table:1", "table:3", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "06/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:0:1", "stage:0:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "20/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 6000, 3000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Ceará Série C", "short_name": "Ceará Série C", "abbreviation": "CE3", "reputation": 2}
+}

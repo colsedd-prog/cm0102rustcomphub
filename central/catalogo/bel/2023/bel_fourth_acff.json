@@ -1,0 +1,167 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bel_fourth_acff",
+ "label": "Division 2 ACFF",
+ "about": {
+  "pt": "A quarta divisão do lado francófono: dezoito clubes em turno e returno, 34 rodadas repartidas em três períodos. O campeão sobe. O vencedor de cada período tem uma vaga no play-off, e o 2º da tabela completa os quatro; se um deles é o campeão ou já tem vaga, entra o seguinte da tabela. Os quatro jogam semifinais e final em jogo único por mais uma vaga na divisão de cima. Os dois últimos caem para as ligas provinciais.",
+  "en": "The fourth division of the French-speaking side: eighteen clubs that play each other home and away, 34 rounds in three periods. The champion goes up. The winner of each period has a place in the play-offs and the 2nd of the table makes four; when one of them is the champion or has a place already, the next of the table comes in. The four play semi-finals and a final in one match each for one more place in the division above. The last two go down to the provincial leagues.",
+  "model": "round_robin_playoffs",
+  "regulation": {"pt": "Regulamento de 2023/24", "en": "2023/24 regulations"},
+  "not_as_real": [
+   {
+    "pt": "Naquele ano acabaram subindo todos os do play-off e mais dois, porque a terceira divisão ia se partir em duas.",
+    "en": "That year all the play-off teams ended up promoted, plus two more, because the third division was going to be split in two."
+   },
+   {
+    "pt": "Quem separa os clubes é a federação de cada um, pela língua; o jogo os reparte de novo a cada temporada pela latitude do estádio, os do sul para o lado francófono.",
+    "en": "The federation of each club separates them, by language; the game splits them again every season by the latitude of the stadium, those in the south to the French-speaking side."
+   },
+   {
+    "pt": "O banco de sete e as cinco trocas não foram achados para esta divisão: são os mais comuns.",
+    "en": "The bench of seven and the five substitutions were not found for this division: they are the most common."
+   }
+  ]
+ },
+ "source": "2023/24",
+ "engine": "data",
+ "identity": {
+  "db": "Belgian Division 2 ACFF",
+  "db_aliases": ["Belgian Division 2 FFA", "Division 2 ACFF", "Division 2 FFA"],
+  "nation": "bel",
+  "roles": [],
+  "tier": 4
+ },
+ "new_competition": {"name": "Belgian Division 2 ACFF", "short_name": "Division 2 ACFF", "abbreviation": "D2A", "reputation": 1},
+ "class": {"type": "league", "modes": null},
+ "optional": true,
+ "needs": ["bel_fourth_vv"],
+ "constructor": {"year": "game", "discipline": "league", "importance": 20, "stages": 4, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "away_goals"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "bel_third",
+  "league_below": null,
+  "bench": 7,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 67,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "bel_fourth_acff", "clubs": 18, "prize_share": null, "prize_mode": 2, "tv": 0, "section": null, "label": null},
+ "dates": {"start": "26/08", "end": "12/05"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "afternoon", "breaks": [{"from": "22/12", "to": "02/01"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "27/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "rounds_from_main": [1, 10],
+   "label": 1081,
+   "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "winner": {"qualifies": "playoff_up"},
+   "importance": 0,
+   "bits": 2
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "rounds_from_main": [11, 22],
+   "label": 1082,
+   "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "winner": {"qualifies": "playoff_up"},
+   "importance": 0,
+   "bits": 2
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "rounds_from_main": [23, 34],
+   "label": 1083,
+   "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "winner": {"qualifies": "playoff_up"},
+   "importance": 0,
+   "bits": 2
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:playoff_up:1", "table:playoff_up:4", "table:playoff_up:2", "table:playoff_up:3"],
+   "fill_to": 4,
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "13/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "19/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "20/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "26/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

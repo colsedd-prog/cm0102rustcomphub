@@ -1,0 +1,116 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "arg",
+ "about": {
+  "pt": "A Argentina joga dentro do ano, de janeiro a dezembro. São 30 clubes na primeira divisão e 36 na segunda; na terceira, a Primera B tem os da região de Buenos Aires e o Federal A, os do interior. A Copa Argentina reúne clubes de todas. Os campeões do ano jogam ainda o Trofeo de Campeones, a Supercopa Argentina, a Supercopa Internacional e, desde 2027, a Recopa de Campeones. O mercado abre em janeiro e no meio do ano.",
+  "en": "Argentina plays within the year, from January to December. There are 30 clubs in the first division and 36 in the second; at the third level the Primera B has the ones of the Buenos Aires area and the Federal A the ones of the interior. The Copa Argentina brings clubs of all of them together. The champions of the year also play the Trofeo de Campeones, the Supercopa Argentina, the Supercopa Internacional and, from 2027 on, the Recopa de Campeones. The transfer market opens in January and in the middle of the year.",
+  "regulation": {"pt": "AFA e Liga Profesional, temporada de 2026", "en": "AFA and Liga Profesional, 2026 season"},
+  "not_as_real": [
+   {
+    "pt": "O limite de estrangeiros é o que se conhece, 6 no elenco e 5 por jogo: o convênio de 2026 não foi achado.",
+    "en": "The limit on foreign players is the one that is known, 6 in the squad and 5 per match: the 2026 agreement was not found."
+   },
+   {
+    "pt": "O clube que vende um jogador ao exterior no meio do ano ganha prazo até o começo de setembro para trazer outro: aqui o prazo é o mesmo para todos.",
+    "en": "A club that sells a player abroad in mid-year gets until the start of September to bring in another: here the deadline is the same for everyone."
+   }
+  ]
+ },
+ "identity": {"db": "Argentina", "continent": "south_america"},
+ "roles": {"top_league": "arg_prm", "main_cup": "arg_cup", "league_cup": null, "super_cup": "arg_super_cup"},
+ "competitions": [
+  {"id": "arg_prm"},
+  {"id": "arg_second"},
+  {"id": "arg_primera_b"},
+  {"id": "arg_federal_a"},
+  {"id": "arg_cup"},
+  {"id": "arg_champions_trophy"},
+  {"id": "arg_super_cup"},
+  {"id": "arg_international_super_cup"},
+  {"id": "arg_recopa_campeones"}
+ ],
+ "season": {
+  "start": "15/01",
+  "start_weekday": "thu",
+  "start_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "end": "20/12",
+  "end_weekday": "sun",
+  "end_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "end_day": "10/01",
+  "season_year": {"base": "start_date_plus_4_weeks", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": true,
+  "unselected": {
+   "start": "15/01",
+   "start_next_year": true,
+   "start_weekday": null,
+   "end": "20/12",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "10/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 1,
+  "windows": [
+   {"open": "20/12", "open_moves_to": null, "close": "27/01", "close_moves_to": null},
+   {"open": "06/07", "open_moves_to": null, "close": "31/07", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 6,
+  "non_eu_squad": null,
+  "foreigners_named": 5,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "not_counted": null,
+  "not_foreign": null,
+  "naturalisation": null,
+  "clubs_sign_only": null,
+  "subs_named": 9,
+  "subs_used": 5,
+  "subs_source": "arg_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "argentina",
+   "rule_set": 3,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 3, "cup": 255, "continental": 2},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 5, "reserve_fixtures": true}
+}

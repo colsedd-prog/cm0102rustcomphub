@@ -1,0 +1,196 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_conf",
+ "label": "Conference Premier",
+ "about": {
+  "pt": "Vinte e quatro clubes se enfrentam em turno e returno, em 46 rodadas. O campeão sobe para a League Two. Do 2º ao 5º, quatro clubes jogam pela segunda vaga: 2º contra 5º e 3º contra 4º, em ida e volta, e a final num jogo só, em campo neutro. Os quatro últimos caem para a Conference North ou para a South, conforme a região.",
+  "en": "Twenty-four clubs meet home and away, over 46 rounds. The champion goes up to League Two. The clubs from 2nd to 5th play for the second place: 2nd against 5th and 3rd against 4th, over two legs, and the final in one match, on neutral ground. The last four go down to the Conference North or South, by their region.",
+  "model": "round_robin_playoffs",
+  "regulation": {"pt": "Football Conference, temporada 2010/11", "en": "Football Conference, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "Naquele ano um dos quatro últimos foi poupado, porque um clube foi excluído; aqui caem sempre quatro.",
+    "en": "That year one of the bottom four was spared, because a club was expelled; here four are always relegated."
+   },
+   {
+    "pt": "A neve daquele inverno adiou dezenas de jogos, e o calendário publicado não foi achado: quatro das rodadas do meio de semana são prováveis.",
+    "en": "The snow of that winter postponed dozens of matches, and the published calendar was not found: four of the midweek rounds are likely."
+   },
+   {
+    "pt": "As datas são as de 2010/11, com cada rodada no mesmo dia da semana nos outros anos.",
+    "en": "The dates are those of 2010/11, with each round on the same day of the week in other years."
+   },
+   {
+    "pt": "Os cinco reservas e as três substituições não foram conferidos no regulamento daquela temporada.",
+    "en": "The five substitutes and the three changes were not checked against that season's regulations."
+   },
+   {
+    "pt": "Não foi confirmado se o gol fora contava nas semifinais; aqui não conta.",
+    "en": "It was not confirmed whether away goals counted in the semi-finals; here they do not count."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "English Conference",
+  "db_aliases": ["English Football Conference", "English National League", "Football Conference", "Conference National", "Conference Premier"],
+  "nation": "eng",
+  "tier": 5,
+  "roles": ["nation.extra_division"],
+  "only_with_extra_division": true
+ },
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 20, "stages": 1, "year": "game", "ground_capacity": 1000, "ground_seated": 600},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 1, "playoff_up": 4, "playoff_down": 0, "relegated": 4},
+  "league_above": "eng_third",
+  "league_below": "eng_conf_north",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 5,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"clubs": 24, "division": "eng_conf", "prize_share": 5000, "tv": 100000, "prize_mode": 1},
+ "dates": {"start": "14/08", "end": "30/04"},
+ "generator": {
+  "weekdays": ["sat"],
+  "midweek": ["tue"],
+  "breaks": [],
+  "slot": "afternoon",
+  "midweek_slot": "evening",
+  "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "14/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "17/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "21/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "24/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "28/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "30/08", "year": 0, "weekday": "mon", "slot": "afternoon", "tv": []},
+   {"date": "04/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "11/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "18/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "21/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "25/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "28/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "02/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "05/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "09/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "16/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "30/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "09/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "13/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "20/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "27/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "18/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "26/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "28/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "01/01", "year": 1, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "03/01", "year": 1, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "08/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "22/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "25/01", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "29/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "12/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "19/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "22/02", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "26/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "05/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "08/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "12/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "19/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "26/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "29/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": [], "at_easter": "easter-3"},
+   {"date": "02/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "09/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "16/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "23/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sat", "slot": "morning", "matches": 2}]},
+   {"date": "easter+1", "year": 1, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "30/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 160,
+   "sides": ["table:5", "table:2", "table:4", "table:3"],
+   "tree": true,
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "01/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "06/05", "year": 1, "weekday": "fri", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 516, 3],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "12/05", "year": 1, "weekday": "thu"},
+     "match": {"date": "21/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": [
+  {
+   "from": 2010,
+   "until": 2010,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "01/05", "year": 1, "weekday": "sun"},
+       "match": {"date": "06/05", "year": 1, "weekday": "fri", "slot": "afternoon"},
+       "home": 0,
+       "name": 130,
+       "bits": [0, 516, 3],
+       "match_category": 5,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 5],
+       "prizes": [0, 0, 0]
+      },
+      {
+       "draw": {"date": "12/05", "year": 1, "weekday": "thu"},
+       "match": {"date": "21/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+       "home": 40,
+       "name": 150,
+       "bits": [0, 515, 0],
+       "match_category": 5,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "venue": {"stadium": "The City of Manchester Stadium", "aliases": ["City of Manchester Stadium", "Etihad Stadium"]}
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

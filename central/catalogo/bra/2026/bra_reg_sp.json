@@ -1,0 +1,236 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_sp",
+ "label": "Campeonato Paulista",
+ "about": {
+  "pt": "Dezesseis clubes numa tabela só, mas cada um faz oito jogos, e não quinze. Eles ficam em quatro potes pela força: cada clube enfrenta os três do seu pote e cinco dos outros, sorteados. Os oito primeiros vão às quartas de final. Quartas e semifinais são em jogo único, na casa de quem tem a melhor campanha, e na semifinal o melhor dos quatro pega o pior. A final é em ida e volta, e o empate vai direto aos pênaltis. Os dois últimos caem para a Série A2.",
+  "en": "Sixteen clubs in one table, but each plays eight matches, not fifteen. They are in four pots by strength: each club meets the three others of its pot and five of the other pots, by a draw. The first eight go to the quarter-finals. Quarter-finals and semi-finals are single matches at the ground of the club with the better record, and in the semi-finals the best of the four meets the worst. The final is over two legs, and a draw goes straight to penalties. The last two go down to Série A2.",
+  "model": "some_of_each_pot",
+  "regulation": {
+   "pt": "Regulamento Específico do Paulistão 2026 (FPF), arts. 5 a 16, 62, 69 e 70; em 2027 o mesmo formato (Diário do Grande ABC e O Liberal), nas datas de 2026",
+   "en": "Specific regulations of the 2026 Paulistão (FPF), arts. 5 to 16, 62, 69 and 70; the same format in 2027 (Diário do Grande ABC and O Liberal), on the 2026 dates"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os potes são feitos pela reputação dos clubes; na regra, a federação usa um critério dela.",
+    "en": "The pots are made by club reputation; under the rule, the federation uses its own criterion."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "O dinheiro é o da base do jogo, de 2001: não achei o prêmio de hoje.",
+    "en": "The money is that of the game's 2001 database: I did not find today's prize money."
+   },
+   {
+    "pt": "A final vai pelos pontos dos dois jogos e, na igualdade, aos pênaltis, sem contar os gols; o jogo não tem essa regra, e aqui o saldo dos dois jogos vem antes dos pênaltis.",
+    "en": "The final goes by the points of the two matches and, when level, to penalties, whatever the goals; the game has no such rule, and here the aggregate score comes before the penalties."
+   },
+   {
+    "pt": "Para 2027 a federação ainda não decidiu se a final é em um ou em dois jogos: aqui continuam dois.",
+    "en": "For 2027 the federation has not yet decided whether the final is one match or two: here it stays two."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian São Paulo State Championship",
+  "db_aliases": ["Campeonato Paulista", "Campeonato Paulista Série A1", "Paulistão", "Brazilian Campeonato Paulista"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": null, "format": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 8, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": null,
+  "league_below": "bra_sp_a2"
+ },
+ "table": {
+  "division": "bra_reg_sp",
+  "clubs": 16,
+  "opponents": {"pots": 4, "sort": "reputation", "matrix": [[3, 2, 2, 1], [2, 3, 1, 2], [2, 1, 3, 2], [1, 2, 2, 3]]},
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "dates": {"start": "10/01", "end": "08/03"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "rounds": 8,
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "11/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "18/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "25/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "01/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "08/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "15/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:8", "table:2", "table:7", "table:3", "table:6", "table:4", "table:5"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "16/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 675000, 175000]
+    }
+   ]
+  }
+ ],
+ "turnover": {
+  "by": "reserve_division",
+  "ladder": ["bra_reg_sp", "bra_sp_a2", "bra_sp_a3", "bra_sp_a4", "bra_sp_segunda", {"db": "Brazilian São Paulo Lower Division"}]
+ },
+ "records": {"qualified": [0, 120, 50]},
+ "modes_params": {
+  "progress_codes": {"best": {"2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1, "8": 1}, "worst": {"1": 5, "2": 5, "3": 5, "4": 5, "6": 5, "7": 5, "8": 5}}
+ },
+ "variants": [
+  {
+   "from": 2027,
+   "until": 2027,
+   "dates": {"end": "07/03"},
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "15/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "21/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 120,
+       "bits": [0, 1, 0],
+       "match_category": 8,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "22/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "28/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 130,
+       "bits": [16, 1, 0],
+       "match_category": 8,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

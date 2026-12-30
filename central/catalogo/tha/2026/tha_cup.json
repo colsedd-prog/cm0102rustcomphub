@@ -1,0 +1,118 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tha_cup",
+ "engine": "data",
+ "identity": {"db": "Thai FA Cup", "nation": "tha"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Oitenta e dois clubes, jogos únicos. Os da Thai League 1 entram na primeira fase; semifinais e final em campo neutro. O campeão vai à Champions League Elite.",
+  "en": "Eighty-two clubs, single matches. Thai League 1 clubs enter in the first round; semi-finals and final at neutral venues. The winner goes to the AFC Champions League Elite.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": [{"pt": "O último dia não foi achado: aqui é 05/06.", "en": "The last day was not found: here it is 5 June."}]
+ },
+ "new_competition": {"name": "Thai FA Cup", "short_name": "Thai FA Cup", "abbreviation": "TFC", "reputation": 6},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 82, "prize_fund": 30000},
+ "dates": {"start": "22/09", "end": "05/06"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "01/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [36, 18, 36, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "12/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 46, 36],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "24/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "30/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "03/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/03", "year": 1, "weekday": "thu"},
+     "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "22/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "05/06", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "tha_first", "round": 2, "class": 4},
+  {"from": "tha_second", "round": 2, "class": 3},
+  {"from": "tha_third", "order": "last_season", "count": 12, "round": 2, "class": 2},
+  {"from": "tha_third", "order": "last_season", "count": 36, "round": 1, "class": 2}
+ ]
+}

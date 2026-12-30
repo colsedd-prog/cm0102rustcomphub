@@ -1,0 +1,582 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "concacaf_nations_league",
+ "label": "CONCACAF Nations League",
+ "engine": "data",
+ "identity": {"db": "CONCACAF Nations League", "confederation": "concacaf"},
+ "new_competition": {"name": "CONCACAF Nations League", "short_name": "CONCACAF Nations League", "gender": "f", "abbreviation": "CNL", "reputation": 10},
+ "about": {
+  "pt": "As 41 seleções da região ficam em três ligas, com acesso e queda de uma edição para a outra, a cada dois anos. Na Liga A, as quatro melhores do ranking esperam, e as outras doze jogam em dois grupos de seis, quatro jogos cada. As duas primeiras de cada grupo enfrentam as quatro que esperavam, em ida e volta, e as vencedoras decidem o título em março. A Liga B tem quatro grupos de quatro e a C, três de três, cada um destes num país só, em turno e returno: sobem as vencedoras e a melhor segunda da C, e caem as duas últimas de cada grupo da A e a última de cada grupo da B. As quatro que passam das quartas e as quatro vencedoras da B vão à Copa Ouro, e outras catorze jogam sete confrontos pelas vagas que faltam.",
+  "en": "The 41 national teams of the region are in three leagues, with promotion and relegation from one edition to the next, every two years. In League A the four best of the ranking wait, and the other twelve play in two groups of six, four matches each. The first two of each group meet the four that waited, home and away, and the winners decide the title in March. League B has four groups of four and League C three of three, each of these in one country, two matches against each opponent: the winners and the best second of C go up, and the last two of each group of A and the last of each group of B go down. The four that win the quarter-finals and the four winners of B go to the Gold Cup, and fourteen others play seven ties for the places left.",
+  "model": "nations_league",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "As finais da Liga C são em março, junto com as da Liga B, e não em junho: a Copa Ouro é montada em abril, quando esta competição tem de ter acabado.",
+    "en": "The League C finals are in March, together with those of League B, and not in June: the Gold Cup is set up in April, when this competition must have finished."
+   },
+   {
+    "pt": "Nos grupos da Liga A, dois dos quatro jogos de cada seleção são contra a mesma adversária, em casa e fora, e o pote de cada uma diz quais são as outras; aqui os quatro são contra adversárias diferentes, por sorteio.",
+    "en": "In the League A groups, two of each national team's four matches are against the same opponent, home and away, and each one's pot says who the others are; here the four are against different opponents, by draw."
+   },
+   {
+    "pt": "Nas semifinais da Liga A, a melhor enfrenta a pior pelos pontos da edição inteira; no regulamento só contam as quartas.",
+    "en": "In the League A semi-finals, the best plays the worst by the points of the whole edition; in the regulations only the quarter-finals count."
+   },
+   {
+    "pt": "No regulamento, a terceira do ranking de cada grupo da Liga B recebe os dois primeiros jogos de todas, a segunda os dois seguintes e a primeira os dois últimos; aqui cada jogo é na casa de uma das duas.",
+    "en": "In the regulations, the third in the ranking of each League B group hosts the first two matches of all, the second the next two and the first the last two; here each match is at the home of one of the two."
+   },
+   {
+    "pt": "As finais das três ligas são nos Estados Unidos, onde todas as da Liga A foram até hoje.",
+    "en": "The finals of the three leagues are in the United States, where all those of League A have been so far."
+   },
+   {
+    "pt": "A base precisa ter as seis seleções da região que não são da FIFA (Guadalupe, Guiana Francesa, Martinica, São Martinho, Sint Maarten e Bonaire). Até a edição de 2024 o arquivo conta com as 35 da FIFA, as que a base original tem: a Liga B fica com quatro grupos de três, e a C, com um de três e dois de dois.",
+    "en": "The database must have the six teams of the region that are not FIFA members (Guadeloupe, French Guiana, Martinique, Saint Martin, Sint Maarten and Bonaire). Up to the 2024 edition the file counts on the 35 FIFA ones, those the original database has: League B has four groups of three, and C has one of three and two of two."
+   },
+   {
+    "pt": "Uma carreira que começa em 2026 tem as ligas e os grupos reais; em outro ano, sem a edição anterior, as ligas saem do ranking.",
+    "en": "A career that starts in 2026 has the real leagues and groups; in another year, without the previous edition, the leagues come from the ranking."
+   }
+  ]
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"discipline": 0, "importance": 10, "stages": 18},
+ "rules": {"club_type": 4, "match_category": 10, "bench": 9, "subs": 5, "promotion": {"direct": 2, "playoff_up": 2, "playoff_down": 0, "relegated": 0}},
+ "table": {"clubs": 41, "prize_fund": 0, "show": {"groups": "one"}},
+ "calendar": {"cycle": {"every": 2, "first": 2026}},
+ "dates": {"setup": "15/07"},
+ "hosts": {"mode": "bid_table", "editions": [{"year": null, "bids": [["United States"]], "status": "fixed", "decision": null}]},
+ "entrants": [
+  {
+   "places": [
+    "stage:11:1", "stage:11:2", "stage:11:3", "stage:11:4", "stage:11:5", "stage:11:6", "stage:11:7", "stage:11:8", "table:3", "stage:0:3", "table:4",
+    "stage:0:4", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1"
+   ],
+   "exclude": [
+    {
+     "places": [
+      "stage:11:1", "stage:11:2", "stage:11:3", "stage:11:4", "stage:11:5", "stage:11:6", "stage:11:7", "stage:11:8", "table:3", "stage:0:3", "table:4",
+      "stage:0:4", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1"
+     ],
+     "order": "reputation",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "places": [
+    "stage:11:1", "stage:11:2", "stage:11:3", "stage:11:4", "stage:11:5", "stage:11:6", "stage:11:7", "stage:11:8", "table:3", "stage:0:3", "table:4",
+    "stage:0:4", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1"
+   ]
+  },
+  {
+   "places": [
+    "table:5", "stage:0:5", "table:6", "stage:0:6", "stage:1:2", "stage:2:2", "stage:3:2", "stage:4:2", "stage:1:3", "stage:2:3", "stage:3:3", "stage:4:3",
+    "stage:5:1", "stage:6:1", "stage:7:1", "stage:8:1"
+   ]
+  },
+  {"places": ["stage:1:4", "stage:2:4", "stage:3:4", "stage:4:4", "stage:8:2", "stage:8:3", "stage:5:3", "stage:6:3", "stage:7:3"]},
+  {
+   "nations": [
+    "Costa Rica", "Honduras", "Haiti", "Jamaica", "Trinidad & Tobago", "Guatemala", "Curaçao", "Surinam", "Nicaragua", "Martinique", "Dominican Republic",
+    "El Salvador"
+   ],
+   "from_year": 2026,
+   "until": 2026
+  },
+  {"nations": ["Mexico", "United States", "Canada", "Panama"], "from_year": 2026, "until": 2026},
+  {
+   "nations": [
+    "Guyana", "Guadeloupe", "Cuba", "French Guiana", "Puerto Rico", "Bermuda", "Grenada", "St Vincent & The Grenadines", "Dominica", "Saint Lucia",
+    "St Kitts & Nevis", "Belize", "Cayman Islands", "Barbados", "Bonaire", "Sint Maarten"
+   ],
+   "from_year": 2026,
+   "until": 2026
+  },
+  {
+   "nations": [
+    "Turks and Caicos Islands", "Antigua & Barbuda", "US Virgin Islands", "Montserrat", "Aruba", "Bahamas", "British Virgin Islands", "Anguilla",
+    "Saint-Martin"
+   ],
+   "from_year": 2026,
+   "until": 2026
+  },
+  {
+   "from": {"confederation": "concacaf"},
+   "order": "reputation",
+   "exclude": [{"from": {"confederation": "concacaf"}, "order": "reputation", "count": 4}],
+   "fill_to": 12
+  },
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 16},
+  {"from": {"confederation": "concacaf"}, "order": "reputation"},
+  {"nations": ["Guadeloupe", "French Guiana", "Martinique", "Sint Maarten", "Bonaire", "Saint-Martin"], "order": "reputation"}
+ ],
+ "deal": [
+  {"entries": [1, 12], "sort": "reputation"},
+  {"entries": [1, 12], "shuffle_each": 2},
+  {"entries": [13, 16], "sort": "reputation"},
+  {"entries": [17, 32], "sort": "reputation"},
+  {"entries": [33, 41], "sort": "reputation"},
+  {"pots": 2}
+ ],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "phase": 0,
+   "count": 2,
+   "size": 6,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1056,
+   "labels": {"stage": {"pt": "Liga A", "en": "League A"}, "gender": "f", "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}]},
+   "legs": 1,
+   "games_per_club": 4,
+   "opponents": {"pots": 1},
+   "tiebreaks": ["goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "29/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [1, 4],
+   "phase": 0,
+   "count": 4,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1054,
+   "labels": {
+    "stage": {"pt": "Liga B", "en": "League B"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}, {"pt": "Grupo C", "en": "Group C"}, {"pt": "Grupo D", "en": "Group D"}]
+   },
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+   "places": {"direct": 1},
+   "bits": 40,
+   "sides": {
+    "drawn": [
+     ["entrant:17", "entrant:18", "entrant:19", "entrant:20"],
+     ["entrant:21", "entrant:22", "entrant:23", "entrant:24"],
+     ["entrant:25", "entrant:26", "entrant:27", "entrant:28"],
+     ["entrant:29", "entrant:30", "entrant:31", "entrant:32"]
+    ]
+   },
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "29/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [5, 7],
+   "phase": 0,
+   "count": 3,
+   "size": 3,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1050,
+   "labels": {
+    "stage": {"pt": "Liga C", "en": "League C"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}, {"pt": "Grupo C", "en": "Group C"}]
+   },
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+   "places": {"direct": 1},
+   "bits": 40,
+   "sides": {"drawn": [["entrant:33", "entrant:34", "entrant:35"], ["entrant:36", "entrant:37", "entrant:38"], ["entrant:39", "entrant:40", "entrant:41"]]},
+   "rounds": [
+    {"date": "23/09", "year": 0, "weekday": "wed", "slot": "evening", "value": "host", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "evening", "value": "host", "tv": []},
+    {"date": "28/09", "year": 0, "weekday": "mon", "slot": "evening", "value": "host", "tv": []},
+    {"date": "01/10", "year": 0, "weekday": "thu", "slot": "evening", "value": "host", "tv": []},
+    {"date": "03/10", "year": 0, "weekday": "sat", "slot": "evening", "value": "host", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "value": "host", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 8,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Segundas da Liga C", "en": "Second places of League C"}, "gender": "m"},
+   "sides": ["stage:5:2", "stage:6:2", "stage:7:2"],
+   "carry": "sum",
+   "match_category": 10,
+   "tiebreaks": ["goal_difference", "goals_for", "fewest_cards", "lots"],
+   "places": {"direct": 1},
+   "after": [0, 5, 6, 7]
+  },
+  {
+   "type": "league",
+   "stage": 9,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Primeiras da Liga C", "en": "First places of League C"}, "gender": "m"},
+   "sides": ["stage:5:1", "stage:6:1", "stage:7:1"],
+   "carry": "sum",
+   "match_category": 10,
+   "tiebreaks": ["goal_difference", "goals_for", "fewest_cards", "lots"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "after": [0, 5, 6, 7]
+  },
+  {
+   "type": "league",
+   "stage": 10,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Classificação geral da Liga A", "en": "League A overall"}, "gender": "m"},
+   "sides": ["table:1", "stage:0:1", "table:2", "stage:0:2", "table:3", "stage:0:3", "table:4", "stage:0:4", "table:5", "stage:0:5", "table:6", "stage:0:6"],
+   "carry": "sum",
+   "match_category": 10,
+   "tiebreaks": ["goal_difference", "goals_for", "fewest_cards", "lots"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "after": [0, 5, 6, 7]
+  },
+  {
+   "type": "knockout",
+   "stage": 11,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Quartas da Liga A", "en": "League A quarter-finals"}, "gender": "f"},
+   "sides": [
+    "stage:10:1",
+    "entrant:16",
+    {"first_of": ["table:1", "stage:0:1"]},
+    "entrant:15",
+    {"first_of": ["stage:10:2", "stage:10:3"]},
+    "entrant:14",
+    {"first_of": ["table:2", "stage:0:2"]},
+    "entrant:13"
+   ],
+   "after": [8, 9, 10],
+   "decides": "promotion",
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "16/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 512, 3],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 12,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Repescagem da Copa Ouro", "en": "Play-in"}, "gender": "f"},
+   "sides": [
+    "stage:9:1",
+    "stage:10:12",
+    "stage:9:2",
+    {"first_of": ["table:6", "stage:0:6"]},
+    "stage:9:3",
+    {"first_of": ["stage:10:11", "stage:10:10"]},
+    "stage:8:1",
+    {"first_of": ["table:5", "stage:0:5"]}
+   ],
+   "after": [8, 9, 10],
+   "decides": "promotion",
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "16/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 512, 3],
+     "match_category": 10,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 13,
+   "phase": 3,
+   "labels": {"stage": {"pt": "Segundas da Liga B", "en": "Second places of League B"}, "gender": "m"},
+   "sides": ["stage:1:2", "stage:2:2", "stage:3:2", "stage:4:2"],
+   "carry": "sum",
+   "match_category": 10,
+   "tiebreaks": ["goal_difference", "goals_for", "fewest_cards", "lots"],
+   "places": {"direct": 2}
+  },
+  {
+   "type": "knockout",
+   "stage": 14,
+   "phase": 4,
+   "labels": {"stage": {"pt": "Eliminatória da Copa Ouro", "en": "Gold Cup prelims"}, "gender": "f"},
+   "decides": "promotion",
+   "pots": [
+    ["stage:0:4", "stage:13:1", "stage:13:2", "stage:12:1", "stage:12:2", "stage:12:3", "stage:12:4"],
+    ["stage:11:5", "stage:11:6", "stage:11:7", "stage:11:8", "table:3", "stage:0:3", "table:4"]
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "10/12", "year": 0, "weekday": null},
+     "match": {"date": "25/03", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 512, 3],
+     "match_category": 10,
+     "teams": [14, 7, 14, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 15,
+   "phase": 4,
+   "labels": {"stage": {"pt": "Finais da Liga C", "en": "League C finals"}, "gender": "f"},
+   "sides": ["stage:9:1", "stage:8:1", "stage:9:2", "stage:9:3"],
+   "decides": "promotion",
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "20/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "26/03", "year": 1, "weekday": "fri", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 769, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "fri", "time": "afternoon", "code": 3, "venue": 2048},
+      {"slot": 1, "weekday": "fri", "time": "evening", "code": 3, "venue": 4096},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "27/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "29/03", "year": 1, "weekday": "mon", "slot": "evening"},
+     "home": 2048,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "27/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "29/03", "year": 1, "weekday": "mon", "slot": "afternoon"},
+     "home": 4096,
+     "name": 140,
+     "bits": [0, 1, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 16,
+   "phase": 4,
+   "labels": {"stage": {"pt": "Finais da Liga B", "en": "League B finals"}, "gender": "f"},
+   "sides": ["stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1"],
+   "decides": "promotion",
+   "wipe_bookings": true,
+   "cross": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "20/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "26/03", "year": 1, "weekday": "fri", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 769, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "fri", "time": "afternoon", "code": 3, "venue": 512},
+      {"slot": 1, "weekday": "fri", "time": "evening", "code": 3, "venue": 1024},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "27/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "29/03", "year": 1, "weekday": "mon", "slot": "evening"},
+     "home": 512,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "27/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "29/03", "year": 1, "weekday": "mon", "slot": "afternoon"},
+     "home": 1024,
+     "name": 140,
+     "bits": [0, 1, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 17,
+   "phase": 4,
+   "labels": {"stage": {"pt": "Finais da Liga A", "en": "League A finals"}, "gender": "f"},
+   "sides": ["stage:11:1", "stage:11:2", "stage:11:3", "stage:11:4"],
+   "decides": "title",
+   "wipe_bookings": true,
+   "cross": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "20/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "25/03", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 769, 0],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "thu", "time": "afternoon", "code": 3, "venue": 4},
+      {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "27/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "28/03", "year": 1, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "27/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "28/03", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 140,
+     "bits": [0, 1, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "deal": [{"pots": 2}],
+   "stages": {
+    "1": {
+     "sides": [
+      ["entrant:17", "entrant:21", "entrant:25", "entrant:29"],
+      ["entrant:18", "entrant:22", "entrant:26", "entrant:30"],
+      ["entrant:19", "entrant:23", "entrant:27", "entrant:31"],
+      ["entrant:20", "entrant:24", "entrant:28", "entrant:32"]
+     ]
+    },
+    "2": {"sides": [["entrant:33", "entrant:36", "entrant:39"], ["entrant:34", "entrant:37", "entrant:40"], ["entrant:35", "entrant:38", "entrant:41"]]}
+   }
+  },
+  {
+   "until": 2025,
+   "table": {"clubs": 35},
+   "deal": [
+    {"entries": [1, 12], "sort": "reputation"},
+    {"entries": [1, 12], "shuffle_each": 2},
+    {"entries": [13, 16], "sort": "reputation"},
+    {"entries": [17, 28], "sort": "reputation"},
+    {"entries": [29, 35], "sort": "reputation"},
+    {"pots": 2}
+   ],
+   "entrants": [
+    {
+     "places": [
+      "stage:11:1", "stage:11:2", "stage:11:3", "stage:11:4", "stage:11:5", "stage:11:6", "stage:11:7", "stage:11:8", "table:3", "stage:0:3", "table:4",
+      "stage:0:4", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1"
+     ],
+     "exclude": [
+      {
+       "places": [
+        "stage:11:1", "stage:11:2", "stage:11:3", "stage:11:4", "stage:11:5", "stage:11:6", "stage:11:7", "stage:11:8", "table:3", "stage:0:3", "table:4",
+        "stage:0:4", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1"
+       ],
+       "order": "reputation",
+       "count": 4
+      }
+     ]
+    },
+    {
+     "places": [
+      "stage:11:1", "stage:11:2", "stage:11:3", "stage:11:4", "stage:11:5", "stage:11:6", "stage:11:7", "stage:11:8", "table:3", "stage:0:3", "table:4",
+      "stage:0:4", "stage:1:1", "stage:2:1", "stage:3:1", "stage:4:1"
+     ]
+    },
+    {
+     "places": [
+      "table:5", "stage:0:5", "table:6", "stage:0:6", "stage:1:2", "stage:2:2", "stage:3:2", "stage:4:2", "stage:5:1", "stage:6:1", "stage:7:1", "stage:8:1"
+     ]
+    },
+    {"places": ["stage:1:3", "stage:2:3", "stage:3:3", "stage:4:3", "stage:8:2", "stage:8:3", "stage:5:3"]},
+    {
+     "from": {"confederation": "concacaf"},
+     "order": "reputation",
+     "exclude": [{"from": {"confederation": "concacaf"}, "order": "reputation", "count": 4}],
+     "fill_to": 12
+    },
+    {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 16},
+    {"from": {"confederation": "concacaf"}, "order": "reputation"}
+   ],
+   "stages": {
+    "1": {
+     "size": 3,
+     "sides": {
+      "drawn": [
+       ["entrant:17", "entrant:18", "entrant:19", "entrant:20"],
+       ["entrant:21", "entrant:22", "entrant:23", "entrant:24"],
+       ["entrant:25", "entrant:26", "entrant:27", "entrant:28"]
+      ]
+     }
+    },
+    "2": {"size": [3, 2, 2], "sides": {"drawn": [["entrant:29", "entrant:30", "entrant:31"], ["entrant:32", "entrant:33", "entrant:34"], ["entrant:35"]]}}
+   }
+  }
+ ]
+}

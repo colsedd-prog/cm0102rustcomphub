@@ -1,0 +1,149 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_super",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Italian Super Cup",
+  "nation": "ita",
+  "roles": [
+   "nation.super_cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 17,
+  "discipline_name": "italy_league",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "19/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      515,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "ita_ser_a",
+   "winner": true
+  },
+  {
+   "from": "ita_cup",
+   "winner": true
+  },
+  {
+   "if_same_club": {
+    "from": "ita_cup",
+    "runner_up": true
+   }
+  }
+ ],
+ "exe": {
+  "vtable": "0x96c8b8",
+  "id": "0x9cf724",
+  "key": "KEY_CLUB_COMP_ITALIAN_SUPER_CUP",
+  "constructor": "0x65f670",
+  "routines": {
+   "create_round_table": "0x65f920",
+   "init_team_list": "0x65fa60",
+   "start_new_season": "0x65fc90",
+   "constructor": "0x65f670",
+   "~ItaSuper": "0x65f850",
+   "scalar_deleting_destructor": "0x65f830"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "subs_italy_9_5",
+   "label": "Subs: 9+5 Italy",
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  },
+  {
+   "name": "pack_supercoppa_italia_fixture_reschedule",
+   "label": "option pack Supercoppa Italia fixture reschedule",
+   "note": "the Italian Super Cup in January",
+   "patch": {
+    "stages": [
+     {
+      "rounds": [
+       {
+        "match": {
+         "date": "10/01",
+         "year": 1,
+         "weekday": "wed",
+         "slot": "evening"
+        },
+        "home": 4
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "notes": {
+  "note": "the Serie A champion at home"
+ },
+ "status": "complete"
+}

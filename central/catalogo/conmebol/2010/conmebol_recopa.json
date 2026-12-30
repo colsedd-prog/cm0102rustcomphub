@@ -1,0 +1,70 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_recopa",
+ "source": "CONMEBOL, 2010",
+ "engine": "data",
+ "about": {
+  "pt": "O campeão da Libertadores contra o da Sul-Americana do ano anterior, em ida e volta, em agosto e setembro. A volta é na casa do campeão da Libertadores. Se a soma dos gols empata, há prorrogação na volta, sem gol fora, e depois pênaltis.",
+  "en": "The winner of the Libertadores against the winner of the Sudamericana of the year before, in two legs, in August and September. The second leg is at home of the winner of the Libertadores. When the two matches are level on goals there is extra time in the second, without away goals, and then penalties.",
+  "model": "super_cup_two_legs",
+  "regulation": "Recopa Sudamericana 2010",
+  "prize_real": {"pt": "Os valores de 2010 não foram achados: os daqui são estimados.", "en": "The 2010 amounts were not found: the ones here are estimated."},
+  "not_as_real": [
+   {
+    "pt": "Na primeira temporada, numa base sem o campeão da Sul-Americana, joga o último da Mercosul.",
+    "en": "In the first season, in a database without the Sudamericana champion, the last Mercosur club plays."
+   }
+  ]
+ },
+ "identity": {"db": "South American Recopa", "db_aliases": ["Recopa Sudamericana", "CONMEBOL Recopa"], "confederation": "conmebol", "roles": [], "tier": 3},
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 18},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "one_per_match",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "match_category": 8, "bench": 7, "subs": 3},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"setup": "14/01", "start": "24/08", "end": "08/09"},
+ "entrants": [
+  {"from": "conmebol_sudamericana", "winner": true, "fallback": "conmebol_mercosur", "class": 2},
+  {"from": "conmebol_libertadores", "winner": true, "class": 1},
+  {"if_same_club": {"from": "conmebol_libertadores", "runner_up": true, "class": 1}}
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "06/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "25/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 512, 7],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 100000, 50000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "Recopa Sudamericana", "short_name": "Recopa Sudamericana", "gender": "f", "abbreviation": "REC", "reputation": 10}
+}

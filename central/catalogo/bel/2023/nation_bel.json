@@ -1,0 +1,165 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "bel",
+ "label": "Bélgica",
+ "about": {
+  "pt": "As regras do futebol belga em 2023/24. A temporada vai do fim de julho ao começo de junho, quando acabam os play-offs, e os clubes contratam de julho a 1º de setembro e em janeiro. Os times sub-23 dos clubes grandes jogam nas divisões de baixo: nunca sobem à divisão do time principal, descem junto quando ele cai para a deles e não jogam a copa.",
+  "en": "The rules of Belgian football in 2023/24. The season runs from the end of July to the beginning of June, when the play-offs end, and clubs sign players from July to the 1st of September and in January. The under-23 teams of the big clubs play in the lower divisions: they never go up to the division of the first team, they go down with it when it falls into theirs, and they stay out of the cup.",
+  "regulation": "2023/24",
+  "not_as_real": [
+   {
+    "pt": "O quinto amarelo da temporada dá um jogo de suspensão na liga; o que vem depois do quinto e a conta da copa não foram achados: aqui é um jogo a cada cinco na liga e a cada três na copa, como no jogo original.",
+    "en": "The fifth yellow card of the season gives a one-match suspension in the league; what comes after the fifth and the cup count were not found: here it is one match every five in the league and every three in the cup, as in the original game."
+   },
+   {
+    "pt": "O jogo não tem a regra dos formados no país: na Pro League, alguns dos relacionados (seis em 2026/27) têm de ter passado três temporadas num clube belga antes dos 23 anos.",
+    "en": "The game does not have the rule on home-grown players: in the Pro League, some of the squad list (six in 2026/27) must have spent three seasons at a Belgian club before the age of 23."
+   },
+   {
+    "pt": "As janelas são as mais comuns na Europa: as datas de 2023/24 não foram achadas.",
+    "en": "The windows are the most common ones in Europe: the 2023/24 dates were not found."
+   }
+  ]
+ },
+ "source": "2023/24",
+ "identity": {"db": "Belgium", "continent": "europe"},
+ "roles": {"top_league": "bel_first", "main_cup": "bel_fa_cup", "league_cup": null, "super_cup": "bel_super"},
+ "competitions": [
+  {"id": "bel_first"},
+  {"id": "bel_second"},
+  {"id": "bel_third"},
+  {"id": "bel_fourth_vv"},
+  {"id": "bel_fourth_acff"},
+  {"id": "bel_fa_cup"},
+  {"id": "bel_super"}
+ ],
+ "menu": [
+  {"comp": "bel_first", "label": "Pro League"},
+  {"comp": "bel_second", "label": "Challenger Pro League"},
+  {"comp": "bel_third", "label": "National Division 1"},
+  {"comp": "bel_fourth_vv", "label": "Division 2 VV"},
+  {"comp": "bel_fourth_acff", "label": "Division 2 ACFF"},
+  "-",
+  {"comp": "bel_fa_cup", "label": "Croky Cup"},
+  {"comp": "bel_super", "label": "Supercup"}
+ ],
+ "b_teams": {
+  "pairs": [
+   [{"name": "Club Brugge KV", "aliases": ["Club Brugge", "FC Bruges"]}, {"name": "Club NXT", "aliases": ["Club Brugge B"]}],
+   [{"name": "KRC Genk", "aliases": ["Racing Genk"]}, {"name": "Jong Genk", "aliases": ["KRC Genk B"]}],
+   [{"name": "RSC Anderlecht"}, {"name": "RSCA Futures", "aliases": ["RSC Anderlecht B"]}],
+   [{"name": "Standard de Liège", "aliases": ["Standard Liège"]}, {"name": "SL16 FC", "aliases": ["SL 16 FC", "Standard Liège B"]}],
+   [{"name": "KAA Gent", "aliases": ["La Gantoise"]}, {"name": "Jong KAA Gent", "aliases": ["Jong Gent", "KAA Gent B"]}],
+   [{"name": "Cercle Brugge KSV", "aliases": ["Cercle Brugge"]}, {"name": "Jong Cercle", "aliases": ["Cercle Brugge B"]}],
+   [{"name": "Oud-Heverlee Leuven", "aliases": ["OH Leuven"]}, {"name": "OH Leuven U-23", "aliases": ["OH Leuven B", "Oud-Heverlee Leuven U23"]}],
+   [
+    {"name": "Royale Union Saint-Gilloise", "aliases": ["Union Saint-Gilloise"]},
+    {"name": "Union SG B", "aliases": ["Union Saint-Gilloise B", "Union Saint-Gilloise U23"]}
+   ],
+   [{"name": "Sporting Charleroi", "aliases": ["RSC Charleroi", "Royal Charleroi SC"]}, {"name": "Zébra Élites", "aliases": ["RSC Charleroi B"]}],
+   [{"name": "SV Zulte Waregem", "aliases": ["Zulte Waregem"]}, {"name": "Jong Essevee", "aliases": ["SV Zulte Waregem B", "Zulte-Waregem B"]}],
+   [{"name": "Royal Antwerp FC", "aliases": ["Royal Antwerp"]}, {"name": "Young Reds Antwerp", "aliases": ["Royal Antwerp FC B"]}]
+  ],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": false
+ },
+ "season": {
+  "start": "28/07",
+  "start_weekday": "fri",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "02/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "28/07",
+   "start_next_year": false,
+   "start_weekday": "fri",
+   "end": "02/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "01/09", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "01/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "always"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "naturalisation": {"years": 5, "eu_too": false, "country_of": "club"}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "belgium_league",
+   "rule_set": 4,
+   "scale": 5,
+   "slot": "league",
+   "rules": {"league": 4, "cup": 5, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": false,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}, "starts": 0},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "belgium_cup",
+   "rule_set": 5,
+   "scale": 5,
+   "slot": "cup",
+   "rules": {"league": 4, "cup": 5, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": false,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 3, "every": 3, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}, "starts": 0},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "variants": []
+}

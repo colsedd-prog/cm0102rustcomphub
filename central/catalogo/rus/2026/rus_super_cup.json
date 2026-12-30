@@ -1,0 +1,83 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "rus_super_cup",
+ "label": "Superkubok Rossii",
+ "about": {
+  "pt": "Um jogo só, em julho, antes de a Premier League começar: o campeão da Rússia contra o vencedor da Copa, num campo que a federação escolhe. Se o mesmo clube ganhou as duas, joga o vice da liga. O empate vai para os pênaltis.",
+  "en": "A single match, in July, before the Premier League starts: the champion of Russia against the winner of the Cup, at a ground the federation chooses. If the same club won both, the runner-up of the league plays. A draw goes to penalties.",
+  "model": "super_cup",
+  "regulation": "Superkubok Rossii 2026",
+  "not_as_real": [
+   {
+    "pt": "Só o campo de 2026 é conhecido, o estádio de Nijni Novgorod; nas outras edições ele é neutro.",
+    "en": "Only the 2026 ground is known, the stadium in Nizhny Novgorod; in other editions it is neutral."
+   },
+   {
+    "pt": "O banco de nove e as cinco trocas não foram conferidos no regulamento desta competição.",
+    "en": "The bench of nine and the five substitutions were not checked against this competition's regulations."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Russian Super Cup", "db_aliases": ["Superkubok Rossii"], "nation": "rus", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "Russian Super Cup", "short_name": "Russian Super Cup", "abbreviation": "RSC", "reputation": 9},
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"discipline": 39, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 0},
+ "dates": {"start": "18/07", "end": "18/07"},
+ "generator": {"weekdays": ["sat"], "midweek": [], "slot": "evening", "breaks": [], "min_rest_days": 2},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/07", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "rus_prm", "winner": true, "class": 2},
+  {"from": "rus_prm", "last_season": true, "positions": "1..", "order": "position", "fill_to": 1, "class": 2},
+  {"from": "rus_cup", "winner": true, "class": 1},
+  {"if_same_club": {"from": "rus_prm", "runner_up": true, "class": 1}},
+  {"from": "rus_prm", "last_season": true, "positions": "1..", "order": "position", "fill_to": 2, "class": 1}
+ ],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+       "match": {"date": "18/07", "year": 0, "weekday": "sat", "slot": "evening"},
+       "home": 40,
+       "venue": {"stadium": "Nizhny Novgorod Stadium", "town": "Nizhny Novgorod", "capacity": 44899, "aliases": ["Nizhny Novgorod"]},
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_u20_league_b",
+ "label": "Campeonato Brasileiro Sub-20 Série B",
+ "needs": ["bra_u20_league"],
+ "about": {
+  "pt": "Dezesseis times sub-20 em dois grupos de oito, em turno único, de abril a maio. Os quatro primeiros de cada grupo vão ao mata-mata em jogo único: quartas e semifinais em junho e a final em julho. O empate vai aos pênaltis. Sobem três à Série A da categoria: os dois finalistas e o melhor dos que perdem a semifinal.",
+  "en": "Sixteen under-20 teams in two groups of eight, each meeting the others once, in April and May. The first four of each group go to the knockout of single matches: quarter-finals and semi-finals in June and the final in July. A draw goes to penalties. Three go up to the Série A of the category: the two finalists and the better of the two losers of the semi-finals.",
+  "model": "groups_and_finals",
+  "regulation": {
+   "pt": "REC Campeonato Brasileiro Masculino Série B Sub-20 2026 (CBF), arts. 2 a 23 e 35",
+   "en": "REC of the 2026 Campeonato Brasileiro Masculino Série B Sub-20 (CBF), arts. 2 to 23 and 35"
+  },
+  "not_as_real": [
+   {
+    "pt": "Precisa de times sub-20 na base, e a do jogo original não tem nenhum: cada um é um clube à parte, com a divisão do Brasileiro Sub-20 em que joga ou, para os outros, \"Brazilian Under 20 Lower Division\". Por isso ela só existe quando se marca \"Sub-20\" ao lado do Brasil, na escolha das ligas.",
+    "en": "It needs under-20 teams in the database, and the original game's has none: each one is a separate club, with the division of the Brazilian Under-20 championship it plays in or, for the others, \"Brazilian Under 20 Lower Division\". That is why it only exists when \"Sub-20\" is ticked next to Brazil, in the league selection."
+   },
+   {
+    "pt": "Dos dois que perdem a semifinal sobe o de melhor campanha; aqui ela conta só os jogos dos grupos, sem os do mata-mata.",
+    "en": "Of the two that lose the semi-final, the one with the better record goes up; here the record counts only the group matches, not the knockout ones."
+   },
+   {"pt": "Os que não sobem ficam: a CBF refaz a lista todo ano.", "en": "Those that do not go up stay: the CBF redraws the list every year."},
+   {
+    "pt": "O tamanho do banco e o número de substituições não foram encontrados: ficam os do profissional.",
+    "en": "The size of the bench and the number of substitutions were not found: those of the senior competition are kept."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Brazilian Under 20 Second Division", "db_aliases": ["Campeonato Brasileiro Sub-20 Série B"], "nation": "bra", "roles": []},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 5, "stages": 5},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_u20_league",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 6,
+  "fixed_numbers": 2,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "squad": {"age_rule": {"age": 20, "by": "year", "over": 0}},
+ "table": {"division": "bra_u20_league_b", "clubs": 8, "clubs_per": "group", "label": 1055, "order": "drawn", "prize_share": null, "tv": 0, "prize_mode": 2},
+ "dates": {"start": "01/04", "end": "27/05"},
+ "generator": {"weekdays": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "01/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "22/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "29/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "27/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "stage:0:4", "stage:0:2", "table:3", "stage:0:1", "table:4", "table:2", "stage:0:3"],
+   "rounds": [
+    {
+     "draw": {"date": "28/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "10/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:1:1", "stage:1:2", "stage:1:3", "stage:1:4"],
+   "seeds": "campaign",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "11/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:2:1", "stage:2:2"],
+   "seeds": "campaign",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "25/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 4,
+   "phase": 3,
+   "label": {"pt": "Terceira vaga do acesso", "en": "Third promotion place"},
+   "carry": "sum",
+   "decides": "promotion",
+   "sides": ["stage:2:3", "stage:2:4"],
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "Ceará Sporting Club U21", "Associação Chapecoense de Futebol U21", "Goiás Esporte Clube U21", "Mirassol Futebol Clube (SP) U21",
+    "Grêmio Novorizontino (SP) U21", "Coritiba Foot Ball Club U21", "Sport Club do Recife U21", "Vila Nova Futebol Clube (GO) U21", "Clube do Remo (PA) U21",
+    "Associação Atlética Ponte Preta U21", "Esporte Clube  XV de Novembro de Piracicaba U21", "Dourados Atlético Clube U21", "Londrina Esporte Clube (PR) U21",
+    "São Bernardo FC U21", "Clube Náutico Capibaribe U21", "Paraná Clube U21"
+   ]
+  }
+ ],
+ "optional": true,
+ "new_competition": {
+  "name": "Brazilian Under 20 Second Division",
+  "short_name": {"pt": "Sub-20 Série B", "en": "Under 20 Second Division"},
+  "abbreviation": "UB2",
+  "reputation": 4
+ }
+}

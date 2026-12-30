@@ -1,0 +1,86 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_asian_cup_qualifying",
+ "label": "AFC Asian Cup qualifying",
+ "engine": "data",
+ "identity": {"db": "Asian Cup Qualifying", "db_aliases": ["AFC Asian Cup Qualifiers", "Asian Cup Qualifiers"], "confederation": "afc"},
+ "new_competition": {"name": "Asian Cup Qualifying", "short_name": "Asian Cup Quals", "gender": "f", "abbreviation": "ACQ", "reputation": 11},
+ "about": {
+  "pt": "As vinte melhores seleções da Ásia que ainda não estão na Copa da Ásia jogam em cinco grupos de quatro, em turno e returno, em 14 meses. As duas primeiras de cada grupo se classificam. A sede e as três primeiras da edição anterior já estão na fase final e não jogam.",
+  "en": "The best twenty national teams of Asia that are not in the Asian Cup yet play in five groups of four, home and away, over 14 months. The first two of each group qualify. The hosts and the first three of the last edition are in the finals already and do not play.",
+  "model": "qualifying_groups",
+  "regulation": {"pt": "Eliminatórias da Copa da Ásia de 2011 (2009 e 2010)", "en": "Qualifiers for the 2011 Asian Cup (2009 and 2010)"},
+  "not_as_real": [
+   {
+    "pt": "Uma fase preliminar entre duas das piores seleções não é jogada.",
+    "en": "A preliminary stage between two of the worst national teams is not played."
+   },
+   {
+    "pt": "A terceira e a quarta rodada foram em novembro de 2009; aqui são em outubro, para não cair no dia da repescagem da Copa do Mundo.",
+    "en": "The third and fourth rounds were in November 2009; here they are in October, so as not to fall on the day of the World Cup play-off."
+   },
+   {
+    "pt": "Quem empata na última rodada com o confronto direto igual não decide nos pênaltis, como manda o regulamento.",
+    "en": "A team level in the last round with an equal head-to-head record is not decided on penalties, as the regulations require."
+   }
+  ]
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"discipline": 0, "importance": 10, "stages": 4},
+ "rules": {"club_type": 4, "match_category": 10, "bench": 7, "subs": 3, "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0}},
+ "table": {"clubs": 20, "prize_fund": 0, "show": {"groups": "one"}},
+ "calendar": {"cycle": {"every": 4, "first": 2009}},
+ "dates": {"setup": "01/11"},
+ "entrants": [
+  {
+   "from": {"confederation": "afc"},
+   "order": "reputation",
+   "exclude": [
+    {"hosts": {"of": "afc_asian_cup", "years": 2}},
+    {"from": "afc_asian_cup", "winner": true},
+    {"from": "afc_asian_cup", "runner_up": true},
+    {"from": "afc_asian_cup", "third": true}
+   ],
+   "count": 20
+  }
+ ],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 5}, {"pots": 5}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 3],
+   "phase": 0,
+   "count": 5,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1056,
+   "labels": {
+    "stage": {"pt": "Fase de grupos", "en": "Group stage"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Grupo A", "en": "Group A"},
+     {"pt": "Grupo B", "en": "Group B"},
+     {"pt": "Grupo C", "en": "Group C"},
+     {"pt": "Grupo D", "en": "Group D"},
+     {"pt": "Grupo E", "en": "Group E"}
+    ]
+   },
+   "legs": 2,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "lots"],
+   "qualify": 2,
+   "bits": 36,
+   "rounds": [
+    {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "08/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "06/01", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  }
+ ]
+}

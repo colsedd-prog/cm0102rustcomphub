@@ -1,0 +1,255 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hon_first",
+ "engine": "data",
+ "identity": {"db": "Honduran First Division", "db_aliases": ["Honduran Liga Nacional"], "nation": "hon"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Doze clubes em dois grupos geográficos de seis; uma tabela geral conta todos os pontos (16 jogos). Os seis primeiros vão à liguilla: 1º e 2º direto às semifinais, 3º ao 6º numa repescagem. Sem tabela acumulada: o último do Apertura e o último do Clausura jogam uma série de permanência e o perdedor cai.",
+  "en": "Twelve clubs in two geographic groups of six; one general table counts all points (16 matches). The top six go to a liguilla: 1st and 2nd straight to the semi-finals, 3rd-6th in a repechaje. No aggregate table: the last club of the Apertura and the last of the Clausura play a permanence series and the loser goes down.",
+  "model": "two_champions",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "Os jogos contra os clubes do outro grupo não são jogados.", "en": "Matches against the clubs of the other group are not played."},
+   {
+    "pt": "Passam tantos de cada grupo: na regra, os melhores da tabela geral.",
+    "en": "That many go through from each group: in the rule, the best of the overall table."
+   },
+   {
+    "pt": "Quem na regra jogaria a permanência num confronto cai direto: os últimos da tabela.",
+    "en": "Whoever in the rule would play a tie for survival goes down directly: the bottom clubs of the table."
+   },
+   {"pt": "O último dia não foi achado: aqui é 31/05.", "en": "The last day was not found: here it is 31 May."},
+   {
+    "pt": "Os grupos saem do mapa, pela latitude dos estádios: os de verdade são os da federação.",
+    "en": "The groups come from the map, by the latitude of the stadiums: the real ones are the federation's."
+   }
+  ]
+ },
+ "new_competition": {"name": "Honduran First Division", "short_name": "Honduran First Division", "abbreviation": "HFD", "reputation": 8},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "hon_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "hon_first", "clubs": 6, "clubs_per": "group", "label": 1000, "order": "latitude", "prize_share": 6000, "prize_mode": 1, "tv": 10000},
+ "dates": {"start": "31/07", "end": "31/05"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "21/12", "to": "10/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 6, "label": 1001, "legs": 2, "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1076,
+   "sides": ["stage:0:3", "table:2", "table:3", "stage:0:2", "table:1", "stage:0:1"],
+   "seeds": [6, 3, 5, 4, 1, 2],
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "15/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "29/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 1028, 7],
+     "match_category": 5,
+     "teams": [4, 2, 2, 4],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "10/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 1028, 7],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "03/11", "end": "20/12"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "21/12", "to": "10/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   }
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 2,
+   "label": 1077,
+   "labels": {"stage": {"pt": "Clausura, grupo 1", "en": "Clausura, group 1"}, "gender": "m"},
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "legs": 2,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "15/01", "end": "18/04"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "21/12", "to": "10/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   },
+   "rounds": [
+    {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 2,
+   "label": 1077,
+   "labels": {"stage": {"pt": "Clausura, grupo 2", "en": "Clausura, group 2"}, "gender": "m"},
+   "sides": ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4", "stage:0:5", "stage:0:6"],
+   "legs": 2,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "15/01", "end": "18/04"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "21/12", "to": "10/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   },
+   "rounds": [
+    {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 3,
+   "label": 1077,
+   "sides": ["stage:3:3", "stage:2:2", "stage:2:3", "stage:3:2", "stage:2:1", "stage:3:1"],
+   "seeds": [6, 3, 5, 4, 1, 2],
+   "first_round": "set_up",
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "19/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "02/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 1028, 7],
+     "match_category": 5,
+     "teams": [4, 2, 2, 4],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "17/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 1028, 7],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "20/04", "end": "30/05"},
+   "generator": {
+    "weekdays": ["sat", "sun"],
+    "midweek": ["wed", "tue"],
+    "breaks": [{"from": "21/12", "to": "10/01"}, {"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+    "min_rest_days": 2
+   }
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 4,
+   "label": 0,
+   "labels": {"stage": {"pt": "Tabela do ano", "en": "Table of the year"}, "gender": "f"},
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6", "stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4", "stage:0:5", "stage:0:6"],
+   "carry": "sum",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+   "lines": [
+    {"places": {"cup": "concacaf_champions_cup"}, "name": {"pt": "Copa dos Campeões", "en": "Champions Cup"}, "mark": "CC", "color": "blue"},
+    {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["hon_first", "hon_second", {"db": "A Lower Division"}], "feeder": {"picks": 6, "b_teams": "never"}}
+}

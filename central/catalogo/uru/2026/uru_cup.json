@@ -1,0 +1,177 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uru_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Uruguayan Cup", "db_aliases": ["Copa AUF Uruguay", "Copa Uruguay"], "nation": "uru", "roles": ["nation.main_cup"]},
+ "new_competition": {"name": "Uruguayan Cup", "short_name": "Copa AUF Uruguay", "abbreviation": "UCU", "reputation": 8},
+ "about": {
+  "pt": "Dois caminhos que só se cruzam nas oitavas. Os 24 profissionais, os 16 da primeira e oito da segunda, jogam seis grupos de quatro em turno único; os dois primeiros e os quatro melhores terceiros passam e se enfrentam até restarem oito. Os 16 amadores, da Divisional C e do interior, se eliminam até restarem oito. Das oitavas em diante o clube da divisão de baixo joga em casa; as semifinais são em campo neutro, e a final, no Estadio Centenario. Todo confronto é um jogo só, e o empate vai aos pênaltis.",
+  "en": "Two paths that only cross in the round of 16. The 24 professional clubs, the 16 of the first level and eight of the second, play six groups of four, meeting once; the first two and the four best third places go on and meet each other until eight are left. The 16 amateur clubs, of the Divisional C and of the interior, knock each other out until eight are left. From the round of 16 on the club of the lower division plays at home; the semi-finals are on neutral grounds, and the final at the Estadio Centenario. Every tie is one match, and a draw goes to penalties.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "Regulamento da Copa AUF Uruguay 2026.", "en": "Regulations of the Copa AUF Uruguay 2026."},
+  "not_as_real": [
+   {
+    "pt": "Os oito da segunda, os quatro da Divisional C e os potes saem pela temporada anterior; no regulamento, pelas tabelas do ano até agosto.",
+    "en": "The eight from the second division, the four from Divisional C and the pots are taken from the previous season; in the regulations, from the year's tables up to August."
+   },
+   {
+    "pt": "Os da Divisional D e do interior são os de maior reputação fora das divisões jogadas.",
+    "en": "Those from Divisional D and the interior are the clubs with the highest reputation outside the divisions that are played."
+   },
+   {
+    "pt": "A final está em 09/12, para não cair na véspera da final da liga; em 2026 foi em 05/12.",
+    "en": "The final is on 9 December, so as not to fall on the eve of the league final; in 2026 it was on 5 December."
+   },
+   {"pt": "Os desempates dos grupos não foram encontrados: são os da liga.", "en": "The group tie-breakers were not found: they are the league's."},
+   {"pt": "Não achei os prêmios: o fundo é pequeno.", "en": "I did not find the prize money: the fund is small."}
+  ]
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 8},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 40},
+ "dates": {"start": "26/08", "end": "09/12"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 4],
+   "count": 6,
+   "size": 4,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "qualify": 2,
+   "best_thirds": 4,
+   "bits": 40,
+   "label_base": 1055,
+   "rounds": [
+    {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "23/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 1,
+   "prize_fund": 30000,
+   "sides": [
+    "table:1", "table:2", "stage:0:1", "stage:0:2", "stage:1:1", "stage:1:2", "stage:2:1", "stage:2:2", "stage:3:1", "stage:3:2", "stage:4:1", "stage:4:2",
+    "best:3:1", "best:3:2", "best:3:3", "best:3:4"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "28/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 1,
+   "prize_fund": 15000,
+   "sides": [
+    "entrant:25", "entrant:26", "entrant:27", "entrant:28", "entrant:29", "entrant:30", "entrant:31", "entrant:32", "entrant:33", "entrant:34", "entrant:35",
+    "entrant:36", "entrant:37", "entrant:38", "entrant:39", "entrant:40"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "28/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 2,
+   "prize_fund": 75000,
+   "tree": true,
+   "sides": [
+    "stage:5:1", "stage:5:2", "stage:5:3", "stage:5:4", "stage:5:5", "stage:5:6", "stage:5:7", "stage:5:8", "stage:6:1", "stage:6:2", "stage:6:3", "stage:6:4",
+    "stage:6:5", "stage:6:6", "stage:6:7", "stage:6:8"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "06/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "10/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 513, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "30/11", "year": 0, "weekday": "mon", "slot": "evening"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/12", "year": 0, "weekday": "tue"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": "national_stadium",
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "uru_premier", "order": "last_season", "count": 4},
+  {"from": "uru_second", "order": "last_season", "count": 2},
+  {"from": "uru_premier", "order": "last_season", "count": 6},
+  {"from": "uru_premier"},
+  {"from": "uru_second", "order": "last_season", "count": 6},
+  {"from": "uru_divisional_c", "order": "last_season", "count": 4},
+  {"from": {"nation": "uru", "outside_divisions": true}, "order": "reputation", "count": 12},
+  {"from": "uru_divisional_c"},
+  {"from": "uru_second"}
+ ],
+ "deal": [{"entries": [1, 24], "shuffle_each": 6}, {"pots": 6}]
+}

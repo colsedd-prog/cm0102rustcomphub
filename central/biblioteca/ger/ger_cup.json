@@ -1,0 +1,572 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ger_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "German Cup",
+  "nation": "ger",
+  "roles": [
+   "nation.main_cup"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {
+   "home": "lower_division_at_home"
+  }
+ },
+ "constructor": {
+  "discipline": 14,
+  "discipline_name": "germany_cup",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 6,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 64,
+  "prize_fund": 1000000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "10/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "26/08",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      1,
+      1027,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      64,
+      32,
+      64,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "27/08",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "11/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      1,
+      1027,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "12/11",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "29/11",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      1,
+      1027,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "30/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "20/12",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      1,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "21/12",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "07/02",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      1,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "08/02",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "26/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": "ger",
+    "divisions": [
+     "ger_regional",
+     {
+      "db": "A Lower Division"
+     }
+    ]
+   },
+   "came_from": "ger_second",
+   "exclude": "b_teams",
+   "count": 4,
+   "class": 2
+  },
+  {
+   "from": {
+    "nation": "ger",
+    "divisions": [
+     "ger_regional",
+     {
+      "db": "A Lower Division"
+     }
+    ]
+   },
+   "exclude": "b_teams",
+   "read": 700,
+   "order": "reputation",
+   "shuffle_best": 24,
+   "fill_to": 28,
+   "class": 2
+  },
+  {
+   "from": "ger_second",
+   "class": 1,
+   "class_if": {
+    "from": "ger_second",
+    "came_from": {
+     "not": [
+      "ger_second",
+      "ger_first",
+      "none"
+     ]
+    },
+    "class": 2
+   }
+  },
+  {
+   "from": "ger_first",
+   "class": 1
+  }
+ ],
+ "exe": {
+  "vtable": "0x96b044",
+  "id": "0x9cf714",
+  "key": "KEY_CLUB_COMP_GERMAN_CUP",
+  "constructor": "0x5d8c20",
+  "routines": {
+   "collect_entrants": "0x5d9370",
+   "start_new_season": "0x5d9780",
+   "constructor": "0x5d8c20",
+   "create_round_table": "0x5d8ee0",
+   "~GerCup": "0x5d8e10",
+   "scalar_deleting_destructor": "0x5d8df0",
+   "club_in_higher_division": "0x5d9930"
+  }
+ },
+ "variants": [
+  {
+   "from": 2001,
+   "until": 2001,
+   "stages": [
+    {
+     "rounds": [
+      {
+       "draw": {
+        "date": "10/07",
+        "year": 0,
+        "weekday": "sat"
+       },
+       "match": {
+        "date": "26/08",
+        "year": 0,
+        "weekday": "sat",
+        "slot": "afternoon"
+       },
+       "home": 0,
+       "name": 10,
+       "bits": [
+        1,
+        1027,
+        0
+       ],
+       "match_category": 4,
+       "teams": [
+        64,
+        32,
+        64,
+        0
+       ],
+       "pairing": [
+        0,
+        1,
+        0
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "27/08",
+        "year": 0,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "11/10",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 20,
+       "bits": [
+        1,
+        1027,
+        0
+       ],
+       "match_category": 4,
+       "teams": [
+        32,
+        16,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        1,
+        0
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "12/11",
+        "year": 0,
+        "weekday": "sun"
+       },
+       "match": {
+        "date": "29/11",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 30,
+       "bits": [
+        1,
+        1027,
+        0
+       ],
+       "match_category": 4,
+       "teams": [
+        16,
+        8,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        1,
+        0
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "30/11",
+        "year": 0,
+        "weekday": "thu"
+       },
+       "match": {
+        "date": "20/12",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 120,
+       "bits": [
+        1,
+        3,
+        0
+       ],
+       "match_category": 4,
+       "teams": [
+        8,
+        4,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        1,
+        0
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "21/12",
+        "year": 0,
+        "weekday": "thu"
+       },
+       "match": {
+        "date": "07/02",
+        "year": 1,
+        "weekday": "wed",
+        "slot": "evening"
+       },
+       "home": 0,
+       "name": 130,
+       "bits": [
+        1,
+        3,
+        0
+       ],
+       "match_category": 6,
+       "teams": [
+        4,
+        2,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        1,
+        0
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "draw": {
+        "date": "08/02",
+        "year": 1,
+        "weekday": "thu"
+       },
+       "match": {
+        "date": "11/05",
+        "year": 1,
+        "weekday": "sat",
+        "slot": "afternoon"
+       },
+       "home": 4,
+       "name": 150,
+       "bits": [
+        0,
+        3,
+        0
+       ],
+       "match_category": 6,
+       "teams": [
+        2,
+        1,
+        0,
+        0
+       ],
+       "pairing": [
+        0,
+        1,
+        0
+       ],
+       "prizes": [
+        0,
+        -1,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "presets": [],
+ "status": [
+  "presets: option pack German Subs Increase (the German Cup: 9 named, 5 used)"
+ ]
+}

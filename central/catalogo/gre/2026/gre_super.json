@@ -1,0 +1,86 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "gre_super",
+ "label": "Super Cup",
+ "about": {
+  "pt": "Um jogo só, em agosto, que abre a temporada: o campeão da Super League contra o vencedor da Copa da Grécia, num campo que a federação escolhe. Se o mesmo clube ganhou as duas, joga o vice da Copa. Não há prorrogação: o empate vai direto para os pênaltis.",
+  "en": "A single match, in August, that opens the season: the champion of the Super League against the winner of the Greek Cup, at a ground the federation chooses. If the same club won both, the runner-up of the Cup plays. There is no extra time: a draw goes straight to penalties.",
+  "model": "super_cup",
+  "regulation": "Superbet Super Cup 2026",
+  "not_as_real": [
+   {
+    "pt": "Quem joga quando um clube ganha a liga e a Copa não foi confirmado: aqui é o vice da Copa.",
+    "en": "Who plays when a club wins both the league and the Cup was not confirmed: here it is the Cup runner-up."
+   },
+   {
+    "pt": "Só o campo de 2026 é conhecido, o Pankritio, em Heraclião; nas outras edições ele é neutro.",
+    "en": "Only the 2026 ground is known, the Pankritio, in Heraklion; in the other editions it is neutral."
+   },
+   {
+    "pt": "O banco de nove e as cinco trocas não foram conferidos no regulamento desta competição.",
+    "en": "The bench of nine and the five substitutions were not checked against this competition's regulations."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "greek super cup", "db_aliases": ["Greek Football Super Cup"], "nation": "gre", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"discipline": 32, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 0},
+ "dates": {"start": "12/08", "end": "12/08"},
+ "generator": {"weekdays": ["wed"], "midweek": [], "slot": "evening", "breaks": [], "min_rest_days": 2},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "03/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "gre_prm", "winner": true, "class": 2},
+  {"from": "gre_prm", "last_season": true, "order": "position", "fill_to": 1, "class": 2},
+  {"from": "gre_cup", "winner": true, "class": 1},
+  {"if_same_club": {"from": "gre_cup", "runner_up": true, "class": 1}},
+  {"from": "gre_prm", "last_season": true, "order": "position", "fill_to": 2, "class": 1}
+ ],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "03/08", "year": 0, "weekday": "mon"},
+       "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 40,
+       "venue": {"stadium": "Pankritio Stadium", "town": "Iraklion", "capacity": 26240, "aliases": ["Pankritio", "Pagkritio Stadio"]},
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_europe",
+ "source": "3.9.68",
+ "identity": {
+  "db": "World Cup European Qualifying Section",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": [
+   "world_cup_family"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "format": "format_by_exempt",
+   "runners_up": "vs_top_four"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 258,
+  "discipline": 0,
+  "importance": 15,
+  "stages": 0,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "points_win": 3,
+  "subs": 3,
+  "legs": 2,
+  "points_draw": 1,
+  "match_category": 10,
+  "promotion": {
+   "direct": 1,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "bench": 7,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "head_to_head",
+   "away_goals"
+  ],
+  "club_type": 4,
+  "bits": 36
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 4
+  },
+  "setup": "create_world_cup_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "count": "9, 8 or 7 by the exempt nations",
+   "size": "5 or 6",
+   "first_in_table": true,
+   "qualify": 1,
+   "rounds": [
+    {
+     "tv": [],
+     "date": "02/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "06/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "11/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "24/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "28/03",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "06/06",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "02/09",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "06/09",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 0
+    },
+    {
+     "tv": [],
+     "date": "07/10",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "type": "playoff",
+   "name": "playoff",
+   "teams": "8 (at most 1 exempt) or 6",
+   "rounds": [
+    {
+     "draw": {
+      "date": "11/10",
+      "year": 1,
+      "weekday": "wed"
+     },
+     "match": {
+      "date": "11/11",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 160,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": null,
+     "pairing": [
+      0,
+      2,
+      4
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continent": "Europe",
+   "pool": 50,
+   "minus": [
+    "World Cup hosts",
+    "last World Cup winner"
+   ],
+   "source": "motor/comp/worldcup/wc_europe_league.rs 0x918200"
+  }
+ ],
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 4,
+    "first": 2000
+   }
+  },
+  "dates": {
+   "setup": "25/03"
+  },
+  "rules": {
+   "promotion": {
+    "playoff_up": 1
+   }
+  },
+  "entrants": [
+   {
+    "from": {
+     "confederation": "uefa"
+    },
+    "order": "reputation",
+    "exclude": [
+     {
+      "hosts": {
+       "of": "fifa_world_cup",
+       "years": 2
+      }
+     },
+     {
+      "from": "fifa_world_cup",
+      "winner": true
+     }
+    ]
+   }
+  ],
+  "deal": [
+   {
+    "shuffle_each": 10
+   },
+   {
+    "pots": 10
+   }
+  ],
+  "stages": [
+   {
+    "type": "groups",
+    "name": "groups",
+    "stage": [
+     -1,
+     8
+    ],
+    "count": 10,
+    "size": [
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "legs": 2,
+    "best_against": 4,
+    "label_base": 1001,
+    "qualify": 1,
+    "rounds": [
+     {
+      "tv": [],
+      "date": "02/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "06/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/10",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "11/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "24/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "28/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "06/06",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "02/09",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "06/09",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 0
+     },
+     {
+      "tv": [],
+      "date": "07/10",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "type": "knockout",
+    "name": "playoff",
+    "stage": 9,
+    "decides": "promotion",
+    "sides": [
+     "best:2:2",
+     "best:2:3",
+     "best:2:4",
+     "best:2:5",
+     "best:2:6",
+     "best:2:7",
+     "best:2:8",
+     "best:2:9"
+    ],
+    "rounds": [
+     {
+      "draw": {
+       "date": "11/10",
+       "year": 1,
+       "weekday": "wed"
+      },
+      "match": {
+       "date": "11/11",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon"
+      },
+      "home": 0,
+      "name": 160,
+      "bits": [
+       0,
+       0,
+       3
+      ],
+      "match_category": 10,
+      "teams": [
+       8,
+       4,
+       8,
+       0
+      ],
+      "pairing": [
+       0,
+       2,
+       4
+      ],
+      "prizes": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "first_round": "draw",
+    "variants": [
+     {
+      "when": "one_exempt",
+      "sides": [
+       "best:2:2",
+       "best:2:3",
+       "best:2:4",
+       "best:2:5",
+       "best:2:6",
+       "best:2:7"
+      ],
+      "rounds": [
+       {
+        "draw": {
+         "date": "11/10",
+         "year": 1,
+         "weekday": "wed"
+        },
+        "match": {
+         "date": "11/11",
+         "year": 1,
+         "weekday": "sat",
+         "slot": "afternoon"
+        },
+        "home": 0,
+        "name": 160,
+        "bits": [
+         0,
+         0,
+         3
+        ],
+        "match_category": 10,
+        "teams": [
+         6,
+         3,
+         6,
+         0
+        ],
+        "pairing": [
+         0,
+         2,
+         4
+        ],
+        "prizes": [
+         0,
+         0,
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "when": "two_or_more_exempt",
+      "sides": [
+       "best:2:2",
+       "best:2:3",
+       "best:2:4",
+       "best:2:5"
+      ],
+      "rounds": [
+       {
+        "draw": {
+         "date": "11/10",
+         "year": 1,
+         "weekday": "wed"
+        },
+        "match": {
+         "date": "11/11",
+         "year": 1,
+         "weekday": "sat",
+         "slot": "afternoon"
+        },
+        "home": 0,
+        "name": 160,
+        "bits": [
+         0,
+         0,
+         3
+        ],
+        "match_category": 10,
+        "teams": [
+         4,
+         2,
+         4,
+         0
+        ],
+        "pairing": [
+         0,
+         2,
+         4
+        ],
+        "prizes": [
+         0,
+         0,
+         0
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf780",
+  "key": "KEY_CLUB_COMP_WORLD_CUP_EUROPEAN_QUALIFYING_SECTION",
+  "class": "WcEuropeLeague",
+  "constructor": "0x918200",
+  "source_file": "motor/comp/worldcup/wc_europe_league.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "set_up_rules": "0x9191e0",
+   "start_new_season": "0x919430",
+   "build_entry_pool": "0x919e30",
+   "update_for_date": "0x91a500",
+   "WcEuropeLeague": "0x918200",
+   "get_asia_play_off_team": "0x91def0",
+   "advance_stage": "0x919620",
+   "create_runners_up_stage": "0x91a140",
+   "init_own_group_table": "0x9190d0",
+   "update_positions_and_status": "0x91a7b0",
+   "mark_play_off_qualifiers": "0x91a7e0",
+   "set_club_progress": "0x91b510",
+   "get_qualification_status": "0x91b6e0",
+   "get_qualification_status_change": "0x91b710",
+   "get_group_size": "0x918dd0",
+   "update_staff_records_for_status": "0x918980",
+   "build_fate_news_text": "0x918b00",
+   "draw_groups": "0x918ec0",
+   "create_group_stage": "0x9196d0",
+   "create_play_off_stage": "0x919910",
+   "fill_runners_up_table": "0x91a240",
+   "set_predicted_positions": "0x91b1b0",
+   "~WcEuropeLeague": "0x9184c0",
+   "scalar_deleting_destructor": "0x9184a0",
+   "write_progress_text": "0x9192c0",
+   "load_extra_data": "0x91a9f0",
+   "save_extra_data": "0x91ae80",
+   "create_schedule": "0x9185c0",
+   "add_fixed_result": "0x91db60",
+   "load_2002_campaign": "0x91b760"
+  },
+  "sources": [
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/intercomp/euro_champ_qual.rs",
+   "motor/comp/worldcup/wc_europe_league.rs",
+   "motor/comp/worldcup/wc_europe_league.rs",
+   "motor/comp/worldcup/wc_europe_league.rs",
+   "motor/comp/worldcup/wc_europe_league.rs",
+   "motor/comp/worldcup/wc_europe_league.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "wc_europe_league_dates",
+   "label": "pack_2025 / pack_2026",
+   "rule": "dates",
+   "patch": null
+  },
+  {
+   "name": "wc_europe_league_historic_2002",
+   "label": "start_year",
+   "rule": "historic_2002",
+   "patch": null
+  }
+ ],
+ "status": [
+  "stages: the group sizes by exempt count as data",
+  "variants: the 2002 campaign (WC_EUROPE_2002_GROUPS / _RESULTS)",
+  "presets: the patch values of wc_europe_league_dates, wc_europe_league_historic_2002"
+ ]
+}

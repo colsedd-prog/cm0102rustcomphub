@@ -1,0 +1,58 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ger_super",
+ "label": "Beckenbauer Supercup",
+ "engine": "data",
+ "about": {
+  "pt": "Um jogo só, no sábado antes da Bundesliga: o campeão alemão contra o vencedor da copa. Quando o mesmo clube ganhou os dois, o adversário é o vice da liga. O campeão joga fora de casa. O empate depois de 90 minutos vai direto para os pênaltis.",
+  "en": "One match, on the Saturday before the Bundesliga starts: the champion of Germany against the winner of the cup. When one club won both, the other side is the runner-up of the league. The champion plays away. A draw after 90 minutes goes straight to penalties.",
+  "model": "super_cup",
+  "regulation": "DFL, 2026",
+  "not_as_real": [
+   {
+    "pt": "A regra do mando não foi achada: em 2026 o vice da liga recebeu o campeão, e aqui é sempre o adversário do campeão que joga em casa.",
+    "en": "The home advantage rule was not found: in 2026 the league runner-up hosted the champion, and here it is always the champion's opponent that plays at home."
+   },
+   {"pt": "O prêmio não foi achado: aqui não há nenhum.", "en": "The prize money was not found: here there is none."}
+  ]
+ },
+ "identity": {
+  "db": "German Franz Beckenbauer Supercup",
+  "db_aliases": ["German DFL-Supercup", "German Super Cup"],
+  "nation": "ger",
+  "roles": ["nation.super_cup"]
+ },
+ "new_competition": {"name": "German Franz Beckenbauer Supercup", "short_name": "Beckenbauer Supercup", "abbreviation": "SC", "reputation": 6},
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"discipline": "cup", "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "10/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/08", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ger_first", "winner": true, "class": 0},
+  {"from": "ger_cup", "winner": true, "class": 1},
+  {"if_same_club": {"from": "ger_first", "runner_up": true, "class": 1}}
+ ],
+ "variants": []
+}

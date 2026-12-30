@@ -1,0 +1,56 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "est",
+ "playable": true,
+ "like": "fin",
+ "identity": {"db": "Estonia", "continent": "europe"},
+ "about": {
+  "pt": "Temporada de março a novembro. Três divisões, de 10, 10 e 10 clubes. Também estão aqui: Copa da Estônia e Supercopa da Estônia.",
+  "en": "The season goes from March to November. Three divisions, of 10, 10 and 10 clubs. Also here: Estonian Cup and Estonian Supercup.",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "As janelas de transferências são as usuais da confederação: as do país não foram procuradas.",
+    "en": "The transfer windows are the usual ones of the confederation: those of the country were not looked up."
+   },
+   {
+    "pt": "Cartões e empréstimos são como na Finlândia do jogo original, o país mais parecido na temporada.",
+    "en": "Cards and loans are as in Finland in the original game, the most similar country in the season."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições em tudo: não foram conferidos.",
+    "en": "A bench of nine and five substitutions everywhere: they were not checked."
+   },
+   {"pt": "O limite de estrangeiros não foi achado: aqui não há nenhum.", "en": "The limit on foreign players was not found: here there is none."}
+  ]
+ },
+ "roles": {"top_league": "est_first", "main_cup": "est_cup", "league_cup": null, "super_cup": "est_super"},
+ "competitions": [{"id": "est_first"}, {"id": "est_second"}, {"id": "est_third"}, {"id": "est_cup"}, {"id": "est_super"}],
+ "season": {"start": "20/02", "start_weekday": null, "end": "21/11", "end_weekday": null, "end_day": "10/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "01/02", "open_moves_to": null, "close": "31/03", "close_moves_to": null},
+   {"open": "08/07", "open_moves_to": null, "close": "31/08", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null
+ },
+ "b_teams": {"in_cups": true}
+}

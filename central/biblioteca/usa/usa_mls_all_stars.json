@@ -1,0 +1,111 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "usa_mls_all_stars",
+ "source": "3.9.68",
+ "identity": {
+  "db": "American MLS All-Stars",
+  "nation": "usa",
+  "roles": []
+ },
+ "class": {
+  "type": "all_star",
+  "modes": {
+   "squads": "mls_all_stars"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 255,
+  "discipline_name": "none",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Start(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "15/06",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "02/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      32,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "source": "usa_mls_all_stars_create_round_table (0x90a400)"
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "club_key": "G_KEY_CLUB_MLS_ALL_STARS_EAST"
+  },
+  {
+   "club_key": "G_KEY_CLUB_MLS_ALL_STARS_WEST"
+  }
+ ],
+ "exe": {
+  "vtable": "0x9708f8",
+  "id": "0x9cf690",
+  "key": "KEY_CLUB_COMP_AMERICAN_MLS_ALL_STARS",
+  "constructor": "0x90a150",
+  "routines": {
+   "start_new_season": "0x90a760",
+   "set_up_teams": "0x90a540",
+   "update_for_date": "0x90a900",
+   "create_round_table": "0x90a400",
+   "constructor": "0x90a150",
+   "select_squads": "0x90a980",
+   "~UsaMlsAllStars": "0x90a330",
+   "scalar_deleting_destructor": "0x90a310"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "note": "odd year East at home, even year West; the stadium of an MLS club drawn from the home conference; squads of 20 by position from the first 4 of each conference"
+ },
+ "status": "complete"
+}

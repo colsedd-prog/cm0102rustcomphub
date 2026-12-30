@@ -1,0 +1,285 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "afc_champions_cup",
+ "about": {
+  "pt": "São 32 clubes em oito grupos de quatro, quatro grupos do Oeste e quatro do Leste, em turno e returno, de fevereiro a abril. Sete clubes disputam antes duas vagas numa repescagem de jogo único, uma para cada região, e quem perde vai para a Copa da AFC. Os dois primeiros de cada grupo fazem as oitavas, em jogo único na casa do primeiro e dentro da região. Depois de quatro meses de pausa, as quartas e a semifinal são em ida e volta, com o gol fora de casa, e Oeste e Leste já podem se cruzar. A final é um jogo só, no Estádio Nacional de Tóquio. O campeão vai ao Mundial de Clubes.",
+  "en": "There are 32 clubs in eight groups of four, four groups of the West and four of the East, home and away, from February to April. Seven clubs play before it for two places in a play-off of single matches, one for each region, and the losers go to the AFC Cup. The first two of each group play the round of 16, a single match on the ground of the group winner and inside the region. After a break of four months the quarter-finals and the semi-finals have two legs, with away goals, and West and East may meet. The final is one match, at the National Stadium of Tokyo. The winner goes to the Club World Cup.",
+  "model": "continental_groups",
+  "regulation": "2010",
+  "not_as_real": [
+   {
+    "pt": "As vagas de cada país são as de 2010 e não mudam de um ano para o outro; o campeão da edição anterior não tem vaga própria.",
+    "en": "Each country's places are those of 2010 and do not change from one year to the next; the champion of the previous edition has no place of its own."
+   },
+   {
+    "pt": "Os potes juntam os clubes de um mesmo país: foi assim que os grupos de 2010 ficaram, mas os potes do sorteio não foram encontrados.",
+    "en": "The pots put clubs from the same country together: that is how the 2010 groups turned out, but the draw pots were not found."
+   },
+   {
+    "pt": "A repescagem repete os confrontos de 2010: Cingapura x Indonésia, Vietnã x Tailândia e Síria x Emirados; o vencedor deste recebe a Índia.",
+    "en": "The play-off repeats the 2010 ties: Singapore v Indonesia, Vietnam v Thailand and Syria v Emirates; the winner of the latter gets India."
+   },
+   {
+    "pt": "Cada rodada dos grupos foi em dois dias; aqui o Leste joga na terça, e o Oeste, na quarta.",
+    "en": "Each group round was played over two days; here the East plays on Tuesday and the West on Wednesday."
+   },
+   {
+    "pt": "A final é sempre em Tóquio, como em 2009 e 2010; desde 2011 era na casa de um dos finalistas.",
+    "en": "The final is always in Tokyo, as in 2009 and 2010; from 2011 it was at the home ground of one of the finalists."
+   },
+   {
+    "pt": "Os prêmios de 2010 não foram encontrados: são os de 2024/25, na proporção do fundo do jogo original.",
+    "en": "The 2010 prize money was not found: it is that of 2024/25, in proportion to the fund of the original game."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Asian Champions Cup",
+  "db_aliases": ["Asian Club Championship", "AFC Champions League"],
+  "nation": null,
+  "confederation": "afc",
+  "tier": 1,
+  "roles": ["continent.main_cup"]
+ },
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "game", "discipline": 41, "importance": 15, "stages": 11},
+ "rules": {"club_type": 2, "bench": 7, "subs": 3},
+ "table": {"clubs": 37, "prize_fund": 0},
+ "mark": true,
+ "hosts": {"editions": [{"year": null, "bids": [["Japan"]], "status": "fixed", "decision": null}]},
+ "dates": {"setup": "10/01", "start": "30/01", "end": "13/11"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "12/01", "year": 0, "weekday": "tue"},
+     "match": {"date": "30/01", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 230,
+     "bits": [8, 515, 0],
+     "match_category": 8,
+     "teams": [6, 3, 6, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "tree": true,
+   "sides": ["table:1", "table:2", "table:3", "entrant:37"],
+   "rounds": [
+    {
+     "draw": {"date": "01/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/02", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [1, 4],
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "sides": {
+    "drawn": [
+     ["entrant:1", "entrant:2", "entrant:3", "entrant:4"],
+     ["entrant:5", "entrant:6", "entrant:7", "entrant:8"],
+     ["entrant:9", "entrant:10", "entrant:11", "stage:0:2"],
+     ["entrant:12", "entrant:13", "entrant:14", "entrant:15"]
+    ],
+    "apart": ["nation"]
+   },
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 2,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 2,
+   "label_base": 1054,
+   "prize_on_entry": 65000,
+   "rounds": [
+    {"date": "24/02", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "10/03", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "31/03", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "14/04", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []},
+    {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [5, 8],
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "sides": {
+    "drawn": [
+     ["entrant:16", "entrant:17", "entrant:18", "entrant:19"],
+     ["entrant:20", "entrant:21", "entrant:22", "entrant:23"],
+     ["entrant:24", "entrant:25", "entrant:26", "entrant:27"],
+     ["entrant:28", "entrant:29", "entrant:30", "stage:0:1"]
+    ],
+    "apart": ["nation"]
+   },
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 2,
+   "match_category": 8,
+   "bits": 40,
+   "phase": 2,
+   "label_base": 1054,
+   "prize_on_entry": 65000,
+   "rounds": [
+    {"date": "23/02", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "09/03", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "23/03", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "30/03", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "13/04", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "27/04", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 3,
+   "tree": true,
+   "sides": [
+    "stage:1:1", "stage:3:2", "stage:3:1", "stage:1:2", "stage:2:1", "stage:4:2", "stage:4:1", "stage:2:2", "stage:5:1", "stage:7:2", "stage:7:1", "stage:5:2",
+    "stage:6:1", "stage:8:2", "stage:8:1", "stage:6:2"
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "30/04", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [15000, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 4,
+   "pots": [["stage:9:1", "stage:9:2", "stage:9:3", "stage:9:4", "stage:9:5", "stage:9:6", "stage:9:7", "stage:9:8"]],
+   "apart": ["nation"],
+   "rounds": [
+    {
+     "draw": {"date": "24/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 3],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [35000, 0, 0]
+    },
+    {
+     "draw": {"date": "24/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "06/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 3],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [50000, 0, 0]
+    },
+    {
+     "draw": {"date": "22/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "13/11", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 825000, 330000],
+     "venue": {"stadium": "National Stadium", "aliases": ["Japan National Stadium", "National Olympic Stadium"], "town": "Tokyo"}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"db": "Saudi Pro League"}, "last_season": true, "order": "position", "max_per_nation": 4, "round": 3},
+  {"from": {"nation": "Saudi Arabia"}, "order": "reputation", "max_per_nation": 4, "round": 3},
+  {"from": {"nation": "Iran"}, "order": "reputation", "count": 4, "round": 3},
+  {"from": {"nation": "United Arab Emirates"}, "order": "reputation", "count": 3, "round": 3},
+  {"from": {"nation": "Qatar"}, "order": "reputation", "count": 2, "round": 3},
+  {"from": {"nation": "Uzbekistan"}, "order": "reputation", "count": 2, "round": 3},
+  {
+   "from": {
+    "nation": [
+     "Saudi Arabia", "Iran", "United Arab Emirates", "Qatar", "Uzbekistan", "Iraq", "Syria", "Kuwait", "Jordan", "Bahrain", "Oman", "Lebanon", "Yemen", "India",
+     "Palestine"
+    ]
+   },
+   "order": "reputation",
+   "fill_to": 15,
+   "round": 3
+  },
+  {"from": "jap_j1", "last_season": true, "order": "position", "max_per_nation": 4, "round": 3},
+  {"from": {"nation": "Japan"}, "order": "reputation", "max_per_nation": 4, "round": 3},
+  {"from": "kor_league", "last_season": true, "order": "position", "max_per_nation": 4, "round": 3},
+  {"from": {"nation": "South Korea"}, "order": "reputation", "max_per_nation": 4, "round": 3},
+  {"from": {"nation": ["China PR", "China"]}, "order": "reputation", "count": 4, "round": 3},
+  {"from": "aus_nsl", "last_season": true, "order": "position", "max_per_nation": 2, "round": 3},
+  {"from": {"nation": "Australia"}, "order": "reputation", "max_per_nation": 2, "round": 3},
+  {"from": {"nation": "Indonesia"}, "order": "reputation", "count": 1, "round": 3},
+  {
+   "from": {
+    "nation": [
+     "Japan", "South Korea", "China PR", "China", "Australia", "Thailand", "Vietnam", "Indonesia", "Singapore", "Malaysia", "Hong Kong", "Maldives",
+     "The Philippines", "Macau"
+    ]
+   },
+   "order": "reputation",
+   "fill_to": 30,
+   "round": 3
+  },
+  {"from": {"nation": "Singapore"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "Indonesia"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"nation": "Vietnam"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "Thailand"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"nation": "Syria"}, "order": "reputation", "count": 1, "class": 1},
+  {"from": {"nation": "United Arab Emirates"}, "order": "reputation", "count": 1, "class": 0},
+  {"from": {"nation": "India"}, "order": "reputation", "count": 1, "round": 2},
+  {
+   "from": {
+    "nation": [
+     "Saudi Arabia", "Iran", "United Arab Emirates", "Qatar", "Uzbekistan", "Iraq", "Syria", "Kuwait", "Jordan", "Bahrain", "Oman", "Lebanon", "Yemen", "India",
+     "Palestine", "Japan", "South Korea", "China PR", "China", "Australia", "Thailand", "Vietnam", "Indonesia", "Singapore", "Malaysia", "Hong Kong",
+     "Maldives", "The Philippines", "Macau"
+    ]
+   },
+   "order": "reputation",
+   "fill_to": 37
+  }
+ ],
+ "variants": [],
+ "presets": [],
+ "new_competition": {"name": "AFC Champions League", "short_name": "AFC Champions League", "gender": "f", "abbreviation": "ACL", "reputation": 11}
+}

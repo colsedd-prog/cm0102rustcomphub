@@ -1,0 +1,242 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "usa",
+ "source": "3.9.68",
+ "identity": {
+  "db": "United States",
+  "key": "KEY_NATION_UNITED_STATES",
+  "key_text": "UNITED_STATES",
+  "continent": "north_america"
+ },
+ "roles": {
+  "top_league": "usa_mls",
+  "main_cup": null,
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "usa_mls"
+  },
+  {
+   "id": "usa_open_cup"
+  },
+  {
+   "id": "usa_mls_all_stars"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 3
+ },
+ "season": {
+  "start": "22/03",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end": "06/01",
+  "end_weekday": "wed",
+  "end_year": {
+   "base": "start_date",
+   "offset": 1
+  },
+  "end_day": "20/02",
+  "season_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "22/03",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "06/01",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "20/02"
+  }
+ },
+ "transfers": {
+  "rules_id": 25,
+  "windows": [
+   {
+    "open": "07/01",
+    "open_moves_to": "thu",
+    "close": "15/08",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "window_only",
+   "refusal": 9
+  },
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 4,
+  "non_eu_squad": null,
+  "foreigners_named": {
+   "usa_mls_all_stars": null,
+   "default": 4
+  },
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": null,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 5,
+  "subs_used": 3,
+  "subs_source": "usa_mls"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "usa",
+   "rule_set": 30,
+   "scale": 10,
+   "slot": "league",
+   "rules": {
+    "league": 30,
+    "cup": 255,
+    "continental": 255
+   },
+   "mode": "points",
+   "params": {
+    "booking_points": {
+     "by_offence": [
+      {
+       "from": 0,
+       "value": 1
+      },
+      {
+       "from": 4,
+       "value": 2
+      },
+      {
+       "from": 7,
+       "value": 4
+      }
+     ]
+    },
+    "when": "highest_held",
+    "bans": [
+     {
+      "at": 21,
+      "matches": 1
+     },
+     {
+      "at": 32,
+      "matches": 1,
+      "take_off": 11,
+      "amount": 11
+     }
+    ],
+    "then": null,
+    "amount": "at_ban",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": null
+    },
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": {
+     "up_to": 20
+    }
+   },
+   "exe": {
+    "vtable": "0x96ef14",
+    "constructor": "0x7e40f0",
+    "source": "ruling_body/rb_usa.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "all_stars_break": "usa_mls_all_stars"
+ },
+ "key_row": 33,
+ "exe": {
+  "key": "0x9cf4f8",
+  "create": "0x8380c0",
+  "create_fn": "create_united_states_comps",
+  "create_spec": "UNITED_STATES_COMPS",
+  "setup_row": "0x380b",
+  "transfer_rules": "0x90b940",
+  "transfer_rules_slot": 25
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "18/02",
+       "open_moves_to": null,
+       "close": "11/05",
+       "close_moves_to": null
+      },
+      {
+       "open": "04/07",
+       "open_moves_to": null,
+       "close": "03/08",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  },
+  {
+   "name": "foreign_mls",
+   "label": "No MLS foreign limits",
+   "patch": {
+    "squad": {
+     "foreigners_squad": 50,
+     "foreigners_named": null
+    }
+   }
+  }
+ ],
+ "status": "complete"
+}

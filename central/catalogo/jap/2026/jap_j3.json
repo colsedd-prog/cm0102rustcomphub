@@ -1,0 +1,129 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_j3",
+ "about": {
+  "pt": "Vinte clubes em turno e returno, 38 rodadas, de agosto a maio. Os dois primeiros sobem para a J2, e do terceiro ao sexto disputam a última vaga em jogo único, com o empate a favor do mais bem colocado. O último dá o lugar ao campeão da JFL, e o penúltimo joga a permanência em ida e volta contra o vice dela.",
+  "en": "Twenty clubs meet home and away, 38 rounds from August to May. The first two go up to the J2, and the third to the sixth play for the last place in single matches, with the draw in favour of the better placed. The last club gives its place to the champion of the JFL, and the last but one plays to stay up over two legs against the runner-up of that league.",
+  "model": "round_robin_playoffs",
+  "regulation": "2026/27",
+  "prize_real": {"pt": "campeão 5 milhões de ienes, vice 2,5 milhões (2026/27)", "en": "champion 5 million yen, runner-up 2.5 million (2026/27)"},
+  "not_as_real": [
+   {
+    "pt": "A queda depende da licença: sem um clube da JFL aceito pela J.League ninguém cai. Aqui o último sempre cai.",
+    "en": "Relegation depends on the licence: without a JFL club accepted by the J.League nobody goes down. Here the bottom club always goes down."
+   },
+   {
+    "pt": "A liga nova que a federação anunciou para 2028/29 entre a J3 e o futebol amador não está aqui: as regras dela não foram encontradas.",
+    "en": "The new league that the federation announced for 2028/29 between J3 and amateur football is not here: its rules were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "J3 League", "db_aliases": ["Japanese J3 League", "Japanese J-League 3"], "nation": "jap", "tier": 3, "roles": []},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "game", "discipline": "league", "importance": 20, "stages": 1, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 4, "playoff_down": 1, "relegated": 1},
+  "league_above": "jap_j2",
+  "league_below": "jap_jfl",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "jap_j3", "clubs": 20, "prize_share": null, "tv": 0},
+ "dates": {"start": "08/08", "end": "23/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "14/12", "to": "12/02"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:3", "table:6", "table:4", "table:5"],
+   "seeds": [3, 6, 4, 5],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "24/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 180,
+     "bits": [0, 2048, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "31/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/06", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 170,
+     "bits": [16, 2560, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "J3 League", "short_name": "J3 League", "abbreviation": "J3", "reputation": 4}
+}

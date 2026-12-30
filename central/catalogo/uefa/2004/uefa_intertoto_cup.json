@@ -1,0 +1,113 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_intertoto_cup",
+ "label": "Copa Intertoto da UEFA",
+ "source": "2008",
+ "about": {
+  "pt": "A copa do verão europeu para quem ficou perto de uma vaga: um clube por país, o mais bem colocado entre os que não estão nas outras duas copas. São cinquenta clubes em três fases de ida e volta, cada uma sorteada por região, do sul ao norte. Os países mais fracos entram na primeira, os do 9º ao 22º lugar na segunda, e os oito primeiros na terceira. Não há final: os onze vencedores da terceira fase seguem para a segunda fase prévia da Copa da UEFA.",
+  "en": "The cup of the European summer for the clubs that came close to a place: one for each country, the best placed of the ones that are not in the other two cups. There are fifty clubs in three rounds of two legs, each drawn by region, from the south to the north. The weakest countries enter in the first, the ones from the 9th to the 22nd place in the second, and the first eight in the third. There is no final: the eleven winners of the third round go on to the second qualifying round of the UEFA Cup.",
+  "model": "continental_knockout",
+  "regulation": {"pt": "UEFA, regulamento da Copa Intertoto de 2006 a 2008", "en": "UEFA, regulations of the Intertoto Cup from 2006 to 2008"},
+  "not_as_real": [
+   {
+    "pt": "As três regiões do sorteio cortam o mapa do sul ao norte; na realidade são o sul e o Mediterrâneo, o centro e o leste, e o norte, e o Cáucaso fica com o leste.",
+    "en": "The three regions of the draw cut the map from south to north; in reality they are the south and the Mediterranean, the centre and the east, and the north, and the Caucasus goes with the east."
+   },
+   {
+    "pt": "Entra o mais bem colocado de cada país; na realidade só os que pediam para jogar.",
+    "en": "The best-placed club of each country enters; in reality only those that asked to play."
+   },
+   {
+    "pt": "O clube que chega mais longe na Copa da UEFA não é declarado campeão.",
+    "en": "The club that goes furthest in the UEFA Cup is not declared champion."
+   },
+   {
+    "pt": "A primeira fase começa uma semana depois da de verdade, e a volta dela é no meio da semana.",
+    "en": "The first stage starts a week after the real one, and its second leg is midweek."
+   },
+   {
+    "pt": "Numa base com menos países, os segundos de fora de alguns deles completam a primeira fase.",
+    "en": "In a database with fewer countries, the second-placed clubs from some of the other countries complete the first stage."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Inter-toto Cup",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": ["intertoto", "european_registration"],
+  "db_aliases": ["UEFA Intertoto Cup", "Inter-Toto Cup"]
+ },
+ "new_competition": {"name": "UEFA Intertoto Cup", "short_name": "Intertoto Cup", "gender": "f"},
+ "class": {"type": "cup", "modes": {"entrants": null, "draw": null}},
+ "constructor": {"discipline": 1, "importance": 10, "stages": 0},
+ "rules": {"club_type": 2, "bench": 7, "subs": 3},
+ "mark": true,
+ "coefficient": true,
+ "table": {"clubs": 50, "prize_fund": 0},
+ "entrants_rules": null,
+ "dates": {"start": "27/06", "end": "25/07"},
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "main",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 10,
+     "draw": {"date": "24/06", "year": 0, "weekday": "wed"},
+     "match": {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "bits": [4, 1024, 3],
+     "match_category": 7,
+     "teams": [28, 14, 28, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 3}
+    },
+    {
+     "name": 20,
+     "draw": {"date": "02/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "bits": [4, 1024, 3],
+     "match_category": 7,
+     "teams": [28, 14, 14, 28],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 3}
+    },
+    {
+     "name": 30,
+     "draw": {"date": "13/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "bits": [4, 1024, 3],
+     "match_category": 7,
+     "teams": [22, 11, 8, 42],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 3}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"rank": [1, 8], "of": "uefa"}, "positions": [1], "repeat": "next_in_table", "round": 3, "class": 3},
+  {"from": {"rank": [9, 22], "of": "uefa"}, "positions": [1], "repeat": "next_in_table", "round": 2, "class": 2},
+  {
+   "from": {"rank": [23, 36], "of": "uefa"},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "class": 1,
+   "exclude": {"nations": ["Liechtenstein", "Andorra", "San Marino"]}
+  },
+  {"from": {"rank": [37, 55], "of": "uefa"}, "positions": [1], "repeat": "next_in_table", "exclude": {"nations": ["Liechtenstein", "Andorra", "San Marino"]}},
+  {"from": {"rank": [23, 55], "of": "uefa"}, "positions": [2], "repeat": "next_in_table", "exclude": {"nations": ["Liechtenstein", "Andorra", "San Marino"]}}
+ ],
+ "variants": [],
+ "presets": []
+}

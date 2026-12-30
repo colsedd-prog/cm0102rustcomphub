@@ -1,0 +1,133 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tur_super_cup",
+ "label": "Süper Kupa",
+ "about": {
+  "pt": "Quatro clubes em campo neutro, em janeiro, na pausa da liga. O campeão da Süper Lig pega o vice da Copa e, no dia seguinte, o campeão da Copa pega o vice da liga; a final é no sábado. Quando um clube ganha a liga e a Copa, ou quando um mesmo clube tem dois desses lugares, a vaga que sobra é do 3º da liga.",
+  "en": "Four clubs on neutral ground, in January, in the break of the league. The champion of the Süper Lig meets the runner-up of the Cup and, on the next day, the winner of the Cup meets the runner-up of the league; the final is on the Saturday. When one club wins both the league and the Cup, or has two of these places, the place left goes to the 3rd of the league.",
+  "model": "super_cup_four",
+  "regulation": {"pt": "TFF Süper Kupa 2026 (janeiro de 2027)", "en": "TFF Süper Kupa 2026 (January 2027)"},
+  "not_as_real": [
+   {
+    "pt": "A edição de 2026 foi anunciada como a última com quatro clubes; o formato seguinte não foi achado, e aqui ela continua assim.",
+    "en": "The 2026 edition was announced as the last with four clubs; the next format was not found, and here it stays that way."
+   },
+   {
+    "pt": "O que decide o empate não foi achado: aqui são os pênaltis, sem prorrogação.",
+    "en": "What decides a draw was not found: here it is penalties, with no extra time."
+   },
+   {
+    "pt": "O banco de nove e as cinco trocas não foram conferidos nesta competição.",
+    "en": "The bench of nine and the five substitutions were not checked in this competition."
+   },
+   {
+    "pt": "Só os campos de 2026 são conhecidos (Adana, Izmir e Antália); nas outras edições eles são neutros.",
+    "en": "Only the 2026 venues are known (Adana, Izmir and Antalya); in the other editions they are neutral."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Turkish Super Cup", "db_aliases": ["TFF Süper Kupa", "Süper Kupa", "Turkcell Süper Kupa"], "nation": "tur", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "Turkish Super Cup", "short_name": "Turkish Super Cup", "abbreviation": "TSC", "reputation": 9},
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"discipline": 38, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "dates": {"start": "04/01", "end": "09/01", "year": 1},
+ "generator": {"weekdays": ["mon", "tue", "sat"], "midweek": [], "slot": "evening", "breaks": [], "min_rest_days": 2},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "15/12", "year": 0, "weekday": "tue"},
+     "match": {"date": "04/01", "year": 1, "weekday": "mon", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 769, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 170000],
+     "match_days": [
+      {"slot": 0, "weekday": "mon", "time": "evening", "code": 2, "venue": 40},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 2, "venue": 40}
+     ]
+    },
+    {
+     "draw": {"date": "06/01", "year": 1, "weekday": "wed"},
+     "match": {"date": "09/01", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 350000, 260000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "tur_first", "winner": true, "class": 1},
+  {"from": "tur_cup", "runner_up": true, "class": 1},
+  {"from": "tur_cup", "winner": true, "class": 1},
+  {"from": "tur_first", "runner_up": true, "class": 1},
+  {"from": "tur_first", "last_season": true, "order": "position", "fill_to": 4, "class": 1}
+ ],
+ "variants": [
+  {
+   "from": 2026,
+   "until": 2026,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "draw": {"date": "15/12", "year": 0, "weekday": "tue"},
+       "match": {"date": "04/01", "year": 1, "weekday": "mon", "slot": "evening"},
+       "home": 1,
+       "name": 130,
+       "bits": [0, 769, 0],
+       "match_category": 6,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 170000],
+       "match_days": [
+        {
+         "slot": 0,
+         "weekday": "mon",
+         "time": "evening",
+         "code": 2,
+         "venue": {"stadium": "Yeni Adana Stadyumu", "town": "Adana", "capacity": 33543, "aliases": ["New Adana Stadium"]}
+        },
+        {
+         "slot": 1,
+         "weekday": "tue",
+         "time": "evening",
+         "code": 2,
+         "venue": {"stadium": "Gürsel Aksel Stadyumu", "town": "Izmir", "capacity": 20040, "aliases": ["Gürsel Aksel"]}
+        }
+       ]
+      },
+      {
+       "draw": {"date": "06/01", "year": 1, "weekday": "wed"},
+       "match": {"date": "09/01", "year": 1, "weekday": "sat", "slot": "evening"},
+       "home": 40,
+       "venue": {"stadium": "Antalya Stadyumu", "town": "Antalya", "capacity": 32537, "aliases": ["Antalya Stadium"]},
+       "name": 150,
+       "bits": [0, 1, 0],
+       "match_category": 6,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 350000, 260000]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

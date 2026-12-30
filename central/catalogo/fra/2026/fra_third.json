@@ -1,0 +1,175 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fra_third",
+ "label": "Ligue 3",
+ "about": {
+  "pt": "A terceira divisão, que se chamava National, virou em 2026/27 a Ligue 3, profissional. São dezoito clubes em turno e returno, 34 rodadas. Os dois primeiros sobem. Do 3º ao 6º jogam semifinais e final em jogo único, e o vencedor enfrenta o 16º da Ligue 2 em ida e volta. Os três últimos caem para o National 1, que o jogo não disputa: três clubes de lá vêm no lugar deles.",
+  "en": "The third division, once called National, became the professional Ligue 3 in 2026/27. Eighteen clubs play each other home and away, 34 rounds. The first two go up. The 3rd to the 6th play semi-finals and a final in one match each, and the winner meets the 16th of Ligue 2 over two legs. The last three go down to National 1, which the game does not play: three clubs from there take their places.",
+  "model": "round_robin_playoffs",
+  "regulation": {
+   "pt": "Ligue 3 2026/27, pelo que a liga e a federação anunciaram; o regulamento da federação não pôde ser lido",
+   "en": "Ligue 3 2026/27, from what the league and the federation announced; the federation's regulation could not be read"
+  },
+  "not_as_real": [
+   {
+    "pt": "O mando nos play-offs e se há prorrogação neles não foram achados: aqui o 3º e o 4º jogam em casa nas semifinais, e o vencedor de 3º x 6º na final, com prorrogação e pênaltis.",
+    "en": "Home advantage in the play-offs, and whether there is extra time in them, were not found: here 3rd and 4th play at home in the semi-finals, and the winner of 3rd v 6th in the final, with extra time and penalties."
+   },
+   {
+    "pt": "O banco de sete e as cinco trocas não foram achados: são os da Ligue 2.",
+    "en": "The bench of seven and the five substitutions were not found: they are those of Ligue 2."
+   },
+   {
+    "pt": "Do National 1 sobem os campeões dos grupos; no jogo, três clubes sorteados entre os de maior reputação de lá.",
+    "en": "From the National 1 the group champions go up; in the game, three clubs drawn from the ones with the highest reputation there."
+   },
+   {
+    "pt": "A liga anunciou as três primeiras rodadas, a 15ª, a 17ª e a última; as datas das outras são deduzidas dos fins de semana livres.",
+    "en": "The league announced the first three rounds, round 15, round 17 and the last; the dates of the others are deduced from the free weekends."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "engine": "data",
+ "identity": {
+  "db": "French National",
+  "db_aliases": ["Ligue 3", "French Ligue 3", "Championnat National", "French Championnat National", "Championnat National 1", "French Championnat National 1"],
+  "nation": "fra",
+  "roles": [],
+  "tier": 3
+ },
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "game", "discipline": 12, "importance": 20, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards"],
+  "promotion": {"direct": 2, "playoff_up": 4, "playoff_down": 0, "relegated": 3},
+  "league_above": "fra_second",
+  "league_below": null,
+  "bench": 7,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 131,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "fra_third", "clubs": 18, "prize_share": 20000, "prize_mode": 1, "tv": 200000},
+ "dates": {"start": "07/08", "end": "21/05"},
+ "generator": {
+  "weekdays": ["sat", "fri"],
+  "midweek": ["thu"],
+  "slot": "evening",
+  "breaks": [{"from": "09/10", "to": "11/10"}, {"from": "23/10", "to": "25/10"}, {"from": "13/12", "to": "15/01"}],
+  "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "07/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "evening", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "evening", "tv": [{"weekday": "thu", "slot": "evening", "matches": 0}]},
+   {"date": "14/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "21/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:3", "table:6", "table:4", "table:5"],
+   "rounds": [
+    {
+     "draw": {"date": "22/05", "year": 1, "weekday": "sat"},
+     "match": {"date": "25/05", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 1112,
+   "sides": ["stage:0:1", "stage:0:2"],
+   "rounds": [
+    {
+     "draw": {"date": "26/05", "year": 1, "weekday": "wed"},
+     "match": {"date": "28/05", "year": 1, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 160,
+   "sides": ["stage:1:1", "fra_second:playoff_down:1"],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "30/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "01/06", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

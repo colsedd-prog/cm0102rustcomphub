@@ -1,0 +1,122 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "por",
+ "label": "Portugal",
+ "source": "2010/11",
+ "about": {
+  "pt": "As regras de Portugal na temporada 2010/11: a Primeira Liga, a Liga de Honra, a Segunda Divisão em três zonas e a Terceira em oito séries, mais a Taça de Portugal, a Taça da Liga e a Supertaça. As contratações e os empréstimos são feitos de 1º de julho a 31 de agosto e durante o mês de janeiro. Não há limite de estrangeiros. Quem fica seis anos no mesmo clube ganha a nacionalidade portuguesa.",
+  "en": "The rules of Portugal in the 2010/11 season: the Primeira Liga, the Liga de Honra, the Segunda Divisão in three zones and the Terceira in eight series, with the Taça de Portugal, the Taça da Liga and the Supertaça. Players are signed and lent from 1 July to 31 August and through January. There is no limit on foreigners. A player who stays six years at the same club becomes a Portuguese citizen.",
+  "regulation": {
+   "pt": "FPF e Liga Portuguesa de Futebol Profissional, temporada 2010/11",
+   "en": "FPF and Liga Portuguesa de Futebol Profissional, 2010/11 season"
+  },
+  "not_as_real": [
+   {
+    "pt": "O estrangeiro que renova o contrato depois de cem semanas no clube pode virar português na hora, como no jogo original; essa regra não existia na realidade.",
+    "en": "A foreign player who renews his contract after one hundred weeks at the club can become Portuguese immediately, as in the original game; this rule did not exist in reality."
+   },
+   {"pt": "A suspensão a cada cinco amarelos é a do jogo original.", "en": "The suspension at every five yellow cards is the original game's."}
+  ]
+ },
+ "identity": {"db": "Portugal", "continent": "europe"},
+ "roles": {"top_league": "por_prm", "main_cup": "por_cup", "league_cup": "por_league_cup", "super_cup": "por_super"},
+ "competitions": [
+  {"id": "por_prm"},
+  {"id": "por_second"},
+  {"id": "por_second_b", "extra_division": true},
+  {"id": "por_campeonato", "extra_division": true},
+  {"id": "por_cup"},
+  {"id": "por_league_cup"},
+  {"id": "por_super"}
+ ],
+ "season": {
+  "start": "25/07",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "12/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "25/07",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "12/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "31/08", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "window_only": true},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "b_teams": {"pairs": "database", "never_above": "first_team", "falls_with_first_team": true, "in_cups": false},
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": null,
+  "non_eu_squad_by_division": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "not_foreign": null,
+  "naturalisation": {"years": 6, "eu_too": true},
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": true,
+  "b_team_joint_squad": 48,
+  "reserve_squads": false,
+  "second_national_sides": true,
+  "not_counted": null
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "portugal",
+   "rule_set": 23,
+   "scale": 8,
+   "slot": "league",
+   "rules": {"league": 23, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": {"in": {"por_second_b": {"from": 2, "every": 3}}}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "variants": [],
+ "presets": [],
+ "national_team_dates": [
+  {"from": "03/09", "to": "07/09"},
+  {"from": "08/10", "to": "12/10"},
+  {"from": "16/11", "to": "18/11"},
+  {"from": "08/02", "to": "10/02"},
+  {"from": "25/03", "to": "29/03"}
+ ]
+}

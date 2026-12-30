@@ -1,0 +1,64 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tah_super",
+ "engine": "data",
+ "identity": {"db": "Tahiti Champions Play-off", "db_aliases": ["Tahiti Super Ligue"], "nation": "tah"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "Fim de temporada: dois primeiros do Taiti e dois de Moorea, semifinais e final; o vencedor leva a vaga na Liga dos Campeões da OFC.",
+  "en": "End of season: top two of Tahiti and top two of Moorea, semi-finals and final; the winner gets the OFC Champions League place.",
+  "model": "super_cup_four",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Jogam os quatro primeiros da liga.", "en": "The top four of the league play."},
+   {"pt": "O dia não foi achado: aqui é na semana antes da liga.", "en": "The day was not found: here it is the week before the league."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "Tahiti Champions Play-off", "short_name": "Tahiti Champions Play-off", "abbreviation": "TCP", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "31/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "07/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 400, 200]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "tah_first", "winner": true}, {"from": "tah_first", "runner_up": true}, {"from": "tah_first", "order": "position", "fill_to": 4}]
+}

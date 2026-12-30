@@ -1,0 +1,124 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "col_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Colombian Cup", "db_aliases": ["Copa Colombia", "Copa Postobón"], "nation": "col", "roles": ["nation.main_cup"]},
+ "new_competition": {"name": "Colombian Cup", "short_name": "Copa Colombia", "abbreviation": "CCO", "reputation": 9},
+ "about": {
+  "pt": "Os 36 clubes das duas divisões jogam seis grupos regionais de seis, em turno e returno, de fevereiro a agosto, sempre no meio da semana. Passam os dois primeiros e os quatro melhores terceiros. Das oitavas à final é tudo em ida e volta: quem soma mais pontos nos dois jogos passa, depois vale o saldo e, por fim, os pênaltis.",
+  "en": "The 36 clubs of the two divisions play six regional groups of six, home and away, from February to August, always in midweek. The first two and the four best third places go on. From the round of 16 to the final every tie has two legs: the club with more points in the two matches goes through, then the goal difference counts and, last, penalties.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "Regulamento da Copa Postobón 2010 (Dimayor).", "en": "Regulations of the Copa Postobón 2010 (Dimayor)."},
+  "not_as_real": [
+   {
+    "pt": "As regiões são faixas de latitude com seis clubes cada; em 2010 eram seis regiões do país.",
+    "en": "The regions are latitude bands with six clubs each; in 2010 there were six regions of the country."
+   },
+   {
+    "pt": "Não achei como a chave foi montada: aqui o melhor dos 16 enfrenta o pior, e assim por diante, com o melhor decidindo em casa.",
+    "en": "I did not find how the bracket was made up: here the best of the 16 meets the worst, and so on, with the best hosting the decider."
+   },
+   {
+    "pt": "Não achei os prêmios: o fundo é proporcional ao do exemplo do Chile de 2002.",
+    "en": "I did not find the prize money: the fund is proportional to that of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 6},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 36},
+ "dates": {"start": "24/02", "end": "03/11"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 4],
+   "count": 6,
+   "size": 6,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "away_goals_against", "lots"],
+   "qualify": 2,
+   "best_thirds": 4,
+   "bits": 40,
+   "label_base": 1055,
+   "rounds": [
+    {"date": "24/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "10/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "17/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "14/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "05/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "12/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "14/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "04/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 1,
+   "tree": true,
+   "seeds": [16, 1, 9, 8, 13, 4, 12, 5, 14, 3, 11, 6, 15, 2, 10, 7],
+   "sides": [
+    "best:3:4", "best:1:1", "best:2:3", "best:2:2", "best:3:1", "best:1:4", "best:2:6", "best:1:5", "best:3:2", "best:1:3", "best:2:5", "best:1:6", "best:3:3",
+    "best:1:2", "best:2:4", "best:2:1"
+   ],
+   "first_round": "set_up",
+   "prize_fund": 220000,
+   "rounds": [
+    {
+     "draw": {"date": "09/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 4, 1],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 516, 1],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 516, 1],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "27/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 516, 1],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": ["col_primera_a", "col_primera_b"], "order": "latitude"}]
+}

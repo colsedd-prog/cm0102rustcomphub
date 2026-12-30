@@ -1,0 +1,121 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_c1_super",
+ "source": "3.9.68",
+ "identity": {
+  "db": "italian c1 super cup",
+  "nation": "ita",
+  "roles": []
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 17,
+  "discipline_name": "italy_league",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "15/05",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "21/05",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      515,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "ita_ser_c1a",
+   "winner": true,
+   "written_by": "ItaSerC1a::create_playoff_stages (0x64ba70, ita_ser_c1a.cpp)"
+  },
+  {
+   "from": "ita_ser_c1b",
+   "winner": true,
+   "written_by": "ItaSerC1b::create_play_off_stages (0x64fc30, ita_ser_c1b.cpp)"
+  }
+ ],
+ "exe": {
+  "vtable": "0x96c1c4",
+  "id": "0x9cf938",
+  "key": "KEY_CLUB_COMP_ITALIAN_C1_SUPER_CUP",
+  "constructor": "0x63c5e0",
+  "routines": {
+   "create_round_table": "0x63c890",
+   "init_team_list": "0x63c9d0",
+   "start_new_season": "0x63caa0",
+   "constructor": "0x63c5e0",
+   "~ItaC1Super": "0x63c7c0",
+   "scalar_deleting_destructor": "0x63c7a0"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "subs_italy_9_5",
+   "label": "Subs: 9+5 Italy",
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  }
+ ],
+ "notes": {
+  "note": "empty until the two groups end: each puts its first of this season in, the one that ends first at home"
+ },
+ "status": "complete"
+}

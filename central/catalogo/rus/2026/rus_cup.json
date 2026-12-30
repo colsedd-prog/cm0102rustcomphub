@@ -1,0 +1,398 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "rus_cup",
+ "label": "Kubok Rossii",
+ "about": {
+  "pt": "São 102 clubes em dois caminhos. Os dezesseis da Premier League jogam quatro grupos de quatro, em turno e returno, e o empate vai para os pênaltis: dois pontos para quem vence e um para quem perde. Os dois primeiros seguem no Caminho da RPL, em ida e volta, e o 3º cai para o Caminho das Regiões. Os outros 86 jogam seis fases em jogo único até sobrarem quatro. Quem perde no Caminho da RPL ganha outra chance no das Regiões, até a semifinal. O vencedor de cada caminho vai à final, em junho.",
+  "en": "There are 102 clubs on two paths. The sixteen of the Premier League play four groups of four, home and away, and a draw goes to penalties: two points for the winner and one for the loser. The first two go on in the RPL Path, over two legs, and the 3rd drops into the Regions Path. The other 86 play six rounds of single matches until four are left. The clubs beaten in the RPL Path get another chance in the one of the Regions, until the semi-final. The winner of each path goes to the final, in June.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "Copa da Rússia 2026/27", "en": "Russian Cup 2026/27"},
+  "not_as_real": [
+   {
+    "pt": "Nos grupos, depois dos gols, o regulamento ainda olha o saldo nas disputas de pênaltis; aqui o sorteio vem logo.",
+    "en": "In the groups, after goals, the regulations also look at the record in penalty shoot-outs; here the draw comes straight after."
+   },
+   {
+    "pt": "Quem enfrenta quem nas quartas do Caminho da RPL não foi achado: aqui os vencedores se cruzam na ordem dos confrontos das oitavas.",
+    "en": "Who plays whom in the quarter-finals of the RPL Path was not found: here the winners are paired in the order of the round-of-16 ties."
+   },
+   {
+    "pt": "Se há prorrogação não foi achado: aqui, como mostram os resultados, o empate vai direto para os pênaltis.",
+    "en": "Whether there is extra time was not found: here, as the results show, a draw goes straight to penalties."
+   },
+   {
+    "pt": "O mando dos jogos únicos do começo não foi achado: aqui joga em casa o clube da divisão de baixo.",
+    "en": "Home advantage in the single-match ties at the start was not found: here the lower-division club plays at home."
+   },
+   {
+    "pt": "As vagas das divisões de baixo se completam umas com as outras, porque aqui a Divisão A tem vinte clubes, e não dezessete. Os segundos times não entram.",
+    "en": "The places of the lower divisions are filled with one another, because here Division A has twenty clubs, not seventeen. Second teams do not enter."
+   },
+   {"pt": "O campo da final não foi achado: aqui é neutro.", "en": "The ground for the final was not found: here it is neutral."},
+   {
+    "pt": "O banco de nove e as cinco trocas não foram conferidos no regulamento desta competição.",
+    "en": "The bench of nine and the five substitutions were not checked against this competition's regulations."
+   },
+   {
+    "pt": "O regulamento russo não foi aberto: as regras são as das páginas da temporada.",
+    "en": "The Russian regulations were not opened: the rules are those of the season pages."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "russian cup", "db_aliases": ["Kubok Rossii"], "nation": "rus", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 39, "importance": 20, "stages": 13},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1, "word_ab": 1, "points_shootout": 2},
+ "table": {"clubs": 102, "prize_fund": 800000},
+ "dates": {"start": "28/07", "end": "06/06", "setup": null},
+ "generator": {
+  "weekdays": ["wed"],
+  "midweek": ["tue", "thu"],
+  "slot": "evening",
+  "breaks": ["fifa_dates", {"from": "01/12", "to": "01/03"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "13/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [24, 12, 24, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 8000, 0]
+    },
+    {
+     "draw": {"date": "31/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [56, 28, 44, 24],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 8000, 0]
+    },
+    {
+     "draw": {"date": "14/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [28, 14, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 8000, 0]
+    },
+    {
+     "draw": {"date": "28/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [1, 1025, 0],
+     "match_category": 4,
+     "teams": [32, 16, 18, 68],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 10000, 0]
+    },
+    {
+     "draw": {"date": "11/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 50,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 10000, 0]
+    },
+    {
+     "draw": {"date": "16/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 60,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 25000, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [0, 3],
+   "phase": 0,
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "label_base": 1055,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_rules": 1,
+   "tiebreaks": ["head_to_head", "wins", "goal_difference", "goals_for", "lots"],
+   "places": {"direct": 2, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "match_category": 4,
+   "bits": 40,
+   "sides": {
+    "drawn": [
+     ["entrant:1", "entrant:2", "entrant:3", "entrant:4"],
+     ["entrant:5", "entrant:6", "entrant:7", "entrant:8"],
+     ["entrant:9", "entrant:10", "entrant:11", "entrant:12"],
+     ["entrant:13", "entrant:14", "entrant:15", "entrant:16"]
+    ]
+   },
+   "rounds": [
+    {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "14/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 1,
+   "sides": ["stage:0:2", "stage:3:1", "stage:2:2", "stage:1:1", "stage:3:2", "stage:0:1", "stage:1:2", "stage:2:1"],
+   "labels": {"stage": {"pt": "Caminho da RPL", "en": "RPL Path"}},
+   "rounds": [
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 4, 5],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 25000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 1,
+   "sides": ["table:1", "stage:0:3", "table:2", "stage:1:3", "table:3", "stage:2:3", "table:4", "stage:3:3"],
+   "labels": {"stage": {"pt": "Caminho das Regiões", "en": "Regions Path"}},
+   "rounds": [
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/03", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 25000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 2,
+   "sides": ["stage:5:1", "stage:4:5", "stage:5:2", "stage:4:6", "stage:5:3", "stage:4:7", "stage:5:4", "stage:4:8"],
+   "labels": {"stage": {"pt": "Caminho das Regiões", "en": "Regions Path"}},
+   "rounds": [
+    {
+     "draw": {"date": "19/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "08/04", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 25000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 2,
+   "sides": ["stage:4:1", "stage:4:2", "stage:4:3", "stage:4:4"],
+   "labels": {"stage": {"pt": "Caminho da RPL", "en": "RPL Path"}},
+   "seeds": {"by": "campaign", "without": [4]},
+   "rounds": [
+    {
+     "draw": {"date": "19/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 4, 5],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 66000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 3,
+   "sides": ["stage:6:1", "stage:6:2", "stage:6:3", "stage:6:4"],
+   "labels": {"stage": {"pt": "Caminho das Regiões", "en": "Regions Path"}},
+   "after": [6],
+   "rounds": [
+    {
+     "draw": {"date": "09/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "22/04", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 66000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 4,
+   "sides": ["stage:8:1", "stage:7:3", "stage:8:2", "stage:7:4"],
+   "labels": {"stage": {"pt": "Caminho das Regiões", "en": "Regions Path"}},
+   "rounds": [
+    {
+     "draw": {"date": "23/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "06/05", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 66000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 4,
+   "sides": ["stage:7:1", "stage:7:2"],
+   "labels": {"stage": {"pt": "Caminho da RPL", "en": "RPL Path"}},
+   "seeds": {"by": "campaign", "without": [4, 7]},
+   "rounds": [
+    {
+     "draw": {"date": "23/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "05/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 4, 5],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 200000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 11,
+   "phase": 5,
+   "sides": ["stage:9:1", "stage:9:2"],
+   "labels": {"stage": {"pt": "Caminho das Regiões", "en": "Regions Path"}},
+   "after": [9],
+   "rounds": [
+    {
+     "draw": {"date": "07/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "20/05", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 200000, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 12,
+   "phase": 6,
+   "sides": ["stage:10:1", "stage:11:1"],
+   "decides": "title",
+   "rounds": [
+    {
+     "draw": {"date": "21/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "06/06", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 800000, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "rus_prm", "order": "last_season", "round": 7, "class": 5},
+  {"from": "rus_first", "exclude": "b_teams", "fill_to": 34, "round": 4, "class": 4},
+  {"from": "rus_second_a", "exclude": "b_teams", "order": "last_season", "fill_to": 34, "round": 4, "class": 3},
+  {"from": "rus_second_a", "exclude": "b_teams", "fill_to": 54, "round": 2, "class": 3},
+  {
+   "from": [
+    {"db": "russian second division - west", "db_aliases": ["Russian Second League Division B", "Russian Second League B"]},
+    {"db": "russian second division - central"},
+    {"db": "russian second division - south"},
+    {"db": "russian second division - volga"},
+    {"db": "russian second division - ural"},
+    {"db": "russian second division - east"}
+   ],
+   "fallback": {"nation": "rus", "divisions": {"not": ["rus_prm", "rus_first", "rus_second_a"]}},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "fill_to": 78,
+   "round": 2,
+   "class": 2
+  },
+  {
+   "from": [
+    {"db": "russian second division - west", "db_aliases": ["Russian Second League Division B", "Russian Second League B"]},
+    {"db": "russian second division - central"},
+    {"db": "russian second division - south"},
+    {"db": "russian second division - volga"},
+    {"db": "russian second division - ural"},
+    {"db": "russian second division - east"}
+   ],
+   "fallback": {"nation": "rus", "divisions": {"not": ["rus_prm", "rus_first", "rus_second_a"]}},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "fill_to": 86,
+   "round": 1,
+   "class": 2
+  },
+  {
+   "from": {"db": "russian lower division", "db_aliases": ["Russian Third League", "Russian Amateur Football League"]},
+   "fallback": {"nation": "rus", "divisions": {"not": ["rus_prm", "rus_first", "rus_second_a"]}},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": 16,
+   "fill_to": 102,
+   "round": 1,
+   "class": 1
+  }
+ ],
+ "variants": []
+}

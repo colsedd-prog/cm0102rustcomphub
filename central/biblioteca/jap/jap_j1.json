@@ -1,0 +1,455 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_j1",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Japanese J-League 1",
+  "db_aliases": [
+   "Japanese League 1"
+  ],
+  "nation": "jap",
+  "key": "KEY_CLUB_COMP_JAPANESE_J_LEAGUE_1",
+  "tier": 1,
+  "roles": [
+   "nation.top_league"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "format": "two_halves_and_final",
+   "turnover": "pyramid_chain"
+  }
+ },
+ "constructor": {
+  "discipline": 19,
+  "importance": 15,
+  "stages": 3,
+  "year": "start(0)"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "head_to_head"
+  ],
+  "promotion": {
+   "direct": 0,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 2
+  },
+  "league_above": null,
+  "league_below": "jap_j2",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 5,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 8,
+  "word_ab": 130,
+  "word_db": 0,
+  "points_extra_time": 2
+ },
+ "table": {
+  "clubs": 16,
+  "division": "jap_j1",
+  "prize_share": 100000,
+  "tv": 3000000,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "11/03",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/03",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/03",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "01/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "05/04",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "08/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/05",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "06/05",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/05",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/05",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "20/05",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/05",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "24/06",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "01/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/07",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "29/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "05/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/11",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "11/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "23/11",
+    "year": 0,
+    "weekday": "thu",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "26/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "rounds_from_main": [
+    1,
+    15
+   ],
+   "places": {
+    "direct": 1,
+    "playoff_up": 0,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "importance": 0,
+   "bits": 8,
+   "label": 1081,
+   "decides": "final"
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "rounds_from_main": [
+    16,
+    30
+   ],
+   "places": {
+    "direct": 1,
+    "playoff_up": 0,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "importance": 0,
+   "bits": 8,
+   "label": 1082,
+   "decides": "final"
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "27/11",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "02/12",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 5,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": 2,
+   "sides": [
+    "stage:0:1",
+    "stage:1:1"
+   ],
+   "decides": "title",
+   "skip_if_same_winner": true
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "ladder": [
+   "jap_j1",
+   "jap_j2"
+  ]
+ },
+ "exe": {
+  "vtable": "0x96ca40",
+  "id": "0x9cf65c",
+  "key": "KEY_CLUB_COMP_JAPANESE_J_LEAGUE_1",
+  "constructor": "0x662b30",
+  "entry_year": "EntryYear::Start(0)",
+  "extra_division": false,
+  "calendar": "0x662e30",
+  "table": "0x6634e0",
+  "rules": "0x663620",
+  "turnover": "0x6636d0",
+  "source": "0x9eabc8",
+  "routines": {
+   "add_result": "0x663940",
+   "advance_stage": "0x6639c0",
+   "create_championship_final_stage": "0x663a50",
+   "create_half_season_stage": "0x663c20",
+   "update_staff_records_for_status": "0x663db0",
+   "build_fate_news_text": "0x6640a0",
+   "record_season_honours": "0x664390",
+   "set_club_progress": "0x664400"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "golden_goals",
+   "label": "packs: golden goals (J1 schedule)",
+   "patch": {
+    "extra": {
+     "golden_goals_schedule": [
+      [
+       2,
+       15,
+       3
+      ]
+     ]
+    }
+   },
+   "targets": [
+    "jap_j1"
+   ]
+  },
+  {
+   "name": "saturn_v6_j1_final",
+   "label": "Saturn v6 / yearly packs: J1 League Final reschedule (second leg 4 days after)",
+   "patch": {
+    "stages": {
+     "2": {
+      "rounds": {
+       "0": {
+        "pairing": [
+         0,
+         2,
+         4
+        ]
+       }
+      }
+     }
+    }
+   },
+   "targets": [
+    "jap_j1"
+   ]
+  }
+ ],
+ "status": "complete",
+ "modes_params": {
+  "progress_codes": {
+   "best": {
+    "3": 2,
+    "4": 2,
+    "5": 2
+   },
+   "worst": {
+    "2": 5,
+    "3": 5,
+    "4": 5
+   }
+  }
+ }
+}

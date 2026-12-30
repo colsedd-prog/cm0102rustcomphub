@@ -1,0 +1,27 @@
+[package]
+name = "cm0102-nucleo"
+version = "0.1.0"
+edition = "2021"
+description = "Nucleo em Rust do CM 01/02: carregado pelo cm0102.exe como ddraw.dll"
+publish = false
+
+[lib]
+name = "ddraw"
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"
+
+[dependencies]
+cm0102-base = { path = "../cm0102-base" }
+cm0102-central = { path = "../central-base" }
+
+[features]
+# the test coverage markers (`covered!`, motor/macros.rs); off: --no-default-features
+default = ["coverage"]
+coverage = []
+# the third screen of options, CLZ: a version without it has its code and none of its switches
+clz = []
+
+[profile.release]
+panic = "abort"
+opt-level = 2
+debug = 1

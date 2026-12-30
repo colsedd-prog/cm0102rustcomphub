@@ -1,0 +1,157 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ce_b",
+ "label": "Campeonato Cearense Série B",
+ "about": {
+  "pt": "Segunda divisão do Ceará, de março a junho. Dez clubes em dois grupos de cinco, em turno e returno dentro do grupo. O líder de cada grupo espera na semifinal; o 2º e o 3º jogam antes, em jogo único, contra os do outro grupo. O 4º recebe o 5º do outro grupo num jogo só, e quem perde cai para a Série C. Semifinais e final são em ida e volta, e os dois finalistas sobem. A igualdade vai aos pênaltis.",
+  "en": "The second level in Ceará, from March to June. Ten clubs in two groups of five, home and away inside the group. The winner of each group waits in the semi-finals; the 2nd and the 3rd play before, in one match, against the ones of the other group. The 4th hosts the 5th of the other group in one match, and the loser goes down to Série C. Semi-finals and final have two legs, and both finalists go up. A level tie goes to penalties.",
+  "model": "groups_and_finals",
+  "regulation": {
+   "pt": "Campeonato Cearense Série B 2026 (FCF), pelo Diário do Nordeste (14/03/2026) e pela tabela de resultados",
+   "en": "Campeonato Cearense Série B 2026 (FCF), by Diário do Nordeste (14/03/2026) and the table of results"
+  },
+  "not_as_real": [
+   {"pt": "Os critérios de desempate são os de 2025.", "en": "The tie-breakers are those of 2025."},
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Ceará Série B",
+  "db_aliases": ["Campeonato Cearense Série B", "Campeonato Cearense Segunda Divisão", "Brazilian Campeonato Cearense Série B"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "needs": ["bra_ce_cearense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 5},
+ "rules": {"match_category": 4, "club_type": 1, "bench": 9, "subs": 5, "fixed_numbers": 0, "league_above": "bra_ce_cearense", "league_below": "bra_ce_c"},
+ "table": {"division": "bra_ce_b", "clubs": 10, "club_field": "reserve_division", "prize_fund": 0},
+ "dates": {"start": "15/03", "end": "14/06"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 5,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 3,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "22/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "29/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "05/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "19/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "26/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1106,
+   "decides": "relegation",
+   "sides": ["table:4", "stage:0:5", "stage:0:4", "table:5"],
+   "rounds": [
+    {
+     "draw": {"date": "14/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "17/05", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:2", "stage:0:3", "stage:0:2", "table:3"],
+   "rounds": [
+    {
+     "draw": {"date": "14/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:2:1", "stage:0:1", "stage:2:2", "table:1"],
+   "rounds": [
+    {
+     "draw": {"date": "21/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/05", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:3:1", "stage:3:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "01/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/06", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 20000, 8000]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 2}, {"pots": 2}],
+ "new_competition": {"name": "Brazilian Ceará Série B", "short_name": "Ceará Série B", "abbreviation": "CE2", "reputation": 4}
+}

@@ -1,0 +1,72 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ksa",
+ "about": {
+  "pt": "A Arábia Saudita joga de agosto a maio. São duas divisões de 18 clubes, a Copa do Rei e a Supercopa de quatro clubes. Cada clube inscreve até dez estrangeiros e leva no máximo oito para cada jogo da liga. O mercado abre de 22 de julho a 6 de setembro e em janeiro, do dia 3 ao 31. O quarto cartão amarelo dá um jogo de suspensão, e a conta recomeça.",
+  "en": "Saudi Arabia plays from August to May. There are two divisions of 18 clubs, the King's Cup and a Super Cup of four clubs. A club registers up to ten foreigners and names at most eight of them for a league match. The market is open from 22 July to 6 September and in January, from the 3rd to the 31st. The fourth yellow card brings a ban of one match, and the count starts again.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Dos dez estrangeiros, dois têm de ter até 21 anos na regra de verdade; aqui os dez podem ter qualquer idade.",
+    "en": "Of the ten foreigners, two must be aged up to 21 in the real rule; here the ten can be of any age."
+   },
+   {
+    "pt": "A suspensão pelo vermelho segue a tabela de faltas do jogo: no mínimo um jogo, como lá.",
+    "en": "The suspension for a red card follows the game's table of fouls: a minimum of one match, as there."
+   }
+  ]
+ },
+ "playable": true,
+ "like": "kor",
+ "identity": {"db": "Saudi Arabia", "continent": "asia"},
+ "roles": {"top_league": "ksa_premier", "main_cup": "ksa_cup", "super_cup": "ksa_super_cup"},
+ "competitions": [{"id": "ksa_premier"}, {"id": "ksa_first"}, {"id": "ksa_cup"}, {"id": "ksa_super_cup"}],
+ "season": {"start": "13/08", "start_weekday": "thu", "end": "05/06", "end_weekday": "sat", "end_day": "20/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "22/07", "open_moves_to": null, "close": "06/09", "close_moves_to": null},
+   {"open": "03/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_squad": 10,
+  "non_eu_squad": null,
+  "foreigners_named": {"ksa_cup": 10, "ksa_super_cup": 10, "default": 8},
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "scale": 10,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": false,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 4, "every": 4, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": []
+}

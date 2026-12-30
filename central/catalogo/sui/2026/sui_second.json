@@ -1,0 +1,96 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sui_second",
+ "engine": "data",
+ "identity": {"db": "Swiss Promotion League", "nation": "sui"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "A terceira divisão: dezoito clubes em turno e returno, 34 rodadas, com uma pausa longa no inverno, do fim de novembro a meados de fevereiro. Sobe o melhor colocado que não seja time sub-21: os dos clubes profissionais jogam, mas não podem subir. Os dois últimos caem para a 1. Liga Classic. Os sete primeiros, sem contar os sub-21, entram na Copa da Suíça do ano seguinte.",
+  "en": "The third level: eighteen clubs meet home and away, 34 rounds, with a long winter break, from the end of November to the middle of February. The best placed club that is not an under-21 team goes up: the under-21 teams of the professional clubs play here, but may not. The last two go down to the 1. Liga Classic. The first seven, not counting the under-21 teams, enter the Swiss Cup of the following season.",
+  "model": "round_robin",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Não se achou como sobem os dois clubes da 1. Liga Classic; aqui são sorteados entre os oito mais conhecidos de baixo.",
+    "en": "How the two clubs from the 1. Liga Classic are promoted was not found; here they are drawn from among the eight best known below."
+   },
+   {
+    "pt": "O clube precisa também da licença e de querer subir; aqui o melhor colocado sobe sempre.",
+    "en": "The club also needs the licence and to want to go up; here the best-placed one always goes up."
+   },
+   {
+    "pt": "Banco de nove e cinco substituições, como na Bundesliga da Áustria: nesta competição não foram conferidos.",
+    "en": "A bench of nine and five substitutions, as in the Austrian Bundesliga: they were not checked for this competition."
+   },
+   {
+    "pt": "Os prêmios e a TV são uma estimativa pelo tamanho da liga em 2001: não se achou quanto ela paga hoje.",
+    "en": "The prize money and TV money are an estimate from the size of the league in 2001: how much it pays today was not found."
+   }
+  ]
+ },
+ "new_competition": {"name": "Swiss Promotion League", "short_name": "Swiss Promotion League", "abbreviation": "SPL", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "away_goals", "lots"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "sui_first",
+  "league_below": {"db": "Swiss Lower Division", "db_aliases": ["Swiss 1. Liga Classic", "A Lower Division"]},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "sui_second", "clubs": 18, "b_teams": "barred", "prize_share": null, "prize_mode": 2, "tv": 0},
+ "dates": {"start": "31/07", "end": "29/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"], "breaks": [{"from": "23/11", "to": "12/02"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": []
+}

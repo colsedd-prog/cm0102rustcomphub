@@ -1,0 +1,224 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "rus",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Russia",
+  "key": "KEY_NATION_RUSSIA",
+  "key_text": "RUSSIA",
+  "continent": "europe"
+ },
+ "roles": {
+  "top_league": "rus_prm",
+  "main_cup": "rus_cup",
+  "league_cup": null,
+  "super_cup": null
+ },
+ "competitions": [
+  {
+   "id": "rus_prm"
+  },
+  {
+   "id": "rus_first"
+  },
+  {
+   "id": "rus_cup"
+  }
+ ],
+ "competition_count": {
+  "mode": "fixed",
+  "count": 3
+ },
+ "season": {
+  "start": "25/03",
+  "start_weekday": "sat",
+  "start_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end": "12/11",
+  "end_weekday": "sun",
+  "end_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "end_day": "27/12",
+  "season_year": {
+   "base": "start_date",
+   "offset": 0
+  },
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "25/03",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "12/11",
+   "end_next_year": true,
+   "end_weekday": "sun",
+   "end_day": "27/12"
+  }
+ },
+ "transfers": {
+  "rules_id": 20,
+  "windows": [
+   {
+    "open": "15/12",
+    "open_moves_to": null,
+    "close": "24/03",
+    "close_moves_to": "fri"
+   },
+   {
+    "open": "28/06",
+    "open_moves_to": "wed",
+    "close": "04/08",
+    "close_moves_to": null
+   }
+  ],
+  "loans": {
+   "mode": "window_only",
+   "refusal": 9
+  },
+  "loan_end": "any_time",
+  "loan_period": "month_plus_3",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 30,
+  "foreigners_named": {
+   "rus_first": 3,
+   "default": null
+  },
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {
+   "mode": "none"
+  },
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "extra_slots": null,
+  "not_foreign": null,
+  "naturalisation": {
+   "years": 10,
+   "eu_too": false,
+   "country_of": "club"
+  },
+  "clubs_sign_only": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "rus_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "russia",
+   "rule_set": 39,
+   "scale": 8,
+   "slot": "league",
+   "rules": {
+    "league": 39,
+    "cup": 255,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "highest_held",
+    "bans": [
+     {
+      "at": 4,
+      "matches": 0,
+      "take_off": 4
+     }
+    ],
+    "then": null,
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": {
+      "starts": {
+       "next": "thu"
+      }
+     }
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": {
+     "from": 3,
+     "every": 3,
+     "up_to": 3
+    }
+   },
+   "exe": {
+    "vtable": "0x96edd4",
+    "constructor": "0x7e1e00",
+    "source": "ruling_body/rb_russia.rs"
+   }
+  }
+ ],
+ "banned_dates": [
+  {
+   "date": "25/12"
+  }
+ ],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [
+   5,
+   6
+  ],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true
+ },
+ "key_row": 27,
+ "exe": {
+  "key": "0x9cf448",
+  "create": "0x836ac0",
+  "create_fn": "create_russian_comps",
+  "create_spec": "RUSSIAN_COMPS",
+  "setup_row": "0x365a",
+  "transfer_rules": "0x7ec770",
+  "transfer_rules_slot": 20
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "transfer_windows",
+   "label": "Transfer windows update",
+   "patch": {
+    "transfers": {
+     "windows": [
+      {
+       "open": "09/06",
+       "open_moves_to": null,
+       "close": "01/09",
+       "close_moves_to": null
+      },
+      {
+       "open": "27/01",
+       "open_moves_to": null,
+       "close": "26/02",
+       "close_moves_to": null
+      }
+     ]
+    }
+   },
+   "note": "transferwindowpatch; Saturn v1/v3/v7 change some bytes (options/start.rs)"
+  }
+ ],
+ "status": "complete"
+}

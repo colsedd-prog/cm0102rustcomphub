@@ -1,0 +1,93 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "chi_super_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Chilean Super Cup", "db_aliases": ["Supercopa de Chile", "Supercopa"], "nation": "chi", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "Chilean Super Cup", "short_name": "Supercopa", "abbreviation": "CSC", "reputation": 8},
+ "about": {
+  "pt": "Quatro clubes jogam semifinais e final em seis dias de janeiro, todos na mesma cidade. Entram o campeão e o vice da liga, o campeão da Copa Chile e o da Copa de la Liga. O campeão da liga enfrenta o da Copa Chile, e o da Copa de la Liga enfrenta o vice. Quem já tem vaga cede a outra ao seguinte da liga, a partir do 3º. Empate vai direto aos pênaltis.",
+  "en": "Four clubs play semi-finals and a final within six days of January, all in the same town. The champion and the runner-up of the league, the winner of the Copa Chile and the winner of the Copa de la Liga take part. The league champion meets the winner of the Copa Chile, and the winner of the Copa de la Liga meets the runner-up. A club with two places leaves one to the next of the league, from the 3rd on. A draw goes straight to penalties.",
+  "model": "super_cup_four",
+  "regulation": {
+   "pt": "Bases da Supercopa 2027 (ANFP), a primeira com o campeão da Copa de la Liga.",
+   "en": "Regulations of the Supercopa 2027 (ANFP), the first with the Copa de la Liga champion."
+  },
+  "not_as_real": [
+   {"pt": "A sede muda a cada ano: aqui é sempre a de 2027, em Coquimbo.", "en": "The venue changes every year: here it is always that of 2027, in Coquimbo."},
+   {
+    "pt": "Na primeira temporada da carreira não há campeões: entram os quatro clubes de maior reputação.",
+    "en": "In the first season of the career there are no champions: the four clubs of highest reputation enter."
+   },
+   {"pt": "Não achei os prêmios: o fundo é pequeno.", "en": "I did not find the prize money: the fund is small."}
+  ]
+ },
+ "class": {"type": "cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 60000},
+ "dates": {"setup": "09/01", "start": "19/01", "end": "24/01"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "12/01", "year": 0, "weekday": "tue"},
+     "match": {"date": "19/01", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 40,
+     "venue": {"stadium": "Francisco Sánchez Rumoroso", "aliases": ["Municipal Francisco Sánchez Rumoroso"], "town": "Coquimbo", "capacity": 15809},
+     "name": 130,
+     "bits": [0, 769, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "tue",
+       "time": "evening",
+       "code": 2,
+       "venue": {"stadium": "Francisco Sánchez Rumoroso", "aliases": ["Municipal Francisco Sánchez Rumoroso"], "town": "Coquimbo", "capacity": 15809}
+      },
+      {
+       "slot": 1,
+       "weekday": "wed",
+       "time": "evening",
+       "code": 2,
+       "venue": {"stadium": "Francisco Sánchez Rumoroso", "aliases": ["Municipal Francisco Sánchez Rumoroso"], "town": "Coquimbo", "capacity": 15809}
+      }
+     ]
+    },
+    {
+     "draw": {"date": "21/01", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/01", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "venue": {"stadium": "Francisco Sánchez Rumoroso", "aliases": ["Municipal Francisco Sánchez Rumoroso"], "town": "Coquimbo", "capacity": 15809},
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "chi_primera", "winner": true},
+  {"from": "chi_copa", "winner": true, "fallback": "chi_primera"},
+  {"if_same_club": {"from": "chi_primera", "came_from": "chi_primera", "positions": [3]}},
+  {"from": "chi_league_cup", "winner": true, "fallback": "chi_primera"},
+  {"if_same_club": {"from": "chi_primera", "came_from": "chi_primera", "positions": [3]}},
+  {"if_same_club": {"from": "chi_primera", "came_from": "chi_primera", "positions": [4]}},
+  {"from": "chi_primera", "runner_up": true},
+  {"if_same_club": {"from": "chi_primera", "came_from": "chi_primera", "positions": [3]}},
+  {"if_same_club": {"from": "chi_primera", "came_from": "chi_primera", "positions": [4]}},
+  {"if_same_club": {"from": "chi_primera", "came_from": "chi_primera", "positions": [5]}},
+  {"from": "chi_primera", "order": "reputation", "fill_to": 4}
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ita",
+ "source": "2026/27",
+ "about": {
+  "pt": "As regras da Itália em 2026/27. O mercado abre de 29 de junho a 1º de setembro e de 28 de dezembro a 1º de fevereiro, e os jogadores sem contrato podem assinar até 31 de março. Cada clube recebe até nove jogadores por empréstimo numa temporada. No campeonato, a suspensão por cartões amarelos vem no 5º, no 10º, no 14º, no 17º e no 19º, e depois a cada um; nas copas, a cada dois. Os times sub-23 da Série A jogam a Série C e a copa dela, mas não podem chegar à divisão do time principal nem jogar a Copa da Itália.",
+  "en": "The rules of Italy in 2026/27. The transfer market is open from 29 June to 1 September and from 28 December to 1 February, and players without a contract may sign until 31 March. A club takes up to nine players on loan in a season. In the championship the ban for yellow cards comes at the 5th, the 10th, the 14th, the 17th and the 19th, and then at each one; in the cups, at every second. The under-23 teams of the Serie A clubs play in the Serie C and in its cup, but may not reach the division of the first team nor play the Coppa Italia.",
+  "regulation": {
+   "pt": "2026/27 (FIGC, comunicado 235/A de 27/05/2026: períodos de transferência e empréstimos)",
+   "en": "2026/27 (FIGC, communiqué 235/A of 27/05/2026: transfer and loan periods)"
+  },
+  "not_as_real": [
+   {
+    "pt": "Para a Série C o mercado abre em 1º de julho; aqui abre no mesmo dia que para a A e a B.",
+    "en": "For Série C the market opens on 1 July; here it opens on the same day as for A and B."
+   },
+   {
+    "pt": "O limite de nove empréstimos conta também os que vêm do exterior, que na regra são outros seis.",
+    "en": "The limit of nine loans also counts those coming from abroad, which in the rule are another six."
+   },
+   {
+    "pt": "As regras sobre contratar jogadores de fora da União Europeia são por contratação, e não por elenco: o jogo não as tem, e aqui não há limite.",
+    "en": "The rules on signing non-EU players are per signing, not per squad: the game does not have them, and here there is no limit."
+   },
+   {
+    "pt": "A lista de 25 jogadores da Série A, com oito formados no país, não existe no jogo.",
+    "en": "The Série A list of 25 players, with eight home-grown, does not exist in the game."
+   },
+   {
+    "pt": "Os pares de times sub-23 são os de 2026/27; a base precisa ter esses times.",
+    "en": "The pairs of under-23 teams are those of 2026/27; the database must have those teams."
+   }
+  ]
+ },
+ "identity": {"db": "Italy", "key": "KEY_NATION_ITALY", "key_text": "ITALY", "continent": "europe"},
+ "roles": {"top_league": "ita_ser_a", "main_cup": "ita_cup", "league_cup": null, "super_cup": "ita_super"},
+ "competitions": [
+  {"id": "ita_ser_a"},
+  {"id": "ita_ser_b"},
+  {"id": "ita_ser_c1a"},
+  {"id": "ita_ser_c1b"},
+  {"id": "ita_ser_c2a", "extra_division": true},
+  {"id": "ita_ser_c2b", "extra_division": true},
+  {"id": "ita_ser_c2c", "extra_division": true},
+  {"id": "ita_cup"},
+  {"id": "ita_c_cup"},
+  {"id": "ita_super"},
+  {"id": "ita_c1_super"}
+ ],
+ "competition_count": {"mode": "extra_division", "without": 8, "with": 11, "guard": "nation_flag"},
+ "season": {
+  "start": "22/08",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "08/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "22/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "08/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 14,
+  "windows": [
+   {"open": "29/06", "close": "01/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "28/12", "close": "01/02", "open_moves_to": null, "close_moves_to": null},
+   {"open": "01/07", "close": "31/03", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "italy", "windows": [1, 2], "serie_c_max_on_loan": 9, "per_season": 9},
+  "loan_end": {"mode": "june_or_windows", "windows": [1, 2]},
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": {"window": 3, "free_only": true}
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 40,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "not_foreign": null,
+  "subs_named": 9,
+  "subs_used": 5,
+  "subs_source": "ita_ser_a",
+  "naturalisation": {"years": 10, "eu_too": true, "country_of": "club", "by_origin": [{"nations": ["eu"], "years": 4}]}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "italy_league",
+   "rule_set": 17,
+   "scale": 8,
+   "slot": "league",
+   "rules": {"league": 17, "cup": 18, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 5, "matches": 1}, {"at": 10, "matches": 1}, {"at": 14, "matches": 1}, {"at": 17, "matches": 1}, {"at": 19, "matches": 1}],
+    "then": {"from": 20, "every": 1, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}, "from_offence": 10}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "italy_cup",
+   "rule_set": 18,
+   "scale": 8,
+   "slot": "cup",
+   "rules": {"league": 17, "cup": 18, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 2, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}, "from_offence": 10}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 20,
+  "reserve_fixtures": true,
+  "friendlies_at_neutral_venue": true
+ },
+ "key_row": 21,
+ "variants": [],
+ "b_teams": {
+  "pairs": [
+   ["Juventus", {"name": "Juventus Next Gen", "aliases": ["Juventus U23"]}],
+   ["Atalanta", {"name": "Atalanta U23", "aliases": ["Atalanta Under 23"]}],
+   ["Internazionale", {"name": "Inter U23", "aliases": ["Internazionale U23"]}],
+   [{"name": "AC Milan", "aliases": ["Milan"]}, {"name": "Milan Futuro", "aliases": ["AC Milan Futuro"]}]
+  ],
+  "never_above": "first_team",
+  "in_cups": true
+ },
+ "national_team_dates": [{"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}, {"from": "22/03", "to": "30/03"}]
+}

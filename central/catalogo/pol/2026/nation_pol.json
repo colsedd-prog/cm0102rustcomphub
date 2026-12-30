@@ -1,0 +1,133 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "pol",
+ "label": "Polônia",
+ "about": {
+  "pt": "As três divisões nacionais da Polônia, a Copa e a Supercopa. A temporada vai de meados de julho ao começo de junho, com uma pausa no inverno. Há duas janelas de transferência: de 1º de julho a 9 de setembro e de 18 de janeiro a 26 de fevereiro. Na Ekstraklasa e na Copa não há limite de estrangeiros; na I liga e na II liga um clube relaciona no máximo dois jogadores de fora da União Europeia num jogo. Os da Ucrânia, da Islândia, de Liechtenstein, da Noruega e da Suíça não contam.",
+  "en": "The three national divisions of Poland, the Cup and the Super Cup. The season goes from the middle of July to the beginning of June, with a winter break. There are two transfer windows: from the 1st of July to the 9th of September and from the 18th of January to the 26th of February. In the Ekstraklasa and in the Cup there is no limit of foreigners; in the I liga and the II liga a club names at most two players from outside the European Union for a match. Those from Ukraine, Iceland, Liechtenstein, Norway and Switzerland do not count.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "Os cartões e as suspensões são os do jogo original.", "en": "Cards and suspensions are those of the original game."},
+   {
+    "pt": "Na I liga e na II liga a regra limita os dois que estão em campo; o jogo conta os relacionados, titulares e reservas.",
+    "en": "In the I liga and the II liga the rule limits the two on the pitch; the game counts those named, starters and substitutes."
+   }
+  ]
+ },
+ "identity": {"db": "Poland", "continent": "europe"},
+ "roles": {"top_league": "pol_first", "main_cup": "pol_cup", "league_cup": null, "super_cup": "pol_super"},
+ "competitions": [{"id": "pol_first"}, {"id": "pol_second"}, {"id": "pol_third"}, {"id": "pol_cup"}, {"id": "pol_super"}],
+ "menu": ["pol_first", "pol_second", "pol_third", "-", "pol_cup", "pol_super"],
+ "season": {
+  "start": "16/07",
+  "start_weekday": "thu",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "06/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "16/07",
+   "start_next_year": false,
+   "start_weekday": "thu",
+   "end": "06/06",
+   "end_next_year": false,
+   "end_weekday": "sun",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "close": "09/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "18/01", "close": "26/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "month_plus_3",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": {"pol_second": 2, "pol_third": 2, "default": null},
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_foreign": null,
+  "naturalisation": {"years": 3},
+  "not_counted": {"non_eu": ["efta", "Ukraine"]}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "poland",
+   "rule_set": 31,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 31, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 4, "matches": 1}, {"at": 7, "matches": 1}],
+    "then": {"from": 10, "every": 2, "matches": 2},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": {"matches": 1}
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "b_teams": {
+  "pairs": [
+   [{"name": "Legia Warszawa"}, {"name": "Legia II Warszawa", "aliases": ["Legia Warszawa II"]}],
+   [{"name": "Lech Poznan", "aliases": ["Lech Poznań"]}, {"name": "Lech II Poznan", "aliases": ["Lech II Poznań", "Lech Poznan II", "Lech Poznań II"]}],
+   [
+    {"name": "Slask Wroclaw", "aliases": ["Śląsk Wrocław"]},
+    {"name": "Slask II Wroclaw", "aliases": ["Śląsk II Wrocław", "Slask Wroclaw II", "Śląsk Wrocław II"]}
+   ],
+   [
+    {"name": "Zaglebie Lubin", "aliases": ["Zagłębie Lubin"]},
+    {"name": "Zaglebie II Lubin", "aliases": ["Zagłębie II Lubin", "Zaglebie Lubin II", "Zagłębie Lubin II"]}
+   ],
+   [
+    {"name": "Pogon Szczecin", "aliases": ["Pogoń Szczecin"]},
+    {"name": "Pogon II Szczecin", "aliases": ["Pogoń II Szczecin", "Pogon Szczecin II", "Pogoń Szczecin II"]}
+   ],
+   [
+    {"name": "Jagiellonia Bialystok", "aliases": ["Jagiellonia Białystok"]},
+    {"name": "Jagiellonia II Bialystok", "aliases": ["Jagiellonia II Białystok", "Jagiellonia Bialystok II", "Jagiellonia Białystok II"]}
+   ],
+   [
+    {"name": "Rakow Czestochowa", "aliases": ["Raków Częstochowa"]},
+    {"name": "Rakow II Czestochowa", "aliases": ["Raków II Częstochowa", "Rakow Czestochowa II", "Raków Częstochowa II"]}
+   ],
+   [
+    {"name": "Gornik Zabrze", "aliases": ["Górnik Zabrze"]},
+    {"name": "Gornik II Zabrze", "aliases": ["Górnik II Zabrze", "Gornik Zabrze II", "Górnik Zabrze II"]}
+   ],
+   [
+    {"name": "Wisla Krakow", "aliases": ["Wisla Kraków", "Wisła Kraków"]},
+    {"name": "Wisla Krakow II", "aliases": ["Wisla II Krakow", "Wisła Kraków II", "Wisła II Kraków"]}
+   ]
+  ],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": true
+ }
+}

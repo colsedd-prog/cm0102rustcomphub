@@ -1,0 +1,104 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "lbn_cup",
+ "engine": "data",
+ "identity": {"db": "Lebanese FA Cup", "nation": "lbn"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "Dezesseis clubes (12 da liga principal, 4 da segunda divisão) em quatro grupos de quatro, turno único; os dois primeiros de cada seguem para quartas, semifinais e final em jogo único.",
+  "en": "Sixteen clubs (12 from the Premier League, 4 from the Second Division) in four groups of four, single round robin; the top two of each go to single-match quarter-finals, semi-finals and a final.",
+  "model": "cup_with_groups",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "O último dia não foi achado: aqui é 17/04.", "en": "The last day was not found: here it is 17/04."},
+   {
+    "pt": "As vagas que não são das ligas ficam com clubes sorteados entre os mais conhecidos de fora delas.",
+    "en": "The places that do not belong to the leagues go to clubs drawn from among the best-known ones outside them."
+   }
+  ]
+ },
+ "new_competition": {"name": "Lebanese FA Cup", "short_name": "Lebanese FA Cup", "abbreviation": "LFC", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 16, "prize_fund": 15000},
+ "dates": {"start": "06/09", "end": "17/04"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 4,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+   "match_category": 4,
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "16/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 0,
+   "prize_fund": 15000,
+   "sides": ["table:1", "stage:2:2", "stage:2:1", "table:2", "stage:0:1", "stage:1:2", "stage:1:1", "stage:0:2"],
+   "first_round": "set_up",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "14/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "20/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/04", "year": 1, "weekday": "sun"},
+     "match": {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "lbn_first", "class": 2},
+  {"from": {"nation": "lbn", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "count": 4, "class": 1}
+ ],
+ "deal": [{"sort": "reputation"}, {"pots": 4}]
+}

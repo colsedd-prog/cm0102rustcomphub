@@ -1,0 +1,582 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_ser_c1a",
+ "label": "Série C",
+ "engine": "data",
+ "source": "2026/27",
+ "about": {
+  "pt": "A terceira divisão italiana tem sessenta clubes em três grupos regionais de vinte: o A no norte, o B no centro e o C no sul. Cada grupo joga em turno e returno, em 38 rodadas, e o primeiro de cada um sobe para a Série B. A quarta vaga sai de um mata-mata de 28 clubes, do 2º ao 10º de cada grupo e o vencedor da Copa da Série C: quanto melhor a posição, mais tarde o clube entra, e o da Copa entra na terceira fase. Até as semifinais o empate classifica o mais bem colocado ou o cabeça de chave. Caem para a Série D o último de cada grupo e os perdedores de seis confrontos entre o 16º e o 19º, que não são jogados quando há mais de 8 pontos entre os dois clubes.",
+  "en": "The third Italian division has sixty clubs in three regional groups of twenty: A in the north, B in the centre and C in the south. Each group plays home and away, in 38 rounds, and its first club goes up to the Serie B. The fourth place comes from play-offs of 28 clubs, the 2nd to the 10th of each group and the winner of the Serie C Cup: the better the place, the later a club enters, and the one of the cup enters in the third round. Until the semi-finals a level tie goes to the better placed or to the seed. The last of each group and the losers of six ties between the 16th and the 19th go down to the Serie D; a tie is not played when there are more than 8 points between its two clubs.",
+  "model": "parallel_divisions",
+  "regulation": {
+   "pt": "2026/27 (FIGC, comunicado 209/A de 06/05/2026: art. 49 das NOIF)",
+   "en": "2026/27 (FIGC, communiqué 209/A of 06/05/2026: art. 49 of the NOIF)"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os três grupos são três faixas do mapa, do norte ao sul. No regulamento quem os monta é a liga, a cada temporada.",
+    "en": "The three groups are three bands of the map, from north to south. In the regulation the league sets them up, each season."
+   },
+   {
+    "pt": "Quando nenhum dos dois finalistas da Copa da Série C pode ficar com a vaga dela no mata-mata, entra o melhor dos três 4ºs colocados. No regulamento é o 4º do grupo do vencedor.",
+    "en": "When neither of the two finalists of the Serie C Cup can take its place in the knockout, the best of the three 4th-placed clubs enters. In the regulation it is the 4th of the winner's group."
+   },
+   {
+    "pt": "Entre clubes na mesma posição de grupos diferentes, o empate em pontos é decidido pelo saldo de gols. No regulamento, pelo número de vitórias.",
+    "en": "Among clubs in the same position in different groups, a tie on points is decided by goal difference. In the regulation, by number of wins."
+   },
+   {
+    "pt": "As datas do mata-mata de 2027 ainda não foram publicadas: aqui são as de 2026, com os mesmos dias depois da última rodada.",
+    "en": "The 2027 knockout dates have not been published yet: here they are those of 2026, with the same number of days after the last round."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; na Itália são mais.",
+    "en": "The bench has 9 substitutes, the maximum the game accepts; in Italy there are more."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Italian Serie C1/A",
+  "db_aliases": ["Italian Serie C", "Italian Lega Pro"],
+  "nation": "ita",
+  "key": "KEY_CLUB_COMP_ITALIAN_SERIE_C1_A",
+  "tier": 3,
+  "roles": []
+ },
+ "new_competition": {"name": "Italian Serie C", "short_name": "Serie C", "abbreviation": "C", "reputation": 8},
+ "class": {"type": "league", "modes": {"regroup": null, "stages": null}},
+ "constructor": {"year": "game", "discipline": 17, "importance": 20, "stages": 21, "ground_capacity": 1500, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "wins"],
+  "promotion": {"direct": 1, "playoff_up": 9, "playoff_down": 4, "relegated": 1},
+  "league_above": "ita_ser_b",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 67,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "ita_ser_c1a", "clubs": 20, "clubs_per": "group", "label": 1057, "order": "latitude", "prize_share": null, "tv": 0},
+ "dates": {"start": "21/08", "end": "25/04"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "min_rest_days": 2,
+  "breaks": [{"from": "24/12", "to": "01/01"}],
+  "slot": "afternoon",
+  "midweek_slot": "evening"
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "14/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"},
+   {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [], "at_easter": "easter-1"}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 20, "label": 1056},
+  {"type": "league", "stage": 1, "phase": 0, "size": 20, "label": 1055},
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Vaga da Copa da Série C", "en": "Place of the Serie C Cup"}, "gender": "f"},
+   "skip_if_same_winner": true,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": [
+    {
+     "first_of": ["ita_c_cup:1", "ita_c_cup:2", "best:4:1"],
+     "without": [
+      "stage:1:1", "stage:1:2", "stage:1:3", "stage:1:16", "stage:1:17", "stage:1:18", "stage:1:19", "stage:1:20", "stage:0:1", "stage:0:2", "stage:0:3",
+      "stage:0:16", "stage:0:17", "stage:0:18", "stage:0:19", "stage:0:20", "table:1", "table:2", "table:3", "table:16", "table:17", "table:18", "table:19",
+      "table:20"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Vaga do 4º lugar, grupo A", "en": "Place of the 4th, group A"}, "gender": "f"},
+   "skip_if_same_winner": true,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": [{"first_of": ["stage:1:4", "stage:1:5"], "without": ["stage:2:1"]}]
+  },
+  {
+   "type": "league",
+   "stage": 4,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Vaga do 4º lugar, grupo B", "en": "Place of the 4th, group B"}, "gender": "f"},
+   "skip_if_same_winner": true,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": [{"first_of": ["stage:0:4", "stage:0:5"], "without": ["stage:2:1"]}]
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Vaga do 4º lugar, grupo C", "en": "Place of the 4th, group C"}, "gender": "f"},
+   "skip_if_same_winner": true,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "sides": [{"first_of": ["table:4", "table:5"], "without": ["stage:2:1"]}]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-off: primeira fase, grupo A", "en": "Play-offs: first round, group A"}, "gender": "f"},
+   "sides": [
+    {"first_of": ["stage:1:5", "stage:1:6", "stage:1:7", "stage:1:8", "stage:1:9", "stage:1:10", "stage:1:11"], "without": ["stage:2:1", "stage:3:1"]},
+    {"first_of": ["stage:1:5", "stage:1:6", "stage:1:7", "stage:1:8", "stage:1:9", "stage:1:10", "stage:1:11"], "without": ["stage:2:1", "stage:3:1"]},
+    {"first_of": ["stage:1:5", "stage:1:6", "stage:1:7", "stage:1:8", "stage:1:9", "stage:1:10", "stage:1:11"], "without": ["stage:2:1", "stage:3:1"]},
+    {"first_of": ["stage:1:5", "stage:1:6", "stage:1:7", "stage:1:8", "stage:1:9", "stage:1:10", "stage:1:11"], "without": ["stage:2:1", "stage:3:1"]},
+    {"first_of": ["stage:1:5", "stage:1:6", "stage:1:7", "stage:1:8", "stage:1:9", "stage:1:10", "stage:1:11"], "without": ["stage:2:1", "stage:3:1"]},
+    {"first_of": ["stage:1:5", "stage:1:6", "stage:1:7", "stage:1:8", "stage:1:9", "stage:1:10", "stage:1:11"], "without": ["stage:2:1", "stage:3:1"]}
+   ],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 2560, 0],
+     "match_category": 5,
+     "teams": [6, 3, 6, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-off: primeira fase, grupo B", "en": "Play-offs: first round, group B"}, "gender": "f"},
+   "sides": [
+    {"first_of": ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11"], "without": ["stage:2:1", "stage:4:1"]},
+    {"first_of": ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11"], "without": ["stage:2:1", "stage:4:1"]},
+    {"first_of": ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11"], "without": ["stage:2:1", "stage:4:1"]},
+    {"first_of": ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11"], "without": ["stage:2:1", "stage:4:1"]},
+    {"first_of": ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11"], "without": ["stage:2:1", "stage:4:1"]},
+    {"first_of": ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11"], "without": ["stage:2:1", "stage:4:1"]}
+   ],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 2560, 0],
+     "match_category": 5,
+     "teams": [6, 3, 6, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-off: primeira fase, grupo C", "en": "Play-offs: first round, group C"}, "gender": "f"},
+   "sides": [
+    {"first_of": ["table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11"], "without": ["stage:2:1", "stage:5:1"]},
+    {"first_of": ["table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11"], "without": ["stage:2:1", "stage:5:1"]},
+    {"first_of": ["table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11"], "without": ["stage:2:1", "stage:5:1"]},
+    {"first_of": ["table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11"], "without": ["stage:2:1", "stage:5:1"]},
+    {"first_of": ["table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11"], "without": ["stage:2:1", "stage:5:1"]},
+    {"first_of": ["table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11"], "without": ["stage:2:1", "stage:5:1"]}
+   ],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 2560, 0],
+     "match_category": 5,
+     "teams": [6, 3, 6, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-out A: 16º x 19º", "en": "Play-out A: 16th v 19th"}, "gender": "m"},
+   "decides": "relegation",
+   "within_points": 8,
+   "sides": ["stage:1:19", "stage:1:16"],
+   "seeds": [19, 16],
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 512, 2052],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-out A: 17º x 18º", "en": "Play-out A: 17th v 18th"}, "gender": "m"},
+   "decides": "relegation",
+   "within_points": 8,
+   "sides": ["stage:1:18", "stage:1:17"],
+   "seeds": [18, 17],
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 512, 2052],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 11,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-out B: 16º x 19º", "en": "Play-out B: 16th v 19th"}, "gender": "m"},
+   "decides": "relegation",
+   "within_points": 8,
+   "sides": ["stage:0:19", "stage:0:16"],
+   "seeds": [19, 16],
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 512, 2052],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 12,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-out B: 17º x 18º", "en": "Play-out B: 17th v 18th"}, "gender": "m"},
+   "decides": "relegation",
+   "within_points": 8,
+   "sides": ["stage:0:18", "stage:0:17"],
+   "seeds": [18, 17],
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 512, 2052],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 13,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-out C: 16º x 19º", "en": "Play-out C: 16th v 19th"}, "gender": "m"},
+   "decides": "relegation",
+   "within_points": 8,
+   "sides": ["table:19", "table:16"],
+   "seeds": [19, 16],
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 512, 2052],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 14,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Play-out C: 17º x 18º", "en": "Play-out C: 17th v 18th"}, "gender": "m"},
+   "decides": "relegation",
+   "within_points": 8,
+   "sides": ["table:18", "table:17"],
+   "seeds": [18, 17],
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 190,
+     "bits": [0, 512, 2052],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 15,
+   "phase": 2,
+   "after": [6, 7, 8],
+   "labels": {"stage": {"pt": "Play-off: segunda fase, grupo A", "en": "Play-offs: second round, group A"}, "gender": "f"},
+   "sides": ["stage:3:1", "stage:6:1", "stage:6:2", "stage:6:3"],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "03/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/05", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 2560, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 16,
+   "phase": 2,
+   "after": [6, 7, 8],
+   "labels": {"stage": {"pt": "Play-off: segunda fase, grupo B", "en": "Play-offs: second round, group B"}, "gender": "f"},
+   "sides": ["stage:4:1", "stage:7:1", "stage:7:2", "stage:7:3"],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "03/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/05", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 2560, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 17,
+   "phase": 2,
+   "after": [6, 7, 8],
+   "labels": {"stage": {"pt": "Play-off: segunda fase, grupo C", "en": "Play-offs: second round, group C"}, "gender": "f"},
+   "sides": ["stage:5:1", "stage:8:1", "stage:8:2", "stage:8:3"],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "03/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/05", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 2560, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 18,
+   "phase": 3,
+   "after": [15, 16, 17],
+   "labels": {"stage": {"pt": "Play-off: primeira fase nacional", "en": "Play-offs: first national round"}, "gender": "f"},
+   "sides": [
+    "stage:1:3",
+    "stage:0:3",
+    "table:3",
+    "stage:2:1",
+    {
+     "first_of": [
+      "best:4:1", "best:4:2", "best:4:3", "best:5:1", "best:5:2", "best:5:3", "best:6:1", "best:6:2", "best:6:3", "best:7:1", "best:7:2", "best:7:3",
+      "best:8:1", "best:8:2", "best:8:3", "best:9:1", "best:9:2", "best:9:3", "best:10:1", "best:10:2", "best:10:3"
+     ],
+     "without": [
+      "stage:6:4", "stage:6:5", "stage:6:6", "stage:7:4", "stage:7:5", "stage:7:6", "stage:8:4", "stage:8:5", "stage:8:6", "stage:15:3", "stage:15:4",
+      "stage:16:3", "stage:16:4", "stage:17:3", "stage:17:4"
+     ]
+    },
+    {"first_of": ["stage:15:1", "stage:15:2", "stage:16:1", "stage:16:2", "stage:17:1", "stage:17:2"], "without": []},
+    {"first_of": ["stage:15:1", "stage:15:2", "stage:16:1", "stage:16:2", "stage:17:1", "stage:17:2"], "without": []},
+    {"first_of": ["stage:15:1", "stage:15:2", "stage:16:1", "stage:16:2", "stage:17:1", "stage:17:2"], "without": []},
+    {"first_of": ["stage:15:1", "stage:15:2", "stage:16:1", "stage:16:2", "stage:17:1", "stage:17:2"], "without": []},
+    {"first_of": ["stage:15:1", "stage:15:2", "stage:16:1", "stage:16:2", "stage:17:1", "stage:17:2"], "without": []}
+   ],
+   "seeds": [1, 1, 1, 1, 1, 2, 2, 2, 2, 2],
+   "rounds": [
+    {
+     "draw": {"date": "07/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [8, 1024, 2052],
+     "match_category": 5,
+     "teams": [10, 5, 10, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 19,
+   "phase": 4,
+   "after": [18],
+   "labels": {"stage": {"pt": "Play-off: segunda fase nacional", "en": "Play-offs: second national round"}, "gender": "f"},
+   "sides": [
+    "stage:1:2",
+    "stage:0:2",
+    "table:2",
+    {
+     "first_of": [
+      "best:3:1", "best:3:2", "best:3:3", "best:4:1", "best:4:2", "best:4:3", "best:5:1", "best:5:2", "best:5:3", "best:6:1", "best:6:2", "best:6:3",
+      "best:7:1", "best:7:2", "best:7:3", "best:8:1", "best:8:2", "best:8:3", "best:9:1", "best:9:2", "best:9:3", "best:10:1", "best:10:2", "best:10:3"
+     ],
+     "without": [
+      "stage:6:4", "stage:6:5", "stage:6:6", "stage:7:4", "stage:7:5", "stage:7:6", "stage:8:4", "stage:8:5", "stage:8:6", "stage:15:3", "stage:15:4",
+      "stage:16:3", "stage:16:4", "stage:17:3", "stage:17:4", "stage:18:6", "stage:18:7", "stage:18:8", "stage:18:9", "stage:18:10"
+     ]
+    },
+    {"first_of": ["stage:18:1", "stage:18:2", "stage:18:3", "stage:18:4", "stage:18:5"], "without": []},
+    {"first_of": ["stage:18:1", "stage:18:2", "stage:18:3", "stage:18:4", "stage:18:5"], "without": []},
+    {"first_of": ["stage:18:1", "stage:18:2", "stage:18:3", "stage:18:4", "stage:18:5"], "without": []},
+    {"first_of": ["stage:18:1", "stage:18:2", "stage:18:3", "stage:18:4", "stage:18:5"], "without": []}
+   ],
+   "seeds": [1, 1, 1, 1, 2, 2, 2, 2],
+   "rounds": [
+    {
+     "draw": {"date": "13/05", "year": 1, "weekday": "thu"},
+     "match": {"date": "17/05", "year": 1, "weekday": "mon", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [8, 1024, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 20,
+   "phase": 5,
+   "after": [19],
+   "decides": "promotion",
+   "labels": {"stage": {"pt": "Play-off: semifinais e final", "en": "Play-offs: semi-finals and final"}, "gender": "f"},
+   "sides": ["stage:19:1", "stage:19:2", "stage:19:3", "stage:19:4"],
+   "rounds": [
+    {
+     "draw": {"date": "21/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "24/05", "year": 1, "weekday": "mon", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "28/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "02/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 7],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "modes_params": null,
+ "variants": []
+}

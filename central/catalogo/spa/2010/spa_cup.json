@@ -1,0 +1,176 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "spa_cup",
+ "label": "Copa del Rey",
+ "source": "2010/11",
+ "engine": "data",
+ "about": {
+  "pt": "Oitenta e três clubes, sem times B. As três primeiras fases são em jogo único, entre os clubes da Segunda B, os campeões da Tercera e, a partir da segunda fase, os da Segunda Divisão. Os vinte da La Liga só entram quando restam 32, e daí até as semifinais tudo é em dois jogos, com o gol fora de casa no empate, depois prorrogação e pênaltis. A final é uma só partida, em abril, em Valência. O campeão ganha uma vaga na Europa e joga a Supercopa.",
+  "en": "Eighty-three clubs, without B teams. The first three rounds are single matches among the clubs of the Segunda B, the champions of the Tercera and, from the second round, those of the Segunda División. The twenty of La Liga only come in when 32 are left, and from there to the semi-finals every tie has two legs, with away goals if it is level, then extra time and penalties. The final is one match, in April, in Valencia. The winner earns a place in Europe and plays the Supercopa.",
+  "model": "cup_mixed",
+  "regulation": "RFEF, Copa de S.M. el Rey 2010/11",
+  "not_as_real": [
+   {
+    "pt": "Todas as folgas estão na primeira fase; na realidade havia uma também na segunda e outra na terceira.",
+    "en": "All the byes are in the first stage; in reality there was one in the second and one in the third as well."
+   },
+   {
+    "pt": "O sorteio dos dezesseis avos põe os melhores contra os piores, com o primeiro jogo na casa do clube de divisão mais baixa; a regra exata daquele sorteio não foi achada.",
+    "en": "The draw for the round of 32 puts the best against the worst, with the first match at the home of the lower-division club; the exact rule of that draw was not found."
+   }
+  ]
+ },
+ "identity": {"db": "Spanish Cup", "db_aliases": ["Copa del Rey", "Spanish Copa del Rey"], "nation": "spa", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup"},
+ "constructor": {"discipline": 27, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 83, "prize_fund": 1000000},
+ "dates": {"setup": "22/06"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 10,
+     "draw": {"date": "27/07", "year": 0, "weekday": "tue"},
+     "match": {"date": "21/08", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [30, 15, 30, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 20,
+     "draw": {"date": "27/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "01/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [48, 24, 33, 30],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 30,
+     "draw": {"date": "03/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "08/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [24, 12, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 40,
+     "draw": {"date": "24/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "27/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 1024, 3],
+     "match_category": 4,
+     "teams": [32, 16, 20, 63],
+     "pairing": [0, 2, 14],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 50,
+     "draw": {"date": "12/11", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [1, 0, 3],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 120,
+     "draw": {"date": "07/01", "year": 1, "weekday": "fri"},
+     "match": {"date": "12/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 130,
+     "draw": {"date": "21/01", "year": 1, "weekday": "fri"},
+     "match": {"date": "26/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "name": 150,
+     "draw": {"date": "04/02", "year": 1, "weekday": "fri"},
+     "match": {"date": "20/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 8,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "Mestalla"}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "spa", "divisions": ["spa_first"]}, "continental": {"not": "none"}, "round": 4, "class": 5},
+  {"from": "spa_first", "round": 4, "class": 4},
+  {"from": "spa_second", "exclude": "b_teams", "round": 2, "class": 3},
+  {
+   "from": [
+    "spa_second_b",
+    {"db": "Spanish Second Division B1"},
+    {"db": "Spanish Second Division B2"},
+    {"db": "Spanish Second Division B3"},
+    {"db": "Spanish Second Division B4"}
+   ],
+   "last_season": true,
+   "exclude": "b_teams",
+   "order": "position",
+   "count": 24,
+   "round": 1,
+   "class": 2
+  },
+  {
+   "from": [
+    "spa_second_b",
+    {"db": "Spanish Second Division B1"},
+    {"db": "Spanish Second Division B2"},
+    {"db": "Spanish Second Division B3"},
+    {"db": "Spanish Second Division B4"},
+    "spa_lower"
+   ],
+   "came_from": "spa_lower",
+   "positions": "1..4",
+   "exclude": "b_teams",
+   "order": "position",
+   "count": 18,
+   "round": 1,
+   "class": 1
+  },
+  {
+   "from": {"nation": "spa", "divisions": [{"db": "A Lower Division"}, "none"]},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 83,
+   "round": 1,
+   "class": 1
+  }
+ ],
+ "variants": [],
+ "presets": []
+}

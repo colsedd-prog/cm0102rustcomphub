@@ -1,0 +1,77 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_south_america",
+ "label": "World Cup qualifying, South America",
+ "engine": "data",
+ "identity": {
+  "db": "World Cup South American Qualifying Section",
+  "db_aliases": ["World Cup South American Qualifying", "FIFA World Cup Qualifying - CONMEBOL"],
+  "confederation": "conmebol",
+  "roles": ["world_cup_family"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "about": {
+  "pt": "As seleções da América do Sul numa tabela só, todos contra todos em ida e volta, em 18 rodadas ao longo de dois anos. As quatro primeiras vão à Copa, e a quinta, à repescagem contra outro continente. A sede não joga: para 2014 o Brasil está dentro, e as outras nove disputam as mesmas vagas, com uma de folga em cada rodada.",
+  "en": "The national teams of South America in one table, everyone against everyone home and away, in 18 rounds over two years. The first four go to the World Cup, and the fifth to the play-offs against another continent. The host does not play: for 2014 Brazil is in already, and the other nine play for the same places, with one resting in each round.",
+  "model": "qualifying_table",
+  "regulation": {"pt": "Copas de 2010 e 2014", "en": "2010 and 2014 World Cups"},
+  "not_as_real": [
+   {
+    "pt": "As datas são as das janelas da FIFA de 2010/11, as mesmas dos países desta época, e não os dias exatos.",
+    "en": "The dates are those of the FIFA windows of 2010/11, the same as for the countries of this era, and not the exact days."
+   },
+   {
+    "pt": "Depois do confronto direto, a FIFA podia marcar um jogo de desempate em campo neutro; aqui decide o sorteio.",
+    "en": "After head-to-head, FIFA could schedule a tie-breaker match on neutral ground; here the draw decides."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+  "promotion": {"direct": 4, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 7,
+  "subs": 3,
+  "bits": 36
+ },
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2011}},
+ "dates": {"setup": "01/08"},
+ "entrants": [{"from": {"confederation": "conmebol"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}]}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 10,
+   "legs": 2,
+   "rounds": [
+    {"date": "08/10", "year": 0, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "16/11", "year": 0, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "03/06", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "11/06", "year": 1, "weekday": "sat", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "03/09", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/09", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "08/10", "year": 1, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/10", "year": 1, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "25/03", "year": 2, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "29/03", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "03/06", "year": 2, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/06", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "03/09", "year": 2, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "07/09", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []},
+    {"date": "08/10", "year": 2, "weekday": "fri", "slot": "evening", "value": 0, "tv": []},
+    {"date": "12/10", "year": 2, "weekday": "tue", "slot": "evening", "value": 0, "tv": []}
+   ]
+  }
+ ]
+}

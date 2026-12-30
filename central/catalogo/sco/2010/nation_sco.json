@@ -1,0 +1,141 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "sco",
+ "label": "Escócia",
+ "about": {
+  "pt": "As regras da Escócia de 2010/11: a Premier League de doze clubes, as três divisões da Football League, a Highland League fora da pirâmide, a Copa da Escócia, a Copa da Liga e a Challenge Cup. As janelas de transferência são duas, no verão e em janeiro.",
+  "en": "The rules of Scotland in 2010/11: the Premier League of twelve clubs, the three divisions of the Football League, the Highland League outside the pyramid, the Scottish Cup, the League Cup and the Challenge Cup. There are two transfer windows, in the summer and in January.",
+  "model": "split_table",
+  "regulation": {"pt": "Temporada 2010/11", "en": "Season 2010/11"},
+  "not_as_real": [
+   {"pt": "A abertura da janela de verão não foi conferida.", "en": "The opening of the summer window was not checked."},
+   {"pt": "Os cartões e as suspensões são os do jogo original.", "en": "Cards and suspensions are those of the original game."},
+   {"pt": "Os empréstimos seguem a regra do jogo original.", "en": "Loans follow the rule of the original game."}
+  ]
+ },
+ "identity": {"db": "Scotland", "continent": "europe"},
+ "roles": {"top_league": "sco_prm", "main_cup": "sco_fa_cup", "league_cup": "sco_lge_cup", "super_cup": null},
+ "competitions": [
+  {"id": "sco_prm"},
+  {"id": "sco_first"},
+  {"id": "sco_second"},
+  {"id": "sco_third"},
+  {"id": "sco_highland"},
+  {"id": "sco_fa_cup"},
+  {"id": "sco_lge_cup"},
+  {"id": "sco_chal_cup"}
+ ],
+ "menu": ["sco_prm", "sco_first", "sco_second", "sco_third", "sco_highland", "-", "sco_fa_cup", "sco_lge_cup", "sco_chal_cup"],
+ "season": {
+  "start": "31/07",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "28/05",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "31/07",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "28/05",
+   "end_next_year": false,
+   "end_weekday": "sat",
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "31/08", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}
+  ],
+  "loans": {"mode": "scotland", "same_division": {"sco_prm": false, "default": true}},
+  "loan_end": "any_time",
+  "loan_period": {"mode": "scotland", "under_age": 22, "young": "season_end", "others_months": 3},
+  "free_transfer": true,
+  "work_permit": "db_region_uk_and_ireland",
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": {"age": 21, "over": {"sco_prm": 2}, "read_by_engine": false, "reserves_of_premier_clubs": {"age": 21, "over": 3, "read_by_engine": true}},
+  "cup_tied": {"mode": "listed_for_rounds", "competitions": ["sco_fa_cup", "sco_lge_cup"], "rounds": 2, "code": 1},
+  "late_signing": null,
+  "contract_type_5_plays": true,
+  "not_foreign": ["eng", "sco", "wel", "nir", "ire"],
+  "naturalisation": {"years": 5, "eu_too": false, "country_of": "club"}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "scotland_league",
+   "rule_set": 24,
+   "scale": 5,
+   "slot": "league",
+   "rules": {"league": 24, "cup": 25, "continental": 1},
+   "mode": "points",
+   "params": {
+    "booking_points": {
+     "by_offence": [{"from": 0, "value": 2}, {"from": 4, "value": 3}, {"from": 9, "value": 5}, {"from": 10, "value": 12}, {"from": 11, "value": 32}]
+    },
+    "when": "while_held",
+    "bans": [{"at": 16, "matches": 1, "take_off": 16}],
+    "then": null,
+    "grows_with_seasons": 2,
+    "amount": "since_last",
+    "starts": 14,
+    "red": {
+     "matches": 1,
+     "offence_ban": null,
+     "points": {
+      "by_offence": [{"from": -1, "value": 0}, {"from": 0, "value": 12}, {"from": 9, "value": 5}, {"from": 10, "value": 12}, {"from": 12, "value": 32}]
+     },
+     "starts": 0
+    },
+    "reason_of_both": "count",
+    "new_season": "roll_bans",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "scotland_cup",
+   "rule_set": 25,
+   "scale": 5,
+   "slot": "cup",
+   "rules": {"league": 24, "cup": 25, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "while_held",
+    "bans": [{"at": 2, "matches": 1, "take_off": 2}],
+    "then": null,
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null, "league_points": {"by_bookings": [12, 12, 0]}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "reserve_young_players": {"competitions": ["sco_prm"], "min_under_22": 15}
+ }
+}

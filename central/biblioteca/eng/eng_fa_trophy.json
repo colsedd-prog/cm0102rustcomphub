@@ -1,0 +1,494 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_fa_trophy",
+ "source": "3.9.68",
+ "identity": {
+  "db": "English FA Trophy",
+  "nation": "eng",
+  "roles": []
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 9,
+  "discipline_name": "england",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 3,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 32,
+  "prize_fund": 300000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "08/11",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "25/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      2
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      32,
+      0
+     ],
+     "pairing": [
+      2,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "26/11",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "16/01",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      0,
+      2
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      2,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "17/01",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "06/02",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 40,
+     "bits": [
+      0,
+      0,
+      2
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      2,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "07/02",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "10/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      4
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "11/04",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "15/05",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 16384,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "nation": "eng",
+    "divisions": {
+     "not": [
+      "eng_prm",
+      "eng_first",
+      "eng_second",
+      "eng_third",
+      "eng_conf",
+      {
+       "db": "A Lower Division"
+      },
+      "none"
+     ]
+    }
+   },
+   "read": 100,
+   "count": 10,
+   "order": "reputation",
+   "shuffle_best": true
+  },
+  {
+   "from": "eng_conf",
+   "fill_to": 32,
+   "note": "fails if not complete"
+  }
+ ],
+ "exe": {
+  "vtable": "0x969bc8",
+  "id": "0x9cf6a0",
+  "key": "KEY_CLUB_COMP_ENGLISH_FA_TROPHY",
+  "constructor": "0x570c00",
+  "routines": {
+   "set_up_rounds": "0x571650",
+   "~EngFaTrophy": "0x570df0",
+   "scalar_deleting_destructor": "0x570dd0",
+   "create_round_table": "0x570ec0",
+   "select_teams": "0x5712b0",
+   "constructor": "0x570c00",
+   "start_new_season": "0x5714a0"
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "pack_saturn_v8_fa_trophy_reschedule",
+   "label": "pack Saturn v8 \"English FA Trophy fixture reschedule\"",
+   "patch": {
+    "stages": [
+     {
+      "rounds": [
+       {
+        "draw": {
+         "date": "17/12",
+         "year": 0,
+         "weekday": "sun"
+        },
+        "match": {
+         "date": "13/01",
+         "year": 1,
+         "weekday": "sat",
+         "slot": "afternoon"
+        },
+        "home": 0,
+        "name": 20,
+        "bits": [
+         0,
+         0,
+         3
+        ],
+        "match_category": 4,
+        "teams": [
+         32,
+         16,
+         32,
+         0
+        ],
+        "pairing": [
+         1,
+         0,
+         3
+        ],
+        "prizes": [
+         0,
+         1750,
+         0
+        ]
+       },
+       {
+        "draw": {
+         "date": "14/01",
+         "year": 1,
+         "weekday": "sun"
+        },
+        "match": {
+         "date": "10/02",
+         "year": 1,
+         "weekday": "sat",
+         "slot": "afternoon"
+        },
+        "home": 0,
+        "name": 30,
+        "bits": [
+         0,
+         0,
+         3
+        ],
+        "match_category": 4,
+        "teams": [
+         16,
+         8,
+         0,
+         0
+        ],
+        "pairing": [
+         1,
+         0,
+         3
+        ],
+        "prizes": [
+         0,
+         2000,
+         0
+        ]
+       },
+       {
+        "draw": {
+         "date": "12/02",
+         "year": 1,
+         "weekday": "mon"
+        },
+        "match": {
+         "date": "03/03",
+         "year": 1,
+         "weekday": "sat",
+         "slot": "afternoon"
+        },
+        "home": 0,
+        "name": 40,
+        "bits": [
+         0,
+         0,
+         3
+        ],
+        "match_category": 4,
+        "teams": [
+         8,
+         4,
+         0,
+         0
+        ],
+        "pairing": [
+         1,
+         0,
+         3
+        ],
+        "prizes": [
+         0,
+         2500,
+         0
+        ]
+       },
+       {
+        "draw": {
+         "date": "04/03",
+         "year": 1,
+         "weekday": "sun"
+        },
+        "match": {
+         "date": "21/04",
+         "year": 1,
+         "weekday": "sat",
+         "slot": "afternoon"
+        },
+        "home": 0,
+        "name": 130,
+        "bits": [
+         0,
+         0,
+         7
+        ],
+        "match_category": 6,
+        "teams": [
+         4,
+         2,
+         0,
+         0
+        ],
+        "pairing": [
+         0,
+         2,
+         7
+        ],
+        "prizes": [
+         0,
+         5000,
+         0
+        ]
+       },
+       {
+        "draw": {
+         "date": "30/04",
+         "year": 1,
+         "weekday": "mon"
+        },
+        "match": {
+         "date": "20/05",
+         "year": 1,
+         "weekday": "sun",
+         "slot": "afternoon"
+        },
+        "home": 16384,
+        "name": 150,
+        "bits": [
+         0,
+         3,
+         0
+        ],
+        "match_category": 6,
+        "teams": [
+         2,
+         1,
+         0,
+         0
+        ],
+        "pairing": [
+         0,
+         1,
+         0
+        ],
+        "prizes": [
+         0,
+         15000,
+         7500
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "source": "FA_TROPHY_ROUNDS_SATURN_V8"
+  },
+  {
+   "name": "subs_seven",
+   "label": "Subs: 7 named",
+   "patch": {
+    "rules": {
+     "bench": 5,
+     "subs": 3
+    }
+   }
+  },
+  {
+   "name": "subs_england_9_5",
+   "label": "Subs: 9+5 England",
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  }
+ ],
+ "status": [
+  "presets: option pack English FA Trophy team selection (an FA Trophy club of division 0x168)"
+ ]
+}

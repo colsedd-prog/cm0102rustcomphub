@@ -1,0 +1,69 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tkm_cup",
+ "engine": "data",
+ "identity": {"db": "Turkmenistan Cup", "nation": "tkm"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Só os oito clubes da Ýokary Liga jogam, das quartas em 6 de maio de 2026 à final em 13 de dezembro; os 13 jogos cabem em quartas e semifinais de ida e volta e uma final única. O vencedor vai à AFC Challenge League e à Supercopa.",
+  "en": "Only the eight Ýokary Liga clubs play, from the quarter-finals on 6 May 2026 to the final on 13 December; the 13 matches fit two-legged quarter- and semi-finals and a single final. The winner goes to the AFC Challenge League and the Super Cup.",
+  "model": "cup_two_legs",
+  "regulation": "2026",
+  "not_as_real": []
+ },
+ "new_competition": {"name": "Turkmenistan Cup", "short_name": "Turkmenistan Cup", "abbreviation": "TC", "reputation": 2},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 8, "prize_fund": 5000},
+ "dates": {"start": "06/05", "end": "12/12"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "30/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 4, 7],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "06/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "06/12", "year": 0, "weekday": "sun"},
+     "match": {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "tkm_first", "class": 2}]
+}

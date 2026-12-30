@@ -1,0 +1,402 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "swe_prm",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Swedish Premier Division",
+  "db_aliases": [],
+  "nation": "swe",
+  "key": "KEY_CLUB_COMP_SWEDISH_PREMIER_DIVISION",
+  "tier": 1,
+  "roles": [
+   "nation.top_league"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "turnover": "pyramid_chain",
+   "regroup": "region_fit"
+  }
+ },
+ "constructor": {
+  "discipline": 28,
+  "importance": 20,
+  "stages": 0,
+  "year": "start(0)"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for"
+  ],
+  "promotion": {
+   "direct": 0,
+   "playoff_up": 0,
+   "playoff_down": 1,
+   "relegated": 2
+  },
+  "league_above": null,
+  "league_below": "swe_first",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 5,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 14,
+  "division": "swe_prm",
+  "prize_share": 50000,
+  "tv": 0,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "06/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/04",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "11/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/06",
+    "year": 0,
+    "weekday": "tue",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "07/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "09/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "23/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "30/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "18/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "31/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "08/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {
+  "at_start": [
+   {
+    "from": [
+     {
+      "db": "Swedish Second Division North"
+     },
+     {
+      "db": "Swedish Second Division East Svealand"
+     },
+     {
+      "db": "Swedish Second Division West Svealand"
+     },
+     {
+      "db": "Swedish Second Division East Gotaland"
+     },
+     {
+      "db": "Swedish Second Division West Gotaland"
+     },
+     {
+      "db": "Swedish Second Division South Gotaland"
+     }
+    ],
+    "to": "swe_second",
+    "section": "from"
+   },
+   {
+    "from": {
+     "outside": [
+      "swe_prm",
+      "swe_first",
+      "swe_second"
+     ]
+    },
+    "to": {
+     "db": "Swedish Lower Division"
+    }
+   }
+  ],
+  "ladder": [
+   "swe_prm",
+   "swe_first",
+   [
+    "swe_second",
+    {
+     "db": "Swedish Second Division North"
+    },
+    {
+     "db": "Swedish Second Division East Svealand"
+    },
+    {
+     "db": "Swedish Second Division West Svealand"
+    },
+    {
+     "db": "Swedish Second Division East Gotaland"
+    },
+    {
+     "db": "Swedish Second Division West Gotaland"
+    },
+    {
+     "db": "Swedish Second Division South Gotaland"
+    }
+   ],
+   {
+    "db": "Swedish Lower Division"
+   }
+  ],
+  "feeder": {
+   "to": {
+    "division": "swe_second",
+    "section": {
+     "db": "Swedish Second Division North"
+    }
+   }
+  },
+  "caps": [
+   {
+    "league": "swe_prm",
+    "args": [
+     1,
+     3,
+     -3,
+     1
+    ]
+   }
+  ],
+  "note": "without the second division in the career the original moves nobody between the first and the regional sections: it asks for clubs whose division is a section, and its constructor has filed them all under the second division; by data three go up and three down",
+  "regroup": [
+   {
+    "of": "swe_second",
+    "divisions": [
+     {
+      "db": "Swedish Second Division South Gotaland"
+     },
+     {
+      "db": "Swedish Second Division West Gotaland"
+     },
+     {
+      "db": "Swedish Second Division East Gotaland"
+     },
+     {
+      "db": "Swedish Second Division West Svealand"
+     },
+     {
+      "db": "Swedish Second Division East Svealand"
+     },
+     {
+      "db": "Swedish Second Division North"
+     }
+    ],
+    "by": "latitude",
+    "as_the_game": true
+   }
+  ]
+ },
+ "exe": {
+  "vtable": "0x970198",
+  "id": "0x9cf5ec",
+  "key": "KEY_CLUB_COMP_SWEDISH_PREMIER_DIVISION",
+  "constructor": "0x88fb10",
+  "entry_year": "EntryYear::Start(0)",
+  "extra_division": false,
+  "calendar": "0x88feb0",
+  "table": "0x890430",
+  "rules": "0x890550",
+  "turnover": "0x8905f0",
+  "source": "0xa8b578",
+  "routines": {
+   "process_promotion_relegation_chain": "0x8907f0",
+   "set_club_progress": "0x8916b0"
+  }
+ },
+ "modes_params": {
+  "regroup": {
+   "sections": 6,
+   "size": 12,
+   "by": "swe_prm_region_fit_score (latitude, longitude)"
+  },
+  "progress_codes": {
+   "best": {
+    "11": 10,
+    "12": 10
+   },
+   "worst": {
+    "11": 13,
+    "12": 13
+   }
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete"
+}

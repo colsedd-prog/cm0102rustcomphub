@@ -1,0 +1,331 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_euro",
+ "label": "UEFA EURO",
+ "engine": "data",
+ "identity": {
+  "db": "European Football Championship",
+  "db_aliases": ["UEFA European Championship", "UEFA Euro", "European Championship"],
+  "confederation": "uefa",
+  "roles": ["international_finals", "no_team_order_draw", "fifa_weight", "international_tournament"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "about": {
+  "pt": "As 24 melhores seleções da Europa, de quatro em quatro anos, em junho e julho. São seis grupos de 4, em turno único; os dois primeiros de cada um e os quatro melhores terceiros vão às oitavas. Daí em diante é jogo único, com prorrogação e pênaltis, sem disputa de terceiro lugar. Em 2028 as sedes são Inglaterra, Escócia, País de Gales e Irlanda: elas jogam as eliminatórias, e há duas vagas guardadas para as que não se classificarem no campo. Em 2032 as sedes são Itália e Turquia.",
+  "en": "The 24 best national teams of Europe, every four years, in June and July. There are six groups of 4 who meet once; the first two of each and the four best thirds go to the round of 16. From there on it is single matches, with extra time and penalties, and no match for the third place. The hosts of 2028 are England, Scotland, Wales and Ireland: they play the qualifiers, and two places are kept for the ones that do not get in on the field. Italy and Turkey are the hosts of 2032.",
+  "model": "finals_best_thirds",
+  "regulation": "Euro 2028",
+  "not_as_real": [
+   {
+    "pt": "O jogo só tem lugar para duas sedes por edição: em 2028 as partidas são em Gales e na Inglaterra, com a abertura em Cardiff e a final em Londres.",
+    "en": "The game has room for only two hosts per edition: in 2028 the matches are in Wales and England, with the opening in Cardiff and the final in London."
+   },
+   {
+    "pt": "Nos desempates falta o ranking das eliminatórias, o último critério, e entre os terceiros também o número de vitórias.",
+    "en": "The tie-breakers lack the qualifiers ranking, the last criterion, and among the third-placed teams also the number of wins."
+   },
+   {
+    "pt": "Os amarelos zerados aqui são zerados também nas outras competições de seleções em andamento: o jogo tem uma conta só para todas.",
+    "en": "Yellow cards reset here are also reset in the other national-team competitions in progress: the game has a single count for all of them."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo do jogo; na realidade são todos os inscritos.",
+    "en": "The bench has 9 substitutes, the game's maximum; in reality it is everyone registered."
+   },
+   {
+    "pt": "Depois de 2032 nenhuma sede foi escolhida: elas voltam na ordem desde 2004.",
+    "en": "After 2032 no host has been chosen: they go back in order from 2004."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 15},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards"],
+  "promotion": {"direct": 2, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 5,
+  "bits": 40
+ },
+ "table": {"clubs": 24, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2028}},
+ "dates": {"setup": "10/04"},
+ "hosts": {
+  "editions": [
+   {"year": 2004, "bids": [["Portugal"]], "status": "fixed"},
+   {"year": 2008, "bids": [["Switzerland", "Austria"]], "status": "fixed"},
+   {"year": 2012, "bids": [["Poland", "Ukraine"]], "status": "fixed"},
+   {"year": 2016, "bids": [["France"]], "status": "fixed"},
+   {"year": 2020, "bids": [["Italy", "England"]], "status": "fixed"},
+   {"year": 2024, "bids": [["Germany"]], "status": "fixed"},
+   {"year": 2028, "bids": [["Wales", "England"]], "status": "fixed"},
+   {"year": 2032, "bids": [["Italy", "Turkey"]], "status": "fixed"}
+  ]
+ },
+ "entrants": [
+  {"until": 2027, "hosts": true},
+  {
+   "from_year": 2028,
+   "until": 2028,
+   "from": {"nation": ["England", "Scotland", "Wales", "Republic of Ireland", "Ireland"]},
+   "places": [
+    "uefa_euro_qualifying:best:1:1", "uefa_euro_qualifying:best:1:2", "uefa_euro_qualifying:best:1:3", "uefa_euro_qualifying:best:1:4",
+    "uefa_euro_qualifying:best:1:5", "uefa_euro_qualifying:best:1:6", "uefa_euro_qualifying:best:1:7", "uefa_euro_qualifying:best:1:8",
+    "uefa_euro_qualifying:best:1:9", "uefa_euro_qualifying:best:1:10", "uefa_euro_qualifying:best:1:11", "uefa_euro_qualifying:best:1:12",
+    "uefa_euro_qualifying:best:2:1", "uefa_euro_qualifying:best:2:2", "uefa_euro_qualifying:best:2:3", "uefa_euro_qualifying:best:2:4",
+    "uefa_euro_qualifying:best:2:5", "uefa_euro_qualifying:best:2:6", "uefa_euro_qualifying:best:2:7", "uefa_euro_qualifying:best:2:8",
+    "uefa_euro_qualifying:stage:11:champion:1", "uefa_euro_qualifying:stage:11:champion:2"
+   ]
+  },
+  {"from_year": 2029, "hosts": true},
+  {
+   "places": [
+    "uefa_euro_qualifying:best:1:1", "uefa_euro_qualifying:best:1:2", "uefa_euro_qualifying:best:1:3", "uefa_euro_qualifying:best:1:4",
+    "uefa_euro_qualifying:best:1:5", "uefa_euro_qualifying:best:1:6", "uefa_euro_qualifying:best:1:7", "uefa_euro_qualifying:best:1:8",
+    "uefa_euro_qualifying:best:1:9", "uefa_euro_qualifying:best:1:10", "uefa_euro_qualifying:best:1:11", "uefa_euro_qualifying:best:1:12",
+    "uefa_euro_qualifying:best:2:1", "uefa_euro_qualifying:best:2:2", "uefa_euro_qualifying:best:2:3", "uefa_euro_qualifying:best:2:4",
+    "uefa_euro_qualifying:best:2:5", "uefa_euro_qualifying:best:2:6", "uefa_euro_qualifying:best:2:7", "uefa_euro_qualifying:best:2:8"
+   ]
+  },
+  {"places": ["uefa_euro_qualifying:stage:11:champion:1", "uefa_euro_qualifying:stage:11:champion:2"]},
+  {
+   "from_year": 2028,
+   "until": 2028,
+   "nations": ["England", "Scotland", "Wales", "Republic of Ireland", "Ireland"],
+   "order": "reputation",
+   "count": 2,
+   "in_front": true
+  },
+  {"places": ["uefa_euro_qualifying:stage:11:3", "uefa_euro_qualifying:stage:11:4"], "fill_to": 24},
+  {"from": {"confederation": "uefa"}, "order": "reputation", "exclude": [{"nations": ["Russia"]}], "fill_to": 24}
+ ],
+ "deal": [{"shuffle_each": 6}, {"pots": 6}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 4],
+   "count": 6,
+   "size": 4,
+   "legs": 1,
+   "label_base": 1056,
+   "wipe_bookings": true,
+   "rounds": [
+    {"date": "13/06", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 1, "tv": []},
+    {"date": "18/06", "year": 0, "weekday": "fri", "slot": "afternoon", "value": 1, "tv": []},
+    {"date": "22/06", "year": 0, "weekday": "tue", "slot": "afternoon", "value": 1, "tv": []}
+   ],
+   "group_matches": [
+    [
+     {"round": 0, "match": 0, "weekday": "fri", "slot": "evening", "matches": 3, "value": 64},
+     {"round": 0, "match": 1, "weekday": "sat", "slot": "morning", "matches": 3, "value": 128},
+     {"round": 1, "match": 0, "weekday": "wed", "slot": "morning", "matches": 3, "value": 256},
+     {"round": 1, "match": 1, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 512},
+     {"round": 2, "match": 0, "weekday": "sun", "slot": "evening", "matches": 3, "value": 1024},
+     {"round": 2, "match": 1, "weekday": "sun", "slot": "evening", "matches": 3, "value": 2048}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 256},
+     {"round": 0, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 512},
+     {"round": 1, "match": 0, "weekday": "wed", "slot": "evening", "matches": 3, "value": 1024},
+     {"round": 1, "match": 1, "weekday": "thu", "slot": "morning", "matches": 3, "value": 2048},
+     {"round": 2, "match": 0, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4096},
+     {"round": 2, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 8192}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sun", "slot": "morning", "matches": 3, "value": 1024},
+     {"round": 0, "match": 1, "weekday": "sun", "slot": "afternoon", "matches": 3, "value": 2048},
+     {"round": 1, "match": 0, "weekday": "thu", "slot": "afternoon", "matches": 3, "value": 4096},
+     {"round": 1, "match": 1, "weekday": "thu", "slot": "evening", "matches": 3, "value": 8192},
+     {"round": 2, "match": 0, "weekday": "tue", "slot": "morning", "matches": 3, "value": 16384},
+     {"round": 2, "match": 1, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 4}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "sun", "slot": "evening", "matches": 3, "value": 4096},
+     {"round": 0, "match": 1, "weekday": "mon", "slot": "morning", "matches": 3, "value": 8192},
+     {"round": 1, "match": 0, "weekday": "fri", "slot": "morning", "matches": 3, "value": 16384},
+     {"round": 1, "match": 1, "weekday": "fri", "slot": "afternoon", "matches": 3, "value": 4},
+     {"round": 2, "match": 0, "weekday": "tue", "slot": "evening", "matches": 3, "value": 64},
+     {"round": 2, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 128}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "mon", "slot": "afternoon", "matches": 3, "value": 16384},
+     {"round": 0, "match": 1, "weekday": "mon", "slot": "evening", "matches": 3, "value": 4},
+     {"round": 1, "match": 0, "weekday": "fri", "slot": "evening", "matches": 3, "value": 64},
+     {"round": 1, "match": 1, "weekday": "sat", "slot": "morning", "matches": 3, "value": 128},
+     {"round": 2, "match": 0, "weekday": "wed", "slot": "morning", "matches": 3, "value": 256},
+     {"round": 2, "match": 1, "weekday": "wed", "slot": "afternoon", "matches": 3, "value": 512}
+    ],
+    [
+     {"round": 0, "match": 0, "weekday": "tue", "slot": "afternoon", "matches": 3, "value": 64},
+     {"round": 0, "match": 1, "weekday": "tue", "slot": "evening", "matches": 3, "value": 128},
+     {"round": 1, "match": 0, "weekday": "sat", "slot": "afternoon", "matches": 3, "value": 256},
+     {"round": 1, "match": 1, "weekday": "sat", "slot": "evening", "matches": 3, "value": 512},
+     {"round": 2, "match": 0, "weekday": "wed", "slot": "evening", "matches": 3, "value": 1024},
+     {"round": 2, "match": 1, "weekday": "wed", "slot": "evening", "matches": 3, "value": 2048}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 1,
+   "decides": "title",
+   "tree": true,
+   "sides": [
+    "stage:1:1", "thirds:2", "table:2", "stage:0:2", "stage:3:1", "thirds:3", "stage:2:1", "stage:4:2", "stage:0:1", "thirds:1", "table:1", "stage:1:2",
+    "stage:4:1", "thirds:4", "stage:2:2", "stage:3:2"
+   ],
+   "thirds": ["ADBC", "AEBC", "AFBC", "DEAB", "DFAB", "EFBA", "EDCA", "FDCA", "EFCA", "EFDA", "EDBC", "FDCB", "FECB", "FEDB", "FEDC"],
+   "rounds": [
+    {
+     "draw": {"date": "24/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "28/06", "year": 0, "weekday": "mon", "slot": "afternoon"},
+     "home": 1,
+     "name": 20,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 512},
+      {"slot": 1, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 4096},
+      {"slot": 2, "weekday": "tue", "time": "afternoon", "code": 3, "venue": 2048},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 8192},
+      {"slot": 4, "weekday": "sun", "time": "evening", "code": 3, "venue": 256},
+      {"slot": 5, "weekday": "sat", "time": "evening", "code": 3, "venue": 64},
+      {"slot": 6, "weekday": "mon", "time": "evening", "code": 3, "venue": 1024},
+      {"slot": 7, "weekday": "mon", "time": "afternoon", "code": 3, "venue": 128}
+     ]
+    },
+    {
+     "draw": {"date": "30/06", "year": 0, "weekday": "wed"},
+     "match": {"date": "03/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 1,
+     "name": 120,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 64},
+      {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 128},
+      {"slot": 2, "weekday": "fri", "time": "afternoon", "code": 3, "venue": 256},
+      {"slot": 3, "weekday": "fri", "time": "evening", "code": 3, "venue": 512},
+      {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "04/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "07/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 10,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "wipe_bookings": true,
+     "match_days": [
+      {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 4},
+      {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "08/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "11/07", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 10,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "variants": [
+    {
+     "from": 2004,
+     "until": 2004,
+     "rounds": [
+      {
+       "draw": {"date": "24/06", "year": 0, "weekday": "thu"},
+       "match": {"date": "28/06", "year": 0, "weekday": "mon", "slot": "afternoon"},
+       "home": 1,
+       "name": 20,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [16, 8, 16, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 512},
+        {"slot": 1, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 4096},
+        {"slot": 2, "weekday": "tue", "time": "afternoon", "code": 3, "venue": 2048},
+        {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 8192},
+        {"slot": 4, "weekday": "sun", "time": "evening", "code": 3, "venue": 256},
+        {"slot": 5, "weekday": "sat", "time": "evening", "code": 3, "venue": 64},
+        {"slot": 6, "weekday": "mon", "time": "evening", "code": 3, "venue": 1024},
+        {"slot": 7, "weekday": "mon", "time": "afternoon", "code": 3, "venue": 128}
+       ]
+      },
+      {
+       "draw": {"date": "30/06", "year": 0, "weekday": "wed"},
+       "match": {"date": "03/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 1,
+       "name": 120,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "match_days": [
+        {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 64},
+        {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 128},
+        {"slot": 2, "weekday": "fri", "time": "afternoon", "code": 3, "venue": 256},
+        {"slot": 3, "weekday": "fri", "time": "evening", "code": 3, "venue": 512},
+        {"slot": 4, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "04/07", "year": 0, "weekday": "sun"},
+       "match": {"date": "07/07", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 1,
+       "name": 130,
+       "bits": [0, 771, 0],
+       "match_category": 10,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0],
+       "wipe_bookings": true,
+       "match_days": [
+        {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": 4},
+        {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 4},
+        {"slot": 2, "weekday": null, "time": null, "code": -1, "venue": 0}
+       ]
+      },
+      {
+       "draw": {"date": "08/07", "year": 0, "weekday": "thu"},
+       "match": {"date": "11/07", "year": 0, "weekday": "sun", "slot": "evening"},
+       "venue": {"stadium": "Estádio da Luz", "town": "Lisbon", "nation": "Portugal", "capacity": 68100},
+       "name": 150,
+       "bits": [0, 515, 0],
+       "match_category": 10,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

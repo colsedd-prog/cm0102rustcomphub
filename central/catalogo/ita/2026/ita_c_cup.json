@@ -1,0 +1,122 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_c_cup",
+ "label": "Copa da Série C",
+ "engine": "data",
+ "source": "2026/27",
+ "about": {
+  "pt": "A copa dos sessenta clubes da Série C. Na primeira rodada, em agosto, jogam 56; os quatro que disputam também a Copa da Itália entram na segunda, em casa. Até as oitavas de final os confrontos são entre vizinhos, em quatro regiões, e das quartas em diante o sorteio é livre. É um jogo só até as quartas, e o empate vai direto aos pênaltis; semifinais e final são em ida e volta, sem gol fora. O vencedor ganha uma vaga na terceira fase do mata-mata do acesso à Série B e outra na Copa da Itália seguinte.",
+  "en": "The cup of the sixty clubs of the Serie C. In the first round, in August, 56 play; the four that also play the Coppa Italia enter in the second, at home. Until the round of 16 the clubs meet their neighbours, in four regions, and from the quarter-finals on the draw is open. It is one match until the quarter-finals, and a draw goes straight to penalties; the semi-finals and the final have two legs, without away goals. The winner gets a place in the third round of the play-offs for the Serie B and another in the next Coppa Italia.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "2026/27 (datas e primeira rodada publicadas pela Lega Pro)", "en": "2026/27 (dates and first round published by Lega Pro)"},
+  "not_as_real": [
+   {
+    "pt": "As quatro regiões são refeitas pelo mapa em cada rodada. Na copa de verdade os quatro grupos de vizinhos são feitos em agosto e valem até as oitavas.",
+    "en": "The four regions are redrawn from the map in each round. In the real cup the four groups of neighbours are made in August and last until the round of 16."
+   },
+   {
+    "pt": "O empate direto nos pênaltis, da segunda rodada às quartas, foi tirado dos resultados de 2026/27: o regulamento não foi lido.",
+    "en": "A direct penalty shoot-out after a draw, from the second round to the quarter-finals, was taken from the 2026/27 results: the regulation was not read."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; na Itália são mais.",
+    "en": "The bench has 9 substitutes, the maximum the game accepts; in Italy there are more."
+   }
+  ]
+ },
+ "identity": {"db": "Italian Serie C Cup", "nation": "ita", "roles": []},
+ "optional": true,
+ "class": {"type": "cup", "modes": {"regroup": null}},
+ "constructor": {"year": "game", "discipline": 18, "importance": 12, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 60, "prize_fund": 300000},
+ "dates": {"start": "14/08", "end": "31/03"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "evening", "midweek_slot": "evening", "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "16/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "16/08", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [56, 28, 56, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "draw": {"date": "18/08", "year": 0, "weekday": "tue"},
+     "match": {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 1, 0],
+     "match_category": 4,
+     "teams": [32, 16, 4, 56],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "draw": {"date": "04/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "draw": {"date": "30/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "11/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "13/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 13],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "17/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 7],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ita_ser_c1a", "came_from": "ita_ser_c1a", "positions": [2], "exclude": "b_teams", "round": 2, "class": 1},
+  {"from": "ita_c_cup", "winner": true, "came_from": "ita_ser_c1a", "positions": "2..15", "exclude": "b_teams", "round": 2, "class": 1},
+  {"from": "ita_ser_c1a", "came_from": "ita_ser_c1a", "order": "position", "exclude": "b_teams", "round": 2, "class": 1, "fill_to": 4},
+  {"from": "ita_ser_c1a", "fill_to": 60}
+ ],
+ "notes": null,
+ "variants": []
+}

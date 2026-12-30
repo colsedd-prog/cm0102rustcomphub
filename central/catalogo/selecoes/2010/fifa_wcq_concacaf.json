@@ -1,0 +1,167 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_concacaf",
+ "label": "World Cup qualifying, North America",
+ "engine": "data",
+ "identity": {"db": "World Cup CONCACAF Qualifying Section", "confederation": "concacaf", "roles": ["world_cup_family"]},
+ "about": {
+  "pt": "As 35 seleções da América do Norte, da América Central e do Caribe disputam três vagas na Copa do Mundo e uma na repescagem contra a América do Sul. As 22 piores jogam ida e volta, e as onze vencedoras enfrentam, com mais uma, as doze melhores, também em ida e volta. As doze que passam formam três grupos de quatro, em turno e returno. As duas primeiras de cada um fazem o hexagonal, todas contra todas em turno e returno: as três primeiras se classificam e a quarta vai à repescagem.",
+  "en": "The 35 national teams of North and Central America and the Caribbean play for three places in the World Cup and one in the play-offs against South America. The 22 lowest play two-legged ties, and the eleven winners, with one more, meet the best twelve, in two legs too. The twelve that go through make three groups of four, home and away. The first two of each make the hexagonal, all against all home and away: the first three qualify and the fourth goes to the play-offs.",
+  "model": "qualifying_stages",
+  "regulation": {"pt": "Eliminatórias da CONCACAF para a Copa de 2010 (2008 e 2009)", "en": "CONCACAF qualifiers for the 2010 World Cup (2008 and 2009)"},
+  "not_as_real": [
+   {
+    "pt": "As datas são as das janelas da FIFA de 2010/11, as mesmas dos países desta época, e não os dias exatos daquelas eliminatórias.",
+    "en": "The dates are those of the FIFA windows of 2010/11, the same as for the countries of this era, and not the exact days of those qualifiers."
+   },
+   {
+    "pt": "Três confrontos da primeira fase foram jogados num jogo só, por falta de estádio; aqui todos têm dois.",
+    "en": "Three ties of the first stage were played over a single match, for lack of a stadium; here all have two."
+   },
+   {
+    "pt": "No sorteio real a segunda fase já dizia o grupo de cada vencedora; aqui os grupos são sorteados depois dela.",
+    "en": "In the real draw the second stage already said the group of each winner; here the groups are drawn after it."
+   },
+   {
+    "pt": "Quando a Copa é na região, o país-sede está classificado e não joga, e as vagas continuam as mesmas.",
+    "en": "When the World Cup is in the region, the host country is already qualified and does not play, and the places stay the same."
+   },
+   {
+    "pt": "Depois do confronto direto, a FIFA podia marcar um jogo de desempate em campo neutro; aqui decide o sorteio.",
+    "en": "After head-to-head, FIFA could schedule a tie-breaker match on neutral ground; here the draw decides."
+   }
+  ]
+ },
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 10, "stages": 4},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 7,
+  "subs": 3,
+  "legs": null,
+  "promotion": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2008}},
+ "dates": {"setup": "01/12"},
+ "entrants": [
+  {
+   "from": {"confederation": "concacaf"},
+   "order": "reputation",
+   "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 2}}],
+   "count": 12,
+   "class": 2,
+   "round": 2
+  },
+  {
+   "from": {"confederation": "concacaf"},
+   "order": "reputation",
+   "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 2}}],
+   "count": 1,
+   "class": 0,
+   "round": 2
+  },
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 2}}], "count": 11, "class": 1},
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 2}}], "count": 11, "class": 0}
+ ],
+ "deal": null,
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "phase": 0,
+   "rounds": [
+    {
+     "draw": {"date": "10/12", "year": -1, "weekday": null},
+     "match": {"date": "09/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1024, 3],
+     "match_category": 10,
+     "teams": [22, 11, 22, 0],
+     "pairing": [0, 2, 49],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "10/04", "year": 0, "weekday": null},
+     "match": {"date": "14/06", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1024, 3],
+     "match_category": 10,
+     "teams": [24, 12, 13, 22],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 2],
+   "phase": 1,
+   "count": 3,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1055,
+   "labels": {
+    "stage": {"pt": "Terceira fase", "en": "Third round"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}, {"pt": "Grupo C", "en": "Group C"}]
+   },
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "sides": {
+    "drawn": [["table:1", "table:2", "table:3"], ["table:4", "table:5", "table:6"], ["table:7", "table:8", "table:9"], ["table:10", "table:11", "table:12"]]
+   },
+   "rounds": [
+    {"date": "18/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "08/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": 3,
+   "phase": 2,
+   "count": 1,
+   "size": 6,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1052,
+   "labels": {"stage": {"pt": "Hexagonal", "en": "Hexagonal"}, "gender": "m", "groups": [{"pt": "Grupo A", "en": "Group A"}]},
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "lots"],
+   "bits": 36,
+   "places": {"direct": 3, "playoff_up": 1},
+   "sides": ["stage:0:1", "stage:1:1", "stage:2:1", "stage:0:2", "stage:1:2", "stage:2:2"],
+   "rounds": [
+    {"date": "09/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "29/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "03/06", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/06", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "11/08", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/09", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "07/09", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "08/10", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "12/10", "year": 1, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  }
+ ],
+ "variants": []
+}

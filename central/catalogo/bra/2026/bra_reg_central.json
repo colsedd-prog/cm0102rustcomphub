@@ -1,0 +1,192 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_central",
+ "label": "Campeonato Central, do jogo original",
+ "about": {
+  "pt": "Este campeonato não existe: é uma invenção do jogo de 2001, que juntou os clubes do Distrito Federal, do Espírito Santo, de Mato Grosso, de Mato Grosso do Sul e do Tocantins. No lugar dele entram os campeonatos desses cinco estados, cada um no seu arquivo. Ele fica aqui, desligado no pacote de 2026, para uma base que ainda tenha os clubes nele, como a original. Joga como no original: 15 clubes, um turno, e os oito primeiros vão às quartas. O mata-mata é em ida e volta, e na igualdade passa o mais bem colocado. Caem três.",
+  "en": "This championship does not exist: it is an invention of the game of 2001, which put together the clubs of the Federal District, Espírito Santo, Mato Grosso, Mato Grosso do Sul and Tocantins. The championships of those five states take its place, each in its own file. It stays here, turned off in the pack of 2026, for a database that still has the clubs in it, as the original one. It is played as in the original: 15 clubs, one round, and the first eight go to the quarter-finals. The knockout has two legs, and when level the better placed goes through. Three go down.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "O formato é o do jogo original, de 2001; as datas são as dos estaduais de 2026.",
+   "en": "The format is that of the original game, from 2001; the dates are those of the 2026 state championships."
+  },
+  "not_as_real": [
+   {
+    "pt": "O campeonato não existe: no lugar dele há os estaduais do Distrito Federal, do Espírito Santo, do Mato Grosso, do Mato Grosso do Sul e do Tocantins.",
+    "en": "The championship does not exist: in its place are the state championships of Distrito Federal, Espírito Santo, Mato Grosso, Mato Grosso do Sul and Tocantins."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Brazilian Central State Championship", "db_aliases": [], "nation": "bra", "roles": ["nation.state_league"]},
+ "class": {"type": "league", "modes": {"turnover": null, "entry": null, "format": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference"],
+  "promotion": {"direct": 8, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"division": "bra_reg_central", "clubs": 15, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2},
+ "dates": {"start": "10/01", "end": "12/04"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "11/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "18/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "25/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "01/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "08/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "15/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "18/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "22/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "01/03",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:8", "table:1", "table:7", "table:2", "table:6", "table:3", "table:5", "table:4"],
+   "seeds": [8, 1, 7, 2, 6, 3, 5, 4],
+   "rounds": [
+    {
+     "draw": {"date": "09/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:0:1", "stage:0:4", "stage:0:2", "stage:0:3"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "16/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:1:1", "stage:1:2"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "30/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 250000, 100000]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_central", {"db": "Brazilian Central Lower Division"}]},
+ "records": {"qualified": [0, 120, 50]},
+ "modes_params": {
+  "progress_codes": {"best": {"2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1, "8": 1}, "worst": {"1": 5, "2": 5, "3": 5, "4": 5, "6": 5, "7": 5, "8": 5}}
+ },
+ "variants": [],
+ "presets": []
+}

@@ -1,0 +1,82 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "caf_african_football_league",
+ "about": {
+  "pt": "Foi anunciada como a Superliga da África, com 24 clubes, e teve uma edição só, em 2023, com oito convidados. É mata-mata do começo ao fim, em ida e volta: quartas, semifinal e final entre 20 de outubro e 12 de novembro. No empate vale o gol fora de casa e depois os pênaltis, sem prorrogação. O Mamelodi Sundowns ganhou do Wydad na final. Não houve outra edição até 2026: por isso o pacote a traz desligada, para quem quiser ligar.",
+  "en": "It was announced as the African Super League, with 24 clubs, and had one edition only, in 2023, with eight guests. It is a knockout from beginning to end, over two legs: quarter-finals, semi-finals and final between 20 October and 12 November. A level tie goes by away goals and then penalties, with no extra time. Mamelodi Sundowns beat Wydad in the final. There was no other edition up to 2026: the pack has it turned off, for whoever wants to turn it on.",
+  "model": "continental_knockout",
+  "regulation": "2023",
+  "prize_real": {
+   "pt": "Dólares, 2023: campeão 4.000.000; vice 3.000.000; semifinal 1.700.000; quartas 1.000.000",
+   "en": "Dollars, 2023: champion 4,000,000; runner-up 3,000,000; semi-final 1,700,000; quarter-final 1,000,000"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os oito de 2023 eram convidados (Al Ahly, Wydad, Mamelodi Sundowns, Espérance, Petro de Luanda, TP Mazembe, Enyimba e Simba); aqui são os de maior reputação, um por país.",
+    "en": "The eight of 2023 were invited (Al Ahly, Wydad, Mamelodi Sundowns, Espérance, Petro de Luanda, TP Mazembe, Enyimba and Simba); here they are those of highest reputation, one per country."
+   },
+   {
+    "pt": "As datas da Liga dos Campeões de 2026/27 caem no meio dela: ligada junto, alguns jogos mudam de dia.",
+    "en": "The dates of the 2026/27 Champions League fall in the middle of it: when run together, some matches change day."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "African Football League", "nation": null, "confederation": "caf", "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 0},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "table": {"clubs": 8, "prize_fund": 0},
+ "dates": {"setup": "01/09", "start": "20/10", "end": "12/11"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "02/09", "year": 0, "weekday": "wed"},
+     "match": {"date": "20/10", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1024, 1],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [82500, 0, 0]
+    },
+    {
+     "draw": {"date": "26/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "29/10", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 1],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [58000, 0, 0]
+    },
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/11", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 1],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 190000, 107000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"confederation": "caf"}, "order": "reputation", "max_per_nation": 1, "count": 4, "class": 1},
+  {"from": {"confederation": "caf"}, "order": "reputation", "max_per_nation": 1, "count": 4, "class": 0}
+ ],
+ "variants": [],
+ "new_competition": {"name": "African Football League", "short_name": "African Football League", "gender": "f", "abbreviation": "AFL", "reputation": 9}
+}

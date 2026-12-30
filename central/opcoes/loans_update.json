@@ -1,0 +1,54 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "pack",
+ "id": "loans_update",
+ "label": "Empréstimos mais longos e mais livres",
+ "source": "Opção `loans_update` da caixa. Na Inglaterra, até 8 outros emprestados ao mesmo tempo e o empréstimo longo em qualquer idade. Na França e na Irlanda, o empréstimo pode acabar a qualquer hora. Na Escócia, vai até o fim da temporada em qualquer idade.",
+ "inactive": [],
+ "files": [
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "eng",
+   "transfers": {
+    "loans": {
+     "max_other_on_loan": 8
+    },
+    "loan_period": {
+     "under_age": 100
+    }
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "fra",
+   "transfers": {
+    "loan_end": "any_time"
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "ire",
+   "transfers": {
+    "loan_end": "any_time"
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "sco",
+   "transfers": {
+    "loan_period": {
+     "under_age": 100
+    }
+   }
+  }
+ ]
+}

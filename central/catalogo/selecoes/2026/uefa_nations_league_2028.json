@@ -1,0 +1,159 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_nations_league_2028",
+ "label": "UEFA Nations League, league phase (from 2028)",
+ "engine": "data",
+ "identity": {"confederation": "uefa"},
+ "class": {"type": "group_cup"},
+ "about": {
+  "pt": "O formato anunciado para 2028/29 em diante: três ligas de 18 seleções, cada uma com três grupos de 6, de setembro a novembro do ano par. Na Liga A os vencedores, os segundos e os dois melhores terceiros vão às quartas de final. Entre as ligas, o vencedor de cada grupo sobe e o último cai; em março o quarto e o quinto enfrentam o terceiro e o segundo da liga de baixo. A primeira edição sai da classificação de 2026/27. Antes de 2028 a competição não é disputada.",
+  "en": "The format announced for 2028/29 on: three leagues of 18 national teams, each of three groups of 6, from September to November of the even year. In League A the winners, the seconds and the two best thirds go to the quarter-finals. Between the leagues the winner of each group goes up and the last goes down; in March the fourth and the fifth meet the third and the second of the league below. The first edition comes from the places of 2026/27. Before 2028 the competition is not held.",
+  "model": "nations_league",
+  "regulation": {"pt": "2028/29 (anunciado; falta a confirmação da UEFA)", "en": "2028/29 (announced; UEFA confirmation pending)"},
+  "not_as_real": [
+   {
+    "pt": "São cinco partidas por seleção, e não seis: falta a volta contra a seleção do mesmo pote, porque o jogo não repete um adversário só dentro do grupo.",
+    "en": "There are five matches per national team, not six: the return match against the team from the same pot is missing, because the game does not repeat an opponent only within the group."
+   },
+   {
+    "pt": "É uma competição à parte da de 2026/27 porque o jogo não muda o número de grupos de um ano para o outro. O campeão das duas sai na fase final da Liga das Nações.",
+    "en": "It is a separate competition from that of 2026/27 because the game does not change the number of groups from one year to the next. The champion of both comes from the Nations League finals."
+   },
+   {
+    "pt": "O último desempate do regulamento, o ranking, não existe no jogo.",
+    "en": "The regulation's last tie-break, the ranking, does not exist in the game."
+   }
+  ]
+ },
+ "new_competition": {
+  "name": "UEFA Nations League League Phase (from 2028)",
+  "short_name": "Nations League (2028)",
+  "gender": "f",
+  "abbreviation": "UN3",
+  "reputation": 17
+ },
+ "constructor": {"importance": 15},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "away_goals", "wins", "away_wins", "fewest_cards"],
+  "promotion": {"direct": 1, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 5,
+  "bits": 40
+ },
+ "table": {"clubs": 54, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 2, "first": 2028}},
+ "dates": {"setup": "30/06"},
+ "entrants": [
+  {
+   "from_year": 2028,
+   "until": 2028,
+   "places": [
+    "uefa_nations_league:1", "uefa_nations_league:stage:0:1", "uefa_nations_league:stage:1:1", "uefa_nations_league:stage:2:1", "uefa_nations_league:2",
+    "uefa_nations_league:stage:0:2", "uefa_nations_league:stage:1:2", "uefa_nations_league:stage:2:2", "uefa_nations_league:stage:13:1",
+    "uefa_nations_league:stage:13:2", "uefa_nations_league_playoffs:1", "uefa_nations_league_playoffs:2", "uefa_nations_league_playoffs:3",
+    "uefa_nations_league_playoffs:4", "uefa_nations_league:stage:3:1", "uefa_nations_league:stage:4:1", "uefa_nations_league:stage:5:1",
+    "uefa_nations_league:stage:6:1"
+   ]
+  },
+  {
+   "from_year": 2028,
+   "until": 2028,
+   "places": [
+    "uefa_nations_league:stage:14:3", "uefa_nations_league:stage:14:4", "uefa_nations_league_playoffs:9", "uefa_nations_league_playoffs:10",
+    "uefa_nations_league_playoffs:11", "uefa_nations_league_playoffs:12", "uefa_nations_league:stage:3:3", "uefa_nations_league:stage:4:3",
+    "uefa_nations_league:stage:5:3", "uefa_nations_league:stage:6:3", "uefa_nations_league_playoffs:5", "uefa_nations_league_playoffs:6",
+    "uefa_nations_league_playoffs:7", "uefa_nations_league_playoffs:8", "uefa_nations_league:stage:7:1", "uefa_nations_league:stage:8:1",
+    "uefa_nations_league:stage:9:1", "uefa_nations_league:stage:10:1"
+   ]
+  },
+  {
+   "from_year": 2028,
+   "until": 2028,
+   "places": [
+    "uefa_nations_league_playoffs:13", "uefa_nations_league_playoffs:14", "uefa_nations_league_playoffs:15", "uefa_nations_league_playoffs:16",
+    "uefa_nations_league:stage:7:3", "uefa_nations_league:stage:8:3", "uefa_nations_league:stage:9:3", "uefa_nations_league:stage:10:3",
+    "uefa_nations_league:stage:7:4", "uefa_nations_league:stage:8:4", "uefa_nations_league:stage:9:4", "uefa_nations_league:stage:10:4",
+    "uefa_nations_league:stage:11:1", "uefa_nations_league:stage:12:1", "uefa_nations_league:stage:11:2", "uefa_nations_league:stage:12:2",
+    "uefa_nations_league:stage:11:3", "uefa_nations_league:stage:12:3"
+   ]
+  },
+  {
+   "from_year": 2030,
+   "places": [
+    "table:1", "stage:0:1", "stage:1:1", "table:2", "stage:0:2", "stage:1:2", "table:3", "stage:0:3", "stage:1:3", "uefa_nations_league_playoffs:1",
+    "uefa_nations_league_playoffs:2", "uefa_nations_league_playoffs:3", "uefa_nations_league_playoffs:4", "uefa_nations_league_playoffs:5",
+    "uefa_nations_league_playoffs:6", "stage:2:1", "stage:3:1", "stage:4:1"
+   ]
+  },
+  {
+   "from_year": 2030,
+   "places": [
+    "table:6", "stage:0:6", "stage:1:6", "uefa_nations_league_playoffs:13", "uefa_nations_league_playoffs:14", "uefa_nations_league_playoffs:15",
+    "uefa_nations_league_playoffs:16", "uefa_nations_league_playoffs:17", "uefa_nations_league_playoffs:18", "uefa_nations_league_playoffs:7",
+    "uefa_nations_league_playoffs:8", "uefa_nations_league_playoffs:9", "uefa_nations_league_playoffs:10", "uefa_nations_league_playoffs:11",
+    "uefa_nations_league_playoffs:12", "stage:5:1", "stage:6:1", "stage:7:1"
+   ]
+  },
+  {
+   "from_year": 2030,
+   "places": [
+    "stage:2:6", "stage:3:6", "stage:4:6", "uefa_nations_league_playoffs:19", "uefa_nations_league_playoffs:20", "uefa_nations_league_playoffs:21",
+    "uefa_nations_league_playoffs:22", "uefa_nations_league_playoffs:23", "uefa_nations_league_playoffs:24", "stage:5:4", "stage:6:4", "stage:7:4", "stage:5:5",
+    "stage:6:5", "stage:7:5", "stage:5:6", "stage:6:6", "stage:7:6"
+   ]
+  },
+  {"from": {"confederation": "uefa"}, "order": "reputation", "exclude": [{"nations": ["Russia"]}], "from_year": 2028}
+ ],
+ "deal": [{"shuffle_each": 3}, {"pots": 3}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 7],
+   "count": 9,
+   "size": 6,
+   "legs": 1,
+   "qualify": 1,
+   "label_base": 1001,
+   "labels": {
+    "stage": {"pt": "Fase de liga", "en": "League phase"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Grupo A1", "en": "Group A1"},
+     {"pt": "Grupo A2", "en": "Group A2"},
+     {"pt": "Grupo A3", "en": "Group A3"},
+     {"pt": "Grupo B1", "en": "Group B1"},
+     {"pt": "Grupo B2", "en": "Group B2"},
+     {"pt": "Grupo B3", "en": "Group B3"},
+     {"pt": "Grupo C1", "en": "Group C1"},
+     {"pt": "Grupo C2", "en": "Group C2"},
+     {"pt": "Grupo C3", "en": "Group C3"}
+    ]
+   },
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "01/10", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 8,
+   "phase": 1,
+   "sides": ["table:3", "stage:0:3", "stage:1:3"],
+   "legs": 1,
+   "carry": "sum",
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "wins", "away_wins", "fewest_cards"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": {"pt": "Terceiros da Liga A", "en": "Third places of League A"}, "gender": "m"}
+  }
+ ]
+}

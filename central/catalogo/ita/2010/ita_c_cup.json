@@ -1,0 +1,152 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ita_c_cup",
+ "label": "Copa da Itália da Lega Pro",
+ "engine": "data",
+ "source": "2010/11",
+ "about": {
+  "pt": "A copa das duas divisões da Lega Pro, com 85 clubes. Os 58 que não estavam na Copa da Itália jogavam em agosto e setembro em doze grupos regionais, onze de cinco clubes e um de três, em turno único: passavam os doze primeiros e os nove melhores segundos. Com os 27 da Copa da Itália havia duas rodadas em jogo único, depois quatro grupos de três, e semifinais e final em ida e volta. A Juve Stabia ganhou a edição.",
+  "en": "The cup of the two divisions of the Lega Pro, with 85 clubs. The 58 that were not in the Coppa Italia played in August and September in twelve regional groups, eleven of five clubs and one of three, that met once: the twelve winners and the nine best second places went on. With the 27 of the Coppa Italia there were two rounds of one match, then four groups of three, and semi-finals and a final over two legs. Juve Stabia won it.",
+  "model": "cup_groups_in_the_middle",
+  "regulation": "2010/11",
+  "not_as_real": [
+   {
+    "pt": "As datas da segunda rodada, dos grupos de três e das semifinais não foram achadas: aqui são quartas-feiras livres entre novembro e março.",
+    "en": "The dates of the second round, the groups of three and the semi-finals were not found: here they are free Wednesdays between November and March."
+   },
+   {
+    "pt": "O desempate dos grupos também não foi achado: aqui valem o saldo e os gols marcados.",
+    "en": "The group tie-breaker was not found either: here goal difference and goals scored apply."
+   },
+   {
+    "pt": "O empate nas semifinais e na final leva à prorrogação e aos pênaltis, sem gol fora: a regra de 2010/11 não foi achada.",
+    "en": "A draw in the semi-finals and the final goes to extra time and penalties, with no away goals: the 2010/11 rule was not found."
+   }
+  ]
+ },
+ "identity": {"db": "Italian Serie C Cup", "nation": "ita", "roles": []},
+ "optional": true,
+ "class": {"type": "group_cup", "modes": {"regroup": null}},
+ "constructor": {"year": "game", "discipline": 18, "importance": 12, "stages": 17},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 85, "prize_fund": 0},
+ "dates": {"start": "15/08", "end": "27/04"},
+ "generator": {"weekdays": ["wed"], "midweek": [], "slot": "evening", "draw_days": 6},
+ "stages": [
+  {
+   "type": "groups",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for"],
+   "qualify": 1,
+   "match_category": 4,
+   "stage": [-1, 10],
+   "count": 12,
+   "size": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 3],
+   "best_runners_up": 9,
+   "label_base": 1001,
+   "rounds": [
+    {"date": "15/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "25/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "01/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "08/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 11,
+   "prize_fund": 150000,
+   "rounds": [
+    {
+     "draw": {"date": "30/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "13/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [48, 24, 48, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "22/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "17/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [24, 12, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for"],
+   "qualify": 1,
+   "match_category": 4,
+   "stage": [12, 15],
+   "count": 4,
+   "size": 3,
+   "sides": {
+    "drawn": [
+     "stage:11:1", "stage:11:2", "stage:11:3", "stage:11:4", "stage:11:5", "stage:11:6", "stage:11:7", "stage:11:8", "stage:11:9", "stage:11:10", "stage:11:11",
+     "stage:11:12"
+    ]
+   },
+   "label_base": 1043,
+   "rounds": [
+    {"date": "19/01", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "23/02", "year": 1, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 16,
+   "prize_fund": 150000,
+   "sides": ["stage:12:1", "stage:13:1", "stage:14:1", "stage:15:1"],
+   "rounds": [
+    {
+     "draw": {"date": "25/02", "year": 1, "weekday": "fri"},
+     "match": {"date": "09/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 7],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "06/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 7],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["ita_ser_c1a", "ita_ser_c1b"], "order": "worst", "count": 12},
+  {"from": ["ita_ser_c2a", "ita_ser_c2b", "ita_ser_c2c"], "order": "worst", "fill_to": 58},
+  {"from": ["ita_ser_c1a", "ita_ser_c1b"]},
+  {"from": ["ita_ser_c2a", "ita_ser_c2b", "ita_ser_c2c"]}
+ ],
+ "deal": [{"entries": [1, 58], "sort": "latitude"}],
+ "notes": null,
+ "variants": []
+}

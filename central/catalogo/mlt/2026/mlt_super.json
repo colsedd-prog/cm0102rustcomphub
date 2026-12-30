@@ -1,0 +1,53 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "mlt_super",
+ "engine": "data",
+ "identity": {"db": "Maltese Super Cup", "nation": "mlt"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "Um jogo entre o campeão da liga e o campeão da FA Trophy (o vice da liga se o mesmo clube ganhou os dois).",
+  "en": "One match between the league champion and the FA Trophy winner (the league runner-up if one club won both).",
+  "model": "super_cup",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "Se um clube ganhou a liga e a copa, entra o vice da copa.", "en": "If a club won the league and the cup, the cup runner-up enters."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "Maltese Super Cup", "short_name": "Maltese Super Cup", "abbreviation": "MSC", "reputation": 1},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "02/09", "year": 0, "weekday": "wed"},
+     "match": {"date": "07/09", "year": 0, "weekday": "mon", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 1000, 500]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "mlt_first", "winner": true},
+  {"from": "mlt_cup", "winner": true, "fallback": "mlt_first"},
+  {"if_same_club": {"from": "mlt_cup", "runner_up": true}},
+  {"from": "mlt_first", "order": "position", "fill_to": 2}
+ ]
+}

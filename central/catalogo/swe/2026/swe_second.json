@@ -1,0 +1,148 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "swe_second",
+ "label": "Ettan",
+ "about": {
+  "pt": "Trinta e dois clubes em dois grupos de dezesseis, um do norte e outro do sul, jogam em casa e fora: 30 rodadas, de abril ao começo de novembro. O primeiro de cada grupo sobe para a Superettan, e o segundo joga ida e volta contra o 13º ou o 14º dela. Os três últimos de cada grupo caem para a Division 2, e o 13º defende o lugar contra um clube de lá.",
+  "en": "Thirty-two clubs in two groups of sixteen, one of the north and one of the south, play home and away: 30 rounds, from April to the beginning of November. The first of each group goes up to the Superettan, and the second plays its 13th or 14th over two legs. The last three of each group go down to the Division 2, and the 13th defends its place against a club from there.",
+  "model": "parallel_divisions",
+  "regulation": "Ettan 2026",
+  "not_as_real": [
+   {
+    "pt": "Os grupos são refeitos a cada temporada pela latitude dos estádios; de verdade quem divide é a federação.",
+    "en": "The groups are redone every season by the latitude of the stadiums; in reality the federation divides them."
+   },
+   {
+    "pt": "O jogo guarda como campeão da divisão o primeiro do grupo norte; na realidade cada grupo tem o seu.",
+    "en": "The game keeps the winner of the northern group as division champion; in reality each group has its own."
+   },
+   {
+    "pt": "Não se achou como os dois segundos recebem o adversário: aqui é sorteio.",
+    "en": "How the two runners-up are given their opponent was not found: here it is a draw."
+   },
+   {
+    "pt": "As datas da pausa de verão não foram achadas: aqui ela é a da Superettan.",
+    "en": "The dates of the summer break were not found: here it is that of the Superettan."
+   },
+   {
+    "pt": "Não se achou a regra de hoje para os times ligados a outro clube: aqui, como no jogo original, um time reserva não sobe.",
+    "en": "Today's rule for teams linked to another club was not found: here, as in the original game, a reserve team does not go up."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates."
+   },
+   {
+    "pt": "O banco de nove é o visto num jogo da Allsvenskan de 2023; o regulamento de hoje não foi lido.",
+    "en": "The bench of nine is the one seen in a 2023 Allsvenskan match; today's regulations were not read."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {"db": "Swedish Second Division", "db_aliases": ["Ettan", "Swedish Ettan", "Swedish Division 1"], "nation": "swe", "roles": [], "tier": 3},
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 28, "importance": 20, "stages": 2},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 1, "playoff_up": 1, "playoff_down": 1, "relegated": 3},
+  "league_above": "swe_first",
+  "league_below": "swe_third",
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "swe_second",
+  "clubs": 16,
+  "clubs_per": "section",
+  "section": {"db": "Swedish Second Division North"},
+  "label": 1132,
+  "b_teams": "barred",
+  "prize_share": null,
+  "prize_mode": 2,
+  "tv": 0
+ },
+ "dates": {"start": "03/04", "end": "08/11"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed"],
+  "slot": "afternoon",
+  "breaks": [{"from": "19/06", "to": "21/06"}, {"from": "28/06", "to": "18/07"}],
+  "min_rest_days": 2,
+  "tv": []
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1110, "sides": {"division": "swe_second", "section": {"db": "Swedish Second Division South Gotaland"}}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1080,
+   "sides": ["table:playoff_up:1", "swe_first:playoff_down:1", "stage:0:playoff_up:1", "swe_first:playoff_down:2"],
+   "seeds": [2, 1, 2, 1],
+   "decides": "promotion",
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 1028, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

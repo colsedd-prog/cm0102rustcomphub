@@ -1,0 +1,102 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_chal_cup",
+ "label": "Scottish Challenge Cup",
+ "about": {
+  "pt": "A copa dos trinta clubes da Football League, em cinco rodadas de jogo único. A primeira, em julho, é sorteada por região, com um clube de cada metade passando direto. As semifinais são em outubro, e a final, em abril, é em campo neutro.",
+  "en": "The cup of the thirty clubs of the Football League, in five rounds of single matches. The first, in July, is drawn by region, with one club of each half going straight through. The semi-finals are in October, and the final, in April, is on neutral ground.",
+  "model": "cup_single",
+  "regulation": {"pt": "Scottish Challenge Cup, temporada 2010/11", "en": "Scottish Challenge Cup, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "As duas regiões da primeira rodada saem do mapa: a metade mais ao sul e a mais ao norte; no real eram nordeste e sudoeste.",
+    "en": "The two regions of the first round come from the map: the southern half and the northern half; in reality they were north-east and south-west."
+   },
+   {
+    "pt": "O banco e as substituições de 2010/11 não foram conferidos: sete no banco e três substituições.",
+    "en": "The bench and substitutions for 2010/11 were not checked: seven on the bench and three substitutions."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Scottish League Challenge Cup", "db_aliases": ["Scottish Challenge Cup"], "nation": "sco", "roles": []},
+ "new_competition": {"name": "Scottish Challenge Cup", "short_name": "Challenge Cup", "abbreviation": "LCC"},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 25, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 30, "prize_fund": 200000},
+ "dates": {"start": "24/07", "end": "10/04"},
+ "generator": {"weekdays": ["sat"], "midweek": ["tue"], "draw_days": 10},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [28, 14, 28, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "26/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/08", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 2, 28],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/04", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["sco_first", "sco_second", "sco_third"], "order": "latitude", "count": 15, "one_drawn_to_round": 2},
+  {"from": ["sco_first", "sco_second", "sco_third"], "one_drawn_to_round": 2}
+ ],
+ "variants": []
+}

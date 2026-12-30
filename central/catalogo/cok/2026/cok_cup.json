@@ -1,0 +1,75 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "cok_cup",
+ "engine": "data",
+ "identity": {"db": "Cook Islands Cup", "nation": "cok"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "6 clubes em 3 fases em jogo único. Copa eliminatória dos seis clubes da Round Cup.",
+  "en": "6 clubs in 3 rounds of one match. Knockout cup of the six Round Cup clubs.",
+  "model": "cup_single",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As datas não foram achadas: aqui vão de 10/08 a 05/12.", "en": "The dates were not found: here they run from 10 August to 5 December."}
+  ]
+ },
+ "new_competition": {"name": "Cook Islands Cup", "short_name": "Cook Islands Cup", "abbreviation": "CIC", "reputation": 1},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 6, "prize_fund": 2000},
+ "dates": {"start": "10/08", "end": "05/12"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "06/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 2, 4],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "29/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "cok_first", "order": "last_season", "count": 2, "round": 2, "class": 2}, {"from": "cok_first", "round": 1, "class": 2}]
+}

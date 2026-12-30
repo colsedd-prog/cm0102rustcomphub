@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "gua_super",
+ "engine": "data",
+ "identity": {"db": "Guatemalan Champions Cup", "nation": "gua"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "Um Campeão dos Campeões anunciado pela liga para 2026/27.",
+  "en": "A Campeon de Campeones announced by the league for 2026/27.",
+  "model": "super_cup",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {"pt": "Se um clube ganhou os dois torneios, entra o vice do segundo.", "en": "If a club won both tournaments, the runner-up of the second one enters."},
+   {"pt": "O dia não foi achado: aqui é na semana antes da liga.", "en": "The day was not found: here it is the week before the league."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "Guatemalan Champions Cup", "short_name": "Guatemalan Champions Cup", "abbreviation": "GCC", "reputation": 4},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "13/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 6000, 3000]
+    }
+   ]
+  }
+ ],
+ "dates": {"setup": "08/06"},
+ "entrants": [
+  {"from": "gua_first", "winner": true},
+  {"from": "gua_first", "places": ["gua_first:stage:0:1"], "order": "reputation", "count": 1},
+  {"from": "gua_first", "runner_up": true},
+  {"from": "gua_first", "order": "reputation", "fill_to": 2}
+ ]
+}

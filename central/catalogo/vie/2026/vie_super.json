@@ -1,0 +1,53 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "vie_super",
+ "engine": "data",
+ "identity": {"db": "Vietnamese Super Cup", "nation": "vie"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "Campeão da liga contra o campeão da copa, um jogo no começo da temporada.",
+  "en": "League champion against the cup winner, one match at the start of the season.",
+  "model": "super_cup",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {"pt": "Se um clube ganhou a liga e a copa, entra o vice da copa.", "en": "If a club won the league and the cup, the cup runner-up enters."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "Vietnamese Super Cup", "short_name": "Vietnamese Super Cup", "abbreviation": "VSC", "reputation": 4},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "25/08", "year": 0, "weekday": "tue"},
+     "match": {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 6000, 3000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "vie_first", "winner": true},
+  {"from": "vie_cup", "winner": true, "fallback": "vie_first"},
+  {"if_same_club": {"from": "vie_cup", "runner_up": true}},
+  {"from": "vie_first", "order": "position", "fill_to": 2}
+ ]
+}

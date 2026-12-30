@@ -1,0 +1,57 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "arg_recopa_campeones",
+ "engine": "data",
+ "about": {
+  "pt": "Torneio criado para 2027: três clubes, os vencedores da Supercopa Argentina, da Supercopa Internacional e da Copa Argentina do ano anterior, jogam entre si uma vez. A vitória vale 3 pontos. O empate vai aos pênaltis, com 2 pontos para quem ganha e 1 para quem perde. O primeiro da tabela é o campeão.",
+  "en": "A tournament created for 2027: three clubs, the winners of the Supercopa Argentina, of the Supercopa Internacional and of the Copa Argentina of the year before, meet once. A win is worth 3 points. A draw goes to penalties, with 2 points for the winner and 1 for the loser. The first of the table is the champion.",
+  "model": "round_robin",
+  "regulation": {"pt": "Recopa de Campeones 2027 (regulamento da AFA de 2026)", "en": "Recopa de Campeones 2027 (AFA regulations of 2026)"},
+  "not_as_real": [
+   {
+    "pt": "O primeiro jogo é entre os dois das supercopas, e o da Copa Argentina enfrenta depois o perdedor e o vencedor: aqui a ordem sai da tabela.",
+    "en": "The first match is between the two winners of the supercups, and the Copa Argentina winner then faces the loser and the winner: here the order comes from the table."
+   },
+   {"pt": "A data não foi marcada: aqui, julho.", "en": "The date has not been set: here, July."},
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."}
+  ]
+ },
+ "identity": {"db": "Recopa de Campeones", "db_aliases": ["Argentine Recopa de Campeones"], "nation": "arg", "roles": []},
+ "class": {"type": "group_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 3, "importance": 20},
+ "rules": {"match_category": 4, "club_type": 1, "bench": 9, "subs": 5, "word_ab": 1, "points_shootout": 2},
+ "table": {"clubs": 3, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": -1,
+   "count": 1,
+   "size": 3,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_rules": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "goals_against", "fewest_cards"],
+   "qualify": 0,
+   "match_category": 2,
+   "bits": 3,
+   "rounds": [
+    {"date": "08/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "12/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "15/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "arg_cup", "winner": true, "fallback": "arg_second"},
+  {"from": "arg_super_cup", "winner": true, "fallback": "arg_prm"},
+  {"if_same_club": {"from": "arg_super_cup", "runner_up": true}},
+  {"from": "arg_international_super_cup", "winner": true, "fallback": "arg_prm"},
+  {"if_same_club": {"from": "arg_international_super_cup", "runner_up": true}}
+ ],
+ "needs": ["arg_cup", "arg_super_cup", "arg_international_super_cup"],
+ "new_competition": {"name": "Recopa de Campeones", "short_name": "Recopa de Campeones", "abbreviation": "RCA", "reputation": 10}
+}

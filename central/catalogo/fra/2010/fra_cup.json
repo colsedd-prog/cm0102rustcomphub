@@ -1,0 +1,152 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fra_cup",
+ "label": "Coupe de France",
+ "about": {
+  "pt": "A copa aberta a todos os clubes da França, dos amadores à Ligue 1. O arquivo começa na 7ª fase, em novembro, quando entram a Ligue 2 e os clubes que restam das divisões de baixo. Os vinte da Ligue 1 chegam em janeiro, na fase de 64 clubes. Até ela o sorteio é por região. É tudo em jogo único, com prorrogação e pênaltis, e joga em casa o primeiro sorteado, a não ser que o outro esteja duas ou mais divisões abaixo. A final é no Stade de France, em maio, e o vencedor vai à Liga Europa.",
+  "en": "The cup open to every club of France, from the amateurs to Ligue 1. The file begins at the 7th round, in November, when Ligue 2 comes in with the clubs left from the divisions below. The twenty of Ligue 1 arrive in January, at the round of 64. Up to it the draw is by region. Every tie is one match, with extra time and penalties, and the first club drawn is at home, unless the other one is two or more divisions below. The final is at the Stade de France, in May, and the winner goes to the Europa League.",
+  "model": "cup_single",
+  "regulation": "Coupe de France 2010/11",
+  "not_as_real": [
+   {
+    "pt": "A 8ª fase teve 43 jogos para 44 vagas: aqui mais um clube entra nela e, com número ímpar, um passa sem jogar.",
+    "en": "The 8th stage had 43 matches for 44 places: here one more club enters it and, with an odd number, one goes through without playing."
+   },
+   {
+    "pt": "O National entra na 5ª fase, e só chegam à 7ª os que passam; aqui todos os clubes dele entram na 7ª.",
+    "en": "The National enters at the 5th stage, and only those that win through reach the 7th; here all its clubs enter at the 7th."
+   },
+   {
+    "pt": "O número de grupos do sorteio da 7ª e da 8ª fase não foi achado: são nove, como em 2026/27.",
+    "en": "The number of groups in the draw for the 7th and 8th stages was not found: it is nine, as in 2026/27."
+   },
+   {
+    "pt": "Nos quatro grupos da fase de 64, os clubes da Ligue 1 eram repartidos por igual, alguns fora da região deles; aqui só o mapa separa os clubes.",
+    "en": "In the four groups of the round of 64, the Ligue 1 clubs were split equally, some outside their region; here only the map separates the clubs."
+   },
+   {
+    "pt": "O banco de sete e as três trocas não foram achados: eram os mais comuns na época.",
+    "en": "The bench of seven and the three substitutions were not found: they were the most common at the time."
+   }
+  ]
+ },
+ "source": "2010/11",
+ "engine": "data",
+ "identity": {"db": "French Cup", "db_aliases": ["Coupe de France"], "nation": "fra", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {"home": "lower_division_at_home"}},
+ "constructor": {"year": "game", "discipline": 12, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "final_bench": null, "club_type": 1},
+ "table": {"clubs": 194, "prize_fund": 1000000},
+ "dates": {"start": "20/11", "end": "14/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["tue", "wed"], "draw_days": 14},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "04/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "20/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 70,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [172, 86, 172, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 3, "longitude": 3}
+    },
+    {
+     "draw": {"date": "22/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 80,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [88, 44, 2, 172],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 3, "longitude": 3}
+    },
+    {
+     "draw": {"date": "13/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "08/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 90,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 20, 174],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 2, "longitude": 2}
+    },
+    {
+     "draw": {"date": "10/01", "year": 1, "weekday": "mon"},
+     "match": {"date": "22/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 100,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "24/01", "year": 1, "weekday": "mon"},
+     "match": {"date": "01/02", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 110,
+     "bits": [1, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 100000]
+    },
+    {
+     "draw": {"date": "03/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "01/03", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 200000]
+    },
+    {
+     "draw": {"date": "03/03", "year": 1, "weekday": "thu"},
+     "match": {"date": "19/04", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [1, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 400000]
+    },
+    {
+     "draw": {"date": "21/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "14/05", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 4,
+     "venue": {"stadium": "Stade de France"},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 1000000, 800000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "fra_second"},
+  {"from": "fra_third"},
+  {"from": {"nation": "fra", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "shuffle_best": true, "fill_to": 172},
+  {"from": {"nation": "fra", "outside_divisions": true}, "exclude": "b_teams", "order": "reputation", "count": 2, "round": 2},
+  {"from": "fra_first", "round": 3}
+ ],
+ "variants": []
+}

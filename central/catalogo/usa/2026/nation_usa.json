@@ -1,0 +1,127 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "usa",
+ "source": "2026",
+ "about": {
+  "pt": "As regras dos Estados Unidos em 2026. A temporada cabe num ano, de fevereiro a dezembro. O mercado abre de 26 de janeiro a 26 de março e de 13 de julho a 2 de setembro, e os empréstimos só são feitos com ele aberto. Cada clube tem oito vagas para estrangeiros. A suspensão por cartões amarelos vem no 5º, no 8º, no 11º e no 13º, e depois a cada dois; cinco jogos seguidos sem cartão tiram um da conta. Não há acesso nem queda entre as ligas.",
+  "en": "The rules of the United States in 2026. The season is of one year, from February to December. The transfer market is open from 26 January to 26 March and from 13 July to 2 September, and loans are made only while it is open. Each club has eight places for foreigners. The ban for yellow cards comes at the 5th, the 8th, the 11th and the 13th, and then at every second one; five matches in a row without a card take one off the count. There is no promotion or relegation between the leagues.",
+  "regulation": {"pt": "2026 (MLS: regras de elenco e guia das competições)", "en": "2026 (MLS: squad rules and competition guide)"},
+  "not_as_real": [
+   {
+    "pt": "As vagas de estrangeiro são 241 para os trinta clubes da MLS e podem ser negociadas entre eles: aqui são oito para cada um, a média, também nas ligas da USL.",
+    "en": "The foreign player places are 241 for the thirty MLS clubs and can be traded between them: here it is eight for each, the average, in the USL leagues too."
+   },
+   {
+    "pt": "O desconto de um amarelo por cinco jogos limpos vale quantas vezes acontecer: no regulamento, três por temporada.",
+    "en": "The discount of one yellow card for five clean matches applies as many times as it happens: in the regulations, three per season."
+   },
+   {
+    "pt": "O teto salarial, os jogadores designados e o draft não existem no jogo.",
+    "en": "The salary cap, the designated players and the draft do not exist in the game."
+   }
+  ]
+ },
+ "identity": {"db": "United States", "key": "KEY_NATION_UNITED_STATES", "key_text": "UNITED_STATES", "continent": "north_america"},
+ "roles": {"top_league": "usa_mls", "main_cup": "usa_open_cup", "league_cup": null, "super_cup": null},
+ "competitions": [
+  {"id": "usa_mls"},
+  {"id": "usa_usl_championship"},
+  {"id": "usa_usl_league_one"},
+  {"id": "usa_open_cup"},
+  {"id": "usa_usl_cup"},
+  {"id": "usa_mls_all_stars"}
+ ],
+ "competition_count": {"mode": "fixed", "count": 3},
+ "season": {
+  "start": "21/02",
+  "start_weekday": "sat",
+  "start_year": {"base": "start_date", "offset": 0},
+  "end": "19/12",
+  "end_weekday": "sat",
+  "end_year": {"base": "start_date", "offset": 0},
+  "end_day": "10/01",
+  "season_year": {"base": "start_date", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "21/02",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "19/12",
+   "end_next_year": true,
+   "end_weekday": null,
+   "end_day": "10/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 25,
+  "windows": [
+   {"open": "26/01", "open_moves_to": null, "close": "26/03", "close_moves_to": null},
+   {"open": "13/07", "open_moves_to": null, "close": "02/09", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": 8,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_foreign": null,
+  "subs_named": 9,
+  "subs_used": 5,
+  "subs_source": "usa_mls",
+  "naturalisation": {"years": 5}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "usa",
+   "rule_set": 30,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 30, "cup": 255, "continental": 255},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 5, "matches": 1}, {"at": 8, "matches": 1}, {"at": 11, "matches": 1}, {"at": 13, "matches": 1}],
+    "then": {"from": 15, "every": 2, "matches": 1},
+    "clean_matches": {"matches": 5, "take_off": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": true,
+  "all_stars_break": "usa_mls_all_stars"
+ },
+ "key_row": 33,
+ "variants": []
+}

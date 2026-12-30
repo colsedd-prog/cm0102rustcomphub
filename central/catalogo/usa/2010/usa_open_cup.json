@@ -1,0 +1,122 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "usa_open_cup",
+ "label": "US Open Cup",
+ "engine": "data",
+ "source": "2010",
+ "about": {
+  "pt": "A copa aberta dos Estados Unidos de 2010 tinha quarenta clubes, em jogo único, de junho a outubro. Na primeira fase jogavam 32 das ligas menores, quinze profissionais e dezessete amadores. Os oito da MLS entravam na terceira fase, contra os oito que passavam das duas primeiras. Até as quartas de final os confrontos eram entre clubes próximos no mapa. O empate levava à prorrogação e aos pênaltis. O Seattle Sounders venceu o Columbus Crew por 2 a 1, em Seattle.",
+  "en": "The open cup of the United States of 2010 had forty clubs, in single matches from June to October. The first round had 32 of the lower leagues, fifteen professionals and seventeen amateurs. The eight of the MLS entered in the third round, against the eight that came through the first two. Until the quarter-finals the clubs met others that were near on the map. A draw led to extra time and penalties. The Seattle Sounders beat the Columbus Crew 2-1, in Seattle.",
+  "model": "cup_single",
+  "regulation": "2010",
+  "not_as_real": [
+   {
+    "pt": "Os oito clubes da MLS são os mais bem colocados da temporada anterior: a MLS tinha uma classificação própria para a copa, que não foi achada.",
+    "en": "The eight MLS clubs are the best placed of the previous season: the MLS had its own qualification for the cup, which was not found."
+   },
+   {
+    "pt": "Os 32 das outras ligas são clubes do país que a base tem fora da MLS: os quinze de maior reputação e dezessete sorteados.",
+    "en": "The 32 from the other leagues are clubs of the country that the database has outside the MLS: the fifteen with the highest reputation and seventeen drawn."
+   },
+   {"pt": "O mando é sorteado em todas as fases, também na final.", "en": "Home advantage is drawn at every stage, the final included."},
+   {
+    "pt": "Os vizinhos são os de uma mesma faixa do mapa, de oeste a leste: quatro faixas nas três primeiras fases e duas nas quartas. A divisão de verdade não foi achada: só se sabe que a geografia pesava.",
+    "en": "The neighbours are those in the same band of the map, from west to east: four bands in the first three stages and two in the quarter-finals. The real division was not found: all that is known is that geography weighed."
+   },
+   {"pt": "O banco de 7 e as 3 substituições não foram conferidos.", "en": "The bench of 7 and the 3 substitutions were not checked."}
+  ]
+ },
+ "identity": {"db": "US Open Cup", "nation": "usa", "roles": ["nation.main_cup"], "db_aliases": ["Lamar Hunt U.S. Open Cup", "U.S. Open Cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"year": "start(0)", "discipline": 30, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 40, "prize_fund": 1000000},
+ "dates": {"start": "15/06", "end": "05/10"},
+ "generator": {"weekdays": ["tue"], "midweek": ["wed"], "slot": "evening", "midweek_slot": "evening", "draw_days": 6},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "01/06", "year": 0, "weekday": "tue"},
+     "match": {"date": "15/06", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 4}
+    },
+    {
+     "draw": {"date": "16/06", "year": 0, "weekday": "wed"},
+     "match": {"date": "22/06", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 4}
+    },
+    {
+     "draw": {"date": "23/06", "year": 0, "weekday": "wed"},
+     "match": {"date": "29/06", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [16, 8, 8, 32],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 4}
+    },
+    {
+     "draw": {"date": "30/06", "year": 0, "weekday": "wed"},
+     "match": {"date": "06/07", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 2}
+    },
+    {
+     "draw": {"date": "07/07", "year": 0, "weekday": "wed"},
+     "match": {"date": "01/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "05/10", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "usa", "divisions": ["usa_mls"]}, "order": "position", "count": 8, "round": 3, "class": 3},
+  {"from": {"nation": "usa", "outside_divisions": true}, "order": "reputation", "count": 15, "class": 2},
+  {"from": {"nation": "usa", "outside_divisions": true}, "order": "drawn", "fill_to": 40, "class": 1}
+ ],
+ "variants": []
+}

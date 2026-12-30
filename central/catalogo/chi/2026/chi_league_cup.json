@@ -1,0 +1,99 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "chi_league_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Chilean League Cup", "db_aliases": ["Copa de la Liga", "Copa de la Liga (Chile)"], "nation": "chi", "roles": ["nation.league_cup"]},
+ "new_competition": {"name": "Chilean League Cup", "short_name": "Copa de la Liga", "abbreviation": "CLC", "reputation": 8},
+ "about": {
+  "pt": "Copa criada em 2026 para os 16 clubes da primeira divisão. São quatro grupos de quatro, montados em serpentina pela classificação do ano anterior, com os que subiram no fim da fila. Os grupos são em turno e returno, de março a junho, e só o primeiro de cada um passa. As semifinais são em ida e volta e a final é um jogo só, em campo neutro, em julho. Empate vai aos pênaltis.",
+  "en": "A cup created in 2026 for the 16 clubs of the first division. There are four groups of four, seeded in a snake by the table of the year before, with the promoted clubs at the end of the line. The groups are home and away, from March to June, and only the first of each goes on. The semi-finals have two legs and the final is one match on a neutral ground, in July. A tie that ends level goes to penalties.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "Bases da Copa de la Liga 2026 (ANFP).", "en": "Regulations of the Copa de la Liga 2026 (ANFP)."},
+  "not_as_real": [
+   {
+    "pt": "A final é em julho, em Valparaíso, como no plano; em 2026 ela foi adiada para 14/11 e mudou para Santiago.",
+    "en": "The final is in July, in Valparaíso, as in the plan; in 2026 it was postponed to 14 November and moved to Santiago."
+   },
+   {
+    "pt": "Para 2027 foi anunciada uma mudança (passam dois por grupo e há quartas de final), que não está neste arquivo.",
+    "en": "A change was announced for 2027 (two go through from each group and there are quarter-finals), which is not in this file."
+   },
+   {
+    "pt": "Não achei os prêmios: o fundo é menor que o da Copa Chile.",
+    "en": "I did not find the prize money: the fund is smaller than that of the Copa Chile."
+   }
+  ]
+ },
+ "class": {"type": "group_cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12, "stages": 4},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 16},
+ "dates": {"start": "21/03", "end": "18/07"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["goal_difference", "wins", "goals_for", "away_goals", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 1,
+   "bits": 40,
+   "label_base": 1055,
+   "rounds": [
+    {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "25/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "tree": true,
+   "sides": ["stage:2:1", "table:1", "stage:0:1", "stage:1:1"],
+   "first_round": "set_up",
+   "prize_fund": 120000,
+   "rounds": [
+    {
+     "draw": {"date": "07/06", "year": 0, "weekday": "sun"},
+     "match": {"date": "08/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 1],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "13/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "venue": {"stadium": "Elías Figueroa Brander", "aliases": ["Estadio Elías Figueroa Brander", "Playa Ancha"], "town": "Valparaíso", "capacity": 25500},
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "chi_primera", "order": "last_season", "count": 4},
+  {"from": "chi_primera", "order": "last_season", "count": 4, "in_front": true},
+  {"from": "chi_primera", "order": "last_season", "count": 4},
+  {"from": "chi_primera", "order": "last_season", "count": 4, "in_front": true}
+ ],
+ "deal": [{"pots": 4}]
+}

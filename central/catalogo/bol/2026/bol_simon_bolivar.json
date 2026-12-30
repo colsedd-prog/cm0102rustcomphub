@@ -1,0 +1,230 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bol_simon_bolivar",
+ "engine": "data",
+ "about": {
+  "pt": "A segunda divisão boliviana é uma copa: os clubes se classificam todo ano nas ligas dos nove departamentos. Aqui se joga a fase nacional, com 24 clubes em seis grupos de quatro, em turno e returno. Os dois primeiros de cada grupo e os quatro melhores terceiros vão às oitavas, sorteadas entre os mais bem e os menos bem colocados. Das oitavas à final é ida e volta, com saldo de gols e depois pênaltis. O campeão sobe. O vice joga outra vaga contra o penúltimo da primeira divisão.",
+  "en": "The second level in Bolivia is a cup: the clubs qualify every year in the leagues of the nine departments. What is played here is the national stage, with 24 clubs in six groups of four, home and away. The first two of each group and the four best thirds go to the round of 16, drawn between the better and the worse placed. From there to the final it is two legs, goal difference and then penalties. The champion goes up. The runner-up plays for another place against the last but one of the first division.",
+  "model": "groups_and_finals",
+  "regulation": "Copa Simón Bolívar 2026 (FBF)",
+  "not_as_real": [
+   {
+    "pt": "A fase dos departamentos, com 69 clubes, não é jogada: quase toda base tem uns 50 clubes bolivianos ao todo.",
+    "en": "The departments stage, with 69 clubs, is not played: almost every database has about 50 Bolivian clubs in all."
+   },
+   {
+    "pt": "Na regra, todas as vagas são refeitas nas ligas dos departamentos. Aqui sai o último de cada grupo, e entram seis clubes das ligas de baixo.",
+    "en": "Under the rule, all the places are redone in the departmental leagues. Here the last of each group goes out, and six clubs from the lower leagues come in."
+   },
+   {"pt": "Dois clubes do mesmo departamento podem cair no mesmo grupo.", "en": "Two clubs from the same department may land in the same group."},
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."},
+   {
+    "pt": "O dinheiro é estimado pelo de ligas do mesmo tamanho no jogo: os valores reais não foram achados.",
+    "en": "The money is estimated from that of leagues of the same size in the game: the real amounts were not found."
+   }
+  ]
+ },
+ "identity": {"db": "Copa Simón Bolívar", "db_aliases": ["Bolivian Copa Simón Bolívar", "Bolivian Second Division"], "nation": "bol", "roles": [], "tier": 2},
+ "class": {"type": "league", "modes": {"format": "zones_and_promotion_cup"}},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20, "stages": 7},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "away_goals", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": "bol_primera",
+  "league_below": {"db": "Bolivian Regional Leagues", "db_aliases": ["Bolivian Lower Division", "A Lower Division"]},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "bol_simon_bolivar", "clubs": 4, "prize_share": 5000, "tv": 0, "prize_mode": 1, "label": 1055, "order": "drawn"},
+ "dates": {"start": "21/08", "end": "20/12"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["fri", "thu"]},
+ "calendar": {
+  "rounds": [
+   {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+   {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "10/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "label": 1056,
+   "size": 4,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+   "rounds": [
+    {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "27/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "10/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 0,
+   "label": 1057,
+   "size": 4,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+   "rounds": [
+    {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "27/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "10/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 0,
+   "label": 1058,
+   "size": 4,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+   "rounds": [
+    {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "27/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "10/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 0,
+   "label": 1059,
+   "size": 4,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+   "rounds": [
+    {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "27/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "10/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 4,
+   "phase": 0,
+   "label": 1060,
+   "size": 4,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+   "rounds": [
+    {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "27/08", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "04/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "10/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 1,
+   "label": 1112,
+   "sides": [
+    "best:1:1", "best:1:2", "best:1:3", "best:1:4", "best:1:5", "best:1:6", "best:2:1", "best:2:2", "best:2:3", "best:2:4", "best:2:5", "best:2:6", "best:3:1",
+    "best:3:2", "best:3:3", "best:3:4"
+   ],
+   "first_round": "set_up",
+   "decides": "title",
+   "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {
+     "draw": {"date": "02/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [8, 1024, 5],
+     "match_category": 5,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "20/10", "year": 0, "weekday": "tue"},
+     "match": {"date": "23/10", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "04/11", "year": 0, "weekday": "wed"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "19/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 2,
+   "label": 1114,
+   "sides": ["stage:5:2", "bol_primera:playoff_down:1"],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "tree": true,
+   "rounds": [
+    {
+     "draw": {"date": "14/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 240,
+     "bits": [0, 512, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Copa Simón Bolívar", "short_name": "Copa Simón Bolívar", "abbreviation": "CSB", "reputation": 5}
+}

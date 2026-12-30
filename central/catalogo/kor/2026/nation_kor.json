@@ -1,0 +1,92 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "kor",
+ "about": {
+  "pt": "A Coreia do Sul joga de fevereiro a dezembro. Em 2026 a primeira divisão tem 12 clubes e a segunda, 17; em 2027 elas passam a 14 e 15. A Copa da Coreia agora vai de um verão ao outro, e a Supercopa abre a temporada. Um clube inscreve quantos estrangeiros quiser, com cinco no jogo da primeira divisão e quatro no da segunda. O mercado abre de 16 de janeiro a 26 de março e de 9 de julho a 19 de agosto. O quinto cartão amarelo dá um jogo de suspensão, depois o oitavo, e dali em diante um a cada dois.",
+  "en": "South Korea plays from February to December. In 2026 the top division has 12 clubs and the second 17; in 2027 they go to 14 and 15. The Korea Cup now runs from one summer to the next, and the Super Cup opens the season. A club registers as many foreigners as it likes, with five in a match of the top division and four in one of the second. The market is open from 16 January to 26 March and from 9 July to 19 August. The fifth yellow card brings a ban of one match, then the eighth, and from there on one for every two.",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "A suspensão pelo vermelho direto é de dois jogos; a comissão da liga pode aumentar, e aqui isso segue a tabela de faltas do jogo.",
+    "en": "The suspension for a straight red is two matches; the league committee can increase it, and here that follows the game's table of fouls."
+   }
+  ]
+ },
+ "identity": {"db": "South Korea", "continent": "asia"},
+ "roles": {"top_league": "kor_league", "main_cup": "kor_fa_cup", "league_cup": null, "super_cup": "kor_super_cup"},
+ "season": {
+  "start": "21/02",
+  "start_weekday": "sat",
+  "start_year": {"base": "start_date", "offset": 0},
+  "end": "12/12",
+  "end_weekday": "sat",
+  "end_year": {"base": "start_date", "offset": 0},
+  "end_day": "20/01",
+  "season_year": {"base": "start_date", "offset": 0},
+  "calendar_year": true,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "21/02",
+   "start_next_year": true,
+   "start_weekday": "sat",
+   "end": "12/12",
+   "end_next_year": true,
+   "end_weekday": "sat",
+   "end_day": "20/01"
+  }
+ },
+ "transfers": {
+  "rules_id": 27,
+  "windows": [
+   {"open": "16/01", "open_moves_to": null, "close": "26/03", "close_moves_to": null},
+   {"open": "09/07", "open_moves_to": null, "close": "19/08", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": {"kor_k2": 4, "default": 5},
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "not_counted": null,
+  "not_foreign": null
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "korea",
+   "rule_set": 42,
+   "slot": "league",
+   "rules": {"league": 42, "cup": 255, "continental": 41},
+   "scale": 8,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": false,
+    "when": "crossed",
+    "bans": [{"at": 5, "matches": 1}, {"at": 8, "matches": 1}],
+    "then": {"from": 10, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": {"by_bookings": [2, 2, 1]}, "offence_ban": {"starts": 1}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true}
+}

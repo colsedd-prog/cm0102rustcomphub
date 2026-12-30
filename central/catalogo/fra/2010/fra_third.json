@@ -1,0 +1,109 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fra_third",
+ "label": "Championnat National",
+ "about": {
+  "pt": "A terceira divisão, disputada por vinte e um clubes em turno e returno. Como o número é ímpar, um deles folga a cada rodada, e são 42 rodadas para 40 jogos de cada clube. Os três primeiros sobem para a Ligue 2 e os cinco últimos caem para o CFA, que o jogo não disputa: cinco clubes de lá vêm no lugar deles.",
+  "en": "The third division, played by twenty-one clubs home and away. With an odd number one of them rests in every round, so there are 42 rounds for the 40 matches of each club. The first three go up to Ligue 2 and the last five go down to the CFA, which the game does not play: five clubs from there take their places.",
+  "model": "round_robin",
+  "regulation": "2010/11",
+  "not_as_real": [
+   {
+    "pt": "Naquele ano caíram cinco clubes, alguns por decisão administrativa; aqui caem os cinco últimos da tabela.",
+    "en": "That year five clubs were relegated, some by administrative decision; here the bottom five of the table go down."
+   },
+   {
+    "pt": "O calendário achado diz o começo, o fim e a pausa de inverno: as rodadas do meio da semana são as mais prováveis.",
+    "en": "The calendar found gives the start, the end and the winter break: midweek rounds are the most likely."
+   },
+   {
+    "pt": "Do CFA subiam os campeões dos grupos; no jogo, cinco clubes sorteados entre os de maior reputação de lá.",
+    "en": "From the CFA the group champions went up; in the game, five clubs drawn from the ones with the highest reputation there."
+   },
+   {"pt": "O banco de cinco e as três trocas não foram achados.", "en": "The bench of five and the three substitutions were not found."}
+  ]
+ },
+ "source": "2010/11",
+ "engine": "data",
+ "identity": {
+  "db": "French National",
+  "db_aliases": ["Ligue 3", "French Ligue 3", "Championnat National", "French Championnat National", "Championnat National 1", "French Championnat National 1"],
+  "nation": "fra",
+  "roles": [],
+  "tier": 3
+ },
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "game", "discipline": 12, "importance": 20, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 3, "playoff_up": 0, "playoff_down": 0, "relegated": 5},
+  "league_above": "fra_second",
+  "league_below": null,
+  "bench": 5,
+  "subs": 3,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 0,
+  "bits": 131,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "fra_third", "clubs": 21, "prize_share": 20000, "prize_mode": 1, "tv": 200000},
+ "dates": {"start": "06/08", "end": "27/05"},
+ "generator": {"weekdays": ["fri"], "midweek": ["tue"], "slot": "evening", "breaks": [{"from": "22/12", "to": "10/01"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "06/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "13/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "17/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "20/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "03/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "10/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "17/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "24/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "08/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/11", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "03/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "17/12", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "21/12", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "11/01", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "14/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "28/01", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/02", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "18/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/03", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/04", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "08/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/04", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "06/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "13/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/05", "year": 1, "weekday": "fri", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "variants": []
+}

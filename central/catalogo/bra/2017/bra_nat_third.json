@@ -1,0 +1,327 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_nat_third",
+ "label": "Campeonato Brasileiro Série C",
+ "about": {
+  "pt": "Vinte clubes em dois grupos regionais de dez, com ida e volta: 18 rodadas. Os quatro primeiros de cada grupo vão às quartas e os dois últimos caem para a Série D. Nas quartas o 1º de um grupo pega o 4º do outro e o 2º pega o 3º, e os quatro que passam sobem para a Série B. Semifinais e final também são em dois jogos. O gol fora de casa valeu até 2017; no empate completo há pênaltis.",
+  "en": "Twenty clubs in two regional groups of ten, home and away: 18 rounds. The first four of each group go to the quarter-finals and the last two go down to Série D. In the quarter-finals the 1st of a group meets the 4th of the other and the 2nd the 3rd, and the four that go through go up to Série B. The semi-finals and the final have two matches as well. Away goals counted until 2017; when all is level there are penalties.",
+  "model": "groups_and_finals",
+  "regulation": {
+   "pt": "Campeonato Brasileiro Série C de 2017 (o formato valeu de 2012 a 2019).",
+   "en": "Campeonato Brasileiro Série C 2017 (the format applied from 2012 to 2019)."
+  },
+  "not_as_real": [
+   {
+    "pt": "Os grupos são cortados pelo mapa, do sul ao norte. Na realidade quem divide é a CBF.",
+    "en": "The groups are cut by the map, from south to north. In reality the CBF does the dividing."
+   },
+   {
+    "pt": "As rodadas foram distribuídas entre as datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread across the real start and end dates; the day of each one is not that of the official calendar."
+   },
+   {
+    "pt": "Não há prêmio em dinheiro, como no jogo original; o valor da época não foi encontrado.",
+    "en": "There is no prize money, as in the original game; the figure for the period was not found."
+   },
+   {
+    "pt": "O banco e as substituições são os do jogo original; os da época não foram conferidos.",
+    "en": "The bench and the substitutions are those of the original game; those of the time were not checked."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian National Third Division",
+  "db_aliases": ["Campeonato Brasileiro Série C", "Brazilian Série C", "Brasileirão Série C"],
+  "nation": "bra",
+  "roles": [],
+  "tier": 3
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "bottom_exchange": null, "format": null}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 20, "stages": 4},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "tiebreak_matches": 0,
+  "promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "bra_nat_second",
+  "league_below": "bra_nat_fourth",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "division": "bra_nat_third",
+  "prize_share": null,
+  "tv": 0,
+  "prize_mode": 2,
+  "predicted": null,
+  "clubs": 10,
+  "clubs_per": "group",
+  "label": 1055,
+  "order": "latitude",
+  "show": {"groups": "one"},
+  "lines": [
+   {"places": "direct", "name": {"pt": "Classificados", "en": "Through"}, "mark": "Q", "color": "green"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "14/05", "end": "10/09"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "min_rest_days": 2,
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "14/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {
+    "date": "21/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "28/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "04/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "11/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "18/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "25/06",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "02/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "09/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "16/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "23/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "30/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "06/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "13/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "20/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "27/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "03/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "10/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["stage:0:4", "table:1", "table:3", "stage:0:2", "stage:0:3", "table:2", "table:4", "stage:0:1"],
+   "seeds": "campaign",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "11/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 1],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:1:1", "stage:1:2", "stage:1:3", "stage:1:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "25/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 1],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:2:1", "stage:2:2"],
+   "seeds": "campaign",
+   "decides": "title",
+   "records": {"losers": false},
+   "rounds": [
+    {
+     "draw": {"date": "09/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 1],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "modes_params": {"progress_codes": null},
+ "records": {"qualified": [20, 0, 40], "knocked_out": false, "relegated": null},
+ "variants": [
+  {
+   "from": 2018,
+   "stages": {
+    "1": {
+     "rounds": [
+      {
+       "draw": {"date": "11/09", "year": 0, "weekday": "mon"},
+       "match": {"date": "17/09", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 120,
+       "bits": [8, 0, 5],
+       "match_category": 5,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "2": {
+     "rounds": [
+      {
+       "draw": {"date": "25/09", "year": 0, "weekday": "mon"},
+       "match": {"date": "01/10", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 130,
+       "bits": [8, 0, 5],
+       "match_category": 5,
+       "teams": [4, 2, 4, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "3": {
+     "rounds": [
+      {
+       "draw": {"date": "09/10", "year": 0, "weekday": "mon"},
+       "match": {"date": "14/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+       "home": 0,
+       "name": 150,
+       "bits": [8, 0, 5],
+       "match_category": 5,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ita",
+ "source": "2010/11",
+ "about": {
+  "pt": "As regras da Itália em 2010/11. O mercado abre de 1º de julho a 31 de agosto e de 3 a 31 de janeiro, e os jogadores sem contrato podem assinar até 31 de março. A temporada tem a Série A, a Série B e a Lega Pro, com a terceira divisão em dois grupos e a quarta em três. As suspensões por cartões são as do jogo original.",
+  "en": "The rules of Italy in 2010/11. The transfer market is open from 1 July to 31 August and from 3 to 31 January, and players without a contract may sign until 31 March. The season has the Serie A, the Serie B and the Lega Pro, with the third division in two groups and the fourth in three. The bans for cards are the ones of the original game.",
+  "regulation": "2010/11",
+  "not_as_real": [
+   {
+    "pt": "As datas do mercado são as de 2011/12 (FIGC), as mais próximas que foram achadas.",
+    "en": "The transfer market dates are those of 2011/12 (FIGC), the closest ones found."
+   },
+   {
+    "pt": "As suspensões por cartões amarelos (no 4º, no 7º e no 9º, e depois a cada dois) são as de 2001: as de 2010/11 não foram achadas.",
+    "en": "Suspensions for yellow cards (at the 4th, 7th and 9th, and then every two) are those of 2001: those of 2010/11 were not found."
+   },
+   {
+    "pt": "O limite de um jogador novo de fora da União Europeia por temporada, de julho de 2010, é por contratação, e o jogo não o tem.",
+    "en": "The limit of one new non-EU player per season, from July 2010, is per signing, and the game does not have it."
+   }
+  ]
+ },
+ "identity": {"db": "Italy", "key": "KEY_NATION_ITALY", "key_text": "ITALY", "continent": "europe"},
+ "roles": {"top_league": "ita_ser_a", "main_cup": "ita_cup", "league_cup": null, "super_cup": "ita_super"},
+ "competitions": [
+  {"id": "ita_ser_a"},
+  {"id": "ita_ser_b"},
+  {"id": "ita_ser_c1a"},
+  {"id": "ita_ser_c1b"},
+  {"id": "ita_ser_c2a", "extra_division": true},
+  {"id": "ita_ser_c2b", "extra_division": true},
+  {"id": "ita_ser_c2c", "extra_division": true},
+  {"id": "ita_cup"},
+  {"id": "ita_c_cup"},
+  {"id": "ita_super"},
+  {"id": "ita_c1_super"}
+ ],
+ "competition_count": {"mode": "extra_division", "without": 8, "with": 11, "guard": "nation_flag"},
+ "season": {
+  "start": "28/08",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "12/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "28/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "08/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 14,
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "31/08", "close_moves_to": null},
+   {"open": "03/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null},
+   {"open": "01/07", "open_moves_to": null, "close": "31/03", "close_moves_to": null}
+  ],
+  "loans": {"mode": "italy", "windows": [1, 2], "serie_c_max_on_loan": 4},
+  "loan_end": {"mode": "june_or_windows", "windows": [1, 2]},
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": {"window": 3, "free_only": true}
+ },
+ "squad": {
+  "foreigners_squad": 50,
+  "non_eu_squad": 40,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "not_foreign": null,
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "ita_ser_a",
+  "naturalisation": {"years": 10, "eu_too": true, "country_of": "club", "by_origin": [{"nations": ["eu"], "years": 4}]}
+ },
+ "discipline": [
+  {
+   "id": "league",
+   "name": "italy_league",
+   "rule_set": 17,
+   "scale": 8,
+   "slot": "league",
+   "rules": {"league": 17, "cup": 18, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 4, "matches": 1}, {"at": 7, "matches": 1}],
+    "then": {"from": 9, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}, "from_offence": 10}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "italy_cup",
+   "rule_set": 18,
+   "scale": 8,
+   "slot": "cup",
+   "rules": {"league": 17, "cup": 18, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 2, "every": 2, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}, "from_offence": 10}},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [5, 6],
+  "registration_deadline_days": 20,
+  "reserve_fixtures": true,
+  "friendlies_at_neutral_venue": true
+ },
+ "key_row": 21,
+ "variants": []
+}

@@ -1,0 +1,143 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ce_taca_fares_lopes",
+ "label": "Taça Fares Lopes",
+ "about": {
+  "pt": "Copa do fim do ano para os clubes do Ceará. São nove em três grupos de três, em turno e returno. Os dois primeiros de cada grupo formam uma classificação geral de seis: o 1º e o 2º vão às semifinais, e os outros quatro jogam antes as quartas. O 1º enfrenta o pior dos que passam delas. Todo o mata-mata é em jogo único, na casa de quem tem a melhor campanha, com pênaltis no empate. O campeão ganha uma vaga na Copa do Brasil.",
+  "en": "A cup at the end of the year for the clubs of Ceará. There are nine in three groups of three, home and away. The first two of each group make an overall table of six: the 1st and the 2nd go to the semi-finals, and the other four play the quarter-finals before. The 1st meets the worst of the ones that come through them. The whole knockout is of single matches, at the ground of the club with the better record, with penalties after a draw. The winner gets a place in the Copa do Brasil.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "REC Taça Fares Lopes 2026 (FCF), arts. 4 a 28", "en": "REC Taça Fares Lopes 2026 (FCF), arts. 4 to 28"},
+  "not_as_real": [
+   {
+    "pt": "Quem quer se inscreve; aqui entram os nove de maior reputação do estado fora das Séries A e B do Brasileiro.",
+    "en": "Anyone who wants can enter; here the nine highest-reputation clubs of the state outside Brazilian Séries A and B take part."
+   },
+   {
+    "pt": "O tamanho do banco não foi lido no regulamento: aqui são 9 reservas, o máximo do jogo.",
+    "en": "The size of the bench was not read in the regulations: here there are 9 substitutes, the game's maximum."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Taça Fares Lopes", "db_aliases": ["Copa Fares Lopes", "Brazilian Taca Fares Lopes"], "nation": "bra", "roles": []},
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "needs": ["bra_ce_cearense"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 10, "stages": 6},
+ "rules": {"match_category": 4, "club_type": 1, "bench": 9, "subs": 5},
+ "table": {"clubs": 9, "prize_fund": 0},
+ "dates": {"setup": "20/10", "start": "31/10", "end": "06/12"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 1],
+   "count": 3,
+   "size": 3,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "04/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": {"pt": "Classificação geral", "en": "Overall Table"},
+   "carry": "sum",
+   "sides": ["table:1", "table:2", "stage:0:1", "stage:0:2", "stage:1:1", "stage:1:2"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "wipe_bookings": true
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 0,
+   "sides": ["stage:2:3", "stage:2:6", "stage:2:4", "stage:2:5"],
+   "rounds": [
+    {
+     "draw": {"date": "23/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:2:1", "stage:2:2", "stage:3:1", "stage:3:2"],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "26/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:4:1", "stage:4:2"],
+   "seeds": {"by": "campaign", "without": [3]},
+   "rounds": [
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 20000, 8000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": {"nation": "bra", "divisions": {"not": ["bra_nat_first", "bra_nat_second"]}},
+   "section": ["bra_ce_cearense", "bra_ce_b"],
+   "order": "reputation",
+   "count": 9
+  },
+  {"from": {"nation": "bra"}, "section": ["bra_ce_cearense", "bra_ce_b"], "order": "reputation", "fill_to": 9}
+ ],
+ "deal": [{"sort": "reputation"}, {"shuffle_each": 3}, {"pots": 3}],
+ "new_competition": {"name": "Taça Fares Lopes", "short_name": "Taça Fares Lopes", "abbreviation": "TFL", "reputation": 4}
+}

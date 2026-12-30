@@ -1,0 +1,376 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_libertadores",
+ "source": "CONMEBOL, 2010",
+ "engine": "data",
+ "about": {
+  "pt": "São 38 clubes: os dos dez países da CONMEBOL e três convidados do México. Doze jogam uma primeira fase em ida e volta, e os seis que passam se juntam aos 26 que já estão nos oito grupos de quatro. Passam os dois primeiros de cada grupo, e a campanha dá o número de cada um na chave: o 1º enfrenta o 16º, o 2º o 15º, e assim por diante, com a volta na casa do melhor. No empate valem os gols fora, e depois os pênaltis. A final também é em ida e volta, mas sem gol fora e com prorrogação. Em 2010 foram 40: dois mexicanos entraram direto nas oitavas, e só os seis melhores segundos passaram dos grupos.",
+  "en": "There are 38 clubs: the ones of the ten countries of CONMEBOL and three guests from Mexico. Twelve play a first round of two legs, and the six that go through join the 26 already in the eight groups of four. The first two of each group go through, and the record gives each its number in the bracket: the 1st meets the 16th, the 2nd the 15th and so on, with the second leg at home of the better one. Level, the away goals count, and then penalties. The final is two legs too, but without away goals and with extra time. In 2010 there were 40: two Mexican clubs went straight into the round of 16, and only the six best seconds came out of the groups.",
+  "model": "continental_groups",
+  "regulation": {"pt": "Copa Libertadores 2010; nos outros anos, a de 2005 a 2016", "en": "Copa Libertadores 2010; in other years, the one from 2005 to 2016"},
+  "prize_real": {
+   "pt": "Os valores de 2010 não foram achados: aqui, os do jogo original.",
+   "en": "The 2010 amounts were not found: here, those of the original game."
+  },
+  "not_as_real": [
+   {
+    "pt": "Os potes dos grupos vão pela reputação dos clubes; o regulamento usava as vagas de cada país.",
+    "en": "The group pots go by club reputation; the regulations used each country's places."
+   },
+   {
+    "pt": "Se dois clubes do mesmo país chegavam às semifinais, um tinha de enfrentar o outro: aqui a chave não muda.",
+    "en": "If two clubs from the same country reached the semi-finals, one had to face the other: here the bracket does not change."
+   },
+   {
+    "pt": "Um finalista mexicano jogava sempre a primeira partida da final em casa: aqui decide em casa o de melhor campanha.",
+    "en": "A Mexican finalist always played the first leg of the final at home: here the one with the better record decides at home."
+   },
+   {
+    "pt": "O México não tem liga no jogo: os clubes dele são sorteados entre os de maior reputação.",
+    "en": "Mexico has no league in the game: its clubs are drawn from those with the highest reputation."
+   },
+   {"pt": "O sorteio dos grupos é feito depois da primeira fase.", "en": "The draw for the groups is made after the first stage."},
+   {
+    "pt": "Num país cuja liga a carreira não joga, vão sempre os clubes de maior reputação.",
+    "en": "In a country whose league the career does not play, the clubs with the highest reputation always go."
+   }
+  ]
+ },
+ "identity": {
+  "db": "South American Copa Libertadores",
+  "db_aliases": ["Copa Libertadores", "Copa Libertadores de América", "CONMEBOL Libertadores"],
+  "nation": null,
+  "confederation": "conmebol",
+  "roles": ["continent.main_cup", "libertadores"]
+ },
+ "class": {"type": "cup", "modes": {"entrants": null, "draw": null}},
+ "constructor": {"year": "current(0)", "discipline": "own", "importance": 10, "stages": 9, "discipline_body": null},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "one_per_match",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [],
+   "then": {"from": 3, "every": 3, "matches": 1},
+   "amount": "since_last",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "match_category": 7, "bench": 7, "subs": 3},
+ "table": {"clubs": 38, "prize_fund": 0},
+ "dates": {"setup": "12/01", "start": "26/01", "end": "23/06"},
+ "mark": true,
+ "entrants": [
+  {"from": "conmebol_libertadores", "winner": true, "round": 2, "class": 0},
+  {
+   "from": {
+    "rank": [1, 2],
+    "of": "conmebol",
+    "without": ["Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"],
+    "role": "nation.top_league"
+   },
+   "winner": true,
+   "repeat": "next_in_table",
+   "round": 2,
+   "class": 1,
+   "max_per_nation": 4
+  },
+  {"from": "bra_cup", "winner": true, "repeat": "next_in_table", "round": 2, "class": 1, "max_per_nation": 4},
+  {
+   "from": {"rank": [1, 2], "of": "conmebol", "without": ["Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": "1..4",
+   "repeat": "next_in_table",
+   "count": 8,
+   "round": 2,
+   "class": 1,
+   "max_per_nation": 4
+  },
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": true, "count": 2, "round": 2, "class": 1, "max_per_nation": 2},
+  {
+   "from": {"rank": [1, 8], "of": "conmebol", "without": ["Argentina", "Brazil"], "role": "nation.top_league"},
+   "winner": true,
+   "repeat": "next_in_table",
+   "round": 2,
+   "class": 1,
+   "max_per_nation": 2
+  },
+  {
+   "from": {"rank": [1, 8], "of": "conmebol", "without": ["Argentina", "Brazil"]},
+   "positions": "1..2",
+   "repeat": "next_in_table",
+   "count": 16,
+   "round": 2,
+   "class": 1,
+   "max_per_nation": 2,
+   "sort_by_class": "1..26"
+  },
+  {
+   "from": {"rank": [1, 2], "of": "conmebol", "without": ["Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "count": 2,
+   "class": 1
+  },
+  {"from": {"rank": [1, 8], "of": "conmebol", "without": ["Argentina", "Brazil"]}, "positions": [1], "repeat": "next_in_table", "count": 8, "class": 1},
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 1},
+  {"from": "conmebol_libertadores", "winner": true, "repeat": "next_in_table", "class": 1},
+  {"from": {"rank": [1, 1], "of": "conmebol"}, "repeat": "next_in_table", "fill_to": 38, "class": 1}
+ ],
+ "deal": null,
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "15/01", "year": 0, "weekday": "fri"},
+     "match": {"date": "27/01", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [4, 0, 1],
+     "match_category": 7,
+     "teams": [12, 6, 12, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 30000, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 7],
+   "importance": 15,
+   "count": 8,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "match_category": 7,
+   "label_base": 1055,
+   "label": 1052,
+   "sides": {
+    "drawn": [
+     ["entrant:26", "entrant:25", "entrant:24", "entrant:23", "entrant:22", "entrant:21", "entrant:20", "entrant:19"],
+     ["entrant:18", "entrant:17", "entrant:16", "entrant:15", "entrant:14", "entrant:13", "entrant:12", "entrant:11"],
+     ["entrant:10", "entrant:9", "entrant:8", "entrant:7", "entrant:6", "entrant:5", "entrant:4", "entrant:3"],
+     ["entrant:2", "entrant:1", "table:1", "table:2", "table:3", "table:4", "table:5", "table:6"]
+    ],
+    "apart": ["nation"]
+   },
+   "rounds_by_group_half": [
+    [
+     {"date": "10/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "24/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "10/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "07/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "21/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+    ],
+    [
+     {"date": "11/02", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "25/02", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "11/03", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "25/03", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "08/04", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+     {"date": "22/04", "year": 0, "weekday": "thu", "slot": "evening", "tv": []}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "tree": true,
+   "sides": [
+    "best:2:8", "best:1:1", "best:2:1", "best:1:8", "best:2:5", "best:1:4", "best:2:4", "best:1:5", "best:2:7", "best:1:2", "best:2:2", "best:1:7", "best:2:6",
+    "best:1:3", "best:2:3", "best:1:6"
+   ],
+   "seeds": [16, 1, 9, 8, 13, 4, 12, 5, 15, 2, 10, 7, 14, 3, 11, 6],
+   "rounds": [
+    {
+     "draw": {"date": "23/04", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 512, 1],
+     "match_category": 7,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 62000, 0]
+    },
+    {
+     "draw": {"date": "07/05", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 512, 1],
+     "match_category": 8,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 166000, 0]
+    },
+    {
+     "draw": {"date": "21/05", "year": 0, "weekday": "fri"},
+     "match": {"date": "26/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 1],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 500000, 0]
+    },
+    {
+     "draw": {"date": "04/06", "year": 0, "weekday": "fri"},
+     "match": {"date": "15/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 7],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 2000000, 800000]
+    }
+   ]
+  }
+ ],
+ "calendar": {},
+ "entrants_rules": null,
+ "variants": [
+  {
+   "when": "world_cup_year",
+   "dates": {"end": "18/08"},
+   "stages": {
+    "2": {
+     "rounds": [
+      {
+       "draw": {"date": "23/04", "year": 0, "weekday": "fri"},
+       "match": {"date": "28/04", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 20,
+       "bits": [8, 512, 1],
+       "match_category": 7,
+       "teams": [16, 8, 16, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 62000, 0]
+      },
+      {
+       "draw": {"date": "07/05", "year": 0, "weekday": "fri"},
+       "match": {"date": "12/05", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 120,
+       "bits": [8, 512, 1],
+       "match_category": 8,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 166000, 0]
+      },
+      {
+       "draw": {"date": "16/07", "year": 0, "weekday": "fri"},
+       "match": {"date": "28/07", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 130,
+       "bits": [8, 512, 1],
+       "match_category": 8,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 500000, 0]
+      },
+      {
+       "draw": {"date": "06/08", "year": 0, "weekday": "fri"},
+       "match": {"date": "11/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 150,
+       "bits": [8, 512, 7],
+       "match_category": 8,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [0, 2000000, 800000]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2010,
+   "until": 2010,
+   "table": {"clubs": 40},
+   "entrants": [
+    {"from": "conmebol_libertadores", "winner": true, "round": 2, "class": 0},
+    {
+     "from": {
+      "rank": [1, 2],
+      "of": "conmebol",
+      "without": ["Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"],
+      "role": "nation.top_league"
+     },
+     "winner": true,
+     "repeat": "next_in_table",
+     "round": 2,
+     "class": 1,
+     "max_per_nation": 4
+    },
+    {"from": "bra_cup", "winner": true, "repeat": "next_in_table", "round": 2, "class": 1, "max_per_nation": 4},
+    {
+     "from": {"rank": [1, 2], "of": "conmebol", "without": ["Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+     "positions": "1..4",
+     "repeat": "next_in_table",
+     "count": 8,
+     "round": 2,
+     "class": 1,
+     "max_per_nation": 4
+    },
+    {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": true, "count": 2, "round": 2, "class": 1, "max_per_nation": 2},
+    {
+     "from": {"rank": [1, 8], "of": "conmebol", "without": ["Argentina", "Brazil"], "role": "nation.top_league"},
+     "winner": true,
+     "repeat": "next_in_table",
+     "round": 2,
+     "class": 1,
+     "max_per_nation": 2
+    },
+    {
+     "from": {"rank": [1, 8], "of": "conmebol", "without": ["Argentina", "Brazil"]},
+     "positions": "1..2",
+     "repeat": "next_in_table",
+     "count": 16,
+     "round": 2,
+     "class": 1,
+     "max_per_nation": 2,
+     "sort_by_class": "1..26"
+    },
+    {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": true, "count": 2, "round": 2, "class": 1},
+    {
+     "from": {"rank": [1, 2], "of": "conmebol", "without": ["Bolivia", "Chile", "Colombia", "Ecuador", "Paraguay", "Peru", "Uruguay", "Venezuela"]},
+     "positions": [1],
+     "repeat": "next_in_table",
+     "count": 2,
+     "class": 1
+    },
+    {"from": {"rank": [1, 8], "of": "conmebol", "without": ["Argentina", "Brazil"]}, "positions": [1], "repeat": "next_in_table", "count": 8, "class": 1},
+    {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 1},
+    {"from": "conmebol_libertadores", "winner": true, "repeat": "next_in_table", "class": 1},
+    {"from": {"rank": [1, 1], "of": "conmebol"}, "repeat": "next_in_table", "fill_to": 40, "class": 1}
+   ],
+   "stages": {
+    "2": {
+     "sides": [
+      "best:2:6", "best:1:1", "best:2:1", "best:1:8", "entrant:27", "best:1:4", "best:2:4", "best:1:5", "best:2:5", "best:1:2", "best:2:2", "best:1:7",
+      "entrant:28", "best:1:3", "best:2:3", "best:1:6"
+     ],
+     "seeds": [16, 1, 9, 8, 13, 4, 12, 5, 15, 2, 10, 7, 14, 3, 11, 6]
+    }
+   }
+  }
+ ],
+ "new_competition": {"name": "Copa Libertadores", "short_name": "Copa Libertadores", "gender": "f"}
+}

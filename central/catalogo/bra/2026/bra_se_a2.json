@@ -1,0 +1,84 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_se_a2",
+ "label": "Campeonato Sergipano Série A2",
+ "about": {
+  "pt": "Segunda divisão de Sergipe, de setembro a novembro. Dez clubes se enfrentam uma vez, em nove rodadas, e não há mata-mata. O primeiro é o campeão, e ele e o segundo sobem.",
+  "en": "The second level in Sergipe, from September to November. Ten clubs meet once, in nine rounds, and there is no knockout. The first is the champion, and he and the second go up.",
+  "model": "round_robin",
+  "regulation": "Campeonato Sergipano Série A2 2025 (FSF)",
+  "prize_real": {"pt": "Em 2025: R$ 40.000 ao campeão e R$ 20.000 ao vice.", "en": "In 2025: R$ 40,000 to the champion and R$ 20,000 to the runner-up."},
+  "not_as_real": [
+   {
+    "pt": "Os dois últimos caem para a Série A3, que não está aqui: ninguém cai.",
+    "en": "The bottom two go down to Série A3, which is not here: nobody goes down."
+   },
+   {
+    "pt": "O formato é o de 2025: o de 2026 não foi achado. Das datas, só o começo é real.",
+    "en": "The format is that of 2025: the 2026 one was not found. Of the dates, only the start is real."
+   },
+   {
+    "pt": "Na base do jogo original esta divisão não tem clubes e não é jogada.",
+    "en": "In the original game's database this division has no clubs and is not played."
+   },
+   {
+    "pt": "O tamanho do banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The size of the bench and the substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {
+    "pt": "O dinheiro é uma fração do que o jogo paga na primeira divisão do estado.",
+    "en": "The money is a fraction of what the game pays in the state's top division."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Sergipe Série A2",
+  "db_aliases": ["Campeonato Sergipano Série A2", "Campeonato Sergipano Segunda Divisão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "needs": ["bra_se_sergipano"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 0, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "bra_se_sergipano",
+  "league_below": null
+ },
+ "table": {"division": "bra_se_a2", "clubs": 10, "prize_share": null, "tv": 0, "club_field": "reserve_division", "prize_mode": 2, "place_prizes": [10000, 5000]},
+ "dates": {"start": "12/09", "end": "07/11"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "new_competition": {"name": "Brazilian Sergipe Série A2", "short_name": "Sergipe Série A2", "abbreviation": "SE2", "reputation": 3}
+}

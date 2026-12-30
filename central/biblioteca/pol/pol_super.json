@@ -1,0 +1,125 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "pol_super",
+ "source": "3.9.68",
+ "identity": {
+  "db": "polish super cup",
+  "nation": "pol",
+  "roles": [
+   "nation.super_cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 31,
+  "discipline_name": "poland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "18/07",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "evening"
+     },
+     "home": 4,
+     "name": 0,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "pol_first",
+   "winner": true
+  },
+  {
+   "from": {
+    "nation": "pol"
+   },
+   "fill_to": 1
+  },
+  {
+   "from": "pol_cup",
+   "winner": true
+  },
+  {
+   "if_same_club": {
+    "from": "pol_cup",
+    "runner_up": true
+   }
+  },
+  {
+   "from": {
+    "nation": "pol"
+   },
+   "fill_to": 2
+  }
+ ],
+ "exe": {
+  "vtable": "0x96e568",
+  "id": "0x9cf944",
+  "key": "KEY_CLUB_COMP_POLISH_SUPER_CUP",
+  "constructor": "0x7cc920",
+  "routines": {
+   "constructor": "0x7cc920",
+   "create_round_table": "0x7ccbd0",
+   "start_new_season": "0x7ccf90",
+   "select_teams": "0x7ccd10",
+   "~PolSuper": "0x7ccb00",
+   "scalar_deleting_destructor": "0x7ccae0"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete"
+}

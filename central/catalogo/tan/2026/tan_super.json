@@ -1,0 +1,72 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tan_super",
+ "engine": "data",
+ "identity": {"db": "Tanzanian Super Cup", "nation": "tan"},
+ "class": {"type": "super_cup"},
+ "about": {
+  "pt": "Quatro clubes antes da temporada (campeão, vice, copa, terceiro).",
+  "en": "Four clubs before the season (champion, runner-up, cup winner, third).",
+  "model": "super_cup_four",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte fraca: o formato veio de resultados de busca ou de memória, e pode estar errado.",
+    "en": "Weak source: the format came from search results or from memory, and may be wrong."
+   },
+   {
+    "pt": "Jogam o campeão da copa e os três primeiros da liga; a vaga repetida fica com o seguinte.",
+    "en": "The cup champion and the top three of the league play; a repeated place goes to the next one."
+   },
+   {"pt": "O dia não foi achado: aqui é na semana antes da liga.", "en": "The day was not found: here it is the week before the league."},
+   {"pt": "Em campo neutro, com pênaltis no empate.", "en": "On neutral ground, with penalties if it is a draw."},
+   {
+    "pt": "Na primeira temporada da carreira, sem campeões, jogam os mais bem colocados.",
+    "en": "In the first season of the career, with no champions, the best-placed teams play."
+   }
+  ]
+ },
+ "new_competition": {"name": "Tanzanian Super Cup", "short_name": "Tanzanian Super Cup", "abbreviation": "TSC", "reputation": 4},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "27/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/09", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "03/09", "year": 0, "weekday": "thu"},
+     "match": {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 6000, 3000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "tan_first", "winner": true},
+  {"from": "tan_cup", "winner": true, "fallback": "tan_first"},
+  {"from": "tan_first", "runner_up": true},
+  {"from": "tan_first", "order": "position", "fill_to": 4}
+ ]
+}

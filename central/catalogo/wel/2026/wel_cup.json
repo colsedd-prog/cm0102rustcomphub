@@ -1,0 +1,142 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "wel_cup",
+ "label": "Welsh Cup",
+ "about": {
+  "pt": "A Copa do País de Gales a partir da primeira rodada, em jogos únicos. Entram 60 clubes de fora das ligas nacionais e 28 da Cymru North e da Cymru South; na segunda rodada, os quatro melhores delas e os 16 da Cymru Premier. Depois são mais cinco rodadas até a final, em abril. As duas primeiras são sorteadas em separado no norte e no sul. As semifinais e a final são em campo neutro. O campeão tem vaga na Conference League.",
+  "en": "The Welsh Cup from its first round on, in single matches. It starts with 60 clubs from outside the national leagues and 28 of the Cymru North and the Cymru South; in the second round come the best four of those and the 16 of the Cymru Premier. Five more rounds lead to the final, in April. The first two are drawn apart in the north and in the south. The semi-finals and the final are on neutral ground. The winner has a place in the Conference League.",
+  "model": "cup_single",
+  "regulation": {"pt": "Welsh Cup, temporada 2026/27", "en": "Welsh Cup, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "A copa real tem 284 clubes: as duas fases classificatórias, de julho e agosto, com mais de duzentos clubes de fora das ligas, não são jogadas.",
+    "en": "The real cup has 284 clubs: the two qualifying stages, in July and August, with over two hundred non-league clubs, are not played."
+   },
+   {
+    "pt": "Os 60 de fora das ligas são os mais conhecidos; no real são os que passam das classificatórias.",
+    "en": "The 60 non-league clubs are the best known; in reality they are those that get through the qualifying stages."
+   },
+   {
+    "pt": "Não foi achada a regra do empate de cada rodada: há prorrogação e pênaltis em todas.",
+    "en": "The tie rule for each round was not found: there is extra time and penalties in all of them."
+   },
+   {
+    "pt": "O banco e as substituições de 2026/27 não foram confirmados: sete no banco e cinco substituições.",
+    "en": "The bench and substitutions for 2026/27 were not confirmed: seven on the bench and five substitutions."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Welsh Cup", "nation": "wel", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 40, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 108, "prize_fund": 50000},
+ "dates": {"start": "19/09", "end": "18/04"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "24/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [88, 44, 88, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": [24, 20]}
+    },
+    {
+     "draw": {"date": "21/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [64, 32, 20, 88],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/11", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/02", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["wel_cymru_north", "wel_cymru_south"], "order": "last_season", "count": 4, "round": 2},
+  {"from": "wel_first", "round": 2},
+  {"from": ["wel_cymru_north", "wel_cymru_south"]},
+  {
+   "from": {
+    "nation": "wel",
+    "divisions": {"not": ["wel_first", "wel_cymru_north", "wel_cymru_south", "eng_prm", "eng_first", "eng_second", "eng_third", "eng_conf"]}
+   },
+   "exclude": "b_teams",
+   "order": "reputation",
+   "count": 60
+  }
+ ],
+ "variants": []
+}

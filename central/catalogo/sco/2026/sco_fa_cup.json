@@ -1,0 +1,182 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "sco_fa_cup",
+ "label": "Scottish Cup",
+ "about": {
+  "pt": "Copa de 137 clubes em jogos únicos. Três fases classificatórias levam dez clubes de fora das ligas à primeira fase, onde entram os da Highland e das Lowland Leagues. A League Two entra na segunda, a League One e a Championship na terceira, e a Premiership na quarta. O empate vai à prorrogação e aos pênaltis. As semifinais e a final são em Hampden Park.",
+  "en": "A cup of 137 clubs in single matches. Three qualifying rounds bring ten clubs from outside the leagues to the first round, where those of the Highland and the Lowland Leagues come in. League Two enters in the second round, League One and the Championship in the third, and the Premiership in the fourth. A draw goes to extra time and penalties. The semi-finals and the final are at Hampden Park.",
+  "model": "cup_single",
+  "regulation": {"pt": "Scottish Cup, temporada 2026/27", "en": "Scottish Cup, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "Os clubes das fases classificatórias são os mais conhecidos de fora das ligas; no real são os que têm licença e os campeões de baixo.",
+    "en": "The clubs in the qualifying stages are the best known from outside the leagues; in reality they are those with a licence and the champions from below."
+   },
+   {"pt": "O banco desta copa não foi achado: é o da SPFL.", "en": "The bench of this cup was not found: it is that of the SPFL."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Scottish Cup", "nation": "sco", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 25, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 137, "prize_fund": 1000000},
+ "dates": {"start": "01/08", "end": "22/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "19/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 250,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [10, 5, 10, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 500, 0]
+    },
+    {
+     "draw": {"date": "02/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 260,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [40, 20, 35, 10],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 1000, 0]
+    },
+    {
+     "draw": {"date": "23/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 270,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [20, 10, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 1500, 0]
+    },
+    {
+     "draw": {"date": "13/09", "year": 0, "weekday": "sun"},
+     "match": {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [60, 30, 50, 45],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 3000, 0]
+    },
+    {
+     "draw": {"date": "04/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [40, 20, 10, 95],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 4500, 0]
+    },
+    {
+     "draw": {"date": "25/10", "year": 0, "weekday": "sun"},
+     "match": {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [40, 20, 20, 105],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 6000, 0]
+    },
+    {
+     "draw": {"date": "29/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 12, 125],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 10000, 0]
+    },
+    {
+     "draw": {"date": "17/01", "year": 1, "weekday": "sun"},
+     "match": {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 15000, 0]
+    },
+    {
+     "draw": {"date": "07/02", "year": 1, "weekday": "sun"},
+     "match": {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 20000, 0]
+    },
+    {
+     "draw": {"date": "07/03", "year": 1, "weekday": "sun"},
+     "match": {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 70000, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 2, "venue": {"stadium": "Hampden Park"}},
+      {"slot": 1, "weekday": "sun", "time": "afternoon", "code": 2, "venue": {"stadium": "Hampden Park"}}
+     ]
+    },
+    {
+     "draw": {"date": "19/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 150000, 0],
+     "venue": {"stadium": "Hampden Park"}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": {"nation": "sco", "divisions": {"not": ["sco_prm", "sco_first", "sco_second", "sco_third", "sco_highland", "sco_lowland", "sco_lowland_west"]}},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "count": 35,
+   "round": 2
+  },
+  {
+   "from": {"nation": "sco", "divisions": {"not": ["sco_prm", "sco_first", "sco_second", "sco_third", "sco_highland", "sco_lowland", "sco_lowland_west"]}},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "count": 10
+  },
+  {"from": ["sco_highland", "sco_lowland", "sco_lowland_west"], "exclude": "b_teams", "order": "position", "count": 50, "round": 4},
+  {"from": "sco_third", "round": 5},
+  {"from": ["sco_first", "sco_second"], "round": 6},
+  {"from": "sco_prm", "round": 7}
+ ],
+ "variants": []
+}

@@ -1,0 +1,185 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_super_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "European Super Cup",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": []
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {
+   "entrants": "champions_of"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 178,
+  "discipline": 1,
+  "importance": 20,
+  "stages": 0,
+  "discipline_body": "RbEurope"
+ },
+ "rules": {
+  "club_type": 2,
+  "bench": 7,
+  "subs": 3
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 1
+  },
+  "setup": "create_european_club_comps"
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "final",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "04/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "24/08",
+      "year": 0,
+      "weekday": "fri",
+      "slot": "evening"
+     },
+     "home": 32768,
+     "name": 0,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 8,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "from": "uefa_champions_league",
+   "winner": true,
+   "source": "motor/comp/eurocomp/eur_super_cup.rs"
+  },
+  {
+   "from": {
+    "db": "European Cup Winners Cup"
+   },
+   "winner": true,
+   "until": 1999,
+   "source": "motor/comp/eurocomp/eur_super_cup.rs"
+  },
+  {
+   "from": "uefa_cup",
+   "winner": true,
+   "from_year": 2000,
+   "source": "motor/comp/eurocomp/eur_super_cup.rs"
+  }
+ ],
+ "exe": {
+  "id": "0x9cf6f4",
+  "key": "KEY_CLUB_COMP_EUROPEAN_SUPER_CUP",
+  "class": "EurSuperCup",
+  "constructor": "0x57a100",
+  "source_file": "motor/comp/eurocomp/eur_super_cup.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "select_teams": "0x57a500",
+   "create_round_table": "0x57a3c0",
+   "start_new_season": "0x57a6d0",
+   "EurSuperCup": "0x57a100",
+   "~EurSuperCup": "0x57a2f0",
+   "scalar_deleting_destructor": "0x57a2d0"
+  },
+  "sources": [
+   "motor/comp/cups/bra_champ_cup.rs",
+   "motor/comp/eurocomp/eur_super_cup.rs",
+   "motor/comp/eurocomp/eur_super_cup.rs",
+   "motor/comp/eurocomp/eur_super_cup.rs",
+   "motor/comp/eurocomp/eur_super_cup.rs",
+   "motor/comp/eurocomp/eur_super_cup.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "super_cup_major_stadiums",
+   "label": "Allow Uefa Super Cup at major stadiums (packs from 2021)",
+   "patch": {
+    "stages": [
+     {
+      "rounds": [
+       {
+        "home": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "super_cup_subs_9_5",
+   "label": "Super Cup 9 named, 5 used (yearly packs)",
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  },
+  {
+   "name": "eur_super_cup_format",
+   "label": "pack_2021..2026 / saturn_v8",
+   "rule": "format",
+   "patch": null
+  },
+  {
+   "name": "eur_super_cup_subs",
+   "label": "saturn_v8 (9 on the bench), pack_* (9 on the bench, 5 used)",
+   "rule": "subs",
+   "patch": null
+  }
+ ],
+ "end": {
+  "mode": "continental_records",
+  "writes": [
+   "history",
+   "coefficient_points",
+   "staff_records"
+  ]
+ },
+ "status": [
+  "presets: the patch values of eur_super_cup_format, eur_super_cup_subs"
+ ]
+}

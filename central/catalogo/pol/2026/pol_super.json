@@ -1,0 +1,59 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "pol_super",
+ "label": "Superpuchar Polski",
+ "about": {
+  "pt": "Um jogo só, em julho, antes de a liga começar: o campeão da Ekstraklasa recebe o vencedor da Copa da Polônia. Se o mesmo clube ganhou as duas, quem joga é o vice da Copa. Não há prorrogação: o empate vai direto para os pênaltis.",
+  "en": "A single match, in July, before the league starts: the champion of the Ekstraklasa is at home to the winner of the Polish Cup. If the same club won both, the runner-up of the Cup plays. There is no extra time: a draw goes straight to penalties.",
+  "model": "super_cup",
+  "regulation": "STS Superpuchar Polski 2026",
+  "not_as_real": [
+   {
+    "pt": "A regra do mando não foi lida: em 2026 o jogo foi no estádio do campeão.",
+    "en": "The home-advantage rule was not read: in 2026 the match was played at the champion's stadium."
+   },
+   {
+    "pt": "O banco de nove e as cinco trocas são os do regulamento das divisões de baixo e da Copa; o desta competição não foi conferido.",
+    "en": "The bench of nine and the five substitutions are those of the lower divisions and the Cup regulations; this competition's own were not checked."
+   }
+  ]
+ },
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "polish super cup", "db_aliases": ["Superpuchar Polski"], "nation": "pol", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": {}},
+ "constructor": {"discipline": 31, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": null, "prize_fund": 0},
+ "dates": {"start": "16/07", "end": "16/07"},
+ "generator": {"weekdays": ["thu"], "midweek": [], "slot": "evening", "breaks": [], "min_rest_days": 2},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "29/06", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/07", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "pol_first", "winner": true, "class": 2},
+  {"from": "pol_first", "last_season": true, "order": "position", "fill_to": 1, "class": 2},
+  {"from": "pol_cup", "winner": true, "class": 1},
+  {"if_same_club": {"from": "pol_cup", "runner_up": true, "class": 1}},
+  {"from": "pol_first", "last_season": true, "order": "position", "fill_to": 2, "class": 1}
+ ],
+ "variants": []
+}

@@ -1,0 +1,351 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "arg_second",
+ "engine": "data",
+ "about": {
+  "pt": "Trinta e seis clubes em duas zonas de 18, em turno e returno. Os dois primeiros de zona fazem uma final única em campo neutro: quem vence é o campeão e sobe. O outro lugar é do Reducido. O 2º ao 8º de cada zona jogam uma partida em casa do mais bem colocado, a quem o empate basta; o perdedor da final entra na fase seguinte. Daí em diante é ida e volta, e na igualdade passa o mais bem colocado, menos na final, que vai aos pênaltis. Caem os dois últimos de cada zona, com um jogo extra se o 16º e o 17º empatam em pontos, para a Primera B ou para o Federal A, conforme a região.",
+  "en": "Thirty-six clubs in two zones of 18, home and away. The two zone winners play one final on a neutral ground: the winner is the champion and goes up. The other place is for the Reducido. The 2nd to the 8th of each zone play one match at the better placed, who goes through with a draw; the loser of the final comes in in the next round. From there on it is two legs, and when level the better placed goes through, but for the final, which goes to penalties. The last two of each zone go down, with a deciding match if the 16th and the 17th are level on points, to the Primera B or to the Federal A by their region.",
+  "model": "groups_and_finals",
+  "regulation": "Primera Nacional 2026 (AFA)",
+  "not_as_real": [
+   {
+    "pt": "As duas rodadas de clássicos entre as zonas não são jogadas: são 34 jogos, e não 36.",
+    "en": "The two rounds of derbies between the zones are not played: there are 34 matches, not 36."
+   },
+   {
+    "pt": "O desempate da final entre os líderes não foi achado: aqui, prorrogação e pênaltis.",
+    "en": "The tie-breaker for the final between the leaders was not found: here, extra time and penalties."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo.", "en": "The bench has 9 substitutes, the maximum in the game."}
+  ]
+ },
+ "identity": {
+  "db": "Argentine Second Division",
+  "db_aliases": ["Argentine Primera Nacional", "Argentine Primera B Nacional", "Primera Nacional"],
+  "nation": "arg",
+  "roles": [],
+  "tier": 2
+ },
+ "class": {"type": "league", "modes": {"format": "zones_and_promotion_cup", "relegation": null}},
+ "constructor": {"year": "start_plus4_weeks", "discipline": 3, "importance": 15, "stages": 7},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1},
+  "league_above": "arg_prm",
+  "league_below": "arg_primera_b",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "arg_second", "clubs": 18, "prize_share": null, "tv": 0, "prize_mode": 2, "label": 1055, "order": "drawn"},
+ "dates": {"start": "13/02", "end": "19/12"},
+ "generator": {
+  "weekdays": ["sat", "sun"],
+  "midweek": ["wed", "tue"],
+  "breaks": [{"from": "03/11", "to": "31/12"}],
+  "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "afternoon", "matches": 1}]},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 18, "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}},
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1113,
+   "sides": ["table:1", "stage:0:1"],
+   "first_round": "set_up",
+   "decides": "title",
+   "tree": true,
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 1114,
+   "sides": [
+    "table:2", "stage:0:8", "stage:0:2", "table:8", "table:3", "stage:0:7", "stage:0:3", "table:7", "table:4", "stage:0:6", "stage:0:4", "table:6", "best:5:1",
+    "best:5:2"
+   ],
+   "first_round": "set_up",
+   "tree": true,
+   "seeds": [2, 8, 2, 8, 3, 7, 3, 7, 4, 6, 4, 6, 5, 6],
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 2560, 0],
+     "match_category": 5,
+     "teams": [14, 7, 14, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:16", "table:17"],
+   "first_round": "set_up",
+   "decides": "relegation",
+   "tree": true,
+   "within_points": 0,
+   "labels": {"stage": {"pt": "Jogo extra contra a queda", "en": "Deciding match against relegation"}},
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/11", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 1,
+   "label": 0,
+   "sides": ["stage:0:16", "stage:0:17"],
+   "first_round": "set_up",
+   "decides": "relegation",
+   "tree": true,
+   "within_points": 0,
+   "labels": {"stage": {"pt": "Jogo extra contra a queda", "en": "Deciding match against relegation"}},
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/11", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 2,
+   "label": 1114,
+   "sides": [
+    "stage:1:2",
+    {
+     "first_of": [
+      "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1", "best:7:2",
+      "best:8:1", "best:8:2"
+     ],
+     "without": ["stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14"]
+    },
+    {
+     "first_of": [
+      "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1", "best:7:2",
+      "best:8:1", "best:8:2"
+     ],
+     "without": ["stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14"]
+    },
+    {
+     "first_of": [
+      "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1", "best:7:2",
+      "best:8:1", "best:8:2"
+     ],
+     "without": ["stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14"]
+    },
+    {
+     "first_of": [
+      "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1", "best:7:2",
+      "best:8:1", "best:8:2"
+     ],
+     "without": ["stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14"]
+    },
+    {
+     "first_of": [
+      "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1", "best:7:2",
+      "best:8:1", "best:8:2"
+     ],
+     "without": ["stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14"]
+    },
+    {
+     "first_of": [
+      "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1", "best:7:2",
+      "best:8:1", "best:8:2"
+     ],
+     "without": ["stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14"]
+    },
+    {
+     "first_of": [
+      "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1", "best:7:2",
+      "best:8:1", "best:8:2"
+     ],
+     "without": ["stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14"]
+    }
+   ],
+   "first_round": "set_up",
+   "tree": true,
+   "cross": "places",
+   "seeds": [1, 8, 4, 5, 2, 7, 3, 6],
+   "rounds": [
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [8, 512, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 3,
+   "label": 1114,
+   "sides": [
+    {
+     "first_of": [
+      "stage:1:2", "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1",
+      "best:7:2", "best:8:1", "best:8:2"
+     ],
+     "without": [
+      "stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14", "stage:5:5", "stage:5:6", "stage:5:7", "stage:5:8"
+     ]
+    },
+    {
+     "first_of": [
+      "stage:1:2", "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1",
+      "best:7:2", "best:8:1", "best:8:2"
+     ],
+     "without": [
+      "stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14", "stage:5:5", "stage:5:6", "stage:5:7", "stage:5:8"
+     ]
+    },
+    {
+     "first_of": [
+      "stage:1:2", "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1",
+      "best:7:2", "best:8:1", "best:8:2"
+     ],
+     "without": [
+      "stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14", "stage:5:5", "stage:5:6", "stage:5:7", "stage:5:8"
+     ]
+    },
+    {
+     "first_of": [
+      "stage:1:2", "best:2:1", "best:2:2", "best:3:1", "best:3:2", "best:4:1", "best:4:2", "best:5:1", "best:5:2", "best:6:1", "best:6:2", "best:7:1",
+      "best:7:2", "best:8:1", "best:8:2"
+     ],
+     "without": [
+      "stage:2:8", "stage:2:9", "stage:2:10", "stage:2:11", "stage:2:12", "stage:2:13", "stage:2:14", "stage:5:5", "stage:5:6", "stage:5:7", "stage:5:8"
+     ]
+    }
+   ],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "tree": true,
+   "cross": "places",
+   "seeds": [1, 4, 2, 3],
+   "rounds": [
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "07/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 5],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 6],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "new_competition": {"name": "Argentine Primera Nacional", "short_name": "Primera Nacional", "abbreviation": "APN", "reputation": 12},
+ "modes_params": null
+}

@@ -1,0 +1,154 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fin_second",
+ "label": "Ykkönen",
+ "about": {
+  "pt": "Doze clubes jogam em casa e fora, 22 rodadas, de abril ao fim de agosto. Depois a tabela se divide em dois grupos de seis, que se enfrentam mais uma vez, com todos os pontos mantidos. O primeiro do grupo de cima sobe para a Ykkösliiga, e o segundo joga ida e volta contra o nono dela. Os dois últimos do grupo de baixo caem para a Kakkonen.",
+  "en": "Twelve clubs play home and away, 22 rounds, from April to the end of August. Then the table splits into two groups of six, which meet once more, with all the points kept. The first of the upper group goes up to the Ykkösliiga, and the second plays its ninth over two legs. The last two of the lower group go down to the Kakkonen.",
+  "model": "split_table",
+  "regulation": "Ykkönen 2026",
+  "not_as_real": [
+   {
+    "pt": "Não se achou o dia em que a tabela se divide: aqui os turnos acabam no fim de agosto e os dois grupos começam em 12 de setembro.",
+    "en": "The day the table splits was not found: here the rounds of matches end at the end of August and the two groups start on 12 September."
+   },
+   {
+    "pt": "Não se achou se um time reserva pode subir daqui: aqui basta não ficar na divisão do time principal nem acima dela.",
+    "en": "Whether a reserve team can be promoted from here was not found: here it just must not be in the first team's division or above it."
+   },
+   {
+    "pt": "Não se achou o que decide o empate no play-off: aqui há prorrogação e pênaltis, e o gol fora não vale.",
+    "en": "What decides a draw in the play-off was not found: here there is extra time and penalties, and away goals do not count."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates."
+   },
+   {
+    "pt": "O banco de nove não foi confirmado num regulamento: é o das ligas vizinhas.",
+    "en": "The bench of nine was not confirmed in a regulation: it is that of the neighbouring leagues."
+   }
+  ]
+ },
+ "source": "2026",
+ "engine": "data",
+ "identity": {"db": "Finnish Second Division", "db_aliases": ["Ykkönen", "Finnish Ykkönen"], "nation": "fin", "roles": [], "tier": 3},
+ "new_competition": {"name": "Finnish Second Division", "short_name": "Second Division", "abbreviation": "D2", "reputation": 3},
+ "class": {"type": "league", "modes": null},
+ "constructor": {"year": "start(0)", "discipline": 10, "importance": 20, "stages": 3, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": "fin_first",
+  "league_below": "fin_third",
+  "bench": 9,
+  "subs": 5,
+  "match_category": 2,
+  "club_type": 1,
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "fin_second", "clubs": 12, "prize_share": null, "prize_mode": 2, "tv": 0},
+ "dates": {"start": "03/04", "end": "18/10"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"], "slot": "afternoon", "breaks": [{"from": "19/06", "to": "21/06"}], "min_rest_days": 2, "tv": []},
+ "calendar": {
+  "rounds": [
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "label": 1080,
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "dates": {"start": "11/09", "end": "18/10"},
+   "generator": {"weekdays": ["sat"], "midweek": ["wed"], "slot": "afternoon", "breaks": [], "min_rest_days": 2, "tv": []},
+   "rounds": [
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12"],
+   "label": 1100,
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "dates": {"start": "11/09", "end": "18/10"},
+   "generator": {"weekdays": ["sat"], "midweek": ["wed"], "slot": "afternoon", "breaks": [], "min_rest_days": 2, "tv": []},
+   "rounds": [
+    {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 1112,
+   "sides": ["stage:0:playoff_up:1", "fin_first:playoff_down:1"],
+   "seeds": [2, 1],
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/10", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "variants": []
+}

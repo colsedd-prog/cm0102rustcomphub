@@ -1,0 +1,208 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "egy_first",
+ "about": {
+  "pt": "Vinte clubes jogam primeiro um turno só, 19 rodadas, de agosto a fevereiro. Depois a tabela se divide: os seis primeiros disputam o título em mais cinco jogos, e os outros 14 fazem mais 13 contra a queda. Todos levam para a segunda fase os pontos da primeira. Caem os quatro últimos e sobem três da Segunda Divisão A, para a liga ir a 19 clubes em 2027/28 e a 18 em 2028/29. O campeão e o vice vão à Liga dos Campeões da África, e o terceiro, à Copa das Confederações.",
+  "en": "Twenty clubs first meet once, 19 rounds from August to February. Then the table splits: the first six play five more matches for the title, and the other 14 play 13 more against relegation. Everyone keeps the points of the first phase. The last four go down and three come up from the Second Division A, so that the league has 19 clubs in 2027/28 and 18 in 2028/29. The champion and the runner-up go to the CAF Champions League, and the third to the Confederation Cup.",
+  "model": "split_table",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "O clube leva também os gols da primeira fase; em 2025/26 levava só os pontos, e para 2026/27 a regra dos gols não foi encontrada.",
+    "en": "The club also carries over the goals from the first stage; in 2025/26 it carried over only the points, and for 2026/27 the rule on goals was not found."
+   },
+   {
+    "pt": "Até 2025 (uma carreira que começa antes) caem três, para a liga ficar com 20 clubes; em 2026/27 e 2027/28 caem quatro, como anunciado.",
+    "en": "Up to 2025 (a career that starts earlier) three are relegated, so that the league has 20 clubs; in 2026/27 and 2027/28 four are relegated, as announced."
+   },
+   {
+    "pt": "De 2028/29 em diante só o número de clubes foi anunciado: ficam as mesmas duas fases e três rebaixados.",
+    "en": "From 2028/29 on only the number of clubs was announced: the same two stages and three relegated clubs remain."
+   },
+   {
+    "pt": "Os prêmios e a TV do arquivo são estimativa na escala do jogo (2001): os valores de verdade não foram encontrados.",
+    "en": "The prizes and TV money in the file are an estimate on the game's scale (2001): the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Egyptian Premier League", "nation": "egy", "tier": 1, "roles": ["nation.top_league"]},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20, "stages": 2, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "egy_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 2,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "egy_first",
+  "clubs": 20,
+  "prize_share": 10000,
+  "tv": 100000,
+  "prize_mode": 1,
+  "lines": [{"places": 6, "name": {"pt": "Grupo do título", "en": "Championship group"}, "color": "blue"}]
+ },
+ "dates": {"start": "21/08", "end": "20/02"},
+ "generator": {"weekdays": ["sat", "sun", "fri"], "midweek": ["wed", "tue"], "breaks": [{"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}]},
+ "calendar": {
+  "rounds": [
+   {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1099,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "importance": 20,
+   "rounds": [
+    {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+    {
+     "places": {"cup": "caf_champions_league"},
+     "name": {"pt": "Liga dos Campeões da África", "en": "CAF Champions League"},
+     "mark": {"pt": "LC", "en": "CL"},
+     "color": "blue"
+    },
+    {"places": {"cup": "caf_confederation_cup"}, "name": {"pt": "Copa da Confederação", "en": "Confederation Cup"}, "mark": "CC", "color": "orange"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1100,
+   "sides": [
+    "table:7", "table:8", "table:9", "table:10", "table:11", "table:12", "table:13", "table:14", "table:15", "table:16", "table:17", "table:18", "table:19",
+    "table:20"
+   ],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+   "importance": 20,
+   "rounds": [
+    {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "31/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "21/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "19/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "22/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "29/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [{"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}]
+  }
+ ],
+ "entrants": [],
+ "turnover": {"ladder": ["egy_first", "egy_second", {"db": "A Lower Division"}], "feeder": {"picks": 4, "count": 3, "b_teams": "never"}},
+ "variants": [
+  {"from": 2026, "until": 2027, "turnover": {"pairs": false}, "stages": {"1": {"places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 4}}}},
+  {
+   "from": 2027,
+   "until": 2027,
+   "table": {"clubs": 19},
+   "stages": {
+    "1": {
+     "sides": [
+      "table:7", "table:8", "table:9", "table:10", "table:11", "table:12", "table:13", "table:14", "table:15", "table:16", "table:17", "table:18", "table:19"
+     ]
+    }
+   }
+  },
+  {
+   "from": 2028,
+   "table": {"clubs": 18},
+   "calendar": {
+    "rounds": [
+     {"date": "25/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+     {"date": "02/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "16/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "07/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "14/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "28/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "04/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "18/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "25/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "09/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "23/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "30/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "13/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "27/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "03/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "10/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "18/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {
+    "1": {
+     "sides": ["table:7", "table:8", "table:9", "table:10", "table:11", "table:12", "table:13", "table:14", "table:15", "table:16", "table:17", "table:18"],
+     "rounds": [
+      {"date": "10/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "17/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "31/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "07/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "14/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "18/04", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+      {"date": "21/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "28/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "12/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "19/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+      {"date": "27/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+     ]
+    }
+   }
+  }
+ ],
+ "new_competition": {"name": "Egyptian Premier League", "short_name": "Egyptian Premier League", "abbreviation": "EPL", "reputation": 11}
+}

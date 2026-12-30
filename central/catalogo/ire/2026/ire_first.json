@@ -1,0 +1,157 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_first",
+ "label": "League of Ireland First Division",
+ "about": {
+  "pt": "Dez clubes se enfrentam quatro vezes, em 36 rodadas, de fevereiro a outubro. O campeão sobe. Do 2º ao 5º há semifinais de ida e volta, com a volta na casa do mais bem colocado, e uma final em jogo único. O vencedor enfrenta o 9º da Premier Division por uma vaga nela. O último joga pela permanência contra o campeão da National League, o que passa a valer em 2027.",
+  "en": "Ten clubs meet four times, over 36 rounds, from February to October. The champion goes up. The 2nd to the 5th play semi-finals over two legs, the second at the ground of the better placed, and a single final. The winner meets the 9th of the Premier Division for a place in it. The last one plays to stay up against the champion of the National League, which holds from 2027 on.",
+  "model": "round_robin_playoffs",
+  "regulation": {
+   "pt": "League of Ireland, temporada 2026, com a decisão contra a National League que vale desde 2027",
+   "en": "League of Ireland, 2026 season, with the play-off against the National League that applies from 2027"
+  },
+  "not_as_real": [
+   {
+    "pt": "Em 2026 ninguém caiu. A decisão do último com o campeão da National League é de 2027 e, no real, só existe se ele tiver a licença da liga; aqui é jogada sempre, e está no arquivo da National League.",
+    "en": "In 2026 nobody was relegated. The play-off between the bottom club and the National League champion dates from 2027 and, in reality, only exists if the champion has the league licence; here it is always played, and it is in the National League file."
+   },
+   {"pt": "O local da final do mata-mata não foi achado: é em campo neutro.", "en": "The venue of the knockout final was not found: it is on neutral ground."},
+   {
+    "pt": "O tamanho do banco não foi confirmado: são nove, com cinco substituições.",
+    "en": "The size of the bench was not confirmed: it is nine, with five substitutions."
+   },
+   {
+    "pt": "O começo e o fim da temporada são os reais; os dias das outras rodadas saíram do gerador.",
+    "en": "The start and end of the season are the real ones; the days of the other rounds came from the generator."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Irish First Division", "db_aliases": ["League of Ireland First Division"], "nation": "ire", "tier": 2, "roles": []},
+ "new_competition": {"name": "League of Ireland First Division", "short_name": "First Division", "abbreviation": "ID1"},
+ "class": {"type": "league", "modes": {"stages": null, "legs_by_club_count": null}},
+ "constructor": {"discipline": 16, "importance": 20, "stages": 2, "year": "game"},
+ "rules": {
+  "legs": 4,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for"],
+  "promotion": {"direct": 1, "playoff_up": 4, "playoff_down": 1, "relegated": 0},
+  "league_above": "ire_prm",
+  "league_below": "ire_national",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"clubs": 10, "division": "ire_first", "prize_share": null, "tv": 0, "prize_mode": 2, "clubs_allowed": null},
+ "dates": {"start": "13/02", "end": "16/10"},
+ "generator": {"weekdays": ["fri"], "midweek": ["mon", "tue"], "slot": "evening", "midweek_slot": "evening"},
+ "calendar": {
+  "rounds": [
+   {"date": "13/02", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/02", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/02", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "06/03", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/03", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+   {"date": "13/03", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "20/03", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "27/03", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "03/04", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "10/04", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "17/04", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "24/04", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "01/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "04/05", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+   {"date": "08/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "15/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "22/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/05", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "05/06", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "12/06", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "19/06", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "26/06", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "29/06", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+   {"date": "03/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "10/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "24/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "31/07", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "07/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "21/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "28/08", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "11/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "14/09", "year": 0, "weekday": "mon", "slot": "evening", "tv": []},
+   {"date": "18/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "25/09", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "09/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+   {"date": "16/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "sides": ["table:5", "table:2", "table:4", "table:3"],
+   "label": 1112,
+   "by_order": true,
+   "decides": "final",
+   "rounds": [
+    {
+     "draw": {"date": "19/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 516, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "29/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "sides": ["stage:0:1", "ire_prm:9"],
+   "label": 1112,
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "02/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 240,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "modes_params": {"progress_codes": null},
+ "by_club_count": null,
+ "variants": []
+}

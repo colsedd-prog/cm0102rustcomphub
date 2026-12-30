@@ -1,0 +1,95 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_second",
+ "label": "Liga de Honra",
+ "source": "2010/11",
+ "engine": "data",
+ "about": {
+  "pt": "Dezesseis clubes jogam todos contra todos, em casa e fora, em 30 rodadas. Os dois primeiros sobem para a Primeira Liga, e os dois últimos caem para a Segunda Divisão. Não há play-off: tudo se decide na tabela.",
+  "en": "Sixteen clubs all play each other, home and away, in 30 rounds. The first two go up to the Primeira Liga, and the last two go down to the Segunda Divisão. There are no play-offs: the table decides everything.",
+  "model": "round_robin",
+  "regulation": "LPFP, Liga Orangina 2010/11",
+  "not_as_real": [
+   {
+    "pt": "As rodadas foram distribuídas dentro das datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread within the real start and end dates; the day of each one is not the one in the official calendar."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Portuguese Second Division",
+  "db_aliases": ["Portuguese Second League", "Liga de Honra", "Segunda Liga"],
+  "nation": "por",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {"type": "league"},
+ "constructor": {"discipline": 23, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+  "league_above": "por_prm",
+  "league_below": {"id": "por_second_b", "if": "lower_divisions_loaded"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "round_count": 30
+ },
+ "table": {"clubs": 16, "division": "por_second", "b_teams": "barred", "prize_share": 50000, "tv": 0, "prize_mode": 1},
+ "dates": {"start": "28/08", "end": "29/05"},
+ "generator": {
+  "weekdays": ["sun", "sat"],
+  "midweek": ["wed"],
+  "breaks": [{"from": "20/12", "to": "02/01"}],
+  "min_rest_days": 2,
+  "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "28/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "05/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "12/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "26/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "03/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "24/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "31/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "07/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "14/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "05/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "19/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "09/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "16/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "23/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "06/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "13/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "20/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "27/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "06/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "13/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "20/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "27/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "03/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "10/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "17/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "01/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "08/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "15/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": [{"weekday": "sun", "slot": "evening", "matches": 1}]},
+   {"date": "29/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "variants": [],
+ "presets": []
+}

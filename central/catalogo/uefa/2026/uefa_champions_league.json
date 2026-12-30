@@ -1,0 +1,966 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_champions_league",
+ "label": "UEFA Champions League",
+ "source": "2026/27",
+ "about": {
+  "pt": "São 81 clubes. Os campeões e os mais bem colocados dos primeiros países do ranking da UEFA entram direto na fase de liga, que tem 36; os outros disputam sete vagas em quatro fases prévias de ida e volta, com um caminho só de campeões nacionais e outro para os demais. Na fase de liga há uma tabela só, e cada clube faz oito jogos, dois contra cada pote, quatro deles em casa. Os oito primeiros vão às oitavas, do 9º ao 24º jogam uma repescagem, e os outros estão fora da Europa. Dali em diante a posição na tabela diz a chave e quem decide em casa, até a final em jogo único. Quem cai nas prévias segue na Liga Europa ou na Liga Conferência.",
+  "en": "There are 81 clubs. The champions and the best placed clubs of the first countries of the UEFA ranking go straight to the league phase, which has 36; the others play for seven places in four qualifying rounds of two legs, one path for national champions alone and another for the rest. The league phase is a single table, and each club plays eight matches, two against each pot, four of them at home. The first eight go to the round of 16, the 9th to the 24th play a knockout play-off, and the others are out of Europe. From then on the place in the table gives the bracket and who plays the second leg at home, up to a final of one match. The clubs beaten in the qualifying rounds go on in the Europa League or in the Conference League.",
+  "model": "continental_league_phase",
+  "regulation": {
+   "pt": "UEFA, regulamento da Liga dos Campeões 2026/27 (ciclo de 2024 a 2027)",
+   "en": "UEFA, regulations of the 2026/27 Champions League (2024 to 2027 cycle)"
+  },
+  "prize_real": {
+   "pt": "Em euros, 2026/27: fase de liga 18,62 milhões; vitória 2,1 milhões; empate 700 mil; 275 mil por lugar na tabela, de 36 partes para o 1º a uma para o último; mais 2 milhões do 1º ao 8º e 1 milhão do 9º ao 16º; repescagem 1 milhão; oitavas 11 milhões; quartas 12,5; semifinal 15; final 18,5, e mais 6,5 ao campeão. Nas prévias, 175 mil por fase, e 4,29 milhões a quem cai no play-off.",
+   "en": "In euros, 2026/27: league phase 18.62 million; win 2.1 million; draw 700,000; 275,000 per league position, from 36 parts for 1st to one for last; plus 2 million for 1st to 8th and 1 million for 9th to 16th; play-off 1 million; round of 16 11 million; quarter-finals 12.5; semi-final 15; final 18.5, plus 6.5 to the champion. In the qualifying rounds, 175,000 per stage, and 4.29 million to those knocked out in the play-off."
+  },
+  "not_as_real": [
+   {
+    "pt": "Os potes da fase de liga, as cabeças de chave das prévias e o último desempate vão pelo coeficiente de clubes da UEFA de 2026/27, dos 155 clubes da lista que a base original tem. Os outros vêm depois deles, pela reputação; no regulamento, cada um tem ao menos uma parte do coeficiente do país. Com os anos, cada temporada da carreira toma o lugar de uma da lista, com dois pontos por vitória e um por empate da fase de liga em diante, sem os bônus da UEFA. O campeão não é o primeiro do pote 1.",
+    "en": "The pots of the league phase, the seeds of the qualifying rounds and the last tie-break go by UEFA's club coefficient of 2026/27, of the 155 clubs of the list the original database has. The others come after them, by reputation; in the regulations each one has at least a part of the coefficient of its country. As the years go, each season of the career takes the place of one of the list's, with two points for a win and one for a draw from the league phase on, without UEFA's bonuses. The champion is not the first of pot 1."
+   },
+   {
+    "pt": "Em 2026/27 as duas vagas extras vão ao 5º colocado do 1º e do 3º país do ranking de cinco anos, a Inglaterra e a Espanha, como na realidade; depois, ao dos dois primeiros países, e não ao dos dois países com mais pontos na última temporada.",
+    "en": "In 2026/27 the two extra places go to the 5th-placed club of the 1st and the 3rd country of the five-year ranking, England and Spain, as in reality; after that, to that of the top two countries, and not of the two countries with the most points in the last season."
+   },
+   {
+    "pt": "Quando o campeão da Liga Europa já está na fase de liga pelo campeonato dele, a vaga vai ao vice do 7º país; na realidade vai ao clube de melhor coeficiente do caminho da liga. A do campeão da Liga dos Campeões vai, como no regulamento, ao campeão nacional de melhor coeficiente das prévias.",
+    "en": "When the Europa League champion is already in the league phase through their league, the place goes to the runner-up of the 7th country; in reality it goes to the club with the best coefficient of the league path. That of the Champions League champion goes, as in the regulations, to the national champion with the best coefficient in the qualifying rounds."
+   },
+   {
+    "pt": "O número de clubes é sempre o de 2026/27. Numa base com menos de 55 países europeus, vices do 16º país em diante completam a primeira fase; quando sobra um campeão, fica fora o do último país.",
+    "en": "The number of clubs is always that of 2026/27. In a database with fewer than 55 European countries, runners-up from the 16th country onwards complete the first stage; when a champion is left over, the one from the last country is left out."
+   },
+   {
+    "pt": "O sorteio de cada fase prévia é feito quando a anterior acaba, e não semanas antes.",
+    "en": "The draw for each qualifying stage is made when the previous one ends, not weeks earlier."
+   },
+   {
+    "pt": "Cada copa conta os seus cartões: quem cai de uma para outra nas prévias não leva a suspensão que tinha.",
+    "en": "Each cup counts its own cards: a club that drops from one to another in the qualifying rounds does not take along the ban a player had."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; no regulamento são 12. A sexta substituição na prorrogação também não existe.",
+    "en": "The bench has 9 substitutes, the most the game accepts; in the regulations it is 12. The sixth substitution in extra time does not exist either."
+   },
+   {
+    "pt": "Os jogos de cada rodada da fase de liga se dividem em oito num dia e dez no outro, terça e quarta; na realidade são nove em cada, e a primeira rodada tem também a quinta. No mata-mata todos são na quarta.",
+    "en": "The matches of each round of the league phase are split into eight on one day and ten on the other, Tuesday and Wednesday; in reality it is nine on each, and the first round also has Thursday. In the knockout all are on Wednesday."
+   },
+   {
+    "pt": "As finais de 2027 a 2029 são nos estádios já escolhidos, em Madri, Munique e Barcelona; depois é no estádio nacional de um país que o jogo sorteia a cada ano.",
+    "en": "The finals from 2027 to 2029 are held in the stadiums already chosen, in Madrid, Munich and Barcelona; after that the final is held in the national stadium of a country that the game draws each year."
+   },
+   {
+    "pt": "Nas temporadas que acabam em ano de Copa do Mundo ou de Eurocopa a final é uma semana antes, como em 2026.",
+    "en": "In seasons that end in a World Cup or European Championship year, the final is a week earlier, as in 2026."
+   },
+   {
+    "pt": "No coeficiente dos países, os jogos das prévias valem como os outros, e dos bônus só há os seis pontos por estar na fase de liga e dois por chegar às oitavas.",
+    "en": "In the country coefficient, qualifying round matches count like the others, and of the bonuses there are only the six points for being in the league phase and two for reaching the round of 16."
+   },
+   {
+    "pt": "A parte do dinheiro que vai pelo valor de mercado e pelo histórico do clube não existe aqui.",
+    "en": "The part of the money that goes by the club's market value and history does not exist here."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "UEFA European Champions League",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": ["continent.main_cup", "champions_league", "european_registration", "european_place"],
+  "db_aliases": ["UEFA Champions League", "European Champions Cup"]
+ },
+ "new_competition": {"name": "UEFA Champions League", "short_name": "Champions League", "gender": "f"},
+ "class": {"type": "cup", "modes": {"entrants": null, "draw": null, "coefficient": null}},
+ "constructor": {"discipline": "own", "importance": 10, "stages": 9},
+ "discipline": {
+  "scale": 10,
+  "mode": "per_yellows",
+  "params": {
+   "counted": "single",
+   "counted_with_red": true,
+   "when": "crossed",
+   "bans": [{"at": 4, "matches": 1}],
+   "then": {"from": 6, "every": 2, "matches": 1},
+   "amount": "at_ban",
+   "starts": 0,
+   "red": {"matches": 1, "offence_ban": null},
+   "reason_of_both": "count",
+   "new_season": "clear",
+   "warning": null
+  }
+ },
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "mark": true,
+ "coefficient": true,
+ "ranking": {
+  "clubs": [
+   {"club": {"id": 3766, "name": "FC Bayern München"}, "points": 147500},
+   {"club": {"id": 9413, "name": "Real Madrid C.F."}, "points": 144500},
+   {"club": {"id": 8593, "name": "Paris-Saint-Germain"}, "points": 132000},
+   {"club": {"id": 6635, "name": "Liverpool"}, "points": 130000},
+   {"club": {"id": 5377, "name": "Internazionale"}, "points": 127000},
+   {"club": {"id": 7022, "name": "Manchester City"}, "points": 125500},
+   {"club": {"id": 867, "name": "Arsenal"}, "points": 119000},
+   {"club": {"id": 1340, "name": "F.C. Barcelona"}, "points": 113250},
+   {"club": {"id": 6524, "name": "Bayer 04 Leverkusen"}, "points": 105000},
+   {"club": {"id": 1014, "name": "Atlético de Madrid"}, "points": 104750},
+   {"club": {"id": 3234, "name": "BV Borussia Dortmund"}, "points": 100750},
+   {"club": {"id": 2444, "name": "Chelsea"}, "points": 99250},
+   {"club": {"id": 9644, "name": "AS Roma"}, "points": 97750},
+   {"club": {"id": 1497, "name": "Sport Lisboa e Benfica"}, "points": 90000},
+   {"club": {"id": 10915, "name": "Sporting Clube de Portugal"}, "points": 84000},
+   {"club": {"id": 962, "name": "Atalanta"}, "points": 84000},
+   {"club": {"id": 933, "name": "Aston Villa"}, "points": 83000},
+   {"club": {"id": 4162, "name": "Eintracht Frankfurt"}, "points": 83000},
+   {"club": {"id": 11726, "name": "Tottenham Hotspur"}, "points": 82000},
+   {"club": {"id": 8983, "name": "Futebol Clube do Porto"}, "points": 80750},
+   {"club": {"id": 7023, "name": "Manchester United"}, "points": 76500},
+   {"club": {"id": 4036, "name": "Fiorentina"}, "points": 76250},
+   {"club": {"id": 2608, "name": "Club Brugge KV"}, "points": 75250},
+   {"club": {"id": 1550, "name": "Real Betis Balompié"}, "points": 74500},
+   {"club": {"id": 5691, "name": "Juventus"}, "points": 72250},
+   {"club": {"id": 8487, "name": "PSV"}, "points": 71250},
+   {"club": {"id": 4012, "name": "Feyenoord"}, "points": 71000},
+   {"club": {"id": 12765, "name": "West Ham United"}, "points": 69000},
+   {"club": {"id": 6573, "name": "Lille Olympique SC"}, "points": 68750},
+   {"club": {"id": 7369, "name": "AC Milan"}, "points": 66000},
+   {"club": {"id": 6871, "name": "Olympique Lyonnais"}, "points": 65750},
+   {"club": {"id": 1703, "name": "FK Bodø/Glimt"}, "points": 64000},
+   {"club": {"id": 1815, "name": "Sporting Clube de Braga"}, "points": 63750},
+   {"club": {"id": 7752, "name": "Napoli"}, "points": 63000},
+   {"club": {"id": 173, "name": "AZ"}, "points": 62875},
+   {"club": {"id": 8251, "name": "Olympiakos Piraeus"}, "points": 62250},
+   {"club": {"id": 9355, "name": "Glasgow Rangers"}, "points": 59250},
+   {"club": {"id": 12501, "name": "Villarreal C.F."}, "points": 59000},
+   {"club": {"id": 6411, "name": "Lazio"}, "points": 59000},
+   {"club": {"id": 331, "name": "Ajax"}, "points": 58250},
+   {"club": {"id": 3979, "name": "Fenerbahçe SK"}, "points": 57750},
+   {"club": {"id": 9426, "name": "Real Sociedad C.F."}, "points": 57000},
+   {"club": {"id": 9829, "name": "SC Freiburg"}, "points": 56500},
+   {"club": {"id": 10414, "name": "Shakhtar Donetsk"}, "points": 56250},
+   {"club": {"id": 7489, "name": "AS Monaco"}, "points": 56000},
+   {"club": {"id": 3806, "name": "Football Club København"}, "points": 54375},
+   {"club": {"id": 7136, "name": "Olympique Marseille"}, "points": 54000},
+   {"club": {"id": 4274, "name": "Galatasaray SK"}, "points": 53500},
+   {"club": {"id": 3983, "name": "Ferencvárosi Torna Club"}, "points": 51250},
+   {"club": {"id": 12467, "name": "FC Viktoria Plzen"}, "points": 50500},
+   {"club": {"id": 3826, "name": "Football Club Midtjylland 1999"}, "points": 48250},
+   {"club": {"id": 8447, "name": "PAOK Salonika"}, "points": 48250},
+   {"club": {"id": 12065, "name": "Royale Union Saint-Gilloise"}, "points": 48000},
+   {"club": {"id": 9446, "name": "Red Star Belgrade"}, "points": 46500},
+   {"club": {"id": 3099, "name": "NK Dinamo", "aliases": ["Dinamo Zagreb"]}, "points": 46500},
+   {"club": {"id": 10010, "name": "SV Salzburg", "aliases": ["FC Red Bull Salzburg", "Red Bull Salzburg"]}, "points": 45000},
+   {"club": {"id": 2330, "name": "Glasgow Celtic"}, "points": 44000},
+   {"club": {"id": 10641, "name": "SK Slavia Prague"}, "points": 44000},
+   {"club": {"id": 5817, "name": "FC Karabagh Agdam", "aliases": ["Qarabağ", "Qarabag"]}, "points": 42750},
+   {"club": {"id": 48, "name": "KAA Gent"}, "points": 39000},
+   {"club": {"id": 10381, "name": "Sevilla C.F."}, "points": 39000},
+   {"club": {"id": 970, "name": "Athletic Club de Bilbao"}, "points": 38750},
+   {"club": {"id": 10846, "name": "AC Sparta Prague"}, "points": 38250},
+   {"club": {"id": 10686, "name": "Slovan Bratislava"}, "points": 36000},
+   {"club": {"id": 9484, "name": "Stade Rennais"}, "points": 35000},
+   {"club": {"id": 1381, "name": "FC Basel"}, "points": 34500},
+   {"club": {"id": 6443, "name": "Legia Warszawa"}, "points": 32500},
+   {"club": {"id": 6890, "name": "Maccabi Tel-Aviv"}, "points": 32500},
+   {"club": {"id": 3176, "name": "Djurgårdens IF"}, "points": 32000},
+   {"club": {"id": 1728, "name": "Bologna 1909"}, "points": 30750},
+   {"club": {"id": 715, "name": "RSC Anderlecht"}, "points": 30750},
+   {"club": {"id": 7902, "name": "Newcastle United"}, "points": 29750},
+   {"club": {"id": 9370, "name": "SK Rapid Vienna"}, "points": 29750},
+   {"club": {"id": 13022, "name": "BSC Young Boys Bern"}, "points": 29500},
+   {"club": {"id": 8446, "name": "Panathinaikos"}, "points": 29250},
+   {"club": {"id": 9271, "name": "KRC Genk"}, "points": 29000},
+   {"club": {"id": 6796, "name": "Ludogorets Razgrad"}, "points": 28750},
+   {"club": {"id": 11169, "name": "SK Sturm Graz"}, "points": 28000},
+   {"club": {"id": 12401, "name": "VfB Stuttgart"}, "points": 27500},
+   {"club": {"id": 6428, "name": "Lech Poznan"}, "points": 27250},
+   {"club": {"id": 11076, "name": "Steaua Bucharest", "aliases": ["FCSB"]}, "points": 25500},
+   {"club": {"id": 8581, "name": "AEP Paphou", "aliases": ["Pafos", "Paphos"]}, "points": 24125},
+   {"club": {"id": 76, "name": "AEK Athens"}, "points": 24000},
+   {"club": {"id": 8046, "name": "Nottingham Forest"}, "points": 23000},
+   {"club": {"id": 2063, "name": "CMC Publikum", "aliases": ["Celje"]}, "points": 23000},
+   {"club": {"id": 12061, "name": "1.FC Union Berlin"}, "points": 23000},
+   {"club": {"id": 9334, "name": "Rakow Czestochowa"}, "points": 22250},
+   {"club": {"id": 9397, "name": "Rayo Vallecano de Madrid"}, "points": 22000},
+   {"club": {"id": 5551, "name": "Jagiellonia Bialystok"}, "points": 22000},
+   {"club": {"id": 8612, "name": "Partizan Belgrade"}, "points": 22000},
+   {"club": {"id": 2839, "name": "Crystal Palace"}, "points": 21880},
+   {"club": {"id": 7479, "name": "Molde FK"}, "points": 21750},
+   {"club": {"id": 11140, "name": "Racing Club Strasbourg"}, "points": 21500},
+   {"club": {"id": 8285, "name": "Omonia Nicosia"}, "points": 21250},
+   {"club": {"id": 6804, "name": "FC Lugano"}, "points": 21250},
+   {"club": {"id": 6265, "name": "LASK Linz"}, "points": 21000},
+   {"club": {"id": 77, "name": "AEK Larnaca"}, "points": 20250},
+   {"club": {"id": 7933, "name": "OGC Nice"}, "points": 20000},
+   {"club": {"id": 10453, "name": "Sheriff Tiraspol"}, "points": 20000},
+   {"club": {"id": 2680, "name": "Como"}, "points": 19989},
+   {"club": {"id": 2023, "name": "Istanbul Büyüksehir Belediye Spor", "aliases": ["İstanbul Başakşehir", "Istanbul Basaksehir"]}, "points": 19500},
+   {"club": {"id": 10430, "name": "Shamrock Rovers"}, "points": 19375},
+   {"club": {"id": 12544, "name": "Vitória Sport Club"}, "points": 18750},
+   {"club": {"id": 9551, "name": "HNK Rijeka"}, "points": 18625},
+   {"club": {"id": 8231, "name": "SCT Olimpija Ljubljana"}, "points": 18375},
+   {"club": {"id": 6972, "name": "FSV Mainz 05"}, "points": 17500},
+   {"club": {"id": 3119, "name": "Dinamo Kiev", "aliases": ["Dynamo Kyiv", "Dynamo Kiev"]}, "points": 17500},
+   {"club": {"id": 2058, "name": "CFR Cluj"}, "points": 17500},
+   {"club": {"id": 6880, "name": "Maccabi Haifa"}, "points": 17500},
+   {"club": {"id": 1876, "name": "Stade Brestois 29"}, "points": 16750},
+   {"club": {"id": 6488, "name": "Racing Club Lens"}, "points": 16699},
+   {"club": {"id": 2328, "name": "Real Club Celta de Vigo"}, "points": 16250},
+   {"club": {"id": 1887, "name": "Brighton and Hove Albion"}, "points": 16000},
+   {"club": {"id": 1544, "name": "Besiktas JK"}, "points": 15500},
+   {"club": {"id": 7008, "name": "Malmö FF"}, "points": 15000},
+   {"club": {"id": 110, "name": "APOEL Nicosia"}, "points": 14750},
+   {"club": {"id": 6188, "name": "Kuopion Palloseura"}, "points": 14000},
+   {"club": {"id": 4730, "name": "HJK Helsinki"}, "points": 14000},
+   {"club": {"id": 4705, "name": "Hapoel Beer Sheva"}, "points": 14000},
+   {"club": {"id": 11899, "name": "FC Twente"}, "points": 13500},
+   {"club": {"id": 13173, "name": "Zrinjski Mostar"}, "points": 13250},
+   {"club": {"id": 1749, "name": "Borac Banja Luka"}, "points": 13125},
+   {"club": {"id": 6454, "name": "Leicester City"}, "points": 13000},
+   {"club": {"id": 2357, "name": "KSV Cercle Brugge"}, "points": 12750},
+   {"club": {"id": 10363, "name": "Servette FC"}, "points": 12500},
+   {"club": {"id": 765, "name": "R Antwerp FC"}, "points": 12500},
+   {"club": {"id": 10573, "name": "Sivasspor"}, "points": 12500},
+   {"club": {"id": 1835, "name": "SK Brann"}, "points": 12250},
+   {"club": {"id": 1868, "name": "Breiðablik"}, "points": 12000},
+   {"club": {"id": 13076, "name": "FK Zalgiris Vilnius"}, "points": 12000},
+   {"club": {"id": 13170, "name": "Zorya Lugansk"}, "points": 12000},
+   {"club": {"id": 10862, "name": "Spartak Moscow"}, "points": 12000},
+   {"club": {"id": 12463, "name": "Víkingur", "aliases": ["Víkingur Reykjavík"]}, "points": 11750},
+   {"club": {"id": 4932, "name": "Heart Of Midlothian"}, "points": 11500},
+   {"club": {"id": 10028, "name": "Samsunspor"}, "points": 11125},
+   {"club": {"id": 5773, "name": "SOPFC Kairat Almaty"}, "points": 11000},
+   {"club": {"id": 3534, "name": "IF Elfsborg"}, "points": 11000},
+   {"club": {"id": 11748, "name": "Trabzonspor"}, "points": 11000},
+   {"club": {"id": 11732, "name": "Toulouse FC"}, "points": 10000},
+   {"club": {"id": 12550, "name": "Vitesse"}, "points": 9000},
+   {"club": {"id": 12458, "name": "Viking FK"}, "points": 8247},
+   {"club": {"id": 4950, "name": "Heidenheimer SB", "aliases": ["1.FC Heidenheim"]}, "points": 8120},
+   {"club": {"id": 4409, "name": "F.C. Girona"}, "points": 8000},
+   {"club": {"id": 7747, "name": "FC Nantes Atlantique", "aliases": ["FC Nantes"]}, "points": 8000},
+   {"club": {"id": 12894, "name": "VfL Wolfsburg"}, "points": 8000},
+   {"club": {"id": 5090, "name": "TSG Hoffenheim", "aliases": ["TSG 1899 Hoffenheim"]}, "points": 7000},
+   {"club": {"id": 4456, "name": "Go Ahead Eagles"}, "points": 6500},
+   {"club": {"id": 5, "name": "1.FC Köln"}, "points": 6000},
+   {"club": {"id": 10123, "name": "Clube Desportivo Santa Clara"}, "points": 5000},
+   {"club": {"id": 12142, "name": "FC Utrecht"}, "points": 3000},
+   {"club": {"id": 8363, "name": "Club Atlético Osasuna"}, "points": 2500},
+   {"club": {"id": 4390, "name": "Gil Vicente Futebol Clube"}, "points": 2500},
+   {"club": {"id": 8441, "name": "Futebol Clube Paços de Ferreira"}, "points": 2500},
+   {"club": {"id": 864, "name": "Futebol Clube de Arouca"}, "points": 2000},
+   {"club": {"id": 2418, "name": "R Charleroi SC"}, "points": 1500}
+  ],
+  "seasons": 5
+ },
+ "table": {"clubs": 81, "prize_fund": 0, "match_prize": {"win": 200000, "draw": 100000, "each_side_on_draw": true, "stage": "groups"}},
+ "hosts": null,
+ "entrants_rules": null,
+ "dates": {"start": "07/07", "end": "05/06"},
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": -1,
+   "bookings": {"then": {"from": 3, "every": 2, "matches": 1}},
+   "phase": 0,
+   "labels": {"stage": {"pt": "Caminho dos campeões", "en": "Champions path"}, "gender": "m"},
+   "rounds": [
+    {
+     "name": 250,
+     "draw": {"date": "23/06", "year": 0, "weekday": "tue"},
+     "match": {"date": "08/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 8,
+     "teams": [28, 14, 28, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 0]
+    }
+   ],
+   "seeds": "ranking"
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 0,
+   "bookings": {"then": {"from": 3, "every": 2, "matches": 1}},
+   "phase": 1,
+   "labels": {"stage": {"pt": "Caminho dos campeões", "en": "Champions path"}, "gender": "m"},
+   "importance": 10,
+   "first_round": "draw",
+   "sides": [
+    "entrant:42", "entrant:41", "entrant:40", "entrant:39", "entrant:38", "entrant:37", "entrant:36", "entrant:35", "entrant:34", "entrant:33", "table:14",
+    "table:13", "table:12", "table:11", "table:10", "table:9", "table:8", "table:7", "table:6", "table:5", "table:4", "table:3", "table:2", "table:1"
+   ],
+   "seeds": "ranking",
+   "rounds": [
+    {
+     "name": 260,
+     "draw": {"date": "17/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 8,
+     "teams": [24, 12, 24, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 1,
+   "bookings": {"then": {"from": 3, "every": 2, "matches": 1}},
+   "phase": 1,
+   "labels": {"stage": {"pt": "Caminho da liga", "en": "League path"}, "gender": "m"},
+   "importance": 10,
+   "first_round": "draw",
+   "sides": ["entrant:32", "entrant:31", "entrant:30", "entrant:29"],
+   "seeds": "ranking",
+   "rounds": [
+    {
+     "name": 260,
+     "draw": {"date": "17/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 2,
+   "bookings": {"then": {"from": 3, "every": 2, "matches": 1}},
+   "phase": 2,
+   "labels": {"stage": {"pt": "Caminho dos campeões", "en": "Champions path"}, "gender": "m"},
+   "importance": 10,
+   "first_round": "draw",
+   "sides": [
+    "stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4", "stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9", "stage:0:10", "stage:0:11",
+    "stage:0:12"
+   ],
+   "seeds": "ranking",
+   "rounds": [
+    {
+     "name": 270,
+     "draw": {"date": "31/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 8,
+     "teams": [12, 6, 12, 0],
+     "pairing": [0, 2, 6],
+     "prizes": [8750, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 3,
+   "bookings": {"then": {"from": 3, "every": 2, "matches": 1}},
+   "phase": 2,
+   "labels": {"stage": {"pt": "Caminho da liga", "en": "League path"}, "gender": "m"},
+   "importance": 10,
+   "first_round": "draw",
+   "sides": ["entrant:48", "entrant:47", "entrant:46", "entrant:45", "entrant:44", "entrant:43", "stage:1:1", "stage:1:2"],
+   "seeds": "ranking",
+   "rounds": [
+    {
+     "name": 270,
+     "draw": {"date": "31/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 6],
+     "prizes": [8750, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 4,
+   "bookings": {"then": {"from": 3, "every": 2, "matches": 1}},
+   "phase": 3,
+   "labels": {"stage": {"pt": "Caminho dos campeões", "en": "Champions path"}, "gender": "m"},
+   "importance": 11,
+   "first_round": "draw",
+   "sides": ["entrant:52", "entrant:51", "entrant:50", "entrant:49", "stage:2:1", "stage:2:2", "stage:2:3", "stage:2:4", "stage:2:5", "stage:2:6"],
+   "seeds": "ranking",
+   "rounds": [
+    {
+     "name": 160,
+     "draw": {"date": "14/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 8,
+     "teams": [10, 5, 10, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 430000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 5,
+   "bookings": {"then": {"from": 3, "every": 2, "matches": 1}},
+   "phase": 3,
+   "labels": {"stage": {"pt": "Caminho da liga", "en": "League path"}, "gender": "m"},
+   "importance": 11,
+   "first_round": "draw",
+   "sides": ["stage:3:1", "stage:3:2", "stage:3:3", "stage:3:4"],
+   "seeds": "ranking",
+   "rounds": [
+    {
+     "name": 160,
+     "draw": {"date": "14/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "19/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 430000]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "name": "league",
+   "stage": 6,
+   "phase": 4,
+   "label": 1052,
+   "labels": {"stage": {"pt": "Fase de liga", "en": "League phase"}, "gender": "f"},
+   "count": 1,
+   "size": 36,
+   "legs": 1,
+   "games_per_club": 8,
+   "opponents": {"pots": 4, "sort": "ranking", "apart": ["nation"], "of_a_nation": 2},
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "goal_difference", "goals_for", "away_goals", "wins", "away_wins", "opponents_points", "opponents_goal_difference", "opponents_goals", "fewest_cards",
+    "ranking"
+   ],
+   "places": {"direct": 8, "playoff_up": 16, "playoff_down": 0, "relegated": 0},
+   "match_category": 8,
+   "bits": 40,
+   "importance": 15,
+   "wipe_bookings": true,
+   "prize_on_entry": 1800000,
+   "place_prizes": [
+    1190000, 1162500, 1135000, 1107500, 1080000, 1052500, 1025000, 997500, 870000, 842500, 815000, 787500, 760000, 732500, 705000, 677500, 550000, 522500,
+    495000, 467500, 440000, 412500, 385000, 357500, 330000, 302500, 275000, 247500, 220000, 192500, 165000, 137500, 110000, 82500, 55000, 27500
+   ],
+   "coefficient": 6,
+   "sides": [
+    "entrant:81", "entrant:80", "entrant:79", "entrant:78", "entrant:77", "entrant:76", "entrant:75", "entrant:74", "entrant:73", "entrant:72", "entrant:71",
+    "entrant:70", "entrant:69", "entrant:68", "entrant:67", "entrant:66", "entrant:65", "entrant:64", "entrant:63", "entrant:62", "entrant:61", "entrant:60",
+    "entrant:59", "entrant:58", "entrant:57", "entrant:56", "entrant:55", "entrant:54", "entrant:53", "stage:4:1", "stage:4:2", "stage:4:3", "stage:4:4",
+    "stage:4:5", "stage:5:1", "stage:5:2"
+   ],
+   "rounds": [
+    {
+     "date": "09/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": [
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0}
+     ]
+    },
+    {
+     "date": "13/10",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "tv": [
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0}
+     ]
+    },
+    {
+     "date": "21/10",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": [
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0}
+     ]
+    },
+    {
+     "date": "03/11",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "tv": [
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0}
+     ]
+    },
+    {
+     "date": "25/11",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": [
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0}
+     ]
+    },
+    {
+     "date": "08/12",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "evening",
+     "tv": [
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0},
+      {"weekday": "wed", "slot": "evening", "matches": 0}
+     ]
+    },
+    {
+     "date": "20/01",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": [
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0},
+      {"weekday": "tue", "slot": "evening", "matches": 0}
+     ]
+    },
+    {"date": "27/01", "year": 1, "weekday": "wed", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "stage": 7,
+   "phase": 5,
+   "labels": {"stage": {"pt": "Repescagem", "en": "Knockout play-offs"}, "gender": "f"},
+   "importance": 16,
+   "tree": true,
+   "sides": {
+    "one_of": [
+     [
+      "stage:6:24", "stage:6:9", "stage:6:23", "stage:6:10", "stage:6:22", "stage:6:11", "stage:6:21", "stage:6:12", "stage:6:20", "stage:6:13", "stage:6:19",
+      "stage:6:14", "stage:6:18", "stage:6:15", "stage:6:17", "stage:6:16"
+     ],
+     [
+      "stage:6:23", "stage:6:9", "stage:6:24", "stage:6:10", "stage:6:21", "stage:6:11", "stage:6:22", "stage:6:12", "stage:6:19", "stage:6:13", "stage:6:20",
+      "stage:6:14", "stage:6:17", "stage:6:15", "stage:6:18", "stage:6:16"
+     ]
+    ]
+   },
+   "rounds": [
+    {
+     "name": 290,
+     "draw": {"date": "29/01", "year": 1, "weekday": "fri"},
+     "match": {"date": "17/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 8,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [55000, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 8,
+   "phase": 6,
+   "decides": "title",
+   "importance": 20,
+   "coefficient": 2,
+   "tree": true,
+   "sides": {
+    "one_of": [
+     [
+      "stage:7:4", "stage:6:5", "stage:7:5", "stage:6:4", "stage:7:1", "stage:6:8", "stage:7:8", "stage:6:1", "stage:7:3", "stage:6:6", "stage:7:6",
+      "stage:6:3", "stage:7:2", "stage:6:7", "stage:7:7", "stage:6:2"
+     ],
+     [
+      "stage:7:4", "stage:6:6", "stage:7:5", "stage:6:3", "stage:7:1", "stage:6:7", "stage:7:7", "stage:6:1", "stage:7:3", "stage:6:5", "stage:7:6",
+      "stage:6:4", "stage:7:2", "stage:6:8", "stage:7:8", "stage:6:2"
+     ]
+    ]
+   },
+   "rounds": [
+    {
+     "name": 40,
+     "draw": {"date": "26/02", "year": 1, "weekday": "fri"},
+     "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 8,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [600000, 0, 0]
+    },
+    {
+     "name": 120,
+     "draw": {"date": "19/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 8,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [1600000, 0, 0]
+    },
+    {
+     "name": 130,
+     "draw": {"date": "16/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [2000000, 0, 0],
+     "wipe_bookings": true
+    },
+    {
+     "name": 150,
+     "draw": {"date": "07/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "05/06", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 4,
+     "bits": [0, 515, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 4000000, 3200000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"rank": [1, 4], "of": "uefa"}, "positions": [1, 2, 3, 4], "in_front": true},
+  {"from": {"rank": [5, 5], "of": "uefa"}, "positions": [1, 2, 3], "in_front": true},
+  {"from": {"rank": [6, 6], "of": "uefa"}, "positions": [1, 2], "in_front": true},
+  {"from": {"rank": [7, 10], "of": "uefa"}, "positions": [1], "in_front": true},
+  {"from": "uefa_champions_league", "winner": true, "in_front": true},
+  {"if_same_club": {"from": {"rank": [11, 55], "of": "uefa"}, "positions": [1], "order": "ranking", "count": 1, "in_front": true}},
+  {"from": "uefa_cup", "winner": true, "in_front": true},
+  {"if_same_club": {"from": {"rank": [7, 7], "of": "uefa"}, "positions": [2], "in_front": true}},
+  {"from": {"rank": [1, 1], "of": "uefa"}, "positions": [5], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [3, 3], "of": "uefa"}, "positions": [5], "repeat": "next_in_table", "in_front": true, "from_year": 2026, "until": 2026},
+  {"from": {"rank": [2, 2], "of": "uefa"}, "positions": [5], "repeat": "next_in_table", "in_front": true, "from_year": 2027},
+  {"from": {"rank": [11, 15], "of": "uefa"}, "positions": [1], "count": 4, "in_front": true},
+  {"from": {"rank": [5, 5], "of": "uefa"}, "positions": [4], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [6, 6], "of": "uefa"}, "positions": [3], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [7, 9], "of": "uefa"}, "positions": [2], "in_front": true},
+  {"from": {"rank": [10, 15], "of": "uefa"}, "positions": [2], "order": "ranking", "fill_to": 39, "in_front": true},
+  {"from": {"rank": [15, 22], "of": "uefa"}, "positions": [1], "in_front": true},
+  {"from": {"rank": [23, 55], "of": "uefa"}, "positions": [1], "order": "ranking", "fill_to": 49, "exclude": {"nations": ["Liechtenstein"]}, "in_front": true},
+  {"from": {"rank": [10, 15], "of": "uefa"}, "positions": [2], "count": 4, "in_front": true},
+  {"from": {"rank": [25, 55], "of": "uefa"}, "positions": [1], "count": 14, "exclude": {"nations": ["Liechtenstein"]}, "in_front": true},
+  {"from": {"rank": [25, 55], "of": "uefa"}, "positions": [1], "count": 14, "exclude": {"nations": ["Liechtenstein"]}, "in_front": true},
+  {
+   "from": {"rank": [16, 55], "of": "uefa"},
+   "positions": [1],
+   "repeat": "next_in_table",
+   "count": 8,
+   "exclude": {"nations": ["Liechtenstein"]},
+   "in_front": true
+  }
+ ],
+ "variants": [
+  {
+   "when": "odd_year",
+   "stages": {
+    "9": {
+     "rounds": [
+      {
+       "name": 40,
+       "draw": {"date": "26/02", "year": 1, "weekday": "fri"},
+       "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [16, 8, 16, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [600000, 0, 0]
+      },
+      {
+       "name": 120,
+       "draw": {"date": "19/03", "year": 1, "weekday": "fri"},
+       "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [1600000, 0, 0]
+      },
+      {
+       "name": 130,
+       "draw": {"date": "16/04", "year": 1, "weekday": "fri"},
+       "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [2000000, 0, 0],
+       "wipe_bookings": true
+      },
+      {
+       "name": 150,
+       "draw": {"date": "07/05", "year": 1, "weekday": "fri"},
+       "match": {"date": "28/05", "year": 1, "weekday": "sat", "slot": "evening"},
+       "home": 4,
+       "bits": [0, 515, 0],
+       "match_category": 8,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 4000000, 3200000]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2026,
+   "until": 2026,
+   "stages": {
+    "9": {
+     "rounds": [
+      {
+       "name": 40,
+       "draw": {"date": "26/02", "year": 1, "weekday": "fri"},
+       "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [16, 8, 16, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [600000, 0, 0]
+      },
+      {
+       "name": 120,
+       "draw": {"date": "19/03", "year": 1, "weekday": "fri"},
+       "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [1600000, 0, 0]
+      },
+      {
+       "name": 130,
+       "draw": {"date": "16/04", "year": 1, "weekday": "fri"},
+       "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [2000000, 0, 0],
+       "wipe_bookings": true
+      },
+      {
+       "name": 150,
+       "draw": {"date": "07/05", "year": 1, "weekday": "fri"},
+       "match": {"date": "05/06", "year": 1, "weekday": "sat", "slot": "evening"},
+       "home": 4,
+       "bits": [0, 515, 0],
+       "match_category": 8,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 4000000, 3200000],
+       "venue": {
+        "stadium": "Riyadh Air Metropolitano",
+        "aliases": ["Wanda Metropolitano", "Cívitas Metropolitano", "Estadio Metropolitano"],
+        "town": "Madrid",
+        "capacity": 70813
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2027,
+   "until": 2027,
+   "stages": {
+    "9": {
+     "rounds": [
+      {
+       "name": 40,
+       "draw": {"date": "26/02", "year": 1, "weekday": "fri"},
+       "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [16, 8, 16, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [600000, 0, 0]
+      },
+      {
+       "name": 120,
+       "draw": {"date": "19/03", "year": 1, "weekday": "fri"},
+       "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [1600000, 0, 0]
+      },
+      {
+       "name": 130,
+       "draw": {"date": "16/04", "year": 1, "weekday": "fri"},
+       "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [2000000, 0, 0],
+       "wipe_bookings": true
+      },
+      {
+       "name": 150,
+       "draw": {"date": "07/05", "year": 1, "weekday": "fri"},
+       "match": {"date": "28/05", "year": 1, "weekday": "sat", "slot": "evening"},
+       "home": 4,
+       "bits": [0, 515, 0],
+       "match_category": 8,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 4000000, 3200000],
+       "venue": {
+        "stadium": "Allianz Arena",
+        "aliases": ["Allianz-Arena", "Munich Football Arena", "Fußball Arena München"],
+        "town": "München",
+        "capacity": 75000
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2028,
+   "until": 2028,
+   "stages": {
+    "9": {
+     "rounds": [
+      {
+       "name": 40,
+       "draw": {"date": "26/02", "year": 1, "weekday": "fri"},
+       "match": {"date": "10/03", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [16, 8, 16, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [600000, 0, 0]
+      },
+      {
+       "name": 120,
+       "draw": {"date": "19/03", "year": 1, "weekday": "fri"},
+       "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [8, 4, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [1600000, 0, 0]
+      },
+      {
+       "name": 130,
+       "draw": {"date": "16/04", "year": 1, "weekday": "fri"},
+       "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [2000000, 0, 0],
+       "wipe_bookings": true
+      },
+      {
+       "name": 150,
+       "draw": {"date": "07/05", "year": 1, "weekday": "fri"},
+       "match": {"date": "05/06", "year": 1, "weekday": "sat", "slot": "evening"},
+       "home": 4,
+       "bits": [0, 515, 0],
+       "match_category": 8,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 4000000, 3200000],
+       "venue": {"stadium": "Camp Nou", "aliases": ["Spotify Camp Nou", "Nou Camp"], "town": "Barcelona", "capacity": 99354}
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

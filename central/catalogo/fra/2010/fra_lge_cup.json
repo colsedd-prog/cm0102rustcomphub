@@ -1,0 +1,127 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fra_lge_cup",
+ "label": "Coupe de la Ligue",
+ "about": {
+  "pt": "A copa só dos clubes profissionais: 44 participantes, sempre em jogo único com prorrogação e pênaltis. Os vinte da Ligue 2 e quatro do National fazem as duas primeiras fases. Os clubes da Ligue 1 fora das copas europeias entram na terceira, e os seis que jogam na Europa, nas oitavas. A final é no Stade de France, em abril, e o vencedor vai às eliminatórias da Liga Europa.",
+  "en": "The cup of the professional clubs alone: 44 of them, always in one match with extra time and penalties. The twenty of Ligue 2 and four of the National play the first two rounds. The clubs of Ligue 1 that are not in Europe come in at the third, and the six that are, at the round of 16. The final is at the Stade de France, in April, and the winner goes to the qualifying rounds of the Europa League.",
+  "model": "cup_single",
+  "regulation": "Coupe de la Ligue 2010/11",
+  "not_as_real": [
+   {
+    "pt": "Do National entram quatro clubes profissionais; aqui, os que acabam de cair da Ligue 2 e os mais bem colocados.",
+    "en": "Four professional clubs enter from the National; here, those just relegated from Ligue 2 and the best placed."
+   },
+   {
+    "pt": "O banco de sete e as três trocas não foram achados: eram os mais comuns na época.",
+    "en": "The bench of seven and the three substitutions were not found: they were the most common at the time."
+   }
+  ]
+ },
+ "source": "2010/11",
+ "engine": "data",
+ "identity": {"db": "French League Cup", "db_aliases": ["Coupe de la Ligue"], "nation": "fra", "roles": ["nation.league_cup"]},
+ "class": {"type": "cup", "modes": null},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 12, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "final_bench": null, "club_type": 1},
+ "table": {"clubs": 44, "prize_fund": 500000},
+ "dates": {"setup": "22/06", "start": "30/07", "end": "23/04"},
+ "generator": {"weekdays": ["sat"], "midweek": ["tue", "wed"], "draw_days": 14},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "05/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "30/07", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [24, 12, 24, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 300000, 0]
+    },
+    {
+     "draw": {"date": "02/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/08", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [12, 6, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 300000, 0]
+    },
+    {
+     "draw": {"date": "30/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/09", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [20, 10, 14, 24],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 300000, 0]
+    },
+    {
+     "draw": {"date": "27/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/10", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 6, 38],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 300000, 0]
+    },
+    {
+     "draw": {"date": "28/10", "year": 0, "weekday": "thu"},
+     "match": {"date": "09/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 300000, 0]
+    },
+    {
+     "draw": {"date": "15/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 300000, 0]
+    },
+    {
+     "draw": {"date": "20/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "23/04", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 4,
+     "venue": {"stadium": "Stade de France"},
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 1500000, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "fra_second"},
+  {"from": "fra_third", "order": "last_season", "count": 4},
+  {"from": "fra_first", "continental": {"not": "none"}, "order": "last_season", "count": 6, "round": 4},
+  {"from": "fra_first", "order": "last_season", "fill_to": 30, "round": 4},
+  {"from": "fra_first", "round": 3}
+ ],
+ "variants": []
+}

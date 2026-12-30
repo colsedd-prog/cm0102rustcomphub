@@ -1,0 +1,123 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_pres_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "irish presidents cup",
+  "nation": "ire",
+  "roles": []
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 16,
+  "discipline_name": "ireland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "04/08",
+      "year": 0,
+      "weekday": "fri",
+      "slot": "evening"
+     },
+     "home": 1024,
+     "name": 0,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "ire_prm",
+   "last_season": true,
+   "positions": "..12",
+   "order": "position",
+   "count": 2,
+   "city": [
+    "Dubl*",
+    "Bray",
+    "Longford",
+    "Dundalk",
+    "Drogheda",
+    "Athlone",
+    "Kilkenny"
+   ]
+  },
+  {
+   "from": "ire_prm",
+   "last_season": true,
+   "positions": "..12",
+   "order": "position",
+   "fill_to": 2
+  }
+ ],
+ "exe": {
+  "vtable": "0x96bf74",
+  "id": "0x9cf948",
+  "key": "KEY_CLUB_COMP_IRISH_PRESIDENTS_CUP",
+  "constructor": "0x639280",
+  "routines": {
+   "create_round_table": "0x639530",
+   "collect_entrants": "0x639670",
+   "start_new_season": "0x639820",
+   "constructor": "0x639280",
+   "~IrePresCup": "0x639460",
+   "scalar_deleting_destructor": "0x639440",
+   "ire_club_is_in_leinster": "0x6399c0"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack Irish Leinster Senior Cup fix (a Wexford club plays the Leinster cups)"
+ ]
+}

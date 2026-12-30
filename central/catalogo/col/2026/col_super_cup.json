@@ -1,0 +1,61 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "col_super_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Colombian Super Cup", "db_aliases": ["Superliga Colombiana", "Superliga BetPlay"], "nation": "col", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "Colombian Super Cup", "short_name": "Superliga", "abbreviation": "CSL", "reputation": 8},
+ "about": {
+  "pt": "Os dois campeões do ano anterior, o do Apertura e o do Finalización, abrem a temporada em janeiro. É um jogo na casa de cada um. Se os dois terminam empatados no total, os pênaltis decidem.",
+  "en": "The two champions of the year before, of the Apertura and of the Finalización, open the season in January. There is one match at the ground of each. If the two end level, penalties decide.",
+  "model": "super_cup_two_legs",
+  "regulation": {"pt": "Regulamento da Superliga BetPlay Dimayor 2026.", "en": "Regulations of the Superliga BetPlay Dimayor 2026."},
+  "not_as_real": [
+   {
+    "pt": "Jogaria a volta em casa o melhor da soma do ano: aqui joga o campeão do Apertura.",
+    "en": "The best club on the year's total would play the return leg at home: here the Apertura champion does."
+   },
+   {
+    "pt": "Se um clube ganhou os dois torneios, entra o vice do Finalización: a regra não foi encontrada.",
+    "en": "If a club won both tournaments, the Finalización runner-up enters: the rule was not found."
+   },
+   {
+    "pt": "Na primeira temporada da carreira não há campeões: entram os dois clubes de maior reputação.",
+    "en": "In the first season of the career there are no champions: the two clubs of highest reputation enter."
+   },
+   {"pt": "Não achei os prêmios: o fundo é pequeno.", "en": "I did not find the prize money: the fund is small."}
+  ]
+ },
+ "class": {"type": "cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 60000},
+ "dates": {"setup": "05/01", "start": "15/01", "end": "21/01"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "08/01", "year": 0, "weekday": "thu"},
+     "match": {"date": "15/01", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 516, 1],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 6],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "col_primera_a", "winner": true},
+  {"from": "col_primera_a", "places": ["col_primera_a:stage:0:1"], "order": "reputation", "count": 1},
+  {"from": "col_primera_a", "runner_up": true},
+  {"from": "col_primera_a", "order": "reputation", "fill_to": 2}
+ ]
+}

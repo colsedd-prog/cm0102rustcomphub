@@ -1,0 +1,158 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_pe_primeiro_turno",
+ "label": "Campeonato Pernambucano, 1º turno",
+ "about": {
+  "pt": "É o primeiro turno do Pernambucano, de outubro a novembro, com os clubes que ficaram fora dos sete melhores do estado. São 24, em quatro grupos regionais de seis, do Sertão ao Grande Recife, em turno único. Passam quatro de cada grupo, e duas fases em jogo único deixam quatro clubes. Eles se enfrentam uma vez, e os três primeiros em 2026, dois de 2027 em diante, vão ao segundo turno, em janeiro, que decide o título. Cada clube tem de levar a cada jogo ao menos dez jogadores de até 20 anos.",
+  "en": "This is the first half of the championship of Pernambuco, from October to November, for the clubs outside the seven best of the state. There are 24, in four regional groups of six, from the Sertão to the Recife area, each club meeting the others once. Four of each group go on, and two rounds of single matches leave four clubs. They meet once, and the first three in 2026, two from 2027 on, go to the second half, in January, which decides the title. Each club has to name at least ten players of up to 20 in every match.",
+  "model": "groups_then_groups",
+  "regulation": {
+   "pt": "Campeonato Pernambucano 2026/27 (FPF), primeiro turno: conselho arbitral de 20/08/2026, pela Folha de Pernambuco e pelo Diário de Pernambuco",
+   "en": "Campeonato Pernambucano 2026/27 (FPF), first half: arbitral council of 20/08/2026, by Folha de Pernambuco and Diário de Pernambuco"
+  },
+  "not_as_real": [
+   {
+    "pt": "Na realidade é um campeonato só, de outubro a março; aqui cada turno é uma competição.",
+    "en": "In reality it is a single championship, from October to March; here each half is a competition."
+   },
+   {
+    "pt": "No quadrangular, os dois de melhor campanha jogam duas vezes em casa; aqui o mando sai da tabela.",
+    "en": "In the quadrangular, the two with the best record play twice at home; here home advantage comes from the fixture list."
+   },
+   {
+    "pt": "Na base do jogo original o estado tem só seis clubes para ele, mais os três que caem: os grupos e o mata-mata ficam menores.",
+    "en": "In the original game's database the state has only six clubs for it, plus the three relegated: the groups and the knockout are smaller."
+   },
+   {
+    "pt": "A regra pede ao menos dez jogadores de até 20 anos entre os relacionados, que lá são 23 e aqui 20: ficou como no máximo dez mais velhos.",
+    "en": "The rule asks for at least ten players aged up to 20 among those named, which is 23 there and 20 here: it became at most ten older ones."
+   },
+   {
+    "pt": "O jogo só aceita um limite de relacionados: com o da idade, o de estrangeiros não vale aqui.",
+    "en": "The game only accepts one limit on named players: with the age one, the foreign-player limit does not apply here."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12. As 5 trocas não foram lidas no regulamento.",
+    "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12. The 5 substitutions were not read in the regulations."
+   },
+   {"pt": "O turno não paga prêmio aqui: não foi achado nenhum valor.", "en": "The half pays no prize money here: no figure was found."},
+   {
+    "pt": "Em 2026 subiram três, porque o segundo turno passou de oito para dez clubes; daí em diante, com dois de volta por ano, sobem dois.",
+    "en": "In 2026 three went up, because the second half grew from eight to ten clubs; from then on, with two coming back a year, two go up."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Pernambuco Primeiro Turno",
+  "db_aliases": ["Campeonato Pernambucano Primeiro Turno", "Campeonato Pernambucano Série A2", "Campeonato Pernambucano Segunda Divisão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "group_cup", "modes": {}},
+ "optional": true,
+ "needs": ["bra_reg_pern"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 12, "stages": 6},
+ "rules": {
+  "match_category": 4,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "league_above": "bra_reg_pern",
+  "league_below": {"db": "Brazilian Pernambuco Lower Division"}
+ },
+ "squad": {"age_rule": {"age": 20, "by": "year", "over": 10}},
+ "table": {"division": "bra_pe_primeiro_turno", "clubs": 24, "club_field": "reserve_division", "prize_fund": 0},
+ "dates": {"start": "18/10", "end": "29/11"},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 6,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 4,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "qualify": 4,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 0,
+   "sides": [
+    "table:1", "stage:0:4", "table:2", "stage:0:3", "stage:0:1", "table:4", "stage:0:2", "table:3", "stage:2:2", "stage:1:3", "stage:1:2", "stage:2:3",
+    "stage:2:1", "stage:1:4", "stage:1:1", "stage:2:4"
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 5,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:3:1", "stage:3:2", "stage:3:3", "stage:3:4", "stage:3:5", "stage:3:6", "stage:3:7", "stage:3:8"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "12/11", "year": 0, "weekday": "thu"},
+     "match": {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 3,
+   "label": 1080,
+   "decides": "promotion",
+   "sides": ["stage:4:1", "stage:4:2", "stage:4:3", "stage:4:4"],
+   "legs": 1,
+   "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+   "bits": 3,
+   "places": {"direct": 3, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "25/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  }
+ ],
+ "entrants": [],
+ "deal": [{"sort": "longitude"}],
+ "new_competition": {"name": "Brazilian Pernambuco Primeiro Turno", "short_name": "Pernambuco 1º Turno", "abbreviation": "PE2", "reputation": 5},
+ "variants": [{"until": 2025, "stages": {"3": {"places": {"direct": 1}}}}, {"from": 2027, "stages": {"3": {"places": {"direct": 2}}}}]
+}

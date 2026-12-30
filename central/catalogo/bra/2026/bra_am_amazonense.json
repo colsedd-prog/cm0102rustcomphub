@@ -1,0 +1,411 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_am_amazonense",
+ "label": "Campeonato Amazonense",
+ "about": {
+  "pt": "Em 2026 são oito clubes em dois grupos de quatro e dois turnos. No primeiro cada um joga contra os quatro do outro grupo; no segundo, contra os três do seu. Cada turno acaba num mata-mata em jogo único com os três primeiros de cada grupo: o 1º vai direto à semifinal, e nas quartas o 2º recebe o 3º e passa no empate, no primeiro turno dentro do grupo e no segundo com os grupos cruzados. As semifinais são na casa do 1º, e nelas e nas finais o empate vai aos pênaltis. Os campeões dos turnos fazem a final, num jogo só, e não podem cair: vai para a Série B o último da soma dos dois turnos que não venceu nenhum. De 2027 em diante os oito clubes se enfrentam uma vez, em sete rodadas. O 1º e o 2º vão direto às semifinais; do 3º ao 6º há um play-off em ida e volta, em que o melhor colocado decide em casa e passa na igualdade. As semifinais também são em dois jogos, mas a igualdade vai aos pênaltis. A final é num jogo só, na Arena da Amazônia, em Manaus. O último cai para a Série B.",
+  "en": "In 2026 there are eight clubs in two groups of four, and two halves. In the first each one meets the four of the other group; in the second, the three of its own. Each half ends in a knockout of single matches with the first three of each group: the 1st goes straight to the semi-final, and in the quarter-finals the 2nd hosts the 3rd and goes through with a draw, inside the group in the first half and across the groups in the second. The semi-finals are at the ground of the 1st, and in them and in the finals a draw goes to penalties. The winners of the halves play the final, one match, and cannot go down: the last of the two halves added that won neither goes to Série B. From 2027 on: Eight clubs meet once, in seven rounds. The 1st and the 2nd go straight to the semi-finals; the 3rd to the 6th have a play-off over two legs, where the better placed decides at home and goes through when level. The semi-finals have two legs too, but a level tie goes to penalties. The final is one match, at the Arena da Amazônia, in Manaus. The last goes down to Série B.",
+  "model": "table_and_finals",
+  "regulation": {
+   "pt": "REC Campeonato Amazonense Série A 2026 (FAF), arts. 5 a 16; para 2027, o REC de 2027, arts. 8 e 10 a 16",
+   "en": "REC of the 2026 Campeonato Amazonense Série A (FAF), arts. 5 to 16; for 2027, the REC of 2027, arts. 8 and 10 to 16"
+  },
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Norte do jogo original, que não existe na realidade, para os clubes do Amazonas.",
+    "en": "It takes the place of the original game's Campeonato do Norte, which does not exist in reality, for the clubs of Amazonas."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os oito amazonenses que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the eight Amazonas clubs it has play."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 15. As 5 trocas não estão no regulamento.",
+    "en": "The bench has 9 substitutes, the game's maximum; the rule allows 15. The 5 substitutions are not in the regulations."
+   },
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."},
+   {
+    "pt": "No segundo turno de 2026, quem joga duas vezes em casa sai de sorteio; na regra, são os quatro primeiros de 2025.",
+    "en": "In the second half of 2026, who plays twice at home is drawn; in the regulations it is the first four of 2025."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Amazonas State Championship",
+  "db_aliases": ["Campeonato Amazonense", "Campeonato Amazonense Série A", "Barezão", "Brazilian Campeonato Amazonense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "ranking": {
+  "seasons": 20,
+  "clubs": [
+   {"club": {"name": "Amazonas FC", "aliases": ["Amazonas"]}, "points": 8},
+   {"club": {"name": "Nacional FC", "aliases": ["Nacional Futebol Clube (AM)", "Nacional (AM)"]}, "points": 7},
+   {"club": {"name": "Manauara EC", "aliases": ["Manauara"]}, "points": 6},
+   {"club": {"name": "Manaus Futebol Clube", "aliases": ["Manaus FC", "Manaus"]}, "points": 5},
+   {"club": {"name": "Parintins (AM)", "aliases": ["Parintins"]}, "points": 4},
+   {"club": {"name": "Princesa do Solimões EC", "aliases": ["Princesa do Solimões"]}, "points": 3},
+   {"club": {"name": "Itacoatiara (AM)", "aliases": ["Itacoatiara"]}, "points": 2},
+   {"club": {"name": "São Raimundo EC (AM)", "aliases": ["São Raimundo Esporte Clube (AM)", "São Raimundo (AM)"]}, "points": 1}
+  ]
+ },
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 14, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "goals_against", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "bra_am_b"
+ },
+ "table": {
+  "division": "bra_am_amazonense",
+  "clubs": 8,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2,
+  "order": "ranking",
+  "opponents": {"groups": 2},
+  "show": {"groups": "one"}
+ },
+ "dates": {"start": "10/01", "end": "21/03"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "10/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "phase": 0,
+   "count": 2,
+   "display_only": 1,
+   "decides": "final",
+   "label_base": 1055,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 8
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "labels": {"stage": {"pt": "Primeiro turno", "en": "First half"}, "gender": "m"},
+   "sides": ["group:1:2", "group:1:3", "group:2:2", "group:2:3"],
+   "seeds": [2, 3, 2, 3],
+   "rounds": [
+    {
+     "draw": {"date": "30/01", "year": 0, "weekday": "fri"},
+     "match": {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 2560, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "label": 0,
+   "labels": {"stage": {"pt": "Primeiro turno", "en": "First half"}, "gender": "m"},
+   "decides": "final",
+   "sides": ["group:1:1", "stage:2:1", "group:2:1", "stage:2:2"],
+   "rounds": [
+    {
+     "draw": {"date": "02/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "03/02", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 513, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    },
+    {
+     "draw": {"date": "06/02", "year": 0, "weekday": "fri"},
+     "match": {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "venue": {"stadium": "Arena da Amazônia", "town": "Manaus", "capacity": 44500},
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 4,
+   "phase": 3,
+   "label": 1055,
+   "legs": 1,
+   "decides": "final",
+   "sides": ["group:1:1", "group:1:2", "group:1:3", "group:1:4"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 3,
+   "label": 1056,
+   "legs": 1,
+   "decides": "final",
+   "sides": ["group:2:1", "group:2:2", "group:2:3", "group:2:4"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "28/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 4,
+   "label": 0,
+   "labels": {"stage": {"pt": "Segundo turno", "en": "Second half"}, "gender": "m"},
+   "sides": ["stage:4:2", "stage:5:3", "stage:5:2", "stage:4:3"],
+   "seeds": [2, 3, 2, 3],
+   "rounds": [
+    {
+     "draw": {"date": "03/03", "year": 0, "weekday": "tue"},
+     "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 2560, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 5,
+   "label": 0,
+   "labels": {"stage": {"pt": "Segundo turno", "en": "Second half"}, "gender": "m"},
+   "decides": "final",
+   "sides": ["stage:4:1", "stage:6:2", "stage:5:1", "stage:6:1"],
+   "rounds": [
+    {
+     "draw": {"date": "06/03", "year": 0, "weekday": "fri"},
+     "match": {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 513, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    },
+    {
+     "draw": {"date": "12/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "venue": {"stadium": "Arena da Amazônia", "town": "Manaus", "capacity": 44500},
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:6", "table:3", "table:5", "table:4"],
+   "seeds": [6, 3, 5, 4],
+   "rounds": [
+    {
+     "draw": {"date": "22/02", "year": 0, "weekday": "sun"},
+     "match": {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [8, 0, 2052],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:8:2", "table:1", "stage:8:1", "table:2"],
+   "rounds": [
+    {
+     "draw": {"date": "09/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:9:1", "stage:9:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "16/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "venue": {"stadium": "Arena da Amazônia", "town": "Manaus", "capacity": 44500},
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "league",
+   "stage": 11,
+   "phase": 6,
+   "label": 0,
+   "labels": {"stage": {"pt": "Soma dos turnos", "en": "The two halves added"}, "gender": "f"},
+   "carry": "sum",
+   "sides": ["stage:4:1", "stage:4:2", "stage:4:3", "stage:4:4", "stage:5:1", "stage:5:2", "stage:5:3", "stage:5:4"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+  },
+  {
+   "type": "league",
+   "stage": 12,
+   "phase": 7,
+   "label": 1100,
+   "carry": "sum",
+   "decides": "relegation",
+   "sides": [{"first_of": ["stage:11:8", "stage:11:7", "stage:11:6"], "without": ["stage:3:1", "stage:7:1"]}],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 1}
+  },
+  {
+   "type": "knockout",
+   "stage": 13,
+   "phase": 7,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:3:1", "stage:7:1"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "18/03", "year": 0, "weekday": "wed"},
+     "match": {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "venue": {"stadium": "Arena da Amazônia", "town": "Manaus", "capacity": 44500},
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    }
+   ],
+   "skip_if_same_winner": true
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "São Raimundo Esporte Clube (AM)", "Nacional Futebol Clube (AM)", "Atlético Rio Negro Clube (AM)", "Sul América Esporte Clube",
+    "América Futebol Clube (AM)", "Atlético Clíper Clube", "Nacional Fast Club", "Libermorro Futebol Clube"
+   ],
+   "if": {"not": {"from": {"nation": "bra"}, "section": "bra_am_amazonense"}}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_am_amazonense", "bra_am_b"]},
+ "records": {"qualified": [0, 130, 50]},
+ "new_competition": {"name": "Brazilian Amazonas State Championship", "short_name": "Amazonas State", "abbreviation": "AM1", "reputation": 6},
+ "variants": [
+  {
+   "from": 2027,
+   "table": {"opponents": null, "show": null, "order": null},
+   "rules": {
+    "promotion": {"direct": 2, "playoff_up": 4, "playoff_down": 0, "relegated": 1},
+    "tiebreaks": ["wins", "goal_difference", "head_to_head", "goals_for", "goals_against", "fewest_reds", "fewest_yellows", "lots"]
+   },
+   "calendar": {
+    "rounds": [
+     {"date": "10/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "24/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "31/01", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "15/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {
+    "0": {"made": false},
+    "1": {"made": false},
+    "2": {"made": false},
+    "3": {"made": false},
+    "4": {"made": false},
+    "5": {"made": false},
+    "6": {"made": false},
+    "7": {"made": true},
+    "8": {"made": true},
+    "9": {"made": true},
+    "10": {"made": false},
+    "11": {"made": false},
+    "12": {"made": false}
+   }
+  }
+ ]
+}

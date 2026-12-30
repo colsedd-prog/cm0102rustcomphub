@@ -1,0 +1,168 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_mg_modulo_ii",
+ "label": "Campeonato Mineiro Módulo II",
+ "about": {
+  "pt": "Segundo nível de Minas Gerais. Doze clubes em dois grupos regionais de seis, em turno e returno. Os quatro primeiros de cada grupo vão às quartas de final: o melhor 1º pega o pior 4º, e o melhor 2º, o pior 3º. Todo o mata-mata é em ida e volta, com o segundo jogo na casa do mais bem colocado na primeira fase, que nas quartas e nas semifinais também passa na igualdade; só a final vai aos pênaltis. Na semifinal o melhor dos quatro pega o pior. Os dois finalistas sobem, e o último de cada grupo cai para a Segunda Divisão.",
+  "en": "The second level in Minas Gerais. Twelve clubs in two regional groups of six, home and away. The first four of each group go to the quarter-finals: the best 1st meets the worst 4th, and the best 2nd the worst 3rd. The whole knockout has two legs, the second at the ground of the club better placed in the first stage, which also goes through when level in the quarter-finals and semi-finals; only the final goes to penalties. In the semi-finals the best of the four meets the worst. Both finalists go up, and the last of each group goes down to the Segunda Divisão.",
+  "model": "groups_and_finals",
+  "regulation": {"pt": "REC Campeonato Mineiro Módulo II 2026 (FMF), arts. 5 a 27", "en": "REC of the 2026 Campeonato Mineiro Módulo II (FMF), arts. 5 to 27"},
+  "not_as_real": [
+   {"pt": "Que os grupos são por região eu deduzi dos de 2026.", "en": "That the groups are by region I deduced from those of 2026."},
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 9 reservas, o máximo do jogo, e 5 trocas.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 9 substitutes, the game's maximum, and 5 substitutions."
+   },
+   {
+    "pt": "Não achei o prêmio de hoje: o valor é uma fração do que o jogo paga na primeira divisão do estado.",
+    "en": "I did not find today's prize money: the figure is a fraction of what the game pays in the state's top division."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Minas Gerais Módulo II",
+  "db_aliases": ["Campeonato Mineiro Módulo II", "Mineiro Módulo II", "Brazilian Campeonato Mineiro Módulo II"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "new_competition": {"name": "Brazilian Minas Gerais Módulo II", "short_name": "Minas Módulo II", "abbreviation": "MG2", "reputation": 6},
+ "class": {"type": "league"},
+ "optional": true,
+ "needs": ["bra_reg_minas_gerais"],
+ "constructor": {"year": "start_plus4_weeks", "discipline": "regional", "importance": 12, "stages": 4, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "head_to_head", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 1},
+  "league_above": "bra_reg_minas_gerais",
+  "league_below": "bra_mg_segunda"
+ },
+ "table": {
+  "division": "bra_mg_modulo_ii",
+  "clubs": 6,
+  "order": "longitude",
+  "label": 1055,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "dates": {"start": "30/05", "end": "15/08"},
+ "generator": {"weekdays": ["sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "30/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "06/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 6, "places": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 1}},
+  {
+   "type": "knockout",
+   "stage": 4,
+   "tie_matches": {"between": ["playoff_up", "relegation"], "level": "all"},
+   "rounds": [
+    {
+     "draw": {"date": "12/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "15/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 40,
+     "name": 160,
+     "bits": [0, 515, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 0,
+   "sides": ["best:4:2", "best:1:1", "best:4:1", "best:1:2", "best:3:2", "best:2:1", "best:3:1", "best:2:2"],
+   "rounds": [
+    {
+     "draw": {"date": "13/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "seeds": [8, 1, 7, 2, 6, 3, 5, 4],
+   "wipe_bookings": true
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 0,
+   "decides": "promotion",
+   "sides": ["stage:1:1", "stage:1:2", "stage:1:3", "stage:1:4"],
+   "cross": "places",
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "27/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 2052],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:2:1", "stage:2:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 35000, 12000]
+    }
+   ]
+  }
+ ]
+}

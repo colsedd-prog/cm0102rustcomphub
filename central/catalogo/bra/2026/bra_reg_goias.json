@@ -1,0 +1,354 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_goias",
+ "label": "Campeonato Goiano",
+ "about": {
+  "pt": "Doze clubes em três grupos de quatro, e cada um joga só contra os oito dos outros grupos, mas a classificação é uma só. Os oito primeiros vão às quartas de final, em ida e volta em 2026 e, de 2027 em diante, em jogo único na casa do mais bem colocado. Semifinais e final são em ida e volta, com pênaltis na igualdade, e na semifinal o melhor dos quatro pega o pior. Quem perde nas quartas ainda joga pelo 5º lugar. O último cai, e o 10º e o 11º, se ficam a até seis pontos um do outro, decidem a outra queda em dois jogos, somados aos pontos da primeira fase.",
+  "en": "Twelve clubs in three groups of four, and each plays only the eight of the other groups, but there is one table for all. The first eight go to the quarter-finals, over two legs in 2026 and, from 2027 on, single matches at the ground of the better placed. Semi-finals and final have two legs, with penalties when level, and in the semi-finals the best of the four meets the worst. The losers of the quarter-finals still play for 5th place. The last one goes down, and the 10th and the 11th, when no more than six points apart, settle the other place down in two matches, added to the points of the first stage.",
+  "model": "group_against_group",
+  "regulation": {
+   "pt": "Regulamento do Goianão 2026 (FGF), arts. 5 a 24; em 2027, quartas em jogo único, pela tabela da FGF no Mais Goiás (19/11/2026); nas datas de 2026",
+   "en": "Regulations of the 2026 Goianão (FGF), arts. 5 to 24; in 2027, single-match quarter-finals, by the fixture list of the FGF in Mais Goiás (19/11/2026); on the 2026 dates"
+  },
+  "not_as_real": [
+   {
+    "pt": "Quando o primeiro jogo entre o 10º e o 11º já decide, o segundo não acontece; aqui ele sempre acontece.",
+    "en": "When the first match between 10th and 11th already settles it, the second is not played; here it is always played."
+   },
+   {
+    "pt": "A queda do último só é anunciada junto com a do 10º ou do 11º.",
+    "en": "The relegation of the bottom club is only announced together with that of 10th or 11th."
+   },
+   {"pt": "O regulamento deixa 12 no banco; o jogo só tem lugar para 9.", "en": "The regulations allow 12 on the bench; the game only has room for 9."},
+   {
+    "pt": "O dinheiro é o da base do jogo, de 2001: não achei o prêmio de hoje.",
+    "en": "The money is that of the game's 2001 database: I did not find today's prize money."
+   },
+   {
+    "pt": "Da semifinal em diante, e no play-off do 5º lugar, quando dois clubes têm os mesmos pontos na competição inteira, os cruzamentos e o mando saem do saldo e dos gols; no regulamento o número de vitórias vem antes deles, e os cartões, depois.",
+    "en": "From the semi-finals on, and in the play-off for 5th place, when two clubs are level on points over the whole competition, the pairings and home advantage go by goal difference and goals; in the regulations the number of wins comes before them, and the cards after."
+   },
+   {
+    "pt": "O mando da decisão do 5º lugar sai da campanha até as quartas, e não até a primeira fase do play-off.",
+    "en": "Home advantage in the decider for 5th place is taken from the record up to the quarter-finals, not up to the first round of the play-off."
+   },
+   {
+    "pt": "O 3º lugar fica com quem perde a semifinal do 1º contra o 4º, e o 7º, com quem perde o mesmo confronto no play-off; no regulamento ficam com o eliminado de melhor campanha.",
+    "en": "3rd place goes to the loser of the semi-final between 1st and 4th, and 7th to the loser of the same tie in the play-off; in the regulations they go to the eliminated club with the better record."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Goiás State Championship",
+  "db_aliases": ["Campeonato Goiano", "Goianão", "Campeonato Goiano Primeira Divisão", "Brazilian Campeonato Goiano"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": null, "format": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 7, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 8, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "bra_go_acesso"
+ },
+ "table": {
+  "division": "bra_reg_goias",
+  "clubs": 12,
+  "opponents": {"groups": 3, "sort": "reputation"},
+  "zones": {"direct": 8, "playoff_up": 0, "playoff_down": 2, "relegated": 1},
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2
+ },
+ "dates": {"start": "10/01", "end": "15/03"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "rounds": 8,
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "11/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "18/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "25/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "28/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "01/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:8", "table:1", "table:7", "table:2", "table:6", "table:3", "table:5", "table:4"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "09/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1106,
+   "decides": "relegation",
+   "sides": ["table:11", "table:10"],
+   "legs": 1,
+   "games_per_club": 1,
+   "opponents": {"guests": 1},
+   "within_points": 6,
+   "progress_codes": {"own": {"1": 10, "2": 11}},
+   "labels": {"stage": {"pt": "Permanência, 1º jogo", "en": "Relegation play-off, first match"}, "gender": "f"},
+   "wipe_bookings": true,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [{"date": "14/02", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 1106,
+   "decides": "relegation",
+   "sides": ["table:10", "table:11"],
+   "legs": 1,
+   "games_per_club": 1,
+   "opponents": {"guests": 1},
+   "within_points": 6,
+   "progress_codes": {"own": {"1": 10, "2": 11}},
+   "labels": {"stage": {"pt": "Permanência, 2º jogo", "en": "Relegation play-off, second match"}, "gender": "f"},
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [{"date": "18/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "after": [0],
+   "label": 0,
+   "sides": ["stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "16/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 2,
+   "after": [0],
+   "label": 160,
+   "sides": ["stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8"],
+   "cross": "campaign",
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "16/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 180,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 170,
+     "bits": [8, 0, 5],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 3,
+   "after": [3],
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:3:1", "stage:3:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 8],
+     "prizes": [0, 250000, 100000]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 6,
+   "phase": 4,
+   "label": 1100,
+   "decides": "relegation",
+   "sides": ["table:10", "table:11", "table:12"],
+   "carry": "sum",
+   "after": [1, 2],
+   "progress_codes": {"own": {"1": 10, "2": 11, "3": 12}},
+   "labels": {"stage": {"pt": "Permanência, soma dos pontos", "en": "Relegation play-off, total points"}, "gender": "f"},
+   "places": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 2}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_goias", "bra_go_acesso", "bra_go_terceira", {"db": "Brazilian Goiás Lower Division"}]},
+ "records": {"qualified": [0, 120, 50]},
+ "modes_params": {
+  "progress_codes": {"best": {"2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1, "8": 1}, "worst": {"1": 5, "2": 5, "3": 5, "4": 5, "6": 5, "7": 5, "8": 5}}
+ },
+ "variants": [
+  {
+   "from": 2027,
+   "dates": {"start": "10/01", "end": "08/03"},
+   "calendar": {
+    "rounds": [
+     {
+      "date": "11/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "18/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {
+      "date": "25/01",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {
+      "date": "01/02",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+     },
+     {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {
+    "0": {
+     "sides": ["table:1", "table:8", "table:2", "table:7", "table:3", "table:6", "table:4", "table:5"],
+     "rounds": [
+      {
+       "draw": {"date": "09/02", "year": 0, "weekday": "mon"},
+       "match": {"date": "15/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+       "home": 0,
+       "name": 120,
+       "bits": [0, 1, 0],
+       "match_category": 8,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 0, 0]
+      }
+     ]
+    },
+    "5": {
+     "rounds": [
+      {
+       "draw": {"date": "02/03", "year": 0, "weekday": "mon"},
+       "match": {"date": "04/03", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 0,
+       "name": 150,
+       "bits": [8, 0, 5],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 2, 4],
+       "prizes": [0, 250000, 100000]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

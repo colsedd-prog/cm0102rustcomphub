@@ -1,0 +1,126 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_nl_cup",
+ "label": "National League Cup",
+ "about": {
+  "pt": "Copa de 32 times: 16 clubes da National League e 16 equipes sub-21 da Premier League. São quatro grupos de oito, com quatro times de cada tipo, e cada um faz só quatro jogos, contra os quatro do outro tipo, sempre no estádio do clube da National League. O empate vai aos pênaltis, e quem os vence leva dois pontos, contra um do outro. Os dois primeiros de cada grupo vão às quartas de final. O mata-mata é em jogo único, e o empate vai direto aos pênaltis.",
+  "en": "A cup of 32 sides: 16 clubs of the National League and 16 under-21 sides of the Premier League. There are four groups of eight, with four sides of each kind, and each one plays only four matches, against the four of the other kind, always at the club of the National League. A draw goes to penalties, and who wins them has two points against one. The first two of each group go to the quarter-finals. The knockout is of single matches, and a draw goes straight to penalties.",
+  "model": "cup_with_groups",
+  "regulation": {"pt": "National League Cup, temporada 2026/27", "en": "National League Cup, 2026/27 season"},
+  "not_as_real": [
+   {"pt": "Os desempates dos grupos não foram achados: saldo e gols.", "en": "The group tie-breakers were not found: goal difference and goals."},
+   {
+    "pt": "Nas quartas de final de 2027 o clube da National League recebe a equipe sub-21; aqui o mando é sorteado.",
+    "en": "In the 2027 quarter-finals the National League club hosts the under-21 team; here the home advantage is drawn."
+   },
+   {
+    "pt": "Os 16 clubes são sorteados entre os da National League; no real são os que aceitam o convite.",
+    "en": "The 16 clubs are drawn from those of the National League; in reality they are those that accept the invitation."
+   },
+   {
+    "pt": "Numa base sem as equipes sub-21, entram no lugar delas os clubes mais conhecidos da National League North e da South.",
+    "en": "In a database without the under-21 teams, the best known clubs of the National League North and South take their place."
+   },
+   {"pt": "Os prêmios não foram achados: o fundo é um terço do fundo do FA Trophy.", "en": "The prizes were not found: the fund is a third of the FA Trophy's."},
+   {
+    "pt": "O banco e as substituições desta competição não foram confirmados num regulamento: são os da League Two.",
+    "en": "The bench and substitutions of this competition were not confirmed in any regulations: they are those of League Two."
+   }
+  ]
+ },
+ "optional": true,
+ "engine": "data",
+ "identity": {
+  "db": "English Conference Cup",
+  "db_aliases": ["English National League Cup", "National League Cup"],
+  "nation": "eng",
+  "roles": [],
+  "only_with_extra_division": true
+ },
+ "new_competition": {"name": "English National League Cup", "short_name": "National League Cup", "abbreviation": "NLC", "reputation": 2},
+ "class": {"type": "group_cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 10, "stages": 4},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1, "word_ab": 1, "points_shootout": 2},
+ "table": {"clubs": 32, "prize_fund": 100000},
+ "dates": {"start": "18/08", "end": "16/03"},
+ "generator": {"weekdays": ["tue"], "midweek": [], "draw_days": 13},
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [-1, 2],
+   "count": 4,
+   "size": 8,
+   "legs": 1,
+   "games_per_club": 4,
+   "opponents": {"pots": 2, "matrix": [[0, 4], [4, 0]], "guests": 4},
+   "match_rules": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["goal_difference", "goals_for"],
+   "qualify": 2,
+   "match_category": 4,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "18/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "08/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "13/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "03/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "prize_fund": 100000,
+   "sides": ["table:1", "stage:0:1", "stage:1:1", "stage:2:1", "table:2", "stage:0:2", "stage:1:2", "stage:2:2"],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "04/11", "year": 0, "weekday": "wed"},
+     "match": {"date": "19/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "20/01", "year": 1, "weekday": "wed"},
+     "match": {"date": "09/02", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "10/02", "year": 1, "weekday": "wed"},
+     "match": {"date": "16/03", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "eng_conf", "order": "drawn", "count": 16},
+  {"from": {"db": "English Premier League 2", "db_aliases": ["Premier League 2"]}, "order": "reputation", "fill_to": 32},
+  {"from": ["eng_conf_north", "eng_conf_south"], "order": "reputation", "fill_to": 32}
+ ],
+ "deal": [{"entries": [1, 16], "shuffle": true}, {"entries": [17, 32], "shuffle": true}, {"pots": 4}],
+ "variants": [],
+ "presets": []
+}

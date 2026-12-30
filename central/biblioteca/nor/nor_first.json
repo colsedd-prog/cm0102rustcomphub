@@ -1,0 +1,794 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nor_first",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Norwegian First Division",
+  "db_aliases": [],
+  "nation": "nor",
+  "key": "KEY_CLUB_COMP_NORWEGIAN_FIRST_DIVISION",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "stages": "promotion_playoff",
+   "club_count_variant": "exact_count"
+  }
+ },
+ "constructor": {
+  "discipline": 21,
+  "importance": 20,
+  "stages": 1,
+  "year": "start(0)"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 1,
+   "playoff_down": 0,
+   "relegated": 4
+  },
+  "league_above": "nor_prm",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 16,
+  "division": "nor_first",
+  "prize_share": null,
+  "tv": 0
+ },
+ "calendar": {
+  "segments": [
+   {
+    "rounds": [
+     {
+      "date": "19/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   },
+   {
+    "choose": {
+     "mode": "days_between",
+     "first": {
+      "date": "30/04",
+      "weekday": null
+     },
+     "second": {
+      "date": "03/05",
+      "weekday": "sun"
+     },
+     "below": 2,
+     "near": [
+      {
+       "date": "26/04",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "30/04",
+       "year": 0,
+       "weekday": null,
+       "slot": "evening",
+       "tv": []
+      }
+     ],
+     "far": [
+      {
+       "date": "30/04",
+       "year": 0,
+       "weekday": null,
+       "slot": "evening",
+       "tv": []
+      },
+      {
+       "date": "03/05",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      }
+     ]
+    }
+   },
+   {
+    "rounds": [
+     {
+      "date": "06/05",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "10/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   },
+   {
+    "choose": {
+     "mode": "days_between",
+     "first": {
+      "date": "13/05",
+      "weekday": "wed"
+     },
+     "second": {
+      "date": "16/05",
+      "weekday": null
+     },
+     "below": 2,
+     "near": [
+      {
+       "date": "16/05",
+       "year": 0,
+       "weekday": null,
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "20/05",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "tv": []
+      }
+     ],
+     "far": [
+      {
+       "date": "13/05",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "tv": []
+      },
+      {
+       "date": "16/05",
+       "year": 0,
+       "weekday": null,
+       "slot": "afternoon",
+       "tv": []
+      }
+     ]
+    }
+   },
+   {
+    "rounds": [
+     {
+      "date": "24/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "27/05",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "31/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "07/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "14/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "17/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "17/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "21/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "12/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "26/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "29/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "02/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "05/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "09/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "16/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "23/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "30/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "13/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "20/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "27/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "04/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "19/10",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "25/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 160,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 5,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": 0,
+   "sides": [
+    "table:playoff_up:1",
+    "nor_prm:playoff_down:1"
+   ],
+   "decides": "promotion",
+   "progress_codes": {
+    "own": {
+     "1": 2,
+     "2": 4
+    },
+    "upper": {
+     "1": 11,
+     "2": 14
+    }
+   }
+  }
+ ],
+ "entrants": [],
+ "exe": {
+  "vtable": "0x96de20",
+  "id": "0x9cf6c0",
+  "key": "KEY_CLUB_COMP_NORWEGIAN_FIRST_DIVISION",
+  "constructor": "0x78fd40",
+  "entry_year": "EntryYear::Start(0)",
+  "extra_division": false,
+  "calendar": "0x790040",
+  "table": "0x7909a0",
+  "rules": "0x790b00",
+  "turnover": "0x790b90",
+  "source": "0xa69740",
+  "routines": {
+   "advance_stage": "0x790d50",
+   "create_play_off_stage": "0x790e20",
+   "update_staff_records_for_status": "0x791080",
+   "build_fate_news_text": "0x791270",
+   "set_club_progress": "0x7913f0"
+  }
+ },
+ "by_club_count": {
+  "14": {
+   "table": {
+    "clubs": 14
+   },
+   "rules": {
+    "promotion": {
+     "relegated": 2
+    }
+   },
+   "calendar": {
+    "segments": [
+     {
+      "rounds": [
+       {
+        "date": "19/04",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       }
+      ]
+     },
+     {
+      "choose": {
+       "mode": "days_between",
+       "first": {
+        "date": "30/04",
+        "weekday": null
+       },
+       "second": {
+        "date": "03/05",
+        "weekday": "sun"
+       },
+       "below": 2,
+       "near": [
+        {
+         "date": "26/04",
+         "year": 0,
+         "weekday": "sun",
+         "slot": "afternoon",
+         "tv": []
+        },
+        {
+         "date": "30/04",
+         "year": 0,
+         "weekday": null,
+         "slot": "evening",
+         "tv": []
+        }
+       ],
+       "far": [
+        {
+         "date": "30/04",
+         "year": 0,
+         "weekday": null,
+         "slot": "evening",
+         "tv": []
+        },
+        {
+         "date": "03/05",
+         "year": 0,
+         "weekday": "sun",
+         "slot": "afternoon",
+         "tv": []
+        }
+       ]
+      }
+     },
+     {
+      "rounds": [
+       {
+        "date": "06/05",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "10/05",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       }
+      ]
+     },
+     {
+      "choose": {
+       "mode": "days_between",
+       "first": {
+        "date": "13/05",
+        "weekday": "wed"
+       },
+       "second": {
+        "date": "16/05",
+        "weekday": null
+       },
+       "below": 2,
+       "near": [
+        {
+         "date": "16/05",
+         "year": 0,
+         "weekday": null,
+         "slot": "afternoon",
+         "tv": []
+        },
+        {
+         "date": "20/05",
+         "year": 0,
+         "weekday": "wed",
+         "slot": "evening",
+         "tv": []
+        }
+       ],
+       "far": [
+        {
+         "date": "13/05",
+         "year": 0,
+         "weekday": "wed",
+         "slot": "evening",
+         "tv": []
+        },
+        {
+         "date": "16/05",
+         "year": 0,
+         "weekday": null,
+         "slot": "afternoon",
+         "tv": []
+        }
+       ]
+      }
+     },
+     {
+      "rounds": [
+       {
+        "date": "24/05",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "27/05",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "31/05",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "14/06",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "17/06",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "21/06",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "28/06",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "05/07",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "12/07",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "26/07",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "02/08",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "05/08",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "09/08",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "23/08",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "30/08",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "13/09",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "20/09",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "27/09",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "04/10",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "saturn_v4",
+   "label": "Saturn v4: Fixture fixes (every yearly pack)",
+   "patch": {
+    "calendar": {
+     "round_fixes": [
+      {
+       "round": -1,
+       "from": {
+        "date": "17/06",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       "to": {
+        "date": "21/06",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       }
+      },
+      {
+       "round": -1,
+       "from": {
+        "date": "21/06",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       "to": {
+        "date": "24/06",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       }
+      }
+     ]
+    }
+   },
+   "targets": [
+    "nor_first"
+   ]
+  },
+  {
+   "name": "saturn_v7",
+   "label": "Saturn v7: Norwegian 1. Divisjon changes (3 relegated, the play-off in November)",
+   "patch": {
+    "rules": {
+     "promotion": {
+      "relegated": 3
+     }
+    },
+    "stages": {
+     "0": {
+      "rounds": {
+       "0": {
+        "draw": {
+         "date": "16/11"
+        },
+        "match": {
+         "date": "22/11"
+        }
+       }
+      }
+     }
+    }
+   },
+   "targets": [
+    "nor_first"
+   ]
+  }
+ ],
+ "status": "complete",
+ "modes_params": {
+  "progress_codes": {
+   "best": {
+    "3": 2
+   },
+   "worst": {
+    "3": 4
+   }
+  }
+ }
+}

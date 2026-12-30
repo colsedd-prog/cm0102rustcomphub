@@ -1,0 +1,52 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "kor_super_cup",
+ "about": {
+  "pt": "Jogo único que abre a temporada, uma semana antes da liga, entre o campeão da liga e o da Copa da Coreia, na casa do campeão da liga. Se o mesmo clube ganhou os dois, entra o vice da liga. O empate vai direto aos pênaltis. O jogo voltou em 2026, depois de vinte anos parado.",
+  "en": "A single match that opens the season, a week before the league, between the champion of the league and the winner of the Korea Cup, at the ground of the league champion. If one club won both, the runner-up of the league comes in. A draw goes straight to penalties. The match came back in 2026, after twenty years without it.",
+  "model": "super_cup",
+  "regulation": "2026",
+  "prize_real": {"pt": "campeão 200 milhões de wons, vice 100 milhões (2026)", "en": "champion 200 million won, runner-up 100 million (2026)"},
+  "not_as_real": [
+   {
+    "pt": "Com a copa acabando em junho, o campeão dela que joga em fevereiro é o do ano anterior; o regulamento de 2027 ainda não diz.",
+    "en": "With the cup ending in June, its champion that plays in February is the previous year's; the 2027 regulation does not say yet."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Korean Super Cup", "db_aliases": ["K League Super Cup"], "nation": "kor", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start(0)", "discipline": "own", "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "07/02", "year": 0, "weekday": "sat"},
+     "match": {"date": "21/02", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "kor_league", "winner": true, "class": 1},
+  {"from": {"nation": "kor"}, "fill_to": 1},
+  {"from": "kor_fa_cup", "winner": true},
+  {"if_same_club": {"from": "kor_league", "runner_up": true}},
+  {"from": {"nation": "kor"}, "fill_to": 2}
+ ]
+}

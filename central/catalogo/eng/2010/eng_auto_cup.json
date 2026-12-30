@@ -1,0 +1,205 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_auto_cup",
+ "label": "Football League Trophy",
+ "about": {
+  "pt": "A copa dos 48 clubes da League One e da League Two, num mata-mata que corre em duas metades do país, com 24 clubes no norte e 24 no sul. Oito de cada metade são sorteados para passar direto pela primeira rodada. Os confrontos são em jogo único, com pênaltis no empate, até a final de cada metade, em ida e volta. Os dois vencedores decidem o título no estádio nacional, em abril.",
+  "en": "The cup of the 48 clubs of League One and League Two, a knockout played in two halves of the country, with 24 clubs in the north and 24 in the south. Eight of each half are drawn to go straight through the first round. The ties are single matches, with penalties after a draw, up to the final of each half, over two legs. The two winners play for the trophy at the national stadium, in April.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "Football League Trophy, temporada 2010/11", "en": "Football League Trophy, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "Não foi confirmado como se decidia a soma empatada na final de cada metade: aqui, prorrogação e pênaltis, sem gol fora.",
+    "en": "It was not confirmed how a tied aggregate was decided in the final of each half: here, extra time and penalties, no away goals."
+   },
+   {
+    "pt": "As metades são os 24 clubes mais ao norte e os 24 mais ao sul; no real a organização as montava.",
+    "en": "The halves are the 24 clubs furthest north and the 24 furthest south; in reality the organisers drew them up."
+   },
+   {
+    "pt": "Os sete reservas e as três substituições não foram conferidos no regulamento daquela temporada.",
+    "en": "The seven substitutes and the three changes were not checked against that season's regulations."
+   }
+  ]
+ },
+ "optional": true,
+ "engine": "data",
+ "identity": {
+  "db": "English Autoglass Trophy",
+  "db_aliases": ["English Vans Trophy", "English Football League Trophy", "Football League Trophy", "English EFL Trophy", "EFL Trophy"],
+  "nation": "eng",
+  "roles": []
+ },
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 15, "stages": 3},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 48, "prize_fund": 400000},
+ "dates": {"start": "30/08", "end": "03/04"},
+ "generator": {"weekdays": ["tue"], "midweek": [], "draw_days": 24},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "14/08", "year": 0, "weekday": "sat"},
+     "match": {"date": "30/08", "year": 0, "weekday": "mon", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 513, 0],
+     "match_category": 4,
+     "teams": [32, 16, 32, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1054,
+   "sides": [
+    "table:9", "table:10", "table:11", "table:12", "table:13", "table:14", "table:15", "table:16", "entrant:33", "entrant:34", "entrant:35", "entrant:36",
+    "entrant:37", "entrant:38", "entrant:39", "entrant:40"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "11/09", "year": 0, "weekday": "sat"},
+     "match": {"date": "05/10", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "09/10", "year": 0, "weekday": "sat"},
+     "match": {"date": "09/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "13/11", "year": 0, "weekday": "sat"},
+     "match": {"date": "30/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "04/12", "year": 0, "weekday": "sat"},
+     "match": {"date": "18/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 4, 3],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1053,
+   "sides": [
+    "table:1", "table:2", "table:3", "table:4", "table:5", "table:6", "table:7", "table:8", "entrant:41", "entrant:42", "entrant:43", "entrant:44",
+    "entrant:45", "entrant:46", "entrant:47", "entrant:48"
+   ],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "11/09", "year": 0, "weekday": "sat"},
+     "match": {"date": "05/10", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "09/10", "year": 0, "weekday": "sat"},
+     "match": {"date": "09/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "13/11", "year": 0, "weekday": "sat"},
+     "match": {"date": "30/11", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "04/12", "year": 0, "weekday": "sat"},
+     "match": {"date": "18/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 4, 3],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 2,
+   "label": 150,
+   "tree": true,
+   "prize_fund": 400000,
+   "sides": ["stage:0:1", "stage:1:1"],
+   "rounds": [
+    {
+     "draw": {"date": "12/02", "year": 1, "weekday": "sat"},
+     "match": {"date": "03/04", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]},
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["eng_second", "eng_third"], "order": "latitude", "shuffle_best": 8, "count": 16},
+  {"from": ["eng_second", "eng_third"], "order": "latitude", "count": 8},
+  {"from": ["eng_second", "eng_third"], "order": "drawn", "count": 16, "in_front": true},
+  {"from": ["eng_second", "eng_third"]}
+ ],
+ "variants": [],
+ "presets": []
+}

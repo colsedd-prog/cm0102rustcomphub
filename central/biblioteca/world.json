@@ -1,0 +1,1738 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "world",
+ "id": "world",
+ "source": "3.9.68",
+ "key_rows": [
+  {
+   "key_row": 0,
+   "role": "world.world_cup",
+   "continent": null,
+   "main_cup": null,
+   "competitions": [
+    {
+     "id": "fifa_world_cup"
+    },
+    {
+     "id": "fifa_wcq_africa"
+    },
+    {
+     "id": "fifa_wcq_asia"
+    },
+    {
+     "id": "fifa_wcq_concacaf"
+    },
+    {
+     "id": "fifa_wcq_europe"
+    },
+    {
+     "id": "fifa_wcq_oceania"
+    },
+    {
+     "id": "fifa_wcq_south_america"
+    }
+   ],
+   "competition_count": {
+    "mode": "fixed",
+    "count": 7
+   },
+   "season": {
+    "start": "01/07",
+    "start_weekday": "sat",
+    "start_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end": "01/07",
+    "end_weekday": "sat",
+    "end_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end_day": "25/07",
+    "season_year": {
+     "base": "fixed",
+     "year": 1996
+    },
+    "calendar_year": false,
+    "year_step": 2,
+    "start_moved_4_weeks": false,
+    "unselected": {
+     "start": "01/07",
+     "start_next_year": false,
+     "start_weekday": null,
+     "end": "01/07",
+     "end_next_year": false,
+     "end_weekday": null,
+     "end_day": null
+    }
+   },
+   "exe": {
+    "create": "0x830620",
+    "create_fn": "create_world_cup_qualifying_comps",
+    "create_spec": "WORLD_CUP_QUALIFYING_COMPS"
+   }
+  },
+  {
+   "key_row": 1,
+   "role": "world.international",
+   "continent": null,
+   "main_cup": null,
+   "competitions": [
+    {
+     "id": "fifa_olympics"
+    },
+    {
+     "id": "uefa_euro"
+    },
+    {
+     "id": "uefa_euro_qualifying"
+    },
+    {
+     "id": "caf_african_nations_cup"
+    },
+    {
+     "id": "conmebol_copa_america"
+    },
+    {
+     "id": "ofc_nations_cup"
+    },
+    {
+     "id": "afc_asian_cup"
+    },
+    {
+     "id": "fifa_confederations_cup"
+    }
+   ],
+   "competition_count": {
+    "mode": "fixed",
+    "count": 8
+   },
+   "season": {
+    "start": "01/07",
+    "start_weekday": "sat",
+    "start_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end": "01/07",
+    "end_weekday": "sat",
+    "end_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end_day": "15/08",
+    "season_year": {
+     "base": "fixed",
+     "year": 2001
+    },
+    "calendar_year": false,
+    "year_step": 2,
+    "start_moved_4_weeks": false,
+    "unselected": {
+     "start": "01/07",
+     "start_next_year": false,
+     "start_weekday": null,
+     "end": "01/07",
+     "end_next_year": false,
+     "end_weekday": null,
+     "end_day": null
+    }
+   },
+   "exe": {
+    "create": "0x830ac0",
+    "create_fn": "create_other_int_comps",
+    "create_spec": "OTHER_INT_COMPS"
+   }
+  },
+  {
+   "key_row": 2,
+   "role": "world.club_world",
+   "continent": null,
+   "main_cup": null,
+   "competitions": [
+    {
+     "id": "fifa_club_world_championship"
+    },
+    {
+     "id": "fifa_intercontinental_cup"
+    },
+    {
+     "id": "concacaf_interamerican_cup"
+    }
+   ],
+   "competition_count": {
+    "mode": "fixed",
+    "count": 3
+   },
+   "season": {
+    "start": "01/07",
+    "start_weekday": "sat",
+    "start_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end": "01/07",
+    "end_weekday": "sat",
+    "end_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end_day": "20/06",
+    "season_year": {
+     "base": "fixed",
+     "year": 2001
+    },
+    "calendar_year": false,
+    "year_step": 1,
+    "start_moved_4_weeks": false,
+    "unselected": {
+     "start": "23/06",
+     "start_next_year": false,
+     "start_weekday": null,
+     "end": "20/05",
+     "end_next_year": false,
+     "end_weekday": null,
+     "end_day": "21/06"
+    }
+   },
+   "exe": {
+    "create": "0x830fe0",
+    "create_fn": "create_world_club_comps",
+    "create_spec": "WORLD_CLUB_COMPS"
+   }
+  },
+  {
+   "key_row": 3,
+   "role": "continent",
+   "continent": {
+    "key": "KEY_CONTINENT_EUROPE",
+    "db": "Europe"
+   },
+   "main_cup": "uefa_champions_league",
+   "competitions": [
+    {
+     "id": "uefa_champions_league"
+    },
+    {
+     "id": "uefa_cup"
+    },
+    {
+     "id": "uefa_intertoto_cup"
+    },
+    {
+     "id": "uefa_super_cup"
+    }
+   ],
+   "competition_count": {
+    "mode": "continent_has_selected_nation",
+    "count": 4
+   },
+   "season": {
+    "start": "23/06",
+    "start_weekday": null,
+    "start_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end": "20/05",
+    "end_weekday": "sat",
+    "end_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end_day": "21/06",
+    "season_year": {
+     "base": "fixed",
+     "year": 2001
+    },
+    "calendar_year": false,
+    "year_step": 1,
+    "start_moved_4_weeks": false,
+    "unselected": {
+     "start": "23/06",
+     "start_next_year": false,
+     "start_weekday": null,
+     "end": "20/05",
+     "end_next_year": false,
+     "end_weekday": null,
+     "end_day": "21/06"
+    }
+   },
+   "exe": {
+    "create": "0x8312e0",
+    "create_fn": "create_european_club_comps",
+    "create_spec": "EUROPEAN_CLUB_COMPS"
+   }
+  },
+  {
+   "key_row": 4,
+   "role": "continent",
+   "continent": {
+    "key": "KEY_CONTINENT_NORTH_AMERICA",
+    "db": "North America"
+   },
+   "main_cup": "concacaf_champions_cup",
+   "competitions": [
+    {
+     "id": "concacaf_champions_cup"
+    },
+    {
+     "id": "concacaf_merconorte"
+    }
+   ],
+   "competition_count": {
+    "mode": "continent_has_selected_nation",
+    "count": 2
+   },
+   "season": {
+    "start": "01/07",
+    "start_weekday": "sat",
+    "start_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end": "01/07",
+    "end_weekday": "sat",
+    "end_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end_day": "21/02",
+    "season_year": {
+     "base": "fixed",
+     "year": 2001
+    },
+    "calendar_year": false,
+    "year_step": 1,
+    "start_moved_4_weeks": false,
+    "unselected": {
+     "start": "01/07",
+     "start_next_year": false,
+     "start_weekday": null,
+     "end": "01/07",
+     "end_next_year": false,
+     "end_weekday": null,
+     "end_day": "21/02"
+    }
+   },
+   "exe": {
+    "create": "0x831650",
+    "create_fn": "create_north_american_club_comps",
+    "create_spec": "NORTH_AMERICAN_CLUB_COMPS"
+   }
+  },
+  {
+   "key_row": 5,
+   "role": "continent",
+   "continent": {
+    "key": "KEY_CONTINENT_SOUTH_AMERICA",
+    "db": "South America"
+   },
+   "main_cup": "conmebol_libertadores",
+   "competitions": [
+    {
+     "id": "conmebol_libertadores"
+    },
+    {
+     "id": "conmebol_mercosur"
+    }
+   ],
+   "competition_count": {
+    "mode": "continent_has_selected_nation",
+    "count": 2
+   },
+   "season": {
+    "start": "01/07",
+    "start_weekday": "sat",
+    "start_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end": "01/07",
+    "end_weekday": "sat",
+    "end_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end_day": "10/01",
+    "season_year": {
+     "base": "fixed",
+     "year": 2001
+    },
+    "calendar_year": false,
+    "year_step": 1,
+    "start_moved_4_weeks": false,
+    "unselected": {
+     "start": "01/07",
+     "start_next_year": false,
+     "start_weekday": null,
+     "end": "01/07",
+     "end_next_year": false,
+     "end_weekday": null,
+     "end_day": "21/12"
+    }
+   },
+   "exe": {
+    "create": "0x8318f0",
+    "create_fn": "create_south_american_club_comps",
+    "create_spec": "SOUTH_AMERICAN_CLUB_COMPS"
+   }
+  },
+  {
+   "key_row": 6,
+   "role": "continent",
+   "continent": {
+    "key": "KEY_CONTINENT_ASIA",
+    "db": "Asia"
+   },
+   "main_cup": null,
+   "competitions": [
+    {
+     "id": "afc_champions_cup"
+    },
+    {
+     "id": "afc_cup_winners_cup"
+    },
+    {
+     "id": "afc_super_cup"
+    }
+   ],
+   "competition_count": {
+    "mode": "continent_has_selected_nation",
+    "count": 3
+   },
+   "season": {
+    "start": "01/07",
+    "start_weekday": "sat",
+    "start_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end": "01/07",
+    "end_weekday": "sat",
+    "end_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end_day": "28/08",
+    "season_year": {
+     "base": "fixed",
+     "year": 2001
+    },
+    "calendar_year": false,
+    "year_step": 1,
+    "start_moved_4_weeks": false,
+    "unselected": {
+     "start": "01/07",
+     "start_next_year": false,
+     "start_weekday": null,
+     "end": "01/07",
+     "end_next_year": false,
+     "end_weekday": null,
+     "end_day": "21/02"
+    }
+   },
+   "exe": {
+    "create": "0x831ba0",
+    "create_fn": "create_asian_club_comps",
+    "create_spec": "ASIAN_CLUB_COMPS"
+   }
+  },
+  {
+   "key_row": 7,
+   "role": "continent",
+   "continent": {
+    "key": "KEY_CONTINENT_OCEANIA",
+    "db": "Oceania"
+   },
+   "main_cup": null,
+   "competitions": [
+    {
+     "id": "ofc_club_championship"
+    }
+   ],
+   "competition_count": {
+    "mode": "continent_has_selected_nation",
+    "count": 1
+   },
+   "season": {
+    "start": "01/07",
+    "start_weekday": "sat",
+    "start_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end": "01/07",
+    "end_weekday": "sat",
+    "end_year": {
+     "base": "game",
+     "offset": 0
+    },
+    "end_day": "21/07",
+    "season_year": {
+     "base": "fixed",
+     "year": 2001
+    },
+    "calendar_year": false,
+    "year_step": 1,
+    "start_moved_4_weeks": false,
+    "unselected": {
+     "start": "01/07",
+     "start_next_year": false,
+     "start_weekday": null,
+     "end": "01/07",
+     "end_next_year": false,
+     "end_weekday": null,
+     "end_day": "21/07"
+    }
+   },
+   "exe": {
+    "create": "0x831eb0",
+    "create_fn": "create_oceania_club_comps",
+    "create_spec": "OCEANIA_CLUB_COMPS"
+   }
+  }
+ ],
+ "key_table": {
+  "rows": 35,
+  "world_rows": [
+   0,
+   1,
+   2
+  ],
+  "continent_rows": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "nation_rows": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ],
+  "default_row": 3,
+  "not_found_row": 4,
+  "nations": {
+   "arg": 8,
+   "aus": 9,
+   "bel": 10,
+   "bra": 11,
+   "cro": 12,
+   "den": 13,
+   "eng": 14,
+   "fin": 15,
+   "fra": 16,
+   "ger": 17,
+   "gre": 18,
+   "hol": 19,
+   "ire": 20,
+   "ita": 21,
+   "jap": 22,
+   "nir": 23,
+   "nor": 24,
+   "pol": 25,
+   "por": 26,
+   "rus": 27,
+   "sco": 28,
+   "kor": 29,
+   "spa": 30,
+   "swe": 31,
+   "tur": 32,
+   "usa": 33,
+   "wel": 34
+  }
+ },
+ "discipline": [
+  {
+   "id": "fifa",
+   "name": "international",
+   "rule_set": 0,
+   "scale": 10,
+   "slot": "world",
+   "rules": {
+    "league": 255,
+    "cup": 255,
+    "continental": 255
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 2,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": null
+    },
+    "reason_of_both": "count",
+    "new_season": "keep",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ec34",
+    "constructor": "0x7df180",
+    "source": "ruling_body/rb_international.rs"
+   }
+  },
+  {
+   "id": "uefa",
+   "name": "europe",
+   "rule_set": 1,
+   "scale": 10,
+   "slot": "continental",
+   "rules": {
+    "league": 255,
+    "cup": 255,
+    "continental": 1
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 3,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": null
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96eb34",
+    "constructor": "0x7dd400",
+    "source": "ruling_body/rb_europe.rs"
+   }
+  },
+  {
+   "id": "conmebol",
+   "name": "south_america",
+   "rule_set": 2,
+   "scale": 10,
+   "slot": "continental",
+   "rules": {
+    "league": 255,
+    "cup": 255,
+    "continental": 2
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 2,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": null
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ee34",
+    "constructor": "0x7e29e0",
+    "source": "ruling_body/rb_south_america.rs"
+   }
+  },
+  {
+   "id": "afc",
+   "name": "asia",
+   "rule_set": 41,
+   "scale": 10,
+   "slot": "continental",
+   "rules": {
+    "league": 255,
+    "cup": 255,
+    "continental": 41
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 2,
+     "every": 2,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": null
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ea14",
+    "constructor": "0x7db360",
+    "source": "ruling_body/rb_asia.rs"
+   }
+  },
+  {
+   "id": "ofc",
+   "name": "oceania",
+   "rule_set": 35,
+   "scale": 10,
+   "slot": "continental",
+   "rules": {
+    "league": 255,
+    "cup": 255,
+    "continental": 35
+   },
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {
+     "from": 3,
+     "every": 3,
+     "matches": 1
+    },
+    "amount": "since_last",
+    "starts": 0,
+    "red": {
+     "matches": 1,
+     "offence_ban": null
+    },
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   },
+   "exe": {
+    "vtable": "0x96ed74",
+    "constructor": "0x7e13d0",
+    "source": "ruling_body/rb_oceania.rs"
+   }
+  }
+ ],
+ "nation_groups": {
+  "hispanic_america": [
+   "Argentina",
+   "Bolivia",
+   "Chile",
+   "Colombia",
+   "Ecuador",
+   "Paraguay",
+   "Peru",
+   "Uruguay",
+   "Venezuela",
+   "Costa Rica",
+   "El Salvador",
+   "Guatemala",
+   "Honduras",
+   "Nicaragua",
+   "Panama",
+   "Cuba",
+   "Dominican Republic",
+   "Mexico",
+   "Puerto Rico"
+  ],
+  "central_america": [
+   "Costa Rica",
+   "El Salvador",
+   "Guatemala",
+   "Honduras",
+   "Nicaragua",
+   "Panama"
+  ],
+  "caribbean": [
+   "Antigua & Barbuda",
+   "Bahamas",
+   "Barbados",
+   "Belize",
+   "Dominica",
+   "Grenada",
+   "Guyana",
+   "Jamaica",
+   "St Kitts & Nevis",
+   "Saint Lucia",
+   "St Vincent & The Grenadines",
+   "Trinidad & Tobago",
+   "Anguilla",
+   "Aruba",
+   "Bermuda",
+   "Bonaire",
+   "British Virgin Islands",
+   "Cayman Islands",
+   "Cuba",
+   {
+    "db": "Curaçao",
+    "aliases": [
+     "Netherlands Antilles"
+    ]
+   },
+   "Dominican Republic",
+   "Guadeloupe",
+   "Haiti",
+   "Martinique",
+   "Montserrat",
+   "Puerto Rico",
+   "Saint-Martin",
+   "Sint Maarten",
+   "Surinam",
+   "Turks and Caicos Islands",
+   "US Virgin Islands"
+  ],
+  "mercosur": [
+   "Argentina",
+   "Bolivia",
+   "Brazil",
+   "Paraguay",
+   "Uruguay"
+  ],
+  "lusophone": [
+   "Angola",
+   "Brazil",
+   "Cape Verde Islands",
+   "Equatorial Guinea",
+   "Guinea-Bissau",
+   "Mozambique",
+   "Portugal",
+   "São Tomé & Principe",
+   {
+    "db": "Timor-Leste",
+    "aliases": [
+     "Timor"
+    ]
+   }
+  ],
+  "nordic": [
+   "Denmark",
+   "Faroe Islands",
+   "Finland",
+   "Iceland",
+   "Norway",
+   "Sweden"
+  ],
+  "efta": [
+   "Iceland",
+   "Liechtenstein",
+   "Norway",
+   "Switzerland"
+  ],
+  "eea": [
+   "eu",
+   "Iceland",
+   "Liechtenstein",
+   "Norway"
+  ],
+  "british_isles": [
+   "eng",
+   "sco",
+   "wel",
+   "nir",
+   "ire"
+  ],
+  "former_yugoslavia": [
+   "Bosnia-Herzegovina",
+   "Croatia",
+   "Kosovo",
+   {
+    "db": "North Macedonia",
+    "aliases": [
+     "FYR of Macedonia"
+    ]
+   },
+   "Montenegro",
+   {
+    "db": "Serbia",
+    "aliases": [
+     "Yugoslavia"
+    ]
+   },
+   "Slovenia"
+  ],
+  "commonwealth": [
+   "Antigua & Barbuda",
+   "Bahamas",
+   "Barbados",
+   "Belize",
+   "Dominica",
+   "Grenada",
+   "Guyana",
+   "Jamaica",
+   "St Kitts & Nevis",
+   "Saint Lucia",
+   "St Vincent & The Grenadines",
+   "Trinidad & Tobago",
+   "Australia",
+   "Bangladesh",
+   "Botswana",
+   "Brunei Darussalam",
+   "Cameroon",
+   "Canada",
+   "Cyprus",
+   {
+    "db": "eSwatini",
+    "aliases": [
+     "Swaziland"
+    ]
+   },
+   "Fiji",
+   "Gabon",
+   "The Gambia",
+   "Ghana",
+   "India",
+   "Kenya",
+   "Lesotho",
+   "Malawi",
+   "Malaysia",
+   "Maldives",
+   "Malta",
+   "Mauritius",
+   "Mozambique",
+   "Namibia",
+   "New Zealand",
+   "Nigeria",
+   "Pakistan",
+   "Papua New Guinea",
+   "Rwanda",
+   "Samoa",
+   "Seychelles",
+   "Sierra Leone",
+   "Singapore",
+   "Solomon Islands",
+   "South Africa",
+   "Sri Lanka",
+   "Tanzania",
+   "Togo",
+   "Tonga",
+   "Uganda",
+   "England",
+   "Scotland",
+   "Wales",
+   "Northern Ireland",
+   "Vanuatu",
+   "Zambia"
+  ],
+  "arab": [
+   "Algeria",
+   "Bahrain",
+   "Comoros",
+   "Djibouti",
+   "Egypt",
+   "Iraq",
+   "Jordan",
+   "Kuwait",
+   "Lebanon",
+   "Libya",
+   "Mauritania",
+   "Morocco",
+   "Oman",
+   "Palestine",
+   "Qatar",
+   "Saudi Arabia",
+   "Somalia",
+   "Sudan",
+   "Syria",
+   "Tunisia",
+   "United Arab Emirates",
+   "Yemen"
+  ],
+  "cotonou": [
+   "Antigua & Barbuda",
+   "Bahamas",
+   "Barbados",
+   "Belize",
+   "Dominica",
+   "Grenada",
+   "Guyana",
+   "Jamaica",
+   "St Kitts & Nevis",
+   "Saint Lucia",
+   "St Vincent & The Grenadines",
+   "Trinidad & Tobago",
+   "Dominican Republic",
+   "Haiti",
+   "Surinam",
+   "Angola",
+   "Benin",
+   "Botswana",
+   "Burkina Faso",
+   "Burundi",
+   "Cameroon",
+   "Cape Verde Islands",
+   "Central African Republic",
+   "Chad",
+   "Comoros",
+   "The Congo",
+   "Democratic Republic of Congo",
+   "Djibouti",
+   "Equatorial Guinea",
+   "Eritrea",
+   {
+    "db": "eSwatini",
+    "aliases": [
+     "Swaziland"
+    ]
+   },
+   "Ethiopia",
+   "Gabon",
+   "The Gambia",
+   "Ghana",
+   "Guinea",
+   "Guinea-Bissau",
+   "Ivory Coast",
+   "Kenya",
+   "Lesotho",
+   "Liberia",
+   "Madagascar",
+   "Malawi",
+   "Mali",
+   "Mauritania",
+   "Mauritius",
+   "Mozambique",
+   "Namibia",
+   "Niger",
+   "Nigeria",
+   "Rwanda",
+   "São Tomé & Principe",
+   "Senegal",
+   "Seychelles",
+   "Sierra Leone",
+   "Somalia",
+   "South Africa",
+   "South Sudan",
+   "Sudan",
+   "Tanzania",
+   "Togo",
+   "Uganda",
+   "Zambia",
+   "Zimbabwe",
+   "Cook Islands",
+   "Fiji",
+   "Papua New Guinea",
+   "Samoa",
+   "Solomon Islands",
+   {
+    "db": "Timor-Leste",
+    "aliases": [
+     "Timor"
+    ]
+   },
+   "Tonga",
+   "Vanuatu"
+  ]
+ },
+ "suspended_nations": [],
+ "money": {
+  "prize_multiplier": 1,
+  "rates_per_pound": {
+   "GBP": 1,
+   "ARS": 1.49,
+   "AUD": 2.49,
+   "BEF": 64.26,
+   "BRL": 2.73,
+   "HRK": 12.11,
+   "DKK": 11.88,
+   "EUR": 1.55,
+   "FIM": 9.47,
+   "FRF": 10.45,
+   "DEM": 3.11,
+   "NLG": 3.51,
+   "GRD": 534.88,
+   "IEP": 1.25,
+   "ITL": 3083.93,
+   "JPY": 157.94,
+   "NOK": 13.08,
+   "PLN": 6.59,
+   "PTE": 0.31839,
+   "RUB": 41.71,
+   "ESP": 264.53,
+   "SEK": 16,
+   "CHF": 2.46,
+   "TRL": 932755.62,
+   "USD": 1.62,
+   "KRW": 1904
+  }
+ },
+ "national_ranking": {
+  "mode": "original"
+ },
+ "national_team_dates": {
+  "uefa": [
+   {
+    "date": "24/03",
+    "weekday": "sat",
+    "year": 0
+   },
+   {
+    "date": "25/04",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "15/11",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "15/11",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "24/03",
+    "weekday": "sat",
+    "year": 2
+   },
+   {
+    "date": "25/04",
+    "weekday": "wed",
+    "year": 2
+   },
+   {
+    "date": "15/11",
+    "weekday": "wed",
+    "year": 2
+   },
+   {
+    "date": "15/11",
+    "weekday": "wed",
+    "year": 3
+   }
+  ],
+  "conmebol": [
+   {
+    "date": "16/08",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "06/09",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "07/10",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "15/11",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "29/03",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "26/04",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "16/08",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "06/09",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "07/10",
+    "weekday": "wed",
+    "year": 1
+   }
+  ],
+  "concacaf": [
+   {
+    "date": "25/08",
+    "weekday": "sat",
+    "year": 0
+   },
+   {
+    "date": "18/11",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "15/12",
+    "weekday": "sun",
+    "year": 0
+   },
+   {
+    "date": "10/01",
+    "weekday": "sun",
+    "year": 1
+   },
+   {
+    "date": "23/02",
+    "weekday": "sun",
+    "year": 1
+   },
+   {
+    "date": "24/03",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "28/04",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "07/09",
+    "weekday": "tue",
+    "year": 1
+   },
+   {
+    "date": "09/10",
+    "weekday": "sat",
+    "year": 1
+   }
+  ],
+  "afc": [
+   {
+    "date": "09/06",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "07/09",
+    "weekday": "tue",
+    "year": 1
+   }
+  ],
+  "caf": [
+   {
+    "date": "10/10",
+    "weekday": "sat",
+    "year": 0
+   },
+   {
+    "date": "18/11",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "15/12",
+    "weekday": "sun",
+    "year": 0
+   },
+   {
+    "date": "12/01",
+    "weekday": "sun",
+    "year": 1
+   },
+   {
+    "date": "24/02",
+    "weekday": "sun",
+    "year": 1
+   },
+   {
+    "date": "24/03",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "28/04",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "09/06",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "24/07",
+    "weekday": "sun",
+    "year": 1
+   },
+   {
+    "date": "18/08",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "09/10",
+    "weekday": "sat",
+    "year": 1
+   }
+  ],
+  "ofc": [
+   {
+    "date": "10/10",
+    "weekday": "sat",
+    "year": 0
+   },
+   {
+    "date": "18/11",
+    "weekday": "wed",
+    "year": 0
+   },
+   {
+    "date": "15/12",
+    "weekday": "sun",
+    "year": 0
+   },
+   {
+    "date": "10/01",
+    "weekday": "sun",
+    "year": 1
+   },
+   {
+    "date": "24/03",
+    "weekday": "wed",
+    "year": 1
+   },
+   {
+    "date": "25/07",
+    "weekday": "sun",
+    "year": 1
+   },
+   {
+    "date": "07/09",
+    "weekday": "tue",
+    "year": 1
+   },
+   {
+    "date": "09/10",
+    "weekday": "sat",
+    "year": 1
+   },
+   {
+    "date": "17/11",
+    "weekday": "wed",
+    "year": 1
+   }
+  ]
+ },
+ "naturalisation": {
+  "years": null,
+  "eu_too": false,
+  "country_of": "club",
+  "nations": [
+   {
+    "of": [
+     "uefa"
+    ],
+    "years": 5
+   }
+  ]
+ },
+ "transfers": {
+  "europe_rule_set": {
+   "slot": 0,
+   "windows": [],
+   "cup_tied": {
+    "mode": "european",
+    "over_age": 19,
+    "code": 8,
+    "intertoto_round": "0x96"
+   }
+  },
+  "defaults": {
+   "foreigners_squad": 50,
+   "non_eu_squad": 30,
+   "non_eu_only_for_european_rule_sets": true,
+   "no_windows_means_always_open": true,
+   "loans": "always",
+   "loan_end": "any_time",
+   "loan_period": "next_month_to_season_end",
+   "contract_type_5_ineligible": true
+  },
+  "fifa_rules_change": "31/08/2001",
+  "free_transfer_after_fifa_rules_change": true,
+  "work_permit": {
+   "reputation_over": 8500,
+   "wage_over": 34999,
+   "young": {
+    "under": 24,
+    "pa_over": 190
+   },
+   "caps": {
+    "over": 20,
+    "nation_reputation_over": 3000,
+    "under_age": 32
+   },
+   "national_matches_share": {
+    "of_16": 11,
+    "percent": 70
+   },
+   "refused_under_matches": 5,
+   "kept_if": {
+    "matches_over_absences_x": 3,
+    "absences_under": 4
+   },
+   "exceptions_2001": [
+    "Collin",
+    "Devon"
+   ]
+  },
+  "compensation": {
+   "swe_between_swedish_clubs": 0.5,
+   "uk_and_ireland_under_24": 0.5
+  },
+  "nation_keeps_players": [
+   "Saudi Arabia"
+  ]
+ },
+ "registration": {
+  "european": {
+   "limit": 25,
+   "free_up_to_age": 19,
+   "january_signings": false,
+   "code": {
+    "stages": 3,
+    "starters": 11,
+    "substitutes": 14,
+    "first_stage_substitutes_unmarked": 9,
+    "third_stage_max_dropped": 2,
+    "minimum": 21,
+    "excluded": [
+     "loan",
+     "contract_type_5"
+    ],
+    "competitions": [
+     "european_cup",
+     "uefa_cup",
+     "intertoto_cup"
+    ]
+   }
+  },
+  "national_squad_finals": 23
+ },
+ "rescheduling": {
+  "windows_by_category": {
+   "2": "until_next_round",
+   "4": [
+    "+3d",
+    "+2w"
+   ],
+   "6": [
+    "+3d",
+    "+2w"
+   ],
+   "5": [
+    "0",
+    "+1w"
+   ],
+   "7": [
+    "-3d",
+    "+1w"
+   ],
+   "8": [
+    "-3d",
+    "+1w"
+   ],
+   "10": [
+    "-3d",
+    "+1w"
+   ]
+  },
+  "weekday_order": [
+   2,
+   1,
+   5,
+   6,
+   0,
+   3,
+   4
+  ],
+  "step_days": 4,
+  "not_found": "+2d",
+  "callups": {
+   "over": 2,
+   "days_around_fifa_date": [
+    -1,
+    1
+   ]
+  }
+ },
+ "discipline_global": {
+  "ban_expiry_years": {
+   "default": 2,
+   "world": 4
+  },
+  "friendly": "none",
+  "reserve": "red_with_code_10_up",
+  "red_card_extra": {
+   "9": [
+    1,
+    3
+   ],
+   "10": [
+    1,
+    5
+   ],
+   "11": "scale*8/20+4",
+   "12": "scale*28/20+12"
+  },
+  "referee_assault_days": {
+   "default": 90,
+   "season_ending_within_80_days": 180
+  },
+  "appeals": {
+   "always_refused": [
+    "gre",
+    "aus"
+   ],
+   "no_second_chance": [
+    "arg"
+   ],
+   "no_day_cut": [
+    "fra",
+    "cro",
+    "arg"
+   ],
+   "match_cut": {
+    "fra": 1,
+    "gre": [
+     1,
+     2
+    ]
+   }
+  }
+ },
+ "banned_friendlies": [
+  [
+   "Iran",
+   "United States"
+  ],
+  [
+   "Iraq",
+   "*"
+  ],
+  [
+   "Vietnam",
+   "United States"
+  ],
+  [
+   "North Korea",
+   "South Korea"
+  ]
+ ],
+ "default_league_by_language": {
+  "0": "eng",
+  "1": "eng",
+  "2": "fra",
+  "3": "ger",
+  "4": "ita",
+  "5": "spa",
+  "6": "den",
+  "7": "hol",
+  "8": "nor",
+  "9": "por",
+  "10": "swe",
+  "11": "jap",
+  "12": "kor"
+ },
+ "presets": [
+  {
+   "name": "subs_all_9_5",
+   "label": "Subs: 9+5 everywhere",
+   "targets": [
+    "*"
+   ],
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  },
+  {
+   "name": "subs_all_but_england_9_5",
+   "label": "Subs: 9+5 not England",
+   "targets": [
+    "*",
+    "!eng_*"
+   ],
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  },
+  {
+   "name": "euro_register_30",
+   "label": "Euro registration 30",
+   "patch": {
+    "registration": {
+     "european": {
+      "limit": 30
+     }
+    }
+   },
+   "note": "the option is for the clubs of the human managers alone"
+  },
+  {
+   "name": "national_squad_26",
+   "label": "National squads of 26",
+   "patch": {
+    "registration": {
+     "national_squad_finals": 26
+    }
+   },
+   "note": "the option also makes the squads of the other matches bigger"
+  },
+  {
+   "name": "no_work_permits",
+   "label": "No work permits",
+   "patch": {
+    "transfers": {
+     "work_permit": null
+    }
+   },
+   "note": "every nation file: work_permit null"
+  },
+  {
+   "name": "no_new_transfer_rules",
+   "label": "No unprotected contracts",
+   "patch": {
+    "transfers": {
+     "fifa_rules_change": null
+    }
+   }
+  },
+  {
+   "name": "january_champions",
+   "label": "January signings in CL",
+   "patch": {
+    "registration": {
+     "european": {
+      "january_signings": true
+     }
+    }
+   }
+  },
+  {
+   "name": "b_teams_50",
+   "label": "B teams: 50 players",
+   "targets": [
+    "spa",
+    "ger",
+    "por"
+   ],
+   "patch": {
+    "squad": {
+     "b_team_joint_squad": 50
+    }
+   }
+  },
+  {
+   "name": "foreign_none_all",
+   "label": "No foreign limits",
+   "targets": [
+    "*"
+   ],
+   "patch": {
+    "squad": {
+     "foreigners_squad": 50
+    }
+   },
+   "note": "every nation rule set: the squad foreign limit becomes 50"
+  },
+  {
+   "name": "foreign_none_eu",
+   "label": "No non-EU match limits",
+   "targets": [
+    "*"
+   ],
+   "patch": {
+    "squad": {
+     "non_eu_named": null
+    }
+   },
+   "note": "the match non-EU limits off"
+  },
+  {
+   "name": "fitness_nick_v3",
+   "label": "Fitness: Nick V3",
+   "targets": [
+    "*"
+   ],
+   "patch": {
+    "season": {
+     "always_in_season": true
+    }
+   }
+  },
+  {
+   "name": "loans_in_europe",
+   "label": "Loans: play in Europe",
+   "patch": {
+    "transfers": {
+     "loans_play_in_europe": true
+    }
+   }
+  },
+  {
+   "name": "loans_no_purchase",
+   "label": "Loans: can't be bought",
+   "patch": {
+    "transfers": {
+     "on_loan_protected": true
+    }
+   }
+  }
+ ],
+ "status": [
+  "transfers: the Tweaks loan rules stay in the Tweaks (decision 13)",
+  "international dates (110) live in the competitions part"
+ ]
+}

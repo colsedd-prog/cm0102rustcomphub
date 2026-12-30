@@ -1,0 +1,53 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ger_super",
+ "label": "DFL-Supercup",
+ "engine": "data",
+ "about": {
+  "pt": "Um jogo só, em agosto, duas semanas antes da Bundesliga: o campeão alemão contra o vencedor da copa. Quando o mesmo clube ganhou os dois, o adversário é o vice da liga. Em 2010 foi em campo neutro, em Augsburg: o Bayern, campeão da liga e da copa, contra o Schalke, vice da liga.",
+  "en": "One match, in August, two weeks before the Bundesliga starts: the champion of Germany against the winner of the cup. When one club won both, the other side is the runner-up of the league. In 2010 it was on neutral ground, in Augsburg: Bayern, champions and cup winners, against Schalke, the runners-up.",
+  "model": "super_cup",
+  "regulation": "DFL, 2010",
+  "not_as_real": [
+   {
+    "pt": "O que acontecia no empate não foi achado para 2010: aqui vai direto para os pênaltis, como na edição de 2026.",
+    "en": "What happened on a draw was not found for 2010: here it goes straight to penalties, as in the 2026 edition."
+   },
+   {"pt": "O prêmio não foi achado: aqui não há nenhum.", "en": "The prize money was not found: here there is none."}
+  ]
+ },
+ "identity": {"db": "German DFL-Supercup", "db_aliases": ["German Super Cup"], "nation": "ger", "roles": ["nation.super_cup"]},
+ "new_competition": {"name": "German DFL-Supercup", "short_name": "DFL-Supercup", "abbreviation": "SC", "reputation": 6},
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "constructor": {"discipline": "cup", "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 3, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "10/07", "year": 0, "weekday": "sat"},
+     "match": {"date": "07/08", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 8,
+     "name": 0,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ger_first", "winner": true, "class": 0},
+  {"from": "ger_cup", "winner": true, "class": 1},
+  {"if_same_club": {"from": "ger_first", "runner_up": true, "class": 1}}
+ ],
+ "variants": []
+}

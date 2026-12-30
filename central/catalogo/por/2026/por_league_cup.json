@@ -1,0 +1,95 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_league_cup",
+ "label": "Taça da Liga",
+ "source": "2026/27",
+ "engine": "data",
+ "about": {
+  "pt": "Oito clubes: os seis primeiros da última Primeira Liga e os dois melhores da última Segunda Liga que não são times B. Nas quartas de final, em outubro, joga em casa o mais bem colocado: o primeiro enfrenta o segundo da Segunda Liga, o segundo enfrenta o primeiro dela, o terceiro pega o sexto, e o quarto pega o quinto. As semifinais e a final são em Leiria, na mesma semana de janeiro. Cada confronto é um jogo, e o empate vai direto aos pênaltis.",
+  "en": "Eight clubs: the first six of the last Primeira Liga and the best two of the last Segunda Liga that are not B teams. In the quarter-finals, in October, the better placed plays at home: the first meets the second of the Segunda Liga, the second meets the first of it, the third plays the sixth, and the fourth plays the fifth. The semi-finals and the final are in Leiria, in the same week of January. Each tie is one match, and a draw goes straight to penalties.",
+  "model": "cup_single",
+  "regulation": "Liga Portugal, Taça da Liga 2026/27",
+  "not_as_real": [
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; no regulamento são 12.",
+    "en": "The bench has 9 substitutes, the most the game accepts; in the regulations it is 12."
+   },
+   {
+    "pt": "Este formato é o último de oito clubes: em 2027/28 a prova volta a ter todos os clubes das duas ligas. Aqui ele continua.",
+    "en": "This format is the last with eight clubs: in 2027/28 the competition goes back to having all the clubs of the two leagues. Here it continues."
+   }
+  ]
+ },
+ "identity": {"db": "Portuguese League Cup", "db_aliases": ["Taça da Liga", "Portuguese Taça da Liga"], "nation": "por", "roles": ["nation.league_cup"]},
+ "new_competition": {"name": "Portuguese League Cup", "short_name": "League Cup", "abbreviation": "TDL", "reputation": 8},
+ "class": {"type": "cup"},
+ "optional": true,
+ "constructor": {"discipline": "national", "importance": 12, "stages": 0, "year": "game"},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 8, "prize_fund": 800000},
+ "dates": {"setup": "22/06"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 120,
+     "draw": {"date": "08/07", "year": 0, "weekday": "wed"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [8, 769, 0],
+     "match_category": 6,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "thu", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "name": 130,
+     "draw": {"date": "30/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/01", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 8,
+     "bits": [0, 769, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "Estádio Dr. Magalhães Pessoa", "aliases": ["Dr. Magalhães Pessoa"]},
+     "match_days": [
+      {"slot": 0, "weekday": "wed", "time": "evening", "code": 3, "venue": {"stadium": "Estádio Dr. Magalhães Pessoa", "aliases": ["Dr. Magalhães Pessoa"]}}
+     ]
+    },
+    {
+     "name": 150,
+     "draw": {"date": "07/01", "year": 1, "weekday": "thu"},
+     "match": {"date": "09/01", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 8,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "Estádio Dr. Magalhães Pessoa", "aliases": ["Dr. Magalhães Pessoa"]}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "por_second", "last_season": true, "exclude": "b_teams", "order": "position", "count": 1, "class": 2},
+  {"from": "por_prm", "last_season": true, "positions": [2], "in_front": true, "class": 7},
+  {"from": "por_prm", "last_season": true, "positions": [3], "class": 6},
+  {"from": "por_prm", "last_season": true, "positions": [6], "class": 3},
+  {"from": "por_prm", "last_season": true, "positions": [5], "in_front": true, "class": 4},
+  {"from": "por_prm", "last_season": true, "positions": [4], "in_front": true, "class": 5},
+  {"from": "por_second", "last_season": true, "exclude": "b_teams", "order": "position", "count": 1, "in_front": true, "class": 1},
+  {"from": "por_prm", "last_season": true, "positions": [1], "in_front": true, "class": 8}
+ ],
+ "variants": [],
+ "presets": []
+}

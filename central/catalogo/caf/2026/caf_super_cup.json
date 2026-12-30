@@ -1,0 +1,60 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "caf_super_cup",
+ "about": {
+  "pt": "Um jogo só entre o campeão da Liga dos Campeões da CAF e o da Copa da Confederação da temporada anterior. É na casa do campeão da Liga dos Campeões: em 2026, em 8 de novembro. O empate depois dos 90 minutos vai direto para os pênaltis, sem prorrogação. Se o mesmo clube ganhou as duas, joga o vice da Copa da Confederação.",
+  "en": "A single match between the winners of the CAF Champions League and of the Confederation Cup of the season before. It is on the ground of the winner of the Champions League: in 2026, on 8 November. A draw after 90 minutes goes straight to penalties, with no extra time. If the same club won both, the runner-up of the Confederation Cup plays.",
+  "model": "super_cup",
+  "regulation": "2026",
+  "prize_real": {"pt": "Dólares, 2026: campeão 500.000; vice 250.000", "en": "Dollars, 2026: champion 500,000; runner-up 250,000"},
+  "not_as_real": [
+   {
+    "pt": "O que acontece quando um clube ganha as duas copas não foi encontrado: o vice da Copa da Confederação é suposição.",
+    "en": "What happens when a club wins both cups was not found: the Confederation Cup runner-up is an assumption."
+   },
+   {
+    "pt": "Na primeira temporada de uma base sem campeão da Copa da Confederação joga o da Recopa Africana ou, sem ele, o melhor clube da África pela reputação.",
+    "en": "In the first season of a database without a Confederation Cup champion, the African Cup Winners' Cup winner plays or, without one, the best club in Africa by reputation."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "African Super Cup", "db_aliases": ["CAF Super Cup"], "nation": null, "confederation": "caf", "roles": []},
+ "class": {"type": "super_cup", "modes": {}},
+ "optional": true,
+ "needs": ["caf_champions_league", "caf_confederation_cup"],
+ "constructor": {"year": "game", "discipline": "own", "importance": 20, "stages": 0},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"setup": "27/06", "start": "08/11", "end": "08/11"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "08/11", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 41000, 20500]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "caf_champions_league", "winner": true, "class": 1},
+  {"from": "caf_confederation_cup", "winner": true, "fallback": {"db": "African Cup Winners' Cup"}, "class": 0},
+  {"if_same_club": {"from": "caf_confederation_cup", "runner_up": true, "class": 0}},
+  {"from": {"confederation": "caf"}, "order": "reputation", "fill_to": 2, "class": 0}
+ ],
+ "variants": [],
+ "new_competition": {"name": "CAF Super Cup", "short_name": "CAF Super Cup", "gender": "f", "abbreviation": "CSC", "reputation": 8}
+}

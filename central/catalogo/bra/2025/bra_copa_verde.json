@@ -1,0 +1,115 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_copa_verde",
+ "label": "Copa Verde",
+ "about": {
+  "pt": "O torneio dos clubes do Norte, do Centro-Oeste e do Espírito Santo, de janeiro a abril, com 24 clubes. Dezesseis jogam a primeira fase, em jogo único; os oito mais fortes entram nas oitavas, também em um jogo só. Quartas, semifinais e final são em ida e volta. O empate vai aos pênaltis. O campeão de 2025 ganhou uma vaga na terceira fase da Copa do Brasil. Em 2026 a Copa Verde virou a decisão entre dois campeões regionais.",
+  "en": "The tournament of the clubs of the North, the Central-West and Espírito Santo, from January to April, with 24 clubs. Sixteen play the first round, single matches; the eight strongest come in at the round of 16, a single match as well. The quarter-finals, the semi-finals and the final are over two legs. A draw goes to penalties. The winner of 2025 had a place in the third round of the Copa do Brasil. In 2026 the Copa Verde became the decider between two regional winners.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "Copa Verde de 2025.", "en": "Copa Verde 2025."},
+  "not_as_real": [
+   {
+    "pt": "Quem é do lado do Norte e quem é do lado do Centro-Oeste, que só se encontram na final, o mapa diz: a metade mais ao norte e a mais ao sul.",
+    "en": "The map decides who is on the North side and who is on the Centre-West side, who only meet in the final: the northernmost half and the southernmost half."
+   },
+   {
+    "pt": "As vagas saíam dos estaduais, de torneios seletivos e do Ranking da CBF; aqui saem da ordem do último campeonato.",
+    "en": "The places came from the state championships, selective tournaments and the CBF Ranking; here they come from the order of the last championship."
+   },
+   {
+    "pt": "Os pênaltis no empate são a regra das copas da CBF; a desta não foi conferida.",
+    "en": "Penalties after a draw are the rule in the CBF cups; this cup's own rule was not checked."
+   },
+   {
+    "pt": "Entre 2014 e 2024 o número de clubes mudou várias vezes; este é o formato de 2025.",
+    "en": "Between 2014 and 2024 the number of clubs changed several times; this is the 2025 format."
+   },
+   {"pt": "Os prêmios do arquivo são estimativa na escala do jogo (2001).", "en": "The file's prize money is an estimate on the game's scale (2001)."},
+   {"pt": "O banco de verdade tem mais lugares; o jogo só aceita nove.", "en": "The real bench has more places; the game accepts only nine."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Copa Verde", "db_aliases": ["Green Cup"], "nation": "bra", "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": "own", "importance": 12, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 24, "prize_fund": 0},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "14/01", "year": 0, "weekday": "tue"},
+     "match": {"date": "22/01", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "24/01", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [16, 8, 8, 16],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "07/02", "year": 0, "weekday": "fri"},
+     "match": {"date": "12/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "28/02", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 0, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "24/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 5],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 14],
+     "prizes": [0, 100000, 50000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bra_reg_north", "by": "reserve_division", "order": "reputation", "count": 4, "round": 2},
+  {"from": ["bra_reg_goias", "bra_reg_central"], "by": "reserve_division", "order": "reputation", "count": 4, "round": 2},
+  {"from": "bra_reg_north", "by": "reserve_division", "order": "position", "count": 8},
+  {"from": "bra_reg_goias", "by": "reserve_division", "order": "position", "count": 1},
+  {"from": "bra_reg_central", "by": "reserve_division", "order": "position", "count": 7}
+ ],
+ "new_competition": {"name": "Copa Verde", "short_name": "Copa Verde", "abbreviation": "CVE", "reputation": 9}
+}

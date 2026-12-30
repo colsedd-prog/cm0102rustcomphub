@@ -1,0 +1,316 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_chal_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Irish Senior Challenge Cup",
+  "nation": "ire",
+  "roles": [
+   "nation.main_cup"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 16,
+  "discipline_name": "ireland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 42,
+  "prize_fund": 100000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "01/11",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "28/11",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      20,
+      10,
+      20,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "06/12",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "09/01",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      22,
+      20
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "17/01",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "06/02",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "14/02",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "04/03",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "13/03",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "02/04",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "03/04",
+      "year": 1,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "30/04",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 1024,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      1,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": [
+    {
+     "db": "Irish Munster Senior League"
+    },
+    {
+     "db": "Irish Leinster Senior League",
+     "db_aliases": [
+      "Irish Leinster Senior League Premier"
+     ]
+    },
+    {
+     "db": "Irish Ulster Senior League"
+    },
+    {
+     "db": "Irish Connacht Senior League"
+    }
+   ],
+   "read": 200,
+   "count_each": 5,
+   "order": "drawn"
+  },
+  {
+   "from": [
+    "ire_prm",
+    "ire_first"
+   ]
+  }
+ ],
+ "exe": {
+  "vtable": "0x96bc2c",
+  "id": "0x9cf840",
+  "key": "KEY_CLUB_COMP_IRISH_SENIOR_CHALLENGE_CUP",
+  "constructor": "0x6340a0",
+  "routines": {
+   "create_round_table": "0x634360",
+   "collect_entrants": "0x6347d0",
+   "start_new_season": "0x634a60",
+   "constructor": "0x6340a0",
+   "~IreChalCup": "0x634290",
+   "scalar_deleting_destructor": "0x634270",
+   "set_up_rounds": "0x634c10"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack FAI Cup fixes (the FAI Cup without replays, the final at the national stadium)",
+  "presets: option pack FAI Cup restructure (the FAI Cup of 40 clubs)",
+  "presets: option pack Ireland - Russia swap (the FAI Cup from April to November)"
+ ]
+}

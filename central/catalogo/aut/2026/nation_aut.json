@@ -1,0 +1,95 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "aut",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Austria", "continent": "europe"},
+ "about": {
+  "pt": "A Bundesliga, de 12 clubes, a 2. Liga, de 16, e a Copa da Áustria, de 64. A temporada vai do fim de julho ao fim de maio, com a pausa de inverno de meados de dezembro ao fim de janeiro. Não há limite de estrangeiros. As janelas de transferências são as da Bundesliga em 2026/27: de 23 de junho a 3 de setembro e de 1º de janeiro a 8 de fevereiro. O quinto cartão amarelo tira o jogador de um jogo, e depois disso cada quatro.",
+  "en": "The Bundesliga, of 12 clubs, the 2. Liga, of 16, and the Austrian Cup, of 64. The season goes from the end of July to the end of May, with a winter break from the middle of December to the end of January. There is no limit of foreigners. The transfer windows are the ones of the Bundesliga in 2026/27: from the 23rd of June to the 3rd of September and from the 1st of January to the 8th of February. The fifth yellow card costs a player one match, and so does every fourth one after it.",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "A conta dos amarelos foi lida na regra dos técnicos, que o regulamento diz seguir a dos jogadores; o da federação não foi lido.",
+    "en": "The yellow card count was read from the coaches' rule, which the regulations say follows that of the players; the federation's was not read."
+   },
+   {
+    "pt": "O fundo que premia os clubes pelos minutos de jogadores austríacos não existe no jogo.",
+    "en": "The fund that rewards clubs for the minutes played by Austrian players does not exist in the game."
+   },
+   {
+    "pt": "Um clube recebe no máximo seis emprestados por temporada da mesma divisão, dois de cada clube; aqui não há limite, só a janela aberta.",
+    "en": "A club receives at most six loan players per season from the same division, two from each club; here there is no limit, only the open window."
+   }
+  ]
+ },
+ "roles": {"top_league": "aut_premier", "main_cup": "aut_cup", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "aut_premier"}, {"id": "aut_first"}, {"id": "aut_cup"}],
+ "season": {"start": "24/07", "start_weekday": "fri", "end": "30/05", "end_weekday": "sun", "end_day": "20/06", "calendar_year": false},
+ "transfers": {
+  "windows": [
+   {"open": "23/06", "open_moves_to": null, "close": "03/09", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "08/02", "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only"},
+  "free_transfer": true
+ },
+ "squad": {
+  "subs_named": 9,
+  "subs_used": 5,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "naturalisation": {
+   "years": 10,
+   "eu_too": true,
+   "country_of": "club",
+   "by_origin": [{"nations": ["eu", "Iceland", "Liechtenstein", "Norway", "Switzerland"], "years": 6}]
+  }
+ },
+ "b_teams": {
+  "pairs": [
+   [
+    {"name": "FK Austria Vienna", "aliases": ["FK Austria Wien", "Austria Vienna"]},
+    {"name": "FK Austria Vienna Amateure", "aliases": ["FK Austria Wien II", "Young Violets Austria Wien", "Austria Vienna II"]}
+   ],
+   [{"name": "SV Salzburg", "aliases": ["FC Red Bull Salzburg", "Red Bull Salzburg"]}, {"name": "SV Salzburg Amateure", "aliases": ["FC Liefering"]}],
+   [
+    {"name": "SK Rapid Vienna", "aliases": ["SK Rapid Wien", "Rapid Vienna"]},
+    {"name": "SK Rapid Vienna Amateure", "aliases": ["SK Rapid Wien II", "SK Rapid II", "Rapid Vienna II"]}
+   ],
+   [{"name": "SK Sturm Graz"}, {"name": "SK Sturm Graz Amateure", "aliases": ["SK Sturm Graz II"]}],
+   [{"name": "LASK Linz", "aliases": ["LASK"]}, {"name": "LASK Amateure", "aliases": ["LASK Amateure OÖ", "LASK II"]}],
+   [{"name": "Wolfsberger AC"}, {"name": "Wolfsberger AC II"}],
+   [{"name": "SV Ried"}, {"name": "SV Ried II"}],
+   [{"name": "SCR Altach"}, {"name": "SCR Altach Juniors", "aliases": ["SCR Altach II"]}],
+   [{"name": "WSG Tirol", "aliases": ["WSG Wattens"]}, {"name": "WSG Tirol II", "aliases": ["WSG Wattens II"]}],
+   [{"name": "TSV Hartberg", "aliases": ["FC Hartberg"]}, {"name": "TSV Hartberg II"}],
+   [{"name": "FC Tirol Innsbruck"}, {"name": "FC Tirol Innsbruck Amateure"}]
+  ],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "mode": "per_yellows",
+   "scale": 10,
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 5, "matches": 1}],
+    "then": {"from": 9, "every": 4, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ]
+}

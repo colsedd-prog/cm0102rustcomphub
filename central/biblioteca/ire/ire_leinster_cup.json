@@ -1,0 +1,238 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ire_leinster_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Irish Leinster Senior Cup",
+  "nation": "ire",
+  "roles": []
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 16,
+  "discipline_name": "ireland",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 16,
+  "prize_fund": 100000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "01/08",
+      "year": 0,
+      "weekday": "tue"
+     },
+     "match": {
+      "date": "23/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      16,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "25/08",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "18/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "20/10",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "17/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "19/01",
+      "year": 1,
+      "weekday": "wed"
+     },
+     "match": {
+      "date": "14/03",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "db": "Irish Leinster Senior League",
+    "db_aliases": [
+     "Irish Leinster Senior League Premier"
+    ]
+   },
+   "read": 40,
+   "count": 4,
+   "order": "reputation",
+   "shuffle_best": true
+  },
+  {
+   "from": [
+    "ire_prm",
+    "ire_first"
+   ],
+   "city": [
+    "Dubl*",
+    "Bray",
+    "Longford",
+    "Dundalk",
+    "Drogheda",
+    "Athlone",
+    "Kilkenny"
+   ]
+  }
+ ],
+ "exe": {
+  "vtable": "0x96bd80",
+  "id": "0x9cf9f4",
+  "key": "KEY_CLUB_COMP_IRISH_LEINSTER_SENIOR_CUP",
+  "constructor": "0x6364a0",
+  "routines": {
+   "create_round_table": "0x636760",
+   "select_clubs": "0x636a80",
+   "start_new_season": "0x636c20",
+   "constructor": "0x6364a0",
+   "~IreLeinsterCup": "0x636690",
+   "scalar_deleting_destructor": "0x636670"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack Ireland - Russia swap (the Leinster Senior Cup from March to October)",
+  "presets: option pack Leinster Senior Cup (table of {:#x} bytes, {} Leinster Senior League clubs)"
+ ]
+}

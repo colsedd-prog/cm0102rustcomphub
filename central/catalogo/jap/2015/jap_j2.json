@@ -1,0 +1,175 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_j2",
+ "about": {
+  "pt": "Vinte e dois clubes em turno e returno, 42 rodadas, de março a novembro. Os dois primeiros sobem para a J1. Do terceiro ao sexto disputam a última vaga em jogo único: o empate classifica o mais bem colocado, e a final é no Estádio Nagai, em Osaka. O último cai para a J3, e o penúltimo joga a permanência em ida e volta contra o vice da J3.",
+  "en": "Twenty-two clubs meet home and away, 42 rounds from March to November. The first two go up to the J1. The third to the sixth play for the last place in single matches: a draw is enough for the better placed, and the final is at the Nagai Stadium, in Osaka. The last club goes down to the J3, and the last but one plays to stay up over two legs against the runner-up of the J3.",
+  "model": "round_robin_playoffs",
+  "regulation": "2015",
+  "not_as_real": [
+   {
+    "pt": "Um clube só sobe com a licença da J.League; aqui todo clube pode subir.",
+    "en": "A club can only be promoted with a J.League licence; here any club can be promoted."
+   },
+   {
+    "pt": "A J3 não é jogada: o clube que sobe dela e o que joga a repescagem são sorteados entre os de maior reputação.",
+    "en": "J3 is not played: the club that is promoted from it and the one that plays the play-off are drawn from those of highest reputation."
+   },
+   {
+    "pt": "O desempate da repescagem contra a J3 não foi encontrado: vale o dos outros jogos de ida e volta daquele ano, com o gol fora de casa.",
+    "en": "The tie-breaker for the play-off against J3 was not found: that of the other two-legged ties of that year applies, with the away goals rule."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Japanese J-League 2", "db_aliases": ["Japanese League 2", "Japanese J2 League", "J2 League"], "nation": "jap", "tier": 2, "roles": []},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"year": "game", "discipline": 19, "importance": 20, "stages": 2},
+ "rules": {
+  "points_extra_time": null,
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+  "promotion": {"direct": 2, "playoff_up": 4, "playoff_down": 1, "relegated": 1},
+  "league_above": "jap_j1",
+  "league_below": {
+   "db": "J3 League",
+   "db_aliases": ["Japanese J3 League", "Japanese J-League 3", "Japanese Football League", "Japan Football League", "Japanese Non-League"]
+  },
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "jap_j2", "clubs": 22, "prize_share": null, "tv": 0},
+ "dates": {"start": "08/03", "end": "23/11"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "breaks": []},
+ "calendar": {
+  "rounds": [
+   {"date": "08/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "05/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "19/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "17/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/05", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/06", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "14/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/06", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "05/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["table:3", "table:6", "table:4", "table:5"],
+   "seeds": [3, 6, 4, 5],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "24/11", "year": 0, "weekday": "tue"},
+     "match": {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 180,
+     "bits": [0, 2048, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "30/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 8,
+     "venue": {"stadium": "Nagai Stadium", "aliases": ["Yanmar Stadium Nagai", "Nagai"], "town": "Osaka", "capacity": 47816},
+     "name": 170,
+     "bits": [0, 2560, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "label": 1106,
+   "sides": [
+    {
+     "from": {
+      "db": "J3 League",
+      "db_aliases": ["Japanese J3 League", "Japanese J-League 3", "Japanese Football League", "Japan Football League", "Japanese Non-League"]
+     },
+     "order": "reputation",
+     "shuffle_best": true,
+     "count": 1
+    },
+    "table:playoff_down:1"
+   ],
+   "tree": true,
+   "first_round": "set_up",
+   "decides": "relegation",
+   "rounds": [
+    {
+     "draw": {"date": "24/11", "year": 0, "weekday": "tue"},
+     "match": {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 0, 3],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "presets": []
+}

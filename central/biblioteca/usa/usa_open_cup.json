@@ -1,0 +1,273 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "usa_open_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "US Open Cup",
+  "nation": "usa",
+  "roles": []
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "constructor": {
+  "discipline": 30,
+  "discipline_name": "usa",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Start(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 32,
+  "prize_fund": 1000000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "01/06",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "14/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      1155,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      32,
+      16,
+      32,
+      0
+     ],
+     "pairing": [
+      0,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "15/06",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "25/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "26/06",
+      "year": 0,
+      "weekday": "mon"
+     },
+     "match": {
+      "date": "09/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "10/08",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "23/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "24/08",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "22/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      0,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": {
+    "db": "American A-League"
+   },
+   "read": 50,
+   "count": 10,
+   "order": "reputation",
+   "shuffle_best": true,
+   "class": 2
+  },
+  {
+   "from": {
+    "db": "American USISL",
+    "db_aliases": [
+     "American D3-Pro League"
+    ]
+   },
+   "read": 50,
+   "count": 10,
+   "order": "reputation",
+   "shuffle_best": true,
+   "class": 2
+  },
+  {
+   "from": "usa_mls",
+   "class": 1
+  }
+ ],
+ "exe": {
+  "vtable": "0x970998",
+  "id": "0x9cf728",
+  "key": "KEY_CLUB_COMP_US_OPEN_CUP",
+  "constructor": "0x90aeb0",
+  "routines": {
+   "create_round_table": "0x90b170",
+   "collect_entrants": "0x90b530",
+   "start_new_season": "0x90b790",
+   "constructor": "0x90aeb0",
+   "~UsaOpenCup": "0x90b0a0",
+   "scalar_deleting_destructor": "0x90b080"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack UpdateGoldenGoals (the 0x80 tie rule taken out of the round table)"
+ ]
+}

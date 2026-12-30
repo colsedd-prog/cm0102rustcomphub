@@ -1,0 +1,113 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "gnb_cup",
+ "engine": "data",
+ "identity": {"db": "Bissau-Guinean Cup", "nation": "gnb"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Copa eliminatória a partir de abril; os da primeira divisão entram na 2.ª fase. A final de 2026 (16/8) foi UDIB 1-0 FC Canchungo.",
+  "en": "Knockout cup from April; first-division clubs join in the second round. The 2026 final (16 Aug) was UDIB 1-0 FC Canchungo.",
+  "model": "cup_single",
+  "regulation": "2025/26",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "As regras são as da temporada 2025/26.", "en": "The rules are those of the 2025/26 season."},
+   {"pt": "Quantos clubes entram e em que fase não foi achado: aqui são 40.", "en": "How many clubs enter and at which stage was not found: here it is 40."}
+  ]
+ },
+ "new_competition": {"name": "Bissau-Guinean Cup", "short_name": "Bissau-Guinean Cup", "abbreviation": "BC", "reputation": 2},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 40, "prize_fund": 5000},
+ "dates": {"start": "18/04", "end": "15/08"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "12/04", "year": 0, "weekday": "sun"},
+     "match": {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "06/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [32, 16, 24, 16],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "28/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "03/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/06", "year": 0, "weekday": "thu"},
+     "match": {"date": "24/06", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "16/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "22/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/08", "year": 0, "weekday": "sun"},
+     "match": {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "gnb_first", "round": 2, "class": 3},
+  {"from": "gnb_second", "order": "last_season", "count": 8, "round": 2, "class": 2},
+  {"from": "gnb_second", "round": 1, "class": 2}
+ ]
+}

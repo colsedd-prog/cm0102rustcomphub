@@ -1,0 +1,112 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_playoffs",
+ "label": "World Cup play-offs between confederations",
+ "engine": "data",
+ "identity": {
+  "db": "World Cup Intercontinental Play-offs",
+  "db_aliases": ["World Cup Play-Off Tournament", "FIFA World Cup Play-Off Tournament", "FIFA Play-Off Tournament"],
+  "confederation": "fifa"
+ },
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "A repescagem entre continentes, em novembro do ano anterior à Copa: dois confrontos de ida e volta, e cada vencedora vai à Copa. Para a Copa de 2014 a quinta da Ásia enfrenta a quinta da América do Sul, e a quarta da CONCACAF, a campeã da Oceania; para a de 2018, a CONCACAF e a Ásia, a Oceania e a América do Sul; nas outras, como para a de 2010, a Ásia e a Oceania, a CONCACAF e a América do Sul. A soma empatada é decidida pelos gols fora de casa, depois pela prorrogação e pelos pênaltis.",
+  "en": "The play-offs between continents, in November of the year before the World Cup: two ties of two legs, and each winner goes to the World Cup. For the World Cup of 2014 the fifth of Asia meets the fifth of South America, and the fourth of CONCACAF the winner of Oceania; for the one of 2018, CONCACAF and Asia, Oceania and South America; in the others, as for the one of 2010, Asia and Oceania, CONCACAF and South America. Level ties are settled by away goals, then by extra time and penalties.",
+  "model": "cup_two_legs",
+  "regulation": {"pt": "Copas de 2010 a 2018", "en": "2010 to 2018 World Cups"},
+  "not_as_real": [
+   {
+    "pt": "Os confrontos de 2014 e 2018 foram sorteados; depois de 2018 valem os de 2010.",
+    "en": "The pairings of 2014 and 2018 were drawn; after 2018 those of 2010 apply."
+   },
+   {"pt": "As datas são as de 2013, uma semana entre os jogos.", "en": "The dates are those of 2013, one week between matches."}
+  ]
+ },
+ "new_competition": {
+  "name": "World Cup Intercontinental Play-offs",
+  "short_name": "World Cup Play-offs",
+  "gender": "f",
+  "abbreviation": "WPO",
+  "reputation": 20
+ },
+ "constructor": {"importance": 15},
+ "rules": {"match_category": 10, "club_type": 4, "bench": 7, "subs": 3},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2013}},
+ "dates": {"setup": "20/10"},
+ "entrants": [
+  {"places": ["fifa_wcq_asia:stage:8:1"], "fill_to": 1},
+  {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 1},
+  {"places": ["fifa_wcq_oceania:stage:3:1"], "fill_to": 2},
+  {"from": {"confederation": "ofc"}, "order": "reputation", "fill_to": 2},
+  {"places": ["fifa_wcq_concacaf:stage:3:4"], "fill_to": 3},
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 3},
+  {"places": ["fifa_wcq_south_america:playoff_up:1"], "fill_to": 4},
+  {"from": {"confederation": "conmebol"}, "order": "reputation", "fill_to": 4}
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "21/10", "year": 0, "weekday": null},
+     "match": {"date": "10/11", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 512, 3],
+     "match_category": 10,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "from": 2005,
+   "until": 2005,
+   "entrants": [
+    {"places": ["fifa_wcq_concacaf:stage:3:4"], "fill_to": 1},
+    {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 1},
+    {"places": ["fifa_wcq_asia:stage:8:1"], "fill_to": 2},
+    {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 2},
+    {"places": ["fifa_wcq_south_america:playoff_up:1"], "fill_to": 3},
+    {"from": {"confederation": "conmebol"}, "order": "reputation", "fill_to": 3},
+    {"places": ["fifa_wcq_oceania:stage:3:1"], "fill_to": 4},
+    {"from": {"confederation": "ofc"}, "order": "reputation", "fill_to": 4}
+   ]
+  },
+  {
+   "from": 2013,
+   "until": 2013,
+   "entrants": [
+    {"places": ["fifa_wcq_asia:stage:8:1"], "fill_to": 1},
+    {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 1},
+    {"places": ["fifa_wcq_south_america:playoff_up:1"], "fill_to": 2},
+    {"from": {"confederation": "conmebol"}, "order": "reputation", "fill_to": 2},
+    {"places": ["fifa_wcq_concacaf:stage:3:4"], "fill_to": 3},
+    {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 3},
+    {"places": ["fifa_wcq_oceania:stage:3:1"], "fill_to": 4},
+    {"from": {"confederation": "ofc"}, "order": "reputation", "fill_to": 4}
+   ]
+  },
+  {
+   "from": 2017,
+   "until": 2017,
+   "entrants": [
+    {"places": ["fifa_wcq_concacaf:stage:3:4"], "fill_to": 1},
+    {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 1},
+    {"places": ["fifa_wcq_asia:stage:8:1"], "fill_to": 2},
+    {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 2},
+    {"places": ["fifa_wcq_oceania:stage:3:1"], "fill_to": 3},
+    {"from": {"confederation": "ofc"}, "order": "reputation", "fill_to": 3},
+    {"places": ["fifa_wcq_south_america:playoff_up:1"], "fill_to": 4},
+    {"from": {"confederation": "conmebol"}, "order": "reputation", "fill_to": 4}
+   ]
+  }
+ ]
+}

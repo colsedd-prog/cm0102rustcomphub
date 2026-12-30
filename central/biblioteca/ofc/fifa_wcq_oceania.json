@@ -1,0 +1,1130 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_oceania",
+ "source": "3.9.68",
+ "identity": {
+  "db": "World Cup Oceania Qualifying Section",
+  "nation": null,
+  "confederation": "ofc",
+  "roles": [
+   "world_cup_family",
+   "world_cup_qualifying_label"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "format": "format_by_exempt"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 247,
+  "discipline": 0,
+  "importance": 10,
+  "stages": 3,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "points_win": 3,
+  "subs": 3,
+  "legs": 1,
+  "points_draw": 1,
+  "match_category": 10,
+  "promotion": {
+   "direct": 1,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "bench": 7,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "club_type": 4,
+  "bits": 40,
+  "league_above": "fifa_wcq_asia",
+  "league_below": "fifa_wcq_south_america"
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 4
+  },
+  "setup": "create_world_cup_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    0
+   ],
+   "count": 2,
+   "size": 5,
+   "first_in_table": true,
+   "qualify": 1,
+   "rounds": [
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      },
+      {
+       "match": 1,
+       "weekday": "sat",
+       "slot": "evening",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "07/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "tue",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      },
+      {
+       "match": 1,
+       "weekday": "tue",
+       "slot": "morning",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "09/04",
+     "year": 1,
+     "weekday": "mon",
+     "slot": "evening",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "fri",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      },
+      {
+       "match": 1,
+       "weekday": "fri",
+       "slot": "evening",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "11/04",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      },
+      {
+       "match": 1,
+       "weekday": "sun",
+       "slot": "evening",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "14/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "tue",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      },
+      {
+       "match": 1,
+       "weekday": "tue",
+       "slot": "evening",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "16/04",
+     "year": 1,
+     "weekday": "mon",
+     "slot": "evening",
+     "value": 1
+    }
+   ],
+   "rounds_by_group": [
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "sat",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "07/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "morning",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "09/04",
+      "year": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "fri",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "fri",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "11/04",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "sun",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "14/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "16/04",
+      "year": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       },
+       {
+        "match": 1,
+        "weekday": "sun",
+        "slot": "evening",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "07/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       },
+       {
+        "match": 1,
+        "weekday": "wed",
+        "slot": "evening",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "09/04",
+      "year": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       },
+       {
+        "match": 1,
+        "weekday": "sat",
+        "slot": "evening",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "11/04",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "mon",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       },
+       {
+        "match": 1,
+        "weekday": "mon",
+        "slot": "evening",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "14/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       },
+       {
+        "match": 1,
+        "weekday": "wed",
+        "slot": "evening",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "16/04",
+      "year": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "value": 1
+     }
+    ]
+   ]
+  },
+  {
+   "type": "playoff",
+   "name": "final",
+   "stage": 1,
+   "rounds": [
+    {
+     "draw": {
+      "date": "28/04",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "20/06",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      4
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "playoff",
+   "name": "intercontinental",
+   "stage": 2,
+   "against": "fifa_wcq_south_america",
+   "rounds": [
+    {
+     "draw": {
+      "date": "23/11",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "02/12",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 0,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "continent": "Oceania",
+   "pool": null,
+   "minus": [
+    "World Cup hosts",
+    "last World Cup winner"
+   ],
+   "exclude": [
+    "New Caledonia",
+    "Papua New Guinea"
+   ],
+   "source": "motor/comp/worldcup/wc_oceania_league.rs 0x91df90"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": null,
+    "bids": [
+     [
+      "Australia",
+      "New Zealand"
+     ]
+    ],
+    "status": "fixed",
+    "decision": null
+   }
+  ]
+ },
+ "by_data": {
+  "class": {
+   "type": "group_cup",
+   "modes": null
+  },
+  "calendar": {
+   "cycle": {
+    "every": 4,
+    "first": 2000
+   }
+  },
+  "dates": {
+   "setup": "15/01"
+  },
+  "entrants": [
+   {
+    "from": {
+     "confederation": "ofc"
+    },
+    "order": "reputation",
+    "exclude": [
+     {
+      "hosts": {
+       "of": "fifa_world_cup",
+       "years": 2
+      }
+     },
+     {
+      "from": "fifa_world_cup",
+      "winner": true
+     },
+     {
+      "nations": [
+       "New Caledonia",
+       "Papua New Guinea"
+      ]
+     }
+    ],
+    "from_year": 2001
+   }
+  ],
+  "deal": [
+   {
+    "shuffle_each": 2
+   },
+   {
+    "pots": 2
+   }
+  ],
+  "stages": [
+   {
+    "type": "groups",
+    "name": "groups",
+    "stage": [
+     -1,
+     0
+    ],
+    "count": 2,
+    "size": 5,
+    "legs": 1,
+    "qualify": 1,
+    "label_base": 1001,
+    "rounds": [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "sat",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "07/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "morning",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "09/04",
+      "year": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "fri",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "fri",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "11/04",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "sun",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "14/04",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "evening",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "16/04",
+      "year": 1,
+      "weekday": "mon",
+      "slot": "evening",
+      "value": 1
+     }
+    ],
+    "rounds_by_group": [
+     [
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "sat",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 128
+        },
+        {
+         "match": 1,
+         "weekday": "sat",
+         "slot": "evening",
+         "matches": 3,
+         "value": 128
+        }
+       ],
+       "date": "07/04",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "value": 1
+      },
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "tue",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 128
+        },
+        {
+         "match": 1,
+         "weekday": "tue",
+         "slot": "morning",
+         "matches": 3,
+         "value": 128
+        }
+       ],
+       "date": "09/04",
+       "year": 1,
+       "weekday": "mon",
+       "slot": "evening",
+       "value": 1
+      },
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "fri",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 128
+        },
+        {
+         "match": 1,
+         "weekday": "fri",
+         "slot": "evening",
+         "matches": 3,
+         "value": 128
+        }
+       ],
+       "date": "11/04",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 1
+      },
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "sun",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 128
+        },
+        {
+         "match": 1,
+         "weekday": "sun",
+         "slot": "evening",
+         "matches": 3,
+         "value": 128
+        }
+       ],
+       "date": "14/04",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "value": 1
+      },
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "tue",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 128
+        },
+        {
+         "match": 1,
+         "weekday": "tue",
+         "slot": "evening",
+         "matches": 3,
+         "value": 128
+        }
+       ],
+       "date": "16/04",
+       "year": 1,
+       "weekday": "mon",
+       "slot": "evening",
+       "value": 1
+      }
+     ],
+     [
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "sun",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 256
+        },
+        {
+         "match": 1,
+         "weekday": "sun",
+         "slot": "evening",
+         "matches": 3,
+         "value": 256
+        }
+       ],
+       "date": "07/04",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "value": 1
+      },
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "wed",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 256
+        },
+        {
+         "match": 1,
+         "weekday": "wed",
+         "slot": "evening",
+         "matches": 3,
+         "value": 256
+        }
+       ],
+       "date": "09/04",
+       "year": 1,
+       "weekday": "mon",
+       "slot": "evening",
+       "value": 1
+      },
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "sat",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 256
+        },
+        {
+         "match": 1,
+         "weekday": "sat",
+         "slot": "evening",
+         "matches": 3,
+         "value": 256
+        }
+       ],
+       "date": "11/04",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "value": 1
+      },
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "mon",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 256
+        },
+        {
+         "match": 1,
+         "weekday": "mon",
+         "slot": "evening",
+         "matches": 3,
+         "value": 256
+        }
+       ],
+       "date": "14/04",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "value": 1
+      },
+      {
+       "tv": [
+        {
+         "match": 0,
+         "weekday": "wed",
+         "slot": "afternoon",
+         "matches": 3,
+         "value": 256
+        },
+        {
+         "match": 1,
+         "weekday": "wed",
+         "slot": "evening",
+         "matches": 3,
+         "value": 256
+        }
+       ],
+       "date": "16/04",
+       "year": 1,
+       "weekday": "mon",
+       "slot": "evening",
+       "value": 1
+      }
+     ]
+    ]
+   },
+   {
+    "type": "knockout",
+    "name": "final",
+    "stage": 1,
+    "decides": "promotion",
+    "sides": [
+     "table:1",
+     "stage:0:1"
+    ],
+    "rounds": [
+     {
+      "draw": {
+       "date": "28/04",
+       "year": 1,
+       "weekday": "thu"
+      },
+      "match": {
+       "date": "20/06",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening"
+      },
+      "home": 0,
+      "name": 160,
+      "bits": [
+       0,
+       0,
+       3
+      ],
+      "match_category": 10,
+      "teams": [
+       2,
+       1,
+       2,
+       0
+      ],
+      "pairing": [
+       0,
+       2,
+       4
+      ],
+      "prizes": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "first_round": "draw"
+   },
+   {
+    "type": "knockout",
+    "name": "intercontinental",
+    "stage": 2,
+    "decides": "promotion",
+    "sides": [
+     "stage:1:1",
+     "fifa_wcq_south_america:playoff_up:1"
+    ],
+    "rounds": [
+     {
+      "draw": {
+       "date": "23/11",
+       "year": 1,
+       "weekday": "thu"
+      },
+      "match": {
+       "date": "02/12",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon"
+      },
+      "home": 0,
+      "name": 160,
+      "bits": [
+       0,
+       0,
+       3
+      ],
+      "match_category": 10,
+      "teams": [
+       2,
+       1,
+       2,
+       0
+      ],
+      "pairing": [
+       0,
+       2,
+       7
+      ],
+      "prizes": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "first_round": "draw"
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf76c",
+  "key": "KEY_CLUB_COMP_WORLD_CUP_OCEANIA_QUALIFYING_SECTION",
+  "class": "WcOceaniaLeague",
+  "constructor": "0x91df90",
+  "source_file": "motor/comp/worldcup/wc_oceania_league.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "update_staff_records_for_status": "0x91e840",
+   "set_up_rules": "0x91ecf0",
+   "start_new_season": "0x91ef40",
+   "advance_stage": "0x91f0d0",
+   "WcOceaniaLeague": "0x91df90",
+   "create_schedule": "0x91e2e0",
+   "build_entrant_pool": "0x91fa80",
+   "create_final_stage": "0x91f640",
+   "set_predicted_positions": "0x91ff30",
+   "update_for_date": "0x91f3d0",
+   "init_group_table": "0x91ec00",
+   "create_second_group_stage": "0x91f1a0",
+   "set_club_progress": "0x9200e0",
+   "get_qualification_status_change": "0x920260",
+   "get_finals_comp": "0x91e1c0",
+   "build_fate_news_text": "0x91e990",
+   "create_playoff_stage": "0x91f800",
+   "load_extra_data": "0x91fd20",
+   "~WcOceaniaLeague": "0x91e200",
+   "scalar_deleting_destructor": "0x91e1e0",
+   "write_progress_text": "0x91edc0"
+  },
+  "sources": [
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_asia_league.rs",
+   "motor/comp/worldcup/wc_oceania_league.rs",
+   "motor/comp/worldcup/wc_oceania_league.rs",
+   "motor/comp/worldcup/wc_oceania_league.rs",
+   "motor/comp/worldcup/wc_oceania_league.rs",
+   "motor/comp/worldcup/wc_oceania_league.rs",
+   "motor/comp/worldcup/wc_oceania_league.rs",
+   "motor/comp/worldcup/wc_oceania_league.rs",
+   "motor/comp/worldcup/wc_oceania_league.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "wc_oceania_league_format",
+   "label": "saturn_v8 / pack_*",
+   "rule": "format",
+   "patch": null
+  }
+ ],
+ "status": [
+  "presets: the patch values of wc_oceania_league_format"
+ ]
+}

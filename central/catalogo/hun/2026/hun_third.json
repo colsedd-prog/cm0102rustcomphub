@@ -1,0 +1,115 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hun_third",
+ "engine": "data",
+ "identity": {"db": "Hungarian Third Division", "nation": "hun"},
+ "class": {"type": "league"},
+ "about": {
+  "pt": "Quatro grupos regionais de 16 (64 clubes). Os quatro classificados, normalmente os campeões de grupo, jogam dois confrontos de ida e volta e os dois vencedores sobem para a NB II (reserva de clube da elite não sobe). Os três últimos de cada grupo e os dois piores 13º colocados caem (14 no total).",
+  "en": "Four regional groups of 16 (64 clubs). The four qualifying clubs, normally the group winners, play two two-legged ties and the two winners go up to the NB II (a reserve side of a top-flight club cannot go up). The last three of each group and the two worst 13th-placed go down (14 in all).",
+  "model": "parallel_divisions",
+  "regulation": "2026/27",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Caem 14 no total; aqui, 4 de cada grupo.", "en": "14 go down in total; here, 4 from each group."},
+   {"pt": "As datas não foram achadas: aqui vão de 24/07 a 23/05.", "en": "The dates were not found: here they run from 24 July to 23 May."},
+   {
+    "pt": "Os grupos são sorteados a cada temporada: não se achou como são montados.",
+    "en": "The groups are drawn every season: how they are made up was not found."
+   }
+  ]
+ },
+ "new_competition": {"name": "Hungarian Third Division", "short_name": "Hungarian Third Division", "abbreviation": "HTD", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "national", "importance": 20},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 4},
+  "league_above": "hun_second",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": "nation",
+  "subs": "nation",
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"division": "hun_third", "clubs": 16, "clubs_per": "group", "label": 1000, "order": "drawn", "prize_share": 250, "prize_mode": 1, "tv": 0},
+ "dates": {"start": "24/07", "end": "23/05"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed", "tue"], "breaks": [{"from": "21/12", "to": "13/02"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "size": 16, "label": 1001, "legs": 2, "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 4}},
+  {"type": "league", "stage": 1, "phase": 0, "size": 16, "label": 1002, "legs": 2, "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 4}},
+  {"type": "league", "stage": 2, "phase": 0, "size": 16, "label": 1003, "legs": 2, "places": {"direct": 0, "playoff_up": 1, "playoff_down": 0, "relegated": 4}},
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 1,
+   "label": 1112,
+   "sides": ["stage:2:1", "table:1", "stage:1:1", "stage:0:1"],
+   "seeds": [4, 1, 3, 2],
+   "first_round": "set_up",
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "26/05", "year": 1, "weekday": "wed"},
+     "match": {"date": "01/06", "year": 1, "weekday": "tue", "slot": "evening"},
+     "home": 0,
+     "name": 170,
+     "bits": [8, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "dates": {"start": "27/05", "end": "08/06"},
+   "generator": {"weekdays": ["sat", "sun", "wed"], "midweek": ["tue", "thu", "mon"], "breaks": [], "min_rest_days": 1}
+  }
+ ],
+ "entrants": []
+}

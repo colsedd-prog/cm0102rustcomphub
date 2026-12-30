@@ -1,0 +1,853 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_olympics",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Football Tournament of the Olympic Games",
+  "nation": null,
+  "confederation": "fifa",
+  "roles": [
+   "international_finals",
+   "international_tournament"
+  ],
+  "db_aliases": [
+   "Olympic Games"
+  ]
+ },
+ "class": {
+  "type": "international",
+  "modes": {
+   "entrants": "continental_quotas_under_21",
+   "draw": "seeded_pots_by_reputation"
+  }
+ },
+ "constructor": {
+  "year": "current(0)",
+  "object_size": 246,
+  "discipline": 0,
+  "importance": 15,
+  "stages": 4,
+  "discipline_body": "RbInternational"
+ },
+ "rules": {
+  "promotion": {
+   "direct": 2,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "points_win": 3,
+  "subs": 3,
+  "legs": 1,
+  "points_draw": 1,
+  "match_category": 10,
+  "bench": 7,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "club_type": 4,
+  "bits": 40
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "calendar": {
+  "cycle": {
+   "every": 4
+  },
+  "setup": "create_other_int_comps"
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [
+    -1,
+    2
+   ],
+   "count": 4,
+   "size": 4,
+   "first_in_table": true,
+   "qualify": 2,
+   "label_base": 1001,
+   "rounds": [
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "wed",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 4
+      },
+      {
+       "match": 1,
+       "weekday": "wed",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "13/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 4
+      },
+      {
+       "match": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "16/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "value": 1
+    },
+    {
+     "tv": [
+      {
+       "match": 0,
+       "weekday": "tue",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 4
+      },
+      {
+       "match": 1,
+       "weekday": "tue",
+       "slot": "afternoon",
+       "matches": 3,
+       "value": 128
+      }
+     ],
+     "date": "19/09",
+     "year": 0,
+     "weekday": "tue",
+     "slot": "afternoon",
+     "value": 1
+    }
+   ],
+   "rounds_by_group": [
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "13/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "16/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "19/09",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 64
+       },
+       {
+        "match": 1,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "13/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 64
+       },
+       {
+        "match": 1,
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "16/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 64
+       },
+       {
+        "match": 1,
+        "weekday": "tue",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "19/09",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "thu",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 64
+       },
+       {
+        "match": 1,
+        "weekday": "thu",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "13/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 64
+       },
+       {
+        "match": 1,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "16/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 64
+       },
+       {
+        "match": 1,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 256
+       }
+      ],
+      "date": "19/09",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "thu",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "thu",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "13/09",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "16/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon",
+      "value": 1
+     },
+     {
+      "tv": [
+       {
+        "match": 0,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 4
+       },
+       {
+        "match": 1,
+        "weekday": "wed",
+        "slot": "afternoon",
+        "matches": 3,
+        "value": 128
+       }
+      ],
+      "date": "19/09",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon",
+      "value": 1
+     }
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 3,
+   "rounds": [
+    {
+     "draw": {
+      "date": "21/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "23/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      771,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "sat",
+       "time": "evening",
+       "code": 3,
+       "venue": 256
+      },
+      {
+       "slot": 1,
+       "weekday": "sat",
+       "time": "evening",
+       "code": 3,
+       "venue": 128
+      },
+      {
+       "slot": 2,
+       "weekday": "sat",
+       "time": "evening",
+       "code": 3,
+       "venue": 64
+      },
+      {
+       "slot": 3,
+       "weekday": "sat",
+       "time": "evening",
+       "code": 3,
+       "venue": 4
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "24/09",
+      "year": 0,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "26/09",
+      "year": 0,
+      "weekday": "tue",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      771,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ],
+     "match_days": [
+      {
+       "slot": 0,
+       "weekday": "wed",
+       "time": "evening",
+       "code": 3,
+       "venue": 64
+      },
+      {
+       "slot": 1,
+       "weekday": "wed",
+       "time": "afternoon",
+       "code": 3,
+       "venue": 4
+      }
+     ]
+    },
+    {
+     "draw": {
+      "date": "28/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "30/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "28/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "29/09",
+      "year": 0,
+      "weekday": "fri",
+      "slot": "afternoon"
+     },
+     "home": 64,
+     "name": 140,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 10,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {
+   "hosts": true
+  },
+  {
+   "by_continent": [
+    [
+     "@KEY_CONTINENT_EUROPE",
+     5
+    ],
+    [
+     "@KEY_CONTINENT_AFRICA",
+     8
+    ],
+    [
+     "@KEY_CONTINENT_NORTH_AMERICA",
+     10
+    ],
+    [
+     "@KEY_CONTINENT_SOUTH_AMERICA",
+     12
+    ],
+    [
+     "@KEY_CONTINENT_ASIA",
+     15
+    ],
+    [
+     "@KEY_CONTINENT_OCEANIA",
+     16
+    ]
+   ],
+   "under_21": true,
+   "source": "motor/comp/intercomp/olympics.rs"
+  },
+  {
+   "exclude": [
+    "Scotland",
+    "England",
+    "Wales",
+    "Republic Of Ireland",
+    "Northern Ireland",
+    "Norway",
+    "Sweden"
+   ],
+   "source": "motor/comp/intercomp/olympics.rs"
+  },
+  {
+   "year_2000": [
+    "Australia",
+    "Italy",
+    "Nigeria",
+    "Honduras",
+    "United States",
+    "Czech Republic",
+    "Cameroon",
+    "Kuwait",
+    "South Africa",
+    "Japan",
+    "Brazil",
+    "Slovakia",
+    "Chile",
+    "Morocco",
+    "South Korea",
+    "Spain"
+   ],
+   "source": "motor/comp/intercomp/olympics.rs"
+  }
+ ],
+ "hosts": {
+  "mode": "bid_table",
+  "source": "motor/comp/host_country.rs",
+  "bidding": "bids 8 years before, draw among the bids 5 years before",
+  "decision_jitter_days": [
+   -35,
+   34
+  ],
+  "editions": [
+   {
+    "year": 2000,
+    "bids": [
+     [
+      "Australia"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2004,
+    "bids": [
+     [
+      "Greece"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2008,
+    "bids": [
+     [
+      "Germany"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2012,
+    "bids": [
+     [
+      "Italy"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2016,
+    "bids": [
+     [
+      "Japan"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2020,
+    "bids": [
+     [
+      "Mexico"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2024,
+    "bids": [
+     [
+      "Canada"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   },
+   {
+    "year": 2028,
+    "bids": [
+     [
+      "Spain"
+     ]
+    ],
+    "status": "fixed",
+    "decision": "20/07"
+   }
+  ]
+ },
+ "exe": {
+  "id": "0x9cf7a0",
+  "key": "KEY_CLUB_COMP_FOOTBALL_TOURNAMENT_OF_THE_OLYMPIC_GAMES",
+  "class": "Olympics",
+  "constructor": "0x79f530",
+  "source_file": "motor/comp/intercomp/olympics.rs",
+  "setup": "motor/setup.rs",
+  "routines": {
+   "set_up_rules": "0x7a0230",
+   "Olympics": "0x79f530",
+   "update_for_date": "0x7a11c0",
+   "create_schedule": "0x79f7d0",
+   "~Olympics": "0x79f710",
+   "scalar_deleting_destructor": "0x79f6f0",
+   "build_fate_news_text": "0x79fea0",
+   "update_staff_records_for_status": "0x7a0300",
+   "set_club_progress": "0x7a15d0",
+   "start_new_season": "0x7a0450",
+   "advance_stage": "0x7a0540",
+   "create_knockout_stage": "0x7a07c0",
+   "init_group_a_table": "0x7a0140",
+   "create_group_stage": "0x7a05d0",
+   "set_predicted_positions": "0x7a13e0",
+   "draw_finalists": "0x7a09e0"
+  },
+  "sources": [
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/african_nations.rs",
+   "motor/comp/intercomp/goldcup.rs",
+   "motor/comp/intercomp/olympics.rs",
+   "motor/comp/intercomp/olympics.rs",
+   "motor/comp/intercomp/olympics.rs",
+   "motor/comp/intercomp/olympics.rs",
+   "motor/comp/intercomp/olympics.rs",
+   "motor/comp/intercomp/olympics.rs"
+  ]
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "olympics_2016",
+   "label": "saturn_v1: the 2016 list",
+   "patch": null
+  },
+  {
+   "name": "olympics_field",
+   "label": "saturn_v1 (lista de 2016)",
+   "rule": "field",
+   "patch": null
+  }
+ ],
+ "status": [
+  "presets: the patch values of olympics_2016, olympics_field"
+ ]
+}

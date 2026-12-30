@@ -1,0 +1,288 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "wel_lge_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "welsh league cup",
+  "nation": "wel",
+  "roles": []
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 40,
+  "discipline_name": "wales",
+  "importance": 12,
+  "stages": 6,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 18,
+  "prize_fund": 100000
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "head_to_head",
+    "goal_difference",
+    "goals_for"
+   ],
+   "qualify": 1,
+   "match_category": 4,
+   "bits": 8,
+   "note": "welsh_cup_rules(1, [4, 1, 2]) (wel_lge_cup.rs); the 6 winners and the 2 best runners-up go through",
+   "label_base": 1001,
+   "progress_codes": {
+    "current": {
+     "2": 1,
+     "3": 9
+    },
+    "best": {
+     "2": 1,
+     "3": 9
+    },
+    "worst": {
+     "2": 13
+    }
+   },
+   "rounds": [
+    {
+     "date": "23/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "30/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "06/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "13/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "20/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "27/09",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "count": 6,
+   "size": 3,
+   "stage": [
+    -1,
+    4
+   ]
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "28/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "11/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      8,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "12/10",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "25/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      3
+     ],
+     "match_category": 4,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      14
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "09/11",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "10/01",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "sides": [
+    "table:1",
+    "stage:0:1",
+    "stage:1:1",
+    "stage:2:1",
+    "stage:3:1",
+    "stage:4:1",
+    "best:2:1",
+    "best:2:2"
+   ],
+   "first_round": "draw",
+   "stage": 5
+  }
+ ],
+ "entrants": [
+  {
+   "from": "wel_first",
+   "order": "reputation",
+   "pots_of": 3
+  }
+ ],
+ "deal": [
+  {
+   "pots": 6
+  }
+ ],
+ "exe": {
+  "vtable": "0x971034",
+  "id": "0x9cf950",
+  "key": "KEY_CLUB_COMP_WELSH_LEAGUE_CUP",
+  "constructor": "0x925e90",
+  "routines": {
+   "collect_entrants": "0x927010",
+   "set_predicted_positions": "0x9274f0",
+   "start_new_season": "0x9268a0",
+   "create_schedule": "0x9261e0",
+   "constructor": "0x925e90",
+   "create_table": "0x926700",
+   "set_up_rules": "0x926800",
+   "advance_stage": "0x926a70",
+   "record_season_honours": "0x926890",
+   "update_staff_records_for_status": "0x9271e0",
+   "create_group_stage": "0x926b00",
+   "load_extra_data": "0x927330",
+   "~WelLgeCup": "0x926100",
+   "scalar_deleting_destructor": "0x9260e0",
+   "build_fate_news_text": "0x9265e0",
+   "set_club_progress": "0x927760",
+   "create_knockout_stage": "0x926d00"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "notes": {
+  "knockout_from_groups": "the 6 winners and the 2 best runners-up"
+ },
+ "status": [
+  "presets: option pack Welsh League Cup (the Welsh League Cup semi-finals in one leg)"
+ ]
+}

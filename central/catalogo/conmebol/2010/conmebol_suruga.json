@@ -1,0 +1,64 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "conmebol_suruga",
+ "source": "CONMEBOL, 2010",
+ "engine": "data",
+ "about": {
+  "pt": "Um jogo por ano no Japão, no começo de agosto: o campeão da Copa da Liga japonesa recebe o da Copa Sul-Americana, os dois do ano anterior. O empate vai direto aos pênaltis. Existiu de 2008 a 2019.",
+  "en": "One match a year in Japan, at the beginning of August: the winner of the Japanese League Cup is at home against the winner of the Copa Sudamericana, both of the year before. A draw goes straight to penalties. It was played from 2008 to 2019.",
+  "model": "super_cup",
+  "regulation": "Copa Suruga Bank 2010",
+  "prize_real": {"pt": "Os valores não foram achados: os daqui são estimados.", "en": "The amounts were not found: the ones here are estimated."},
+  "not_as_real": [
+   {
+    "pt": "Eram permitidas seis substituições em pelo menos uma edição: aqui, três.",
+    "en": "Six substitutions were allowed in at least one edition: here, three."
+   },
+   {
+    "pt": "Na primeira temporada, numa base sem o campeão da Sul-Americana, joga o último da Mercosul.",
+    "en": "In the first season, in a database without the Sudamericana champion, the last Mercosur club plays."
+   }
+  ]
+ },
+ "identity": {
+  "db": "Suruga Bank Championship",
+  "db_aliases": ["Copa Suruga Bank", "J.League Cup / Copa Sudamericana Championship"],
+  "confederation": "fifa",
+  "roles": [],
+  "tier": 4
+ },
+ "class": {"type": "super_cup"},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"club_type": 2, "match_category": 8, "bench": 7, "subs": 3},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"setup": "15/07", "start": "04/08", "end": "04/08"},
+ "entrants": [
+  {"from": "jap_j_cup", "winner": true, "fallback": "jap_j1", "class": 2},
+  {"from": {"nation": "Japan"}, "order": "reputation", "fill_to": 1, "class": 2},
+  {"from": "conmebol_sudamericana", "winner": true, "fallback": "conmebol_mercosur", "class": 1},
+  {"from": {"rank": [1, 1], "of": "conmebol"}, "fill_to": 2, "class": 1}
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "23/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "04/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 513, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 40000, 20000]
+    }
+   ]
+  }
+ ],
+ "new_competition": {"name": "Suruga Bank Championship", "short_name": "Suruga Bank", "gender": "m", "abbreviation": "SUR", "reputation": 6}
+}

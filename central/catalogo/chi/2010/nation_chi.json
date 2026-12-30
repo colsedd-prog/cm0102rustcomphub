@@ -1,0 +1,55 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "chi",
+ "playable": true,
+ "like": "cro",
+ "identity": {"db": "Chile"},
+ "about": {
+  "pt": "O futebol do Chile em 2010, o ano do bicentenário e do terremoto de fevereiro. A primeira divisão tem 18 clubes, a Primera B tem 14 em duas zonas, e a Copa Chile reúne 76 times, até de amadores. A cada cinco cartões amarelos na liga, o jogador fica fora de um jogo.",
+  "en": "Chilean football in 2010, the year of the bicentenary and of the February earthquake. The first division has 18 clubs, the Primera B has 14 in two zones, and the Copa Chile has 76 teams, amateurs among them. Every five yellow cards in the league keep a player out of one match.",
+  "regulation": {"pt": "Bases da ANFP para 2010.", "en": "ANFP regulations for 2010."},
+  "not_as_real": [
+   {
+    "pt": "As janelas de inscrição, o limite de cinco estrangeiros e a suspensão a cada cinco amarelos são os do exemplo do Chile de 2002: não achei os de 2010.",
+    "en": "The registration windows, the limit of five foreigners and the suspension at every five yellow cards are those of the Chile 2002 example: I did not find those of 2010."
+   },
+   {
+    "pt": "A Tercera A, a terceira divisão, não é jogada: quem cai da Primera B dá lugar a um clube de fora das ligas.",
+    "en": "The Tercera A, the third division, is not played: whoever goes down from the Primera B gives way to a club from outside the leagues."
+   }
+  ]
+ },
+ "roles": {"top_league": "chi_primera", "main_cup": "chi_copa", "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "chi_primera"}, {"id": "chi_primera_b"}, {"id": "chi_copa"}],
+ "season": {"start": "24/01", "start_weekday": "sun", "end": "18/12", "end_weekday": "sat", "end_day": "08/01", "calendar_year": true},
+ "transfers": {
+  "windows": [
+   {"open": "01/12", "open_moves_to": null, "close": "15/02", "close_moves_to": null},
+   {"open": "01/07", "open_moves_to": null, "close": "31/07", "close_moves_to": null}
+  ],
+  "free_transfer": false
+ },
+ "squad": {"subs_named": 7, "subs_used": 3, "foreigners_squad": 5, "foreigners_named": 5, "non_eu_squad": null, "non_eu_named": null},
+ "discipline": [
+  {
+   "id": "national",
+   "mode": "per_yellows",
+   "scale": 10,
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "after_match",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ]
+}

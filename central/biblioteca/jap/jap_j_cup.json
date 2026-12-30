@@ -1,0 +1,263 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_j_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Japanese Yamazaki Nabisco Cup",
+  "nation": "jap",
+  "roles": [],
+  "db_aliases": [
+   "Japanese Cup",
+   "Japanese  Cup",
+   "J Cup"
+  ]
+ },
+ "class": {
+  "type": "cup",
+  "modes": {}
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 20,
+  "discipline_name": "japan_cup",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Start(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 28,
+  "prize_fund": 2000000
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "10/02",
+      "year": 0,
+      "weekday": null
+     },
+     "match": {
+      "date": "12/04",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 4,
+     "teams": [
+      24,
+      12,
+      24,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "20/04",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      4,
+      24
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "13/07",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "30/08",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 4,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "07/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "11/10",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      0,
+      131
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      2,
+      7
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "19/10",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "04/11",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      3,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "jap_j2"
+  },
+  {
+   "from": "jap_j1",
+   "sort_by_class": "12..27",
+   "class": {
+    "drawn": 20
+   },
+   "note": "the original counts one place short: the last club of the second division is among the 16 sorted, the last of the first is not"
+  }
+ ],
+ "exe": {
+  "vtable": "0x96cba8",
+  "id": "0x9cf664",
+  "key": "KEY_CLUB_COMP_JAPANESE_YAMAZAKI_NABISCO_CUP",
+  "constructor": "0x665380",
+  "routines": {
+   "create_round_table": "0x665640",
+   "collect_entrants": "0x665a00",
+   "start_new_season": "0x665bc0",
+   "constructor": "0x665380",
+   "~JapJCup": "0x665570",
+   "scalar_deleting_destructor": "0x665550"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack UpdateGoldenGoals (the 0x80 tie rule taken out of the round table)"
+ ]
+}

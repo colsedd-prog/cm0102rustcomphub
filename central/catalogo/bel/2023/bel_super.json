@@ -1,0 +1,49 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bel_super",
+ "label": "Supercup",
+ "about": {
+  "pt": "Um jogo só, uma semana antes da liga, entre o campeão da Bélgica e o vencedor da copa, no estádio do campeão. Se o mesmo clube ganhou as duas, como o Antwerp em 2023, entra o vice da copa. O empate vai direto aos pênaltis.",
+  "en": "One match, a week before the league, between the champion of Belgium and the winner of the cup, at the ground of the champion. When one club has won both, as Antwerp in 2023, the runner-up of the cup plays. A draw goes straight to penalties.",
+  "model": "super_cup",
+  "regulation": "Supercup 2023",
+  "not_as_real": []
+ },
+ "source": "2023/24",
+ "engine": "data",
+ "identity": {"db": "Belgian Super Cup", "db_aliases": ["Supercoupe de Belgique", "Supercup van België"], "nation": "bel", "roles": ["nation.super_cup"]},
+ "class": {"type": "super_cup", "modes": null},
+ "optional": true,
+ "constructor": {"year": "game", "discipline": 5, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "23/07", "end": "23/07"},
+ "generator": {"weekdays": ["sun"], "midweek": [], "draw_days": 20},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "03/07", "year": 0, "weekday": "mon"},
+     "match": {"date": "23/07", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 0,
+     "name": 0,
+     "bits": [8, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "bel_first", "winner": true, "class": 2},
+  {"from": "bel_fa_cup", "winner": true, "class": 1},
+  {"from": "bel_fa_cup", "runner_up": true, "class": 1}
+ ],
+ "variants": []
+}

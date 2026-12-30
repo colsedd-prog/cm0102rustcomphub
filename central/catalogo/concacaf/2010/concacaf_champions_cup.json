@@ -1,0 +1,207 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "concacaf_champions_cup",
+ "source": "CONCACAF, 2010/11",
+ "engine": "data",
+ "about": {
+  "pt": "De 2008 a 2012 a copa da CONCACAF foi a Champions League, com 24 clubes, de julho a abril. Dezesseis jogam uma fase prévia em ida e volta, e os oito que passam se juntam a oito diretos em quatro grupos de quatro, em turno e returno. Os dois primeiros vão ao mata-mata, jogado no ano seguinte: nas quartas cada 1º pega um 2º e decide em casa. No empate valem os gols fora, depois a prorrogação e os pênaltis, também na final, que é em ida e volta.",
+  "en": "From 2008 to 2012 the cup of CONCACAF was the Champions League, with 24 clubs, from July to April. Sixteen play a preliminary round of two legs, and the eight that go through join eight others in four groups of four, home and away. The first two go to the knockout, played in the next year: in the quarter-finals each winner meets a second and has the second leg at home. Level, the away goals count, then extra time and penalties, also in the final, which is two legs.",
+  "model": "continental_groups",
+  "regulation": "CONCACAF Champions League 2010/11",
+  "prize_real": {
+   "pt": "Os valores não foram achados: aqui, o fundo do jogo original repartido pelas fases.",
+   "en": "The amounts were not found: here, the original game's fund divided across the stages."
+  },
+  "not_as_real": [
+   {
+    "pt": "O México, a América Central e o Caribe não têm liga no jogo: os clubes deles são sorteados entre os de maior reputação. As vagas de cada país da América Central mudaram a cada ano: aqui são duas, e uma para a Nicarágua e uma para Belize.",
+    "en": "Mexico, Central America and the Caribbean have no league in the game: their clubs are drawn from among those of highest reputation. The places for each Central American country changed every year: here there are two, and one for Nicaragua and one for Belize."
+   },
+   {
+    "pt": "A base original não tem clubes do Canadá: a vaga dele vai aos Estados Unidos.",
+    "en": "The original database has no clubs from Canada: its place goes to the United States."
+   },
+   {"pt": "O sorteio dos grupos é feito depois da fase prévia.", "en": "The group draw is made after the preliminary stage."}
+  ]
+ },
+ "identity": {
+  "db": "CONCACAF Champions Cup",
+  "db_aliases": ["CONCACAF Champions League"],
+  "nation": null,
+  "confederation": "concacaf",
+  "roles": ["continent.main_cup"]
+ },
+ "class": {"type": "cup", "modes": {"entrants": null, "draw": null}},
+ "constructor": {"year": "start(0)", "discipline": "own", "importance": 12, "stages": 5, "discipline_body": null},
+ "rules": {"club_type": 2, "match_category": 7, "bench": 7, "subs": 3},
+ "table": {"clubs": 24, "prize_fund": 0},
+ "dates": {"setup": "05/07", "start": "27/07", "end": "27/04"},
+ "mark": true,
+ "entrants": [
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": true, "count": 2, "round": 2, "class": 1},
+  {"from": "usa_mls", "winner": true, "repeat": "next_in_table", "round": 2, "class": 1},
+  {"from": "usa_mls", "last_season": true, "positions": [1, 2, 3], "repeat": "next_in_table", "count": 1, "round": 2, "class": 1},
+  {"from": {"nation": "Costa Rica"}, "order": "reputation", "shuffle_best": true, "count": 1, "round": 2, "class": 1},
+  {"from": {"nation": "Honduras"}, "order": "reputation", "shuffle_best": true, "count": 1, "round": 2, "class": 1},
+  {"from": {"nation": "Guatemala"}, "order": "reputation", "shuffle_best": true, "count": 1, "round": 2, "class": 1},
+  {"from": {"nation": "Panama"}, "order": "reputation", "shuffle_best": true, "count": 1, "round": 2, "class": 1},
+  {
+   "from": {"nation": ["Costa Rica", "Guatemala", "Honduras", "Panama", "El Salvador", "Nicaragua", "Belize"]},
+   "order": "reputation",
+   "shuffle_best": true,
+   "max_per_nation": 2,
+   "fill_to": 8,
+   "round": 2,
+   "class": 1
+  },
+  {"from": {"nation": "Mexico"}, "order": "reputation", "shuffle_best": true, "count": 2, "class": 1},
+  {"from": "usa_open_cup", "winner": true, "repeat": ["runner_up", "next_in_table"], "class": 1},
+  {"from": "usa_mls", "runner_up": true, "repeat": "next_in_table", "class": 1},
+  {"from": {"nation": "Canada"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 1},
+  {"from": {"nation": "United States"}, "order": "reputation", "shuffle_best": true, "fill_to": 13, "class": 1},
+  {"from": {"nation": "Costa Rica"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 1},
+  {"from": {"nation": "Honduras"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 1},
+  {"from": {"nation": "Guatemala"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 1},
+  {"from": {"nation": "Panama"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 2},
+  {"from": {"nation": "El Salvador"}, "order": "reputation", "shuffle_best": true, "count": 2, "class": 2},
+  {"from": {"nation": "Nicaragua"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 2},
+  {"from": {"nation": "Belize"}, "order": "reputation", "shuffle_best": true, "count": 1, "class": 2},
+  {
+   "from": {"nation": ["Costa Rica", "Guatemala", "Honduras", "Panama", "El Salvador", "Nicaragua", "Belize"]},
+   "order": "reputation",
+   "shuffle_best": true,
+   "max_per_nation": 3,
+   "fill_to": 21,
+   "class": 2
+  },
+  {
+   "from": {"confederation": "concacaf"},
+   "exclude": [
+    {"from": {"nation": ["Mexico", "United States", "Canada", "Costa Rica", "Guatemala", "Honduras", "Panama", "El Salvador", "Nicaragua", "Belize"]}}
+   ],
+   "order": "reputation",
+   "shuffle_best": true,
+   "max_per_nation": 1,
+   "fill_to": 24,
+   "class": 2
+  },
+  {
+   "from": {"confederation": "concacaf"},
+   "exclude": [
+    {"from": {"nation": ["Mexico", "United States", "Canada", "Costa Rica", "Guatemala", "Honduras", "Panama", "El Salvador", "Nicaragua", "Belize"]}}
+   ],
+   "order": "reputation",
+   "fill_to": 24,
+   "class": 2
+  }
+ ],
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "16/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [12, 1024, 3],
+     "match_category": 7,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 25000, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 3],
+   "importance": 15,
+   "count": 4,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "away_goals", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "match_category": 7,
+   "label_base": 1055,
+   "label": 1052,
+   "sides": {
+    "drawn": [
+     ["entrant:1", "entrant:2", "entrant:3", "entrant:4"],
+     ["entrant:5", "entrant:6", "entrant:7", "entrant:8"],
+     ["table:1", "table:2", "table:3", "table:4"],
+     ["table:5", "table:6", "table:7", "table:8"]
+    ],
+    "apart": ["nation"]
+   },
+   "rounds_by_group_half": [
+    [
+     {"date": "17/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+     {"date": "24/08", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+     {"date": "14/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+     {"date": "21/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+     {"date": "28/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+     {"date": "19/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []}
+    ],
+    [
+     {"date": "18/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "25/08", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "15/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "22/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "29/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "20/10", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "tree": true,
+   "pots": [["best:2:1", "best:2:2", "best:2:3", "best:2:4"], ["best:1:1", "best:1:2", "best:1:3", "best:1:4"]],
+   "apart": ["group"],
+   "seeds": [4, 4, 3, 3, 2, 2, 1, 1],
+   "rounds": [
+    {
+     "draw": {"date": "08/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "23/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 512, 3],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 100000, 0]
+    },
+    {
+     "draw": {"date": "04/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "16/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 512, 3],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 21],
+     "prizes": [0, 200000, 0]
+    },
+    {
+     "draw": {"date": "08/04", "year": 1, "weekday": "fri"},
+     "match": {"date": "20/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 512, 3],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 400000, 200000]
+    }
+   ]
+  }
+ ],
+ "calendar": {},
+ "new_competition": {"name": "CONCACAF Champions League", "short_name": "CONCACAF Champions League", "gender": "f"}
+}

@@ -1,0 +1,124 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_intercontinental_cup",
+ "about": {
+  "pt": "É a parte de dezembro da copa dos seis campeões continentais, em três jogos únicos no Catar. O campeão da Libertadores do mesmo ano enfrenta o da Concacaf no Dérbi das Américas. O vencedor joga a Copa Challenger com o da Copa África-Ásia-Pacífico, que reúne em agosto e setembro os campeões da África, da Ásia e da Oceania. Quem passa decide o título com o campeão da Europa. O empate leva à prorrogação e aos pênaltis.",
+  "en": "It is the December part of the cup of the six champions of the continents, in three single matches in Qatar. The winner of the Libertadores of the same year plays the champion of CONCACAF in the Derby of the Americas. The winner meets in the Challenger Cup the one of the African-Asian-Pacific Cup, which brings together in August and September the champions of Africa, Asia and Oceania. Whoever goes through plays the champion of Europe for the title. A draw goes to extra time and penalties.",
+  "model": "world_cup_of_clubs",
+  "regulation": "2026",
+  "prize_real": {
+   "pt": "Dólares, 2026: campeão 5.000.000; vice 4.000.000; eliminado na Copa Challenger 2.000.000 (imprensa)",
+   "en": "Dollars, 2026: champion 5,000,000; runner-up 4,000,000; eliminated in the Challenger Cup 2,000,000 (press)"
+  },
+  "not_as_real": [
+   {
+    "pt": "Os dois jogos de agosto e setembro são uma competição à parte, a Copa África-Ásia-Pacífico: assim esta só é montada em dezembro, com o campeão da Libertadores do ano já conhecido.",
+    "en": "The two matches in August and September are a separate competition, the Africa-Asia-Pacific Cup: so this one is only set up in December, with that year's Libertadores champion already known."
+   },
+   {
+    "pt": "Sem campeão da Copa África-Ásia-Pacífico joga o da Ásia, e o continente que não tem campeão registrado manda o clube de maior reputação.",
+    "en": "Without an Africa-Asia-Pacific Cup champion, the Asian champion plays, and a continent with no registered champion sends the club with the highest reputation."
+   },
+   {
+    "pt": "Os três jogos são sempre no Catar, nos estádios de 2026: a sede depois disso não é conhecida.",
+    "en": "The three matches are always in Qatar, in the 2026 stadiums: the host after that is not known."
+   },
+   {"pt": "O banco não foi encontrado: 9, o máximo do jogo.", "en": "The bench was not found: 9, the game's maximum."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "World Club Cup",
+  "db_aliases": ["Intercontinental Cup", "FIFA Intercontinental Cup"],
+  "nation": null,
+  "confederation": "fifa",
+  "roles": ["club_world_cup"]
+ },
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"year": "game", "discipline": "own", "discipline_body": null, "importance": 20, "stages": 2},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "table": {"clubs": 4, "prize_fund": 0},
+ "hosts": {"editions": [{"year": null, "bids": [["Qatar"]], "status": "fixed", "decision": null}]},
+ "dates": {"setup": "01/12", "start": "09/12", "end": "16/12"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "02/12", "year": 0, "weekday": "wed"},
+     "match": {"date": "09/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 8,
+     "name": 10,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0],
+     "venue": {"stadium": "Jassim bin Hamad Stadium", "aliases": ["Jassim bin Hamad", "Qassim bin Hamad"], "capacity": 15000}
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 0,
+   "phase": 1,
+   "tree": true,
+   "labels": {"stage": "Challenger Cup", "gender": "f"},
+   "sides": ["table:1", "entrant:3"],
+   "rounds": [
+    {
+     "draw": {"date": "10/12", "year": 0, "weekday": "thu"},
+     "match": {"date": "12/12", "year": 0, "weekday": "sat", "slot": "evening"},
+     "home": 8,
+     "name": 130,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 300000],
+     "venue": {"stadium": "Jassim bin Hamad Stadium", "aliases": ["Jassim bin Hamad", "Qassim bin Hamad"], "capacity": 15000}
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 2,
+   "tree": true,
+   "sides": ["entrant:4", "stage:0:1"],
+   "rounds": [
+    {
+     "draw": {"date": "13/12", "year": 0, "weekday": "sun"},
+     "match": {"date": "16/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 6,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 750000, 600000],
+     "venue": {"stadium": "Ahmad bin Ali Stadium", "aliases": ["Ahmad bin Ali", "Ahmed bin Ali Stadium"], "town": "Al Rayyan", "capacity": 45032}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "conmebol_libertadores", "winner": true, "fill_to": 1},
+  {"from": {"confederation": "conmebol"}, "order": "reputation", "fill_to": 1, "shuffle_best": 8},
+  {"clubs": ["Deportivo Toluca"], "until": 2026, "if": {"not": {"plays": "concacaf_champions_cup"}}},
+  {"from": "concacaf_champions_cup", "winner": true, "fill_to": 2},
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "fill_to": 2, "shuffle_best": 8},
+  {"from": {"db": "FIFA African-Asian-Pacific Cup"}, "winner": true, "round": 2, "fill_to": 3},
+  {"from": "afc_champions_cup", "winner": true, "fill_to": 3, "round": 2},
+  {"from": {"confederation": "afc"}, "order": "reputation", "fill_to": 3, "round": 2, "shuffle_best": 8},
+  {"from": "uefa_champions_league", "winner": true, "round": 2, "fill_to": 4},
+  {"from": {"confederation": "uefa"}, "order": "reputation", "fill_to": 4, "round": 2, "shuffle_best": 8}
+ ],
+ "variants": [],
+ "presets": [],
+ "new_competition": {"name": "FIFA Intercontinental Cup", "short_name": "Intercontinental Cup", "gender": "f", "abbreviation": "FIC", "reputation": 16}
+}

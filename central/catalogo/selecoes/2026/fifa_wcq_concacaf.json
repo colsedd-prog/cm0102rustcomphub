@@ -1,0 +1,190 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_concacaf",
+ "label": "World Cup qualifying, North America",
+ "engine": "data",
+ "identity": {"db": "World Cup CONCACAF Qualifying Section", "confederation": "concacaf", "roles": ["world_cup_family"]},
+ "about": {
+  "pt": "As 35 seleções da América do Norte, da América Central e do Caribe disputam seis vagas na Copa do Mundo e uma na repescagem entre continentes. As 22 piores do ranking jogam ida e volta, e as onze vencedoras se juntam às treze melhores em seis grupos de quatro, em turno e returno. As duas primeiras de cada um formam três grupos de quatro, também em turno e returno, e as duas primeiras de cada um desses vão à Copa. As duas melhores terceiras decidem em ida e volta a vaga na repescagem.",
+  "en": "The 35 national teams of North and Central America and the Caribbean play for six places in the World Cup and one in the play-offs between continents. The 22 lowest of the ranking play two-legged ties, and the eleven winners join the best thirteen in six groups of four, home and away. The first two of each make three groups of four, home and away too, and the first two of each of these go to the World Cup. The two best third places play home and away for the place in the play-offs.",
+  "model": "qualifying_stages",
+  "regulation": {
+   "pt": "Eliminatórias da CONCACAF para a Copa de 2030, anunciadas em 06/02/2026",
+   "en": "CONCACAF qualifiers for the 2030 World Cup, announced on 06/02/2026"
+  },
+  "not_as_real": [
+   {
+    "pt": "A primeira fase é sorteada, e a CONCACAF não disse se há potes: aqui cada uma das onze melhores enfrenta uma das onze piores.",
+    "en": "The first stage is drawn, and CONCACAF did not say whether there are pots: here each of the eleven best faces one of the eleven worst."
+   },
+   {
+    "pt": "Na última fase de grupos os potes saem da campanha na fase anterior, e não do ranking.",
+    "en": "In the last group stage the pots come from the record in the previous stage, not from the ranking."
+   },
+   {
+    "pt": "A CONCACAF ainda não publicou os dias exatos: a ordem das fases nas janelas da FIFA é a do anúncio.",
+    "en": "CONCACAF has not yet published the exact days: the order of the stages in the FIFA windows is that of the announcement."
+   },
+   {
+    "pt": "Quando a Copa é na região, o país-sede está classificado e não joga: as três vencedoras dos grupos finais e as melhores segundas completam as seis vagas, e as que sobram jogam pela repescagem.",
+    "en": "When the World Cup is in the region, the host country is already qualified and does not play: the three winners of the final groups and the best runners-up fill the six places, and the rest play in the play-off."
+   }
+  ]
+ },
+ "class": {"type": "cup", "modes": null},
+ "constructor": {"discipline": 0, "importance": 10, "stages": 10},
+ "rules": {
+  "club_type": 4,
+  "match_category": 10,
+  "bench": 9,
+  "subs": 5,
+  "legs": null,
+  "promotion": null,
+  "bits": null,
+  "start": null,
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {"clubs": null, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2027}},
+ "dates": {"setup": "01/08"},
+ "entrants": [
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 13, "round": 2},
+  {
+   "from": {"confederation": "concacaf"},
+   "order": "reputation",
+   "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}, {"from": {"confederation": "concacaf"}, "order": "reputation", "count": 33}],
+   "count": 2,
+   "class": 0
+  },
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 11, "class": 1},
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "exclude": [{"hosts": {"of": "fifa_world_cup", "years": 3}}], "count": 9, "class": 0}
+ ],
+ "deal": null,
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "phase": 0,
+   "rounds": [
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": null},
+     "match": {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1024, 7],
+     "match_category": 10,
+     "teams": [22, 11, 22, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [0, 5],
+   "phase": 1,
+   "count": 6,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1055,
+   "labels": {
+    "stage": {"pt": "Segunda fase", "en": "Second round"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Grupo A", "en": "Group A"},
+     {"pt": "Grupo B", "en": "Group B"},
+     {"pt": "Grupo C", "en": "Group C"},
+     {"pt": "Grupo D", "en": "Group D"},
+     {"pt": "Grupo E", "en": "Group E"},
+     {"pt": "Grupo F", "en": "Group F"}
+    ]
+   },
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+   "qualify": 2,
+   "bits": 40,
+   "sides": {
+    "drawn": [
+     ["entrant:1", "entrant:2", "entrant:3", "entrant:4", "entrant:5", "entrant:6"],
+     ["entrant:7", "entrant:8", "entrant:9", "entrant:10", "entrant:11", "entrant:12"],
+     ["entrant:13", "table:1", "table:2", "table:3", "table:4", "table:5"],
+     ["table:6", "table:7", "table:8", "table:9", "table:10", "table:11"]
+    ]
+   },
+   "rounds": [
+    {"date": "02/10", "year": 0, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "17/11", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "25/03", "year": 1, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "30/03", "year": 1, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [6, 8],
+   "phase": 2,
+   "count": 3,
+   "size": 4,
+   "points_win": 3,
+   "points_draw": 1,
+   "match_category": 10,
+   "label_base": 1049,
+   "labels": {
+    "stage": {"pt": "Fase final", "en": "Final round"},
+    "gender": "f",
+    "groups": [{"pt": "Grupo A", "en": "Group A"}, {"pt": "Grupo B", "en": "Group B"}, {"pt": "Grupo C", "en": "Group C"}]
+   },
+   "legs": 2,
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+   "bits": 36,
+   "places": {"direct": 2, "playoff_up": 1},
+   "sides": {
+    "drawn": [
+     ["best:1:1", "best:1:2", "best:1:3"],
+     ["best:1:4", "best:1:5", "best:1:6"],
+     ["best:2:1", "best:2:2", "best:2:3"],
+     ["best:2:4", "best:2:5", "best:2:6"]
+    ]
+   },
+   "variants": [{"when": "one_exempt", "places": {"direct": 1, "playoff_up": 1}}, {"when": "two_or_more_exempt", "places": {"direct": 1, "playoff_up": 1}}],
+   "rounds": [
+    {"date": "03/06", "year": 1, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "08/06", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "24/09", "year": 2, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "29/09", "year": 2, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "02/10", "year": 2, "weekday": "fri", "slot": "evening", "tv": []},
+    {"date": "06/10", "year": 2, "weekday": "tue", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 3,
+   "labels": {"stage": {"pt": "Repescagem", "en": "Play-in"}, "gender": "f"},
+   "sides": ["best:3:1", "best:3:2"],
+   "decides": "promotion",
+   "first_round": "draw",
+   "variants": [{"when": "one_exempt", "sides": ["best:2:3", "best:3:1"]}, {"when": "two_or_more_exempt", "sides": ["best:2:2", "best:2:3"]}],
+   "rounds": [
+    {
+     "draw": {"date": "16/10", "year": 2, "weekday": "fri"},
+     "match": {"date": "12/11", "year": 2, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 0, 7],
+     "match_category": 10,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 5],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "variants": []
+}

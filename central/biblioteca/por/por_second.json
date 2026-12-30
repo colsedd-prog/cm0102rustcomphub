@@ -1,0 +1,778 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "por_second",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Portuguese Second Division",
+  "db_aliases": [
+   "Portuguese Second League"
+  ],
+  "nation": "por",
+  "key": "KEY_CLUB_COMP_PORTUGUESE_SECOND_DIVISION",
+  "tier": 2,
+  "roles": []
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "b_teams": "no_promotion_over_parent"
+  }
+ },
+ "constructor": {
+  "discipline": 23,
+  "importance": 20,
+  "stages": 0,
+  "year": "game"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "head_to_head",
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "promotion": {
+   "direct": 3,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 3
+  },
+  "league_above": "por_prm",
+  "league_below": {
+   "id": "por_second_b",
+   "if": "lower_divisions_loaded"
+  },
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "round_count": 34
+ },
+ "table": {
+  "clubs": 18,
+  "division": "por_second",
+  "prize_share": 50000,
+  "tv": 0,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "22/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "29/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "12/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "19/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "26/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "02/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "24/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "31/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "07/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "21/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "28/11",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "05/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "12/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "19/12",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "02/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "16/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "23/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "30/01",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "06/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "13/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "20/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "27/02",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "04/03",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "19/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "26/03",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "02/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "09/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "16/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [
+     {
+      "weekday": "sun",
+      "slot": "evening",
+      "matches": 1
+     }
+    ]
+   },
+   {
+    "date": "22/04",
+    "year": 1,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "30/04",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "07/05",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "14/05",
+    "year": 1,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "exe": {
+  "vtable": "0x96e7a4",
+  "id": "0x9cf610",
+  "key": "KEY_CLUB_COMP_PORTUGUESE_SECOND_DIVISION",
+  "constructor": "0x7d0950",
+  "entry_year": "EntryYear::Current(0)",
+  "extra_division": false,
+  "calendar": "0x7d0c40",
+  "table": "0x7d1520",
+  "rules": "0x7d16a0",
+  "turnover": "0x7d1760",
+  "source": "0xa7875c",
+  "routines": {}
+ },
+ "variants": [],
+ "presets": [
+  {
+   "name": "saturn_v4_proliga",
+   "label": "Saturn v4: Portuguese ProLiga restructure (20+ clubs in the database)",
+   "patch": {
+    "calendar": {
+     "rounds": [
+      {
+       "date": "29/08",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "12/09",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "26/09",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "02/10",
+       "year": 0,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "17/10",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "24/10",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "31/10",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "07/11",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "21/11",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "28/11",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "04/12",
+       "year": 0,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "08/12",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "tv": []
+      },
+      {
+       "date": "12/12",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "19/12",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "02/01",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "16/01",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "23/01",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "30/01",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "06/02",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "13/02",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "20/02",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "27/02",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "04/03",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "12/03",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "19/03",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "26/03",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "02/04",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "09/04",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "16/04",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "22/04",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "30/04",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "07/05",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "10/05",
+       "year": 1,
+       "weekday": "wed",
+       "slot": "evening",
+       "tv": []
+      },
+      {
+       "date": "14/05",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "20/05",
+       "year": 1,
+       "weekday": "sat",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "28/05",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "04/06",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "11/06",
+       "year": 1,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      }
+     ]
+    }
+   },
+   "targets": [
+    "por_second"
+   ]
+  }
+ ],
+ "status": [
+  "presets: the ProLiga restructure rules (por_second.rs proliga_restructure)"
+ ]
+}

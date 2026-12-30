@@ -1,0 +1,103 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "arg",
+ "about": {
+  "pt": "A temporada de 2010/11 vai de agosto a junho, com a primeira divisão de 20 clubes, em dois torneios, e a Primera B Nacional, também de 20. Entre as duas há duas descidas diretas e a Promoción. Não havia copa nacional: a Copa Argentina voltou na temporada seguinte.",
+  "en": "The season of 2010/11 goes from August to June, with a first division of 20 clubs, in two tournaments, and the Primera B Nacional, of 20 too. Between the two there are two direct places and the Promoción. There was no national cup: the Copa Argentina came back in the next season.",
+  "regulation": {"pt": "AFA, temporada de 2010/11", "en": "AFA, 2010/11 season"},
+  "not_as_real": [
+   {
+    "pt": "O mercado, os empréstimos e os estrangeiros são os do jogo original, de 2001/02: os de 2010 não foram conferidos.",
+    "en": "The market, the loans and the foreign players are those of the original game, from 2001/02: those of 2010 were not checked."
+   },
+   {"pt": "A terceira divisão não é jogada.", "en": "The third division is not played."}
+  ]
+ },
+ "identity": {"db": "Argentina", "continent": "south_america"},
+ "roles": {"top_league": "arg_prm", "main_cup": null, "league_cup": null, "super_cup": null},
+ "competitions": [{"id": "arg_prm"}, {"id": "arg_second"}],
+ "season": {
+  "start": "23/08",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "19/07",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "01/08",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "09/08",
+   "start_next_year": false,
+   "start_weekday": null,
+   "end": "19/07",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "01/08"
+  }
+ },
+ "transfers": {
+  "rules_id": 1,
+  "windows": [
+   {"open": "24/07", "open_moves_to": "mon", "close": "06/08", "close_moves_to": "thu"},
+   {"open": "14/12", "open_moves_to": "mon", "close": "04/03", "close_moves_to": "thu"}
+  ],
+  "loans": {"mode": "always"},
+  "loan_end": "any_time",
+  "loan_period": "next_month_to_season_end",
+  "free_transfer": false,
+  "work_permit": null,
+  "signing_limits": {"window": 2, "max_signings": 2, "refusal": 14}
+ },
+ "squad": {
+  "foreigners_squad": 20,
+  "non_eu_squad": null,
+  "foreigners_named": 4,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_teams": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": false,
+  "not_counted": null,
+  "not_foreign": null,
+  "naturalisation": null,
+  "clubs_sign_only": null,
+  "subs_named": 5,
+  "subs_used": 3,
+  "subs_source": "arg_prm"
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "argentina",
+   "rule_set": 3,
+   "scale": 10,
+   "slot": "league",
+   "rules": {"league": 3, "cup": 255, "continental": 2},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "all",
+    "counted_with_red": true,
+    "when": "exact",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": null},
+    "reason_of_both": "count",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 5, "reserve_fixtures": true}
+}

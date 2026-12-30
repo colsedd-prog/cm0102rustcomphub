@@ -1,0 +1,77 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "pack",
+ "id": "comp_wales",
+ "label": "País de Gales: menos dinheiro e sem a Premier Cup",
+ "source": "Opção `comp_wales` da caixa. No País de Gales, cota de 2.500 por posição, janela a partir de 2 de maio e nada de Welsh Premier Cup. O limite passa a ser de 3 não europeus por jogo lá, na Finlândia, na Holanda, na Irlanda e na Irlanda do Norte. Falta aqui: os 3 rebaixados, a troca deles com as divisões de baixo, os 50.000 da TV e a escolha dos clubes da Copa do País de Gales.",
+ "inactive": [
+  "wel_prm_cup"
+ ],
+ "files": [
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "competition",
+   "id": "wel_first",
+   "table": {
+    "prize_share": 2500
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "wel",
+   "transfers": {
+    "windows": [
+     {
+      "open": "02/05",
+      "open_moves_to": "mon",
+      "close": "20/03",
+      "close_moves_to": null
+     }
+    ]
+   },
+   "squad": {
+    "non_eu_named": 3
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "fin",
+   "squad": {
+    "non_eu_named": 3
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "hol",
+   "squad": {
+    "non_eu_named": 3
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "ire",
+   "squad": {
+    "non_eu_named": 3
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "nir",
+   "squad": {
+    "non_eu_named": 3
+   }
+  }
+ ]
+}

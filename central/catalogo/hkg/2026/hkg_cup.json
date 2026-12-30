@@ -1,0 +1,80 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hkg_cup",
+ "engine": "data",
+ "identity": {"db": "Hong Kong FA Cup", "nation": "hkg"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Só os 11 clubes da Premier League: três jogos na primeira fase (11 para 8), quartas, semifinais e final, todos em jogo único. O campeão ganha vaga continental.",
+  "en": "Open only to the 11 Premier League clubs: three first-round ties (11 to 8), quarter-finals, semi-finals and a final, all single matches. The winner gets a continental place.",
+  "model": "cup_single",
+  "regulation": "2026/27",
+  "not_as_real": []
+ },
+ "new_competition": {"name": "Hong Kong FA Cup", "short_name": "Hong Kong FA Cup", "abbreviation": "HKF", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 11, "prize_fund": 15000},
+ "dates": {"start": "23/01", "end": "15/05"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "17/01", "year": 1, "weekday": "sun"},
+     "match": {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [6, 3, 6, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/02", "year": 1, "weekday": "thu"},
+     "match": {"date": "24/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 5, 6],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "07/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/05", "year": 1, "weekday": "sun"},
+     "match": {"date": "15/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [{"from": "hkg_first", "order": "last_season", "count": 5, "round": 2, "class": 4}, {"from": "hkg_first", "round": 1, "class": 4}]
+}

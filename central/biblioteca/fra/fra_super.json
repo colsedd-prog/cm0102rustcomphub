@@ -1,0 +1,179 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fra_super",
+ "source": "3.9.68",
+ "identity": {
+  "db": "French Champions Trophy",
+  "nation": "fra",
+  "roles": [
+   "nation.super_cup"
+  ]
+ },
+ "class": {
+  "type": "super_cup",
+  "modes": {
+   "venue": "drawn_of_six"
+  }
+ },
+ "optional": true,
+ "constructor": {
+  "discipline": 12,
+  "discipline_name": "france",
+  "importance": 20,
+  "stages": 0,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 5,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": null,
+  "prize_fund": 0
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sat"
+     },
+     "match": {
+      "date": "24/07",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "evening"
+     },
+     "home": "drawn",
+     "name": 0,
+     "bits": [
+      0,
+      1,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      60000,
+      0,
+      0
+     ]
+    }
+   ],
+   "stage": -1
+  }
+ ],
+ "entrants": [
+  {
+   "from": "fra_first",
+   "winner": true
+  },
+  {
+   "from": "fra_cup",
+   "winner": true
+  },
+  {
+   "if_same_club": {
+    "from": "fra_first",
+    "runner_up": true
+   }
+  }
+ ],
+ "exe": {
+  "vtable": "0x96ace0",
+  "id": "0x9cf6a8",
+  "key": "KEY_CLUB_COMP_FRENCH_CHAMPIONS_TROPHY",
+  "constructor": "0x5bf320",
+  "routines": {
+   "create_round_table": "0x5bf5d0",
+   "select_teams": "0x5bf770",
+   "start_new_season": "0x5bf9a0",
+   "constructor": "0x5bf320",
+   "~FraSuper": "0x5bf500",
+   "scalar_deleting_destructor": "0x5bf4e0"
+  }
+ },
+ "variants": [
+  {
+   "from": 2001,
+   "until": 2001,
+   "stages": [
+    {
+     "rounds": [
+      {
+       "draw": {
+        "date": "05/07",
+        "year": 0,
+        "weekday": "sat"
+       },
+       "match": {
+        "date": "24/07",
+        "year": 0,
+        "weekday": "sat",
+        "slot": "evening"
+       },
+       "home": 1024,
+       "name": 0,
+       "bits": [
+        0,
+        1,
+        0
+       ],
+       "match_category": 6,
+       "teams": [
+        2,
+        1,
+        2,
+        0
+       ],
+       "pairing": [
+        0,
+        1,
+        0
+       ],
+       "prizes": [
+        60000,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "name": "subs_french_finals_9_5",
+   "label": "Subs: 9+5 French finals",
+   "patch": {
+    "rules": {
+     "bench": 9,
+     "subs": 5
+    }
+   }
+  }
+ ],
+ "notes": {
+  "note": "venue 0x400 in 2001; else one of 6 drawn (0x200..0x4000)"
+ },
+ "status": [
+  "presets: option pack France Restructure / French Leagues Restructure (the French Super Cup venue test on 2000)"
+ ]
+}

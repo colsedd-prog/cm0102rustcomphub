@@ -1,0 +1,903 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "nor_prm",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Norwegian Premier Division",
+  "db_aliases": [],
+  "nation": "nor",
+  "key": "KEY_CLUB_COMP_NORWEGIAN_PREMIER_DIVISION",
+  "tier": 1,
+  "roles": [
+   "nation.top_league"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "turnover": "pyramid_chain",
+   "regroup": "zones"
+  }
+ },
+ "constructor": {
+  "discipline": 21,
+  "importance": 20,
+  "stages": 0,
+  "year": "start(0)"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "promotion": {
+   "direct": 0,
+   "playoff_up": 0,
+   "playoff_down": 1,
+   "relegated": 2
+  },
+  "league_above": null,
+  "league_below": "nor_first",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 14,
+  "division": "nor_prm",
+  "prize_share": 50000,
+  "tv": 0,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "segments": [
+   {
+    "rounds": [
+     {
+      "date": "12/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "19/04",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "choose": {
+     "mode": "days_between",
+     "first": {
+      "date": "30/04",
+      "weekday": null
+     },
+     "second": {
+      "date": "03/05",
+      "weekday": "sun"
+     },
+     "below": 2,
+     "near": [
+      {
+       "date": "26/04",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "30/04",
+       "year": 0,
+       "weekday": null,
+       "slot": "evening",
+       "tv": []
+      }
+     ],
+     "far": [
+      {
+       "date": "30/04",
+       "year": 0,
+       "weekday": null,
+       "slot": "evening",
+       "tv": []
+      },
+      {
+       "date": "03/05",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      }
+     ]
+    }
+   },
+   {
+    "rounds": [
+     {
+      "date": "06/05",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "10/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   },
+   {
+    "choose": {
+     "mode": "days_between",
+     "first": {
+      "date": "13/05",
+      "weekday": "wed"
+     },
+     "second": {
+      "date": "16/05",
+      "weekday": null
+     },
+     "below": 2,
+     "near": [
+      {
+       "date": "16/05",
+       "year": 0,
+       "weekday": null,
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "20/05",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "tv": []
+      }
+     ],
+     "far": [
+      {
+       "date": "13/05",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "tv": []
+      },
+      {
+       "date": "16/05",
+       "year": 0,
+       "weekday": null,
+       "slot": "afternoon",
+       "tv": []
+      }
+     ]
+    }
+   },
+   {
+    "rounds": [
+     {
+      "date": "24/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "31/05",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "14/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "17/06",
+      "year": 0,
+      "weekday": "wed",
+      "slot": "evening",
+      "tv": []
+     },
+     {
+      "date": "21/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "28/06",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "05/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "12/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     },
+     {
+      "date": "26/07",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "02/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "09/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "23/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "30/08",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "13/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "20/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "27/09",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "04/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": [
+       {
+        "weekday": "sat",
+        "slot": "afternoon",
+        "matches": 1
+       }
+      ]
+     },
+     {
+      "date": "18/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "afternoon",
+      "tv": []
+     }
+    ]
+   }
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {
+  "ladder": [
+   "nor_prm",
+   "nor_first",
+   [
+    {
+     "db": "Norwegian Second Division Group 1"
+    },
+    {
+     "db": "Norwegian Second Division Group 2"
+    },
+    {
+     "db": "Norwegian Second Division Group 3"
+    },
+    {
+     "db": "Norwegian Second Division Group 4"
+    },
+    {
+     "db": "Norwegian Second Division Group 5"
+    },
+    {
+     "db": "Norwegian Second Division Group 6"
+    },
+    {
+     "db": "Norwegian Second Division Group 7"
+    },
+    {
+     "db": "Norwegian Second Division Group 8"
+    }
+   ]
+  ],
+  "feeder": {
+   "to": {
+    "db": "Norwegian Second Division Group 1"
+   }
+  },
+  "regroup": [
+   {
+    "divisions": [
+     {
+      "db": "Norwegian Second Division Group 1"
+     },
+     {
+      "db": "Norwegian Second Division Group 2"
+     },
+     {
+      "db": "Norwegian Second Division Group 3"
+     },
+     {
+      "db": "Norwegian Second Division Group 4"
+     },
+     {
+      "db": "Norwegian Second Division Group 5"
+     },
+     {
+      "db": "Norwegian Second Division Group 6"
+     },
+     {
+      "db": "Norwegian Second Division Group 7"
+     },
+     {
+      "db": "Norwegian Second Division Group 8"
+     }
+    ],
+    "by": "latitude",
+    "size": 12
+   }
+  ]
+ },
+ "exe": {
+  "vtable": "0x96ded4",
+  "id": "0x9cf6bc",
+  "key": "KEY_CLUB_COMP_NORWEGIAN_PREMIER_DIVISION",
+  "constructor": "0x791500",
+  "entry_year": "EntryYear::Start(0)",
+  "extra_division": false,
+  "calendar": "0x7917c0",
+  "table": "0x7925e0",
+  "rules": "0x792700",
+  "turnover": "0x7927a0",
+  "source": "0xa6977c",
+  "routines": {
+   "set_club_progress": "0x792d40"
+  }
+ },
+ "modes_params": {
+  "regroup": {
+   "second_division_groups": 8
+  },
+  "progress_codes": {
+   "best": {
+    "12": 11
+   },
+   "worst": {
+    "12": 14
+   }
+  }
+ },
+ "variants": [
+  {
+   "when": "even_year",
+   "calendar": {
+    "segments": [
+     {
+      "rounds": [
+       {
+        "date": "05/04",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "08/04",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "12/04",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "15/04",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "19/04",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "choose": {
+       "mode": "days_between",
+       "first": {
+        "date": "30/04",
+        "weekday": null
+       },
+       "second": {
+        "date": "03/05",
+        "weekday": "sun"
+       },
+       "below": 2,
+       "near": [
+        {
+         "date": "26/04",
+         "year": 0,
+         "weekday": "sun",
+         "slot": "afternoon",
+         "tv": []
+        },
+        {
+         "date": "30/04",
+         "year": 0,
+         "weekday": null,
+         "slot": "evening",
+         "tv": []
+        }
+       ],
+       "far": [
+        {
+         "date": "30/04",
+         "year": 0,
+         "weekday": null,
+         "slot": "evening",
+         "tv": []
+        },
+        {
+         "date": "03/05",
+         "year": 0,
+         "weekday": "sun",
+         "slot": "afternoon",
+         "tv": []
+        }
+       ]
+      }
+     },
+     {
+      "rounds": [
+       {
+        "date": "06/05",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "10/05",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       }
+      ]
+     },
+     {
+      "choose": {
+       "mode": "days_between",
+       "first": {
+        "date": "13/05",
+        "weekday": "wed"
+       },
+       "second": {
+        "date": "16/05",
+        "weekday": null
+       },
+       "below": 2,
+       "near": [
+        {
+         "date": "16/05",
+         "year": 0,
+         "weekday": null,
+         "slot": "afternoon",
+         "tv": []
+        },
+        {
+         "date": "20/05",
+         "year": 0,
+         "weekday": "wed",
+         "slot": "evening",
+         "tv": []
+        }
+       ],
+       "far": [
+        {
+         "date": "13/05",
+         "year": 0,
+         "weekday": "wed",
+         "slot": "evening",
+         "tv": []
+        },
+        {
+         "date": "16/05",
+         "year": 0,
+         "weekday": null,
+         "slot": "afternoon",
+         "tv": []
+        }
+       ]
+      }
+     },
+     {
+      "rounds": [
+       {
+        "date": "24/05",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "31/05",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": []
+       },
+       {
+        "date": "26/07",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "29/07",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "02/08",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "05/08",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "09/08",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "23/08",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "30/08",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "13/09",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "20/09",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "27/09",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "30/09",
+        "year": 0,
+        "weekday": "wed",
+        "slot": "evening",
+        "tv": []
+       },
+       {
+        "date": "04/10",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       },
+       {
+        "date": "18/10",
+        "year": 0,
+        "weekday": "sun",
+        "slot": "afternoon",
+        "tv": [
+         {
+          "weekday": "sat",
+          "slot": "afternoon",
+          "matches": 1
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "presets": [
+  {
+   "name": "saturn_v7_eliteserien_16",
+   "label": "Saturn v7: Norwegian Eliteserien restructure (16 clubs, 30 rounds)",
+   "patch": {
+    "table": {
+     "clubs": 16
+    },
+    "calendar": {
+     "append_rounds": [
+      {
+       "date": "25/10",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "01/11",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      },
+      {
+       "date": "04/11",
+       "year": 0,
+       "weekday": "wed",
+       "slot": "evening",
+       "tv": []
+      },
+      {
+       "date": "15/11",
+       "year": 0,
+       "weekday": "sun",
+       "slot": "afternoon",
+       "tv": []
+      }
+     ]
+    }
+   },
+   "targets": [
+    "nor_prm"
+   ]
+  }
+ ],
+ "status": [
+  "calendar: the odd-year defect (round 0 loses its fixed match) is code"
+ ]
+}

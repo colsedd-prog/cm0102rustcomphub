@@ -1,0 +1,408 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fin_prm",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Finnish Premier Division",
+  "nation": "fin",
+  "roles": [
+   "nation.top_league"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "class": "FinanceTable",
+  "modes": {
+   "turnover": "pyramid_chain"
+  }
+ },
+ "constructor": {
+  "year": null,
+  "discipline": 10,
+  "importance": 20,
+  "stages": 0,
+  "ground_capacity": null,
+  "ground_seated": null
+ },
+ "rules": {
+  "legs": 3,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": [
+   "goal_difference",
+   "goals_for",
+   "wins"
+  ],
+  "promotion": {
+   "direct": 0,
+   "playoff_up": 0,
+   "playoff_down": 1,
+   "relegated": 1
+  },
+  "league_above": null,
+  "league_below": "fin_first"
+ },
+ "table": {
+  "division": "fin_prm",
+  "clubs": 12,
+  "prize_share": 35000,
+  "tv": 0,
+  "prize_mode": 1
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "29/04",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "03/05",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "10/05",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "15/05",
+    "year": 0,
+    "weekday": "mon",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "21/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "24/05",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "28/05",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "31/05",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "07/06",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "14/06",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "19/06",
+    "year": 0,
+    "weekday": "mon",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "26/06",
+    "year": 0,
+    "weekday": "mon",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "03/07",
+    "year": 0,
+    "weekday": "mon",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "09/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/07",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "16/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/07",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "26/07",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "30/07",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "02/08",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "06/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "13/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "27/08",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "06/09",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "10/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "17/09",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "20/09",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "01/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "15/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "22/10",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "25/10",
+    "year": 0,
+    "weekday": "wed",
+    "slot": "evening",
+    "tv": []
+   },
+   {
+    "date": "28/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {
+  "at_start": [
+   {
+    "from": [
+     {
+      "db": "Finnish First Division North"
+     },
+     {
+      "db": "Finnish First Division South"
+     }
+    ],
+    "to": "fin_first",
+    "section": "from"
+   }
+  ],
+  "ladder": [
+   "fin_prm",
+   "fin_first",
+   [
+    {
+     "db": "Finnish Second Division North"
+    },
+    {
+     "db": "Finnish Second Division West"
+    },
+    {
+     "db": "Finnish Second Division South"
+    },
+    {
+     "db": "Finnish Second Division East"
+    }
+   ]
+  ],
+  "feeder": {
+   "picks": 6,
+   "to": {
+    "db": "Finnish Second Division North"
+   }
+  },
+  "regroup": [
+   {
+    "of": "fin_first",
+    "divisions": [
+     {
+      "db": "Finnish First Division South"
+     },
+     {
+      "db": "Finnish First Division North"
+     }
+    ],
+    "by": "latitude"
+   }
+  ],
+  "note": "the first division takes the winners of its play-off and four clubs drawn during the season"
+ },
+ "exe": {
+  "id": "0x9cf7e8",
+  "key": "KEY_CLUB_COMP_FINNISH_PREMIER_DIVISION",
+  "routines": {
+   "FinanceTable::FinanceTable": "0x59a370",
+   "FinanceTable::~FinanceTable": "0x59a5a0",
+   "FinanceTable::process_match_income": "0x59a5d0",
+   "FinanceTable::calc_gate_receipts": "0x59af40",
+   "FinanceTable::load_from_save": "0x59b2a0",
+   "FinanceTable::save_finance_dat": "0x59b3b0",
+   "::finance_get_days_to_season_start": "0x59b4c0",
+   "FinanceTable::upgrade_training_facilities": "0x59b630",
+   "FinanceTable::add_weekly_merchandising_income": "0x59b7e0",
+   "FinanceTable::daily_update": "0x59b9c0",
+   "FinanceTable::end_season_for_nation": "0x59cdd0",
+   "FinanceTable::refresh_all_wage_bills": "0x59cf50",
+   "FinanceTable::season_end_club_update": "0x59cfa0",
+   "FinanceTable::try_board_debt_payment": "0x59dd40",
+   "FinanceTable::try_finance_boost_event": "0x59e050",
+   "FinanceTable::try_cash_injection": "0x59e5a0",
+   "FinanceTable::try_board_takeover": "0x59e940",
+   "FinanceTable::process_club_finance_events": "0x59ed70",
+   "::finance_post_finance_boost_news": "0x59f300",
+   "FinanceTable::write_finance_boost_news_text": "0x59f3e0",
+   "::finance_post_stand_closed_news": "0x59f900",
+   "FinanceTable::write_stand_closed_news_text": "0x59f9c0",
+   "FinanceTable::news_request_refused": "0x59fae0",
+   "FinanceTable::write_works_cancelled_news_text": "0x59fb90",
+   "::finance_post_financial_crisis_news": "0x59fc60",
+   "FinanceTable::write_financial_crisis_news_text": "0x59fcf0",
+   "FinanceTable::news_dividend": "0x59fe10",
+   "FinanceTable::write_dividend_news_text": "0x59feb0",
+   "FinanceTable::news_ground_works": "0x59ffb0",
+   "FinanceTable::write_stadium_works_news_text": "0x5a0050",
+   "FinanceTable::write_club_relocation_news_text": "0x5a0230",
+   "::finance_post_receivers_appeased_news": "0x5a02f0",
+   "FinanceTable::write_receivers_appeased_news_text": "0x5a0380",
+   "::finance_post_ground_upgrade_plans_news": "0x5a0410",
+   "FinanceTable::write_ground_upgrade_plans_news_text": "0x5a04c0"
+  },
+  "vtable": "0x96a4c0",
+  "source": "0x9c8254"
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete",
+ "modes_params": {
+  "progress_codes": {
+   "worst": {
+    "11": 12
+   }
+  }
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "wel_first",
+ "label": "Cymru Premier",
+ "about": {
+  "pt": "Dezesseis clubes se enfrentam em turno e returno, em 30 rodadas, com uma pausa em janeiro. Depois a tabela se divide em três: do 1º ao 6º, do 7º ao 10º e do 11º ao 16º, cada grupo em turno único e com todos os pontos mantidos. O campeão sai do primeiro grupo. Do 2º ao 7º, menos quem já tem vaga europeia pela copa, há um mata-mata em jogos únicos, na casa do mais bem colocado, por uma vaga na Conference League. O 15º e o 16º caem, e o 14º joga pela permanência com o melhor dos vices da segunda divisão.",
+  "en": "Sixteen clubs meet home and away, over 30 rounds, with a break in January. Then the table splits in three: 1st to 6th, 7th to 10th and 11th to 16th, each group meeting once, with every point kept. The champion comes from the first group. The 2nd to the 7th, but for the one with a European place by the cup, play single matches, at the ground of the better placed, for a place in the Conference League. The 15th and the 16th go down, and the 14th plays to stay up against the better of the runners-up of the second level.",
+  "model": "split_table",
+  "regulation": {"pt": "Cymru Premier, temporada 2026/27", "en": "Cymru Premier, 2026/27 season"},
+  "not_as_real": [
+   {
+    "pt": "Quando a copa tira um clube do mata-mata europeu, o melhor dos outros espera na final, como em 2024/25: o texto de 2026/27 não diz quem passa direto.",
+    "en": "When the cup takes a club out of the European knockout, the best of the others waits in the final, as in 2024/25: the 2026/27 text does not say who goes straight through."
+   },
+   {
+    "pt": "Não foi achada a regra do empate nestes mata-matas: há prorrogação e pênaltis.",
+    "en": "The tie rule in these knockouts was not found: there is extra time and penalties."
+   },
+   {
+    "pt": "O banco e as substituições de 2026/27 não foram confirmados: sete no banco e cinco substituições.",
+    "en": "The bench and substitutions for 2026/27 were not confirmed: seven on the bench and five substitutions."
+   },
+   {
+    "pt": "O começo, a pausa e o fim da temporada são os reais; os dias das outras rodadas saíram do gerador.",
+    "en": "The start, the break and the end of the season are the real ones; the days of the other rounds came from the generator."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Welsh Premier Division",
+  "db_aliases": ["Cymru Premier", "Welsh Premier League", "League of Wales"],
+  "nation": "wel",
+  "tier": 1,
+  "roles": ["nation.top_league"]
+ },
+ "new_competition": {"name": "Cymru Premier", "short_name": "Cymru Premier", "abbreviation": "CP"},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"discipline": 40, "importance": 20, "stages": 5, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "head_to_head_away_goals", "wins", "away_wins"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "wel_cymru_north",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "round_count": 30
+ },
+ "table": {
+  "clubs": 16,
+  "division": "wel_first",
+  "prize_share": 10000,
+  "tv": 0,
+  "prize_mode": 1,
+  "lines": [
+   {"places": 6, "name": {"pt": "Grupo do título", "en": "Championship group"}, "color": "blue"},
+   {"places": 4, "name": {"pt": "Grupo do play-off", "en": "Play-off group"}, "color": "cyan"}
+  ]
+ },
+ "dates": {"start": "31/07", "end": "25/04"},
+ "generator": {
+  "rounds": 30,
+  "weekdays": ["sat", "fri"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "08/01", "to": "21/01"}, {"from": "27/03", "to": "02/04"}],
+  "slot": "afternoon",
+  "midweek_slot": "evening"
+ },
+ "calendar": {
+  "rounds": [
+   {"date": "31/07", "year": 0, "weekday": "fri", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/09", "year": 0, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/01", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/03", "year": 1, "weekday": "fri", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 1,
+   "label": 1099,
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "importance": 20,
+   "rounds": [
+    {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/04", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "20/04", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+    {
+     "places": {"cup": "uefa_champions_league"},
+     "name": {"pt": "Liga dos Campeões", "en": "Champions League"},
+     "mark": {"pt": "LC", "en": "CL"},
+     "color": "blue"
+    },
+    {"places": {"cup": "uefa_cup"}, "name": {"pt": "Liga Europa", "en": "Europa League"}, "mark": {"pt": "LE", "en": "EL"}, "color": "orange"},
+    {"places": {"cup": "uefa_conference_league"}, "name": {"pt": "Liga Conferência", "en": "Conference League"}, "mark": "CO", "color": "green"}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": {"pt": "Grupo do play-off", "en": "Play-off group"},
+   "sides": ["table:7", "table:8", "table:9", "table:10"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "importance": 20,
+   "rounds": [
+    {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [{"places": 1, "name": {"pt": "Play-off europeu", "en": "European play-off"}, "mark": {"pt": "PE", "en": "EP"}, "color": "cyan"}]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 1,
+   "label": 1100,
+   "sides": ["table:11", "table:12", "table:13", "table:14", "table:15", "table:16"],
+   "legs": 1,
+   "carry": "all",
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 1, "relegated": 2},
+   "importance": 20,
+   "rounds": [
+    {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+    {"date": "13/04", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "20/04", "year": 1, "weekday": "tue", "slot": "evening", "tv": []},
+    {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ],
+   "lines": [
+    {
+     "places": "playoff_down",
+     "name": {"pt": "Play-off da permanência", "en": "Relegation play-off"},
+     "mark": {"pt": "PP", "en": "RP"},
+     "color": "yellow",
+     "from": "bottom"
+    },
+    {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "sides": [
+    {"first_of": ["stage:1:1", "stage:0:6"], "without": ["wel_cup:1"]},
+    {
+     "from": {"nations": ["Wales"]},
+     "places": ["stage:1:1", "stage:0:6", "stage:0:5", "stage:0:4", "stage:0:3"],
+     "exclude": {"places": ["wel_cup:1"]},
+     "read": 4,
+     "order": "reverse",
+     "count": 1
+    },
+    {"first_of": ["stage:0:6", "stage:0:5"], "without": ["wel_cup:1"]},
+    {
+     "from": {"nations": ["Wales"]},
+     "places": ["stage:1:1", "stage:0:6", "stage:0:5", "stage:0:4", "stage:0:3"],
+     "exclude": {"places": ["wel_cup:1"]},
+     "read": 3,
+     "order": "reverse",
+     "count": 1
+    }
+   ],
+   "label": 160,
+   "seeds": [1, 4, 2, 3],
+   "rounds": [
+    {
+     "draw": {"date": "26/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "28/04", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [8, 515, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 3,
+   "sides": [
+    {
+     "from": {"nations": ["Wales"]},
+     "places": ["stage:1:1", "stage:0:6", "stage:0:5", "stage:0:4", "stage:0:3"],
+     "exclude": {"places": ["wel_cup:1", "stage:3:3", "stage:3:4"]}
+    },
+    {
+     "from": {"nations": ["Wales"]},
+     "places": ["stage:0:1", "stage:0:2", "stage:0:3"],
+     "exclude": {"places": ["wel_cup:1"]},
+     "read": 2,
+     "order": "reverse",
+     "max": 1
+    }
+   ],
+   "label": 160,
+   "by_order": true,
+   "first_round": "draw",
+   "rounds": [
+    {
+     "draw": {"date": "29/04", "year": 1, "weekday": "thu"},
+     "match": {"date": "01/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [8, 1027, 0],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "03/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/05", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "ladder": ["wel_first", ["wel_cymru_south", "wel_cymru_north"], {"db": "A Lower Division"}],
+  "pairs": true,
+  "feeder": {"b_teams": "never"},
+  "regroup": [{"divisions": ["wel_cymru_south", "wel_cymru_north"], "by": "latitude", "size": 16}]
+ },
+ "variants": []
+}

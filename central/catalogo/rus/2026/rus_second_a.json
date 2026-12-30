@@ -1,0 +1,247 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "rus_second_a",
+ "label": "Vtoraya Liga A",
+ "about": {
+  "pt": "A terceira divisão tem duas temporadas numa só. No outono, dez clubes jogam no grupo Ouro e dez no Prata, em turno e returno. Na primavera os seis primeiros do Ouro e os quatro primeiros do Prata formam o novo Ouro, e tudo recomeça do zero. Dele sobem dois para a Primeira Liga, e o 3º joga por mais uma vaga, em dois jogos, contra o melhor dos três primeiros do Ouro do outono que não subiu. Os outros formam o novo Prata com quatro clubes que chegam da Divisão B no inverno, no lugar dos quatro últimos do Prata do outono. No fim da primavera ninguém cai.",
+  "en": "The third division has two seasons in one. In the autumn ten clubs play in the Gold group and ten in the Silver one, home and away. In the spring the first six of Gold and the first four of Silver make the new Gold, and everything starts again from nothing. Two of them go up to the First League, and the 3rd plays for one more place, over two matches, against the best of the first three of the autumn Gold that did not go up. The others make the new Silver with four clubs that come from Division B in the winter, in the place of the last four of the autumn Silver. At the end of the spring nobody goes down.",
+  "model": "groups_then_groups",
+  "regulation": {"pt": "Segunda Liga russa, Divisão A, 2026/27", "en": "Russian Second League, Division A, 2026/27"},
+  "not_as_real": [
+   {
+    "pt": "Em 2026/27 o Prata do outono teve só sete clubes; aqui são dez, o número da regra, e os quatro últimos dele dão o lugar no inverno. No regulamento o 7º ainda se defende numa repescagem contra um clube da temporada anterior.",
+    "en": "In 2026/27 the autumn Silver group had only seven clubs; here there are ten, the number in the rule, and its last four give up their place in winter. In the regulations the 7th still defends itself in a play-off against a club from the previous season."
+   },
+   {
+    "pt": "Quando o 3º do Ouro da primavera é ele mesmo o melhor dos três do outono que não subiram, ou quando nenhum dos três serve, o regulamento o faz subir sem jogo; aqui ele joga sempre, contra o seguinte.",
+    "en": "When the 3rd of the spring Gold group is itself the best of the three from the autumn that were not promoted, or when none of the three qualifies, the regulations promote it without a match; here it always plays, against the next one."
+   },
+   {
+    "pt": "O mando e as datas desses dois jogos não foram achados: aqui são na última semana da temporada, o segundo na casa do 3º.",
+    "en": "The home advantage and the dates of these two matches were not found: here they are in the last week of the season, the second at the home of the 3rd."
+   },
+   {
+    "pt": "No verão os quatro últimos do Ouro trocam de grupo com os quatro primeiros do Prata; aqui o Ouro do outono são os três que caíram da Primeira Liga e os sete seguintes da última classificação.",
+    "en": "In summer the last four of Gold swap groups with the first four of Silver; here the autumn Gold is made up of the three that were relegated from the First League and the next seven of the last table."
+   },
+   {
+    "pt": "A Divisão B não é jogada: os quatro que chegam dela, os campeões dos grupos, saem de quatro jogos entre oito clubes sorteados entre os 24 de maior reputação.",
+    "en": "Division B is not played: the four that come up from it, the group champions, come from four matches between eight clubs drawn from the 24 with the highest reputation."
+   },
+   {
+    "pt": "O fim da temporada e a pausa de inverno não foram achados: as datas são as da temporada anterior, com o fim uma semana antes, porque a temporada do jogo vira no dia 20 de junho.",
+    "en": "The end of the season and the winter break were not found: the dates are those of the previous season, with the end a week earlier, because the game's season rolls over on 20 June."
+   },
+   {
+    "pt": "A regra dos segundos times não foi achada: aqui eles só sobem se ficarem abaixo do time principal.",
+    "en": "The rule on second teams was not found: here they are only promoted if they finish below the first team."
+   },
+   {
+    "pt": "O banco de nove e as cinco trocas não foram conferidos no regulamento desta competição.",
+    "en": "The bench of nine and the five substitutions were not checked against this competition's regulations."
+   },
+   {
+    "pt": "O regulamento russo não foi aberto: as regras são as das páginas da temporada.",
+    "en": "The Russian regulations were not opened: the rules are those of the season pages."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Russian Second League Division A",
+  "db_aliases": ["Russian Second League A", "Russian Second League"],
+  "nation": "rus",
+  "tier": 3,
+  "roles": []
+ },
+ "new_competition": {"name": "Russian Second League Division A", "short_name": "Second League A", "abbreviation": "R2A", "reputation": 5},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"discipline": 39, "importance": 20, "stages": 5, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "wins", "goal_difference", "goals_for", "away_goals", "fewest_cards"],
+  "promotion": {"direct": 0, "playoff_up": 6, "playoff_down": 0, "relegated": 0},
+  "league_above": "rus_first",
+  "league_below": null,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 2,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "clubs": 10,
+  "division": "rus_second_a",
+  "prize_share": null,
+  "tv": 0,
+  "prize_mode": 2,
+  "clubs_per": "group",
+  "label": {"pt": "Grupo Ouro", "en": "Gold Group"},
+  "order": "last_season"
+ },
+ "dates": {"start": "18/07", "end": "15/11"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "afternoon", "breaks": [], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "19/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/07", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "02/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/08", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "size": 10,
+   "labels": {"stage": {"pt": "Grupo Prata", "en": "Silver Group"}},
+   "legs": 2,
+   "places": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 4}
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "sides": [
+    {
+     "from": [
+      {"db": "russian second division - west", "db_aliases": ["Russian Second League Division B", "Russian Second League B"]},
+      {"db": "russian second division - central"},
+      {"db": "russian second division - south"},
+      {"db": "russian second division - volga"},
+      {"db": "russian second division - ural"},
+      {"db": "russian second division - east"}
+     ],
+     "fallback": {"nation": "rus", "divisions": {"not": ["rus_prm", "rus_first", "rus_second_a"]}},
+     "order": "reputation",
+     "shuffle_best": 8,
+     "count": 8
+    }
+   ],
+   "label": 1080,
+   "decides": "relegation",
+   "rounds": [
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 2,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Grupo Ouro", "en": "Gold Group"}},
+   "sides": ["table:1", "table:2", "table:3", "table:4", "table:5", "table:6", "stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4"],
+   "legs": 2,
+   "decides": "places",
+   "places": {"direct": 2, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "bits": 3,
+   "importance": 20,
+   "rounds": [
+    {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "28/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "31/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "26/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "02/06", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "06/06", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 3,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Grupo Prata", "en": "Silver Group"}},
+   "sides": ["table:7", "table:8", "table:9", "table:10", "stage:0:5", "stage:0:6", "stage:1:1", "stage:1:2", "stage:1:3", "stage:1:4"],
+   "legs": 2,
+   "decides": "places",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 2,
+   "importance": 20,
+   "rounds": [
+    {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "28/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "31/03", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "23/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "26/05", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "02/06", "year": 1, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "06/06", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 3,
+   "sides": [{"first_of": ["table:1", "table:2", "table:3"], "without": ["stage:2:1", "stage:2:2"]}, "stage:2:3"],
+   "label": 1112,
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "07/06", "year": 1, "weekday": "mon"},
+     "match": {"date": "09/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 3],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": []
+}

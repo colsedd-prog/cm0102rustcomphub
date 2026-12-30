@@ -1,0 +1,102 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ltu_cup",
+ "engine": "data",
+ "identity": {"db": "Lithuanian Cup", "nation": "ltu"},
+ "class": {"type": "cup"},
+ "about": {
+  "pt": "Mata-mata; os clubes dos três primeiros níveis são obrigados a entrar, os de baixo podem; times reservas e de base não são mais aceitos. O campeão disputa a Supercopa e a Liga Conferência.",
+  "en": "Knockout; clubs of the three top levels must enter, lower clubs may; reserve and youth sides are no longer eligible. The winner plays the Super Cup and the Conference League.",
+  "model": "cup_single",
+  "regulation": "2026",
+  "not_as_real": [
+   {
+    "pt": "Fonte razoável: a página é da temporada passada, ou as fontes não concordam.",
+    "en": "Reasonable source: the page is from last season, or the sources do not agree."
+   },
+   {"pt": "Quantos clubes entram e em que fase não foi achado: aqui são 26.", "en": "How many clubs enter and at which stage was not found: here there are 26."},
+   {"pt": "As datas não foram achadas: aqui vão de 17/03 a 14/11.", "en": "The dates were not found: here they run from 17/03 to 14/11."}
+  ]
+ },
+ "new_competition": {"name": "Lithuanian Cup", "short_name": "Lithuanian Cup", "abbreviation": "LC", "reputation": 4},
+ "constructor": {"year": "game", "discipline": "own", "importance": 20},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 26, "prize_fund": 15000},
+ "dates": {"start": "17/03", "end": "14/11"},
+ "generator": {
+  "weekdays": ["wed", "sat"],
+  "midweek": ["tue"],
+  "breaks": [{"from": "22/03", "to": "31/03"}, {"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "12/03", "year": 0, "weekday": "thu"},
+     "match": {"date": "18/03", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [20, 10, 20, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/05", "year": 0, "weekday": "thu"},
+     "match": {"date": "13/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [16, 8, 6, 20],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "02/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "08/07", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "20/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "26/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "01/11", "year": 0, "weekday": "sun"},
+     "match": {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ltu_first", "order": "last_season", "count": 6, "round": 2, "class": 4},
+  {"from": "ltu_first", "round": 1, "class": 4},
+  {"from": "ltu_second", "round": 1, "class": 3}
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "pol_first",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Polish First Division",
+  "db_aliases": [],
+  "nation": "pol",
+  "key": "KEY_CLUB_COMP_POLISH_FIRST_DIVISION",
+  "tier": 1,
+  "roles": [
+   "nation.top_league"
+  ]
+ },
+ "class": {
+  "type": "league",
+  "modes": {
+   "format": "polish_split",
+   "turnover": "pyramid_chain",
+   "promotion_unplayed": "best_by_reputation_shuffled"
+  }
+ },
+ "constructor": {
+  "discipline": 31,
+  "importance": 20,
+  "stages": 2,
+  "year": "game"
+ },
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": [
+   "head_to_head",
+   "goal_difference",
+   "goals_for"
+  ],
+  "promotion": {
+   "direct": 4,
+   "playoff_up": 0,
+   "playoff_down": 0,
+   "relegated": 0
+  },
+  "league_above": null,
+  "league_below": "pol_second",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 8,
+  "division": "pol_first",
+  "prize_share": null,
+  "tv": 500000,
+  "clubs_per": "group",
+  "label": 1055
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "22/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "29/07",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "05/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "12/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "19/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "26/08",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "09/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "16/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "23/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "30/09",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "14/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "21/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "28/10",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   },
+   {
+    "date": "04/11",
+    "year": 0,
+    "weekday": "sat",
+    "slot": "afternoon",
+    "tv": []
+   }
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "rounds": [
+    {
+     "date": "22/07",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "29/07",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "05/08",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "12/08",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "19/08",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "26/08",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "09/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "16/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "23/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "30/09",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "14/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "21/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "28/10",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "04/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    }
+   ],
+   "label": 1056,
+   "stage": 0,
+   "phase": 0
+  },
+  {
+   "type": "league",
+   "rounds": [
+    {
+     "date": "17/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "24/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "02/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "09/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "16/03",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "23/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "30/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "06/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "13/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "20/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "27/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "04/05",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "11/05",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "18/05",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    }
+   ],
+   "label": 0,
+   "stage": 1,
+   "sides": [
+    "table:1",
+    "stage:0:1",
+    "table:2",
+    "stage:0:2",
+    "table:3",
+    "stage:0:3",
+    "table:4",
+    "stage:0:4"
+   ],
+   "phase": 1,
+   "legs": 2,
+   "carry": "half",
+   "decides": "places",
+   "importance": 20,
+   "places": {
+    "direct": 0,
+    "playoff_up": 0,
+    "playoff_down": 0,
+    "relegated": 0
+   },
+   "prize_fund": {
+    "share": 70000
+   },
+   "prize_mode": 1
+  },
+  {
+   "stage": 2,
+   "rounds": [
+    {
+     "date": "17/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "24/11",
+     "year": 0,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "02/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "09/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "16/03",
+     "year": 1,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "23/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "30/03",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "06/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "13/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "20/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "27/04",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "04/05",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "11/05",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    },
+    {
+     "date": "18/05",
+     "year": 1,
+     "weekday": "sat",
+     "slot": "afternoon",
+     "tv": []
+    }
+   ],
+   "type": "league",
+   "sides": [
+    "table:5",
+    "stage:0:5",
+    "table:6",
+    "stage:0:6",
+    "table:7",
+    "stage:0:7",
+    "table:8",
+    "stage:0:8"
+   ],
+   "phase": 1,
+   "legs": 2,
+   "carry": "half",
+   "decides": "places",
+   "importance": 20,
+   "places": {
+    "direct": 0,
+    "playoff_up": 0,
+    "playoff_down": 2,
+    "relegated": 2
+   },
+   "prize_fund": {
+    "share": 70000
+   },
+   "prize_mode": 1
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "ladder": [
+   "pol_first",
+   "pol_second",
+   {
+    "db": "Polish Lower Division"
+   }
+  ]
+ },
+ "exe": {
+  "vtable": "0x96e360",
+  "id": "0x9cf858",
+  "key": "KEY_CLUB_COMP_POLISH_FIRST_DIVISION",
+  "constructor": "0x7c8a80",
+  "entry_year": "EntryYear::Current(0)",
+  "extra_division": false,
+  "calendar": "0x7c8df0",
+  "table": "0x7c9450",
+  "rules": "0x7c9690",
+  "turnover": "0x7c9740",
+  "source": "0xa78598",
+  "routines": {
+   "create_second_group_stage": "0x7c9900",
+   "advance_stage": "0x7c9ad0",
+   "create_final_stage": "0x7c9b60",
+   "set_predicted_positions": "0x7ca1e0",
+   "update_staff_records_for_status": "0x7ca2a0",
+   "build_fate_news_text": "0x7ca320",
+   "set_club_progress": "0x7ca3f0",
+   "process_promotion_relegation_chain": "0x7ca490"
+  }
+ },
+ "modes_params": {
+  "promotion_unplayed": {
+   "shuffle_best": 4
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": "complete"
+}

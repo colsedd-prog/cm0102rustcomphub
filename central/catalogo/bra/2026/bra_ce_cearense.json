@@ -1,0 +1,348 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_ce_cearense",
+ "label": "Campeonato Cearense",
+ "about": {
+  "pt": "Em 2026, dez clubes em dois grupos de cinco jogam uma vez dentro do grupo. Os três primeiros de cada um seguem, e na segunda fase cada clube enfrenta os três que vieram do outro grupo. As semifinais são entre o 1º e o 2º do mesmo grupo, em ida e volta, como a final. Há também um jogo pelo 3º lugar e outro pelo 5º. Os dois últimos de cada grupo fazem um quadrangular, e os dois piores dele caem para a Série B. A igualdade no mata-mata vai aos pênaltis. De 2027 em diante os dez clubes se enfrentam uma vez, em nove rodadas, e os quatro primeiros vão às semifinais, em jogo único na casa do 1º e do 2º. A final é em ida e volta, com o segundo jogo na casa de quem tem a melhor campanha; a disputa do 3º lugar é um jogo só, e os dois últimos caem.",
+  "en": "In 2026, ten clubs in two groups of five meet once inside the group. The first three of each go on, and in the second stage each club plays the three that came from the other group. The semi-finals are between the 1st and the 2nd of the same group, over two legs, as the final. There is also a match for third place and another for fifth. The last two of each group make a group of four, and its two worst go down to Série B. A level tie goes to penalties. From 2027 on the ten clubs meet once, in nine rounds, and the first four go to the semi-finals, single matches at the ground of the 1st and the 2nd. The final has two legs, the second at the ground of the one with the better campaign; the match for third place is a single one, and the last two go down.",
+  "model": "groups_then_groups",
+  "regulation": {
+   "pt": "Regulamento do Campeonato Cearense Série A 2026 (FCF), arts. 11 a 18; para 2027, o aprovado em 16/10/2026, pelo Diário do Nordeste e pelo O Povo",
+   "en": "Regulations of the 2026 Campeonato Cearense Série A (FCF), arts. 11 to 18; for 2027, the ones approved on 16/10/2026, by Diário do Nordeste and O Povo"
+  },
+  "not_as_real": [
+   {
+    "pt": "Toma o lugar do Campeonato do Nordeste do jogo original, que não existe na realidade, para os clubes do Ceará.",
+    "en": "It takes the place of the original game's Campeonato do Nordeste, which does not exist in reality, for the clubs of Ceará."
+   },
+   {
+    "pt": "Na base do jogo original, que não diz de que estado é cada clube, jogam os dez cearenses que ela tem.",
+    "en": "In the original game's database, which does not say which state each club is from, the ten Ceará clubs it has play."
+   },
+   {"pt": "O banco tem 9 reservas, o máximo do jogo; a regra deixa 12.", "en": "The bench has 9 substitutes, the game's maximum; the rule allows 12."},
+   {"pt": "O dinheiro é estimado: os valores reais não foram achados.", "en": "The money is estimated: the real figures were not found."},
+   {
+    "pt": "Em 2026, na segunda fase, o terceiro clube com dois jogos em casa é sempre o 2º do grupo B; na regra, é o melhor dos dois segundos.",
+    "en": "In 2026, in the second stage, the third club with two home matches is always the 2nd of group B; in the regulations it is the better of the two second-placed clubs."
+   },
+   {
+    "pt": "De 2027 em diante o jogo do 3º lugar é na casa de quem tem a melhor campanha: o campo dele não foi achado.",
+    "en": "From 2027 on the match for third place is at the ground of the one with the better campaign: its ground was not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Ceará State Championship",
+  "db_aliases": ["Campeonato Cearense", "Campeonato Cearense Série A", "Brazilian Campeonato Cearense"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {}},
+ "optional": true,
+ "ranking": {
+  "seasons": 20,
+  "clubs": [
+   {"club": {"name": "Fortaleza Esporte Clube", "aliases": ["Fortaleza"]}, "points": 10},
+   {"club": {"name": "Ferroviário Atlético Clube", "aliases": ["Ferroviário AC", "Ferroviário (CE)"]}, "points": 9},
+   {"club": {"name": "Maracanã Esporte Clube", "aliases": ["Maracanã EC", "Maracanã"]}, "points": 8},
+   {"club": {"name": "Horizonte Futebol Clube", "aliases": ["Horizonte FC", "Horizonte"]}, "points": 7},
+   {"club": {"name": "Quixadá Futebol Clube", "aliases": ["Quixadá (CE)", "Quixadá"]}, "points": 6},
+   {"club": {"name": "Ceará Sporting Club", "aliases": ["Ceará"]}, "points": 5},
+   {"club": {"name": "Floresta Esporte Clube", "aliases": ["Floresta Esporte Clube (CE)", "Floresta"]}, "points": 4},
+   {"club": {"name": "Associação Desportiva Iguatu", "aliases": ["AD Iguatu", "Iguatu"]}, "points": 3},
+   {"club": {"name": "CEFAT Tirol", "aliases": ["Tirol (CE)"]}, "points": 2},
+   {"club": {"name": "Maranguape Futebol Clube", "aliases": ["Maranguape (CE)", "Maranguape"]}, "points": 1}
+  ]
+ },
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 12, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows", "lots"],
+  "promotion": {"direct": 3, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": "bra_ce_b"
+ },
+ "table": {
+  "division": "bra_ce_cearense",
+  "clubs": 5,
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2,
+  "clubs_per": "group",
+  "label": 1055,
+  "order": "ranking"
+ },
+ "dates": {"start": "06/01", "end": "08/03"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"]},
+ "calendar": {
+  "rounds": [
+   {"date": "07/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": [{"weekday": "tue", "slot": "evening", "matches": 1}]},
+   {"date": "11/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1056, "size": 5, "places": {"direct": 3, "playoff_up": 0, "playoff_down": 0, "relegated": 0}},
+  {
+   "type": "league",
+   "stage": 1,
+   "phase": 1,
+   "label": 1075,
+   "sides": ["table:1", "stage:0:1", "table:2", "stage:0:2", "table:3", "stage:0:3"],
+   "legs": 1,
+   "opponents": {"groups": 2, "against": "other_groups"},
+   "wipe_bookings": true,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "rounds": [
+    {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "groups",
+   "stage": [2, 3],
+   "count": 2,
+   "display_only": 1,
+   "label_base": 1055,
+   "places": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 8,
+   "phase": 1
+  },
+  {
+   "type": "league",
+   "stage": 4,
+   "phase": 1,
+   "label": 1100,
+   "decides": "relegation",
+   "sides": ["table:4", "stage:0:4", "table:5", "stage:0:5"],
+   "legs": 1,
+   "opponents": {"groups": 2, "matrix": [[1, 2], [2, 1]]},
+   "wipe_bookings": true,
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2},
+   "rounds": [
+    {"date": "29/01", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "04/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {"date": "09/02", "year": 0, "weekday": "mon", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 5,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:1:group:1:2", "stage:1:group:1:1", "stage:1:group:2:2", "stage:1:group:2:1"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "10/02", "year": 0, "weekday": "tue"},
+     "match": {"date": "15/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 0, 5],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 6,
+   "phase": 2,
+   "label": 0,
+   "labels": {"stage": {"pt": "Disputa do 5º lugar", "en": "Fifth Place Play-off"}, "gender": "f"},
+   "sides": ["stage:1:group:1:3", "stage:1:group:2:3"],
+   "seeds": "campaign",
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "10/02", "year": 0, "weekday": "tue"},
+     "match": {"date": "11/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 160,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 3,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:5:1", "stage:5:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 100000, 60000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 3,
+   "label": 0,
+   "sides": ["stage:5:3", "stage:5:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "26/02", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "name": 140,
+     "bits": [16, 1, 0],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 1,
+   "label": 0,
+   "sides": ["table:1", "table:4", "table:2", "table:3"],
+   "wipe_bookings": true,
+   "rounds": [
+    {
+     "draw": {"date": "16/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "22/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 10,
+   "phase": 2,
+   "label": 0,
+   "decides": "title",
+   "sides": ["stage:9:1", "stage:9:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "23/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/03", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 100000, 60000]
+    }
+   ],
+   "made": false
+  },
+  {
+   "type": "knockout",
+   "stage": 11,
+   "phase": 2,
+   "label": 0,
+   "sides": ["stage:9:3", "stage:9:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "22/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 140,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ],
+   "made": false
+  }
+ ],
+ "entrants": [
+  {
+   "clubs": [
+    "Ceará Sporting Club", "Fortaleza Esporte Clube", "Ferroviário Atlético Clube", "Juazeiro Empreendimentos Esportivos", "Itapipoca Esporte Clube",
+    "Centro de Treinamento Uniclinic", "Guarany Sporting Clube", "Boa Viagem Esporte Clube", "Itapajé Futebol Clube", "Associação Esportiva Tiradentes"
+   ],
+   "if": {"not": {"from": {"nation": "bra"}, "section": "bra_ce_cearense"}}
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_ce_cearense", "bra_ce_b", "bra_ce_c"]},
+ "records": {"qualified": [1075, 0, 50]},
+ "new_competition": {"name": "Brazilian Ceará State Championship", "short_name": "Ceará State", "abbreviation": "CE1", "reputation": 9},
+ "variants": [
+  {
+   "from": 2027,
+   "dates": {"start": "06/01", "end": "08/03"},
+   "table": {"clubs": 10, "clubs_per": null, "label": null, "order": null},
+   "rules": {"promotion": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 2}},
+   "records": {"qualified": [0, 130, 50]},
+   "calendar": {
+    "rounds": [
+     {"date": "07/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "11/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "14/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "18/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "21/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "25/01", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "01/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "08/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+     {"date": "15/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+    ]
+   },
+   "stages": {
+    "0": {"made": false},
+    "1": {"made": false},
+    "2": {"made": false},
+    "3": {"made": false},
+    "4": {"made": false},
+    "5": {"made": false},
+    "6": {"made": false},
+    "7": {"made": false},
+    "8": {"made": true},
+    "9": {"made": true},
+    "10": {"made": true}
+   }
+  }
+ ]
+}

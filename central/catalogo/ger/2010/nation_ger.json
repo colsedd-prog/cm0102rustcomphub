@@ -1,0 +1,158 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "ger",
+ "label": "Alemanha",
+ "about": {
+  "pt": "A Alemanha de 2010/11: quatro divisões, a copa e a supercopa. A temporada vai do fim de julho ao fim de maio. Contrata-se em julho e agosto e em janeiro. Desde 2006/07 não há limite de estrangeiros. Os times B jogam da 3. Liga para baixo: não sobem da 3. Liga, não ficam na divisão do time principal e não jogam a copa.",
+  "en": "Germany in 2010/11: four divisions, the cup and the super cup. The season goes from the end of July to the end of May. Players are signed in July and August and in January. There has been no limit of foreigners since 2006/07. Second teams play from the 3. Liga down: they do not go up from it, do not stay in the division of their first team and do not play the cup.",
+  "regulation": {"pt": "DFL e DFB, 2010/11", "en": "DFL and DFB, 2010/11"},
+  "not_as_real": [
+   {
+    "pt": "Cada clube das duas Bundesligas precisava de doze jogadores alemães e de oito formados no país; o jogo não tem essa regra.",
+    "en": "Each club in the two Bundesligas needed twelve German players and eight trained in the country; the game does not have this rule."
+   },
+   {
+    "pt": "As janelas de transferências são as usuais da época, e as suspensões por cartões e os empréstimos, os do jogo original: os regulamentos não foram conferidos.",
+    "en": "The transfer windows are the usual ones of the time, and the suspensions for cards and the loans are those of the original game: the regulations were not checked."
+   },
+   {
+    "pt": "Quem é o time B de quem vem da base; uma base que não os liga ao principal trata os dois como clubes comuns.",
+    "en": "Who is whose B team comes from the database; a database that does not link them to the first team treats both as ordinary clubs."
+   }
+  ]
+ },
+ "identity": {"db": "Germany", "continent": "europe"},
+ "roles": {"top_league": "ger_first", "main_cup": "ger_cup", "league_cup": null, "super_cup": "ger_super"},
+ "competitions": [
+  {"id": "ger_first"},
+  {"id": "ger_second"},
+  {"id": "ger_third"},
+  {"id": "ger_regional", "extra_division": true},
+  {"id": "ger_cup"},
+  {"id": "ger_super"}
+ ],
+ "menu": [
+  {"comp": "ger_first", "label": "Bundesliga"},
+  {"comp": "ger_second", "label": "2. Bundesliga"},
+  {"comp": "ger_third", "label": "3. Liga"},
+  {"comp": "ger_regional", "label": "Regionalliga"},
+  "-",
+  {"comp": "ger_cup", "label": "DFB-Pokal"},
+  {"comp": "ger_super", "label": "Supercup"}
+ ],
+ "season": {
+  "start": "23/07",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "28/05",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "29/07",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "26/05",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 10,
+  "windows": [
+   {"open": "01/07", "open_moves_to": null, "close": "31/08", "close_moves_to": null},
+   {"open": "01/01", "open_moves_to": null, "close": "31/01", "close_moves_to": null}
+  ],
+  "loans": {"mode": "always"},
+  "loan_end": "not_before_end",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_team_joint_squad": 48,
+  "reserve_squads": false,
+  "second_national_sides": true,
+  "not_counted": {"non_eu": ["uefa"]},
+  "not_foreign": null,
+  "naturalisation": {"years": 5},
+  "subs_named": 7,
+  "subs_used": 3,
+  "subs_source": "ger_first"
+ },
+ "b_teams": {"pairs": "database", "never_above": "first_team", "falls_with_first_team": true, "in_cups": false},
+ "discipline": [
+  {
+   "id": "league",
+   "name": "germany_league",
+   "rule_set": 13,
+   "scale": 7,
+   "slot": "league",
+   "rules": {"league": 13, "cup": 14, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 7}, "straight_in_both": true},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "name": "germany_cup",
+   "rule_set": 14,
+   "scale": 10,
+   "slot": "cup",
+   "rules": {"league": 13, "cup": 14, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": 7}, "straight_in_both": true},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "national_team_dates": [
+  {"from": "03/09", "to": "07/09"},
+  {"from": "08/10", "to": "12/10"},
+  {"date": "17/11", "weekday": "wed"},
+  {"date": "09/02", "weekday": "wed"},
+  {"from": "25/03", "to": "29/03"}
+ ],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [5, 6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "key_row": 17,
+ "variants": [],
+ "presets": []
+}

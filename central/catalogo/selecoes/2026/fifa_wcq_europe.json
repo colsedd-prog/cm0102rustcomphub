@@ -1,0 +1,210 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_wcq_europe",
+ "label": "World Cup qualifying, Europe",
+ "engine": "data",
+ "identity": {
+  "db": "World Cup European Qualifying Section",
+  "db_aliases": ["World Cup European Qualifying", "FIFA World Cup Qualifying - UEFA"],
+  "confederation": "uefa",
+  "roles": ["world_cup_family"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "about": {
+  "pt": "As 54 seleções da Europa, sem a Rússia, em duas ligas, de setembro a novembro do ano anterior à Copa; as sedes europeias também jogam. A Liga 1 tem as 36 das ligas A e B da última Liga das Nações, em três grupos de 12 com uma tabela cada: cada seleção faz só seis jogos, contra dois adversários de cada pote. A Liga 2 tem as outras 18, em três grupos de 6. Os vencedores dos grupos da Liga 1 vão à Copa. As outras vagas saem da repescagem de março, no arquivo fifa_wcq_europe_playoffs, e a melhor das que ficam em oitavo vai à repescagem entre confederações.",
+  "en": "The 54 national teams of Europe, without Russia, in two leagues, from September to November of the year before the World Cup; the European hosts play too. League 1 has the 36 of leagues A and B of the last Nations League, in three groups of 12 with one table each: each team plays only six matches, against two opponents of each pot. League 2 has the other 18, in three groups of 6. The winners of the groups of League 1 go to the World Cup. The other places come from the play-offs of March, in the file fifa_wcq_europe_playoffs, and the best of the ones that finish eighth goes to the play-offs between confederations.",
+  "model": "some_of_each_pot",
+  "regulation": {"pt": "Copa de 2030 (conceito aprovado pela UEFA em 20/05/2026)", "en": "2030 World Cup (concept approved by UEFA on 20/05/2026)"},
+  "not_as_real": [
+   {
+    "pt": "A UEFA só publicou o conceito: as duas ligas, os grupos, os seis jogos e a vaga dos primeiros. Quem vai à repescagem, com quantos confrontos, e quem vai à repescagem entre confederações são a hipótese mais simples que fecha as 16 vagas.",
+    "en": "UEFA has published only the concept: the two leagues, the groups, the six matches and the place for the group winners. Who goes to the play-off, with how many ties, and who goes to the inter-confederation play-off are the simplest assumption that fills the 16 places."
+   },
+   {
+    "pt": "Sem sede na Europa sobram duas vagas diretas a mais, que vão para os dois melhores segundos da Liga 1; com uma sede, para o melhor.",
+    "en": "With no host in Europe, two more direct places remain, which go to the two best runners-up of League 1; with one host, to the best."
+   },
+   {
+    "pt": "Na Liga 2 são cinco jogos, e não seis: falta a volta contra a seleção do mesmo pote, que o jogo não sabe repetir.",
+    "en": "In League 2 there are five matches, not six: the return match against the team from the same pot is missing, which the game cannot repeat."
+   },
+   {
+    "pt": "Os desempates não foram publicados: como nem todas se enfrentam, o confronto direto fica de fora.",
+    "en": "The tie-breakers have not been published: since not everyone plays each other, head-to-head is left out."
+   },
+   {
+    "pt": "Na base de 2001, com 50 seleções, a Liga 2 tem grupos de 5, 5 e 4.",
+    "en": "In the 2001 database, with 50 national teams, League 2 has groups of 5, 5 and 4."
+   }
+  ]
+ },
+ "constructor": {"discipline": 0, "importance": 15},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "away_goals", "wins"],
+  "promotion": {"direct": 0, "playoff_up": 8, "playoff_down": 0, "relegated": 0},
+  "match_category": 10,
+  "club_type": 4,
+  "bench": 9,
+  "subs": 5,
+  "bits": 36
+ },
+ "table": {"clubs": 54, "prize_fund": 0},
+ "calendar": {"cycle": {"every": 4, "first": 2029}},
+ "dates": {"setup": "01/07"},
+ "entrants": [
+  {
+   "until": 2028,
+   "places": [
+    "uefa_nations_league:1", "uefa_nations_league:stage:0:1", "uefa_nations_league:stage:1:1", "uefa_nations_league:stage:2:1", "uefa_nations_league:2",
+    "uefa_nations_league:stage:0:2", "uefa_nations_league:stage:1:2", "uefa_nations_league:stage:2:2", "uefa_nations_league:3", "uefa_nations_league:stage:0:3",
+    "uefa_nations_league:stage:1:3", "uefa_nations_league:stage:2:3", "uefa_nations_league:4", "uefa_nations_league:stage:0:4", "uefa_nations_league:stage:1:4",
+    "uefa_nations_league:stage:2:4", "uefa_nations_league:stage:3:1", "uefa_nations_league:stage:4:1", "uefa_nations_league:stage:5:1",
+    "uefa_nations_league:stage:6:1", "uefa_nations_league:stage:3:2", "uefa_nations_league:stage:4:2", "uefa_nations_league:stage:5:2",
+    "uefa_nations_league:stage:6:2", "uefa_nations_league:stage:3:3", "uefa_nations_league:stage:4:3", "uefa_nations_league:stage:5:3",
+    "uefa_nations_league:stage:6:3", "uefa_nations_league:stage:3:4", "uefa_nations_league:stage:4:4", "uefa_nations_league:stage:5:4",
+    "uefa_nations_league:stage:6:4", "uefa_nations_league:stage:7:1", "uefa_nations_league:stage:8:1", "uefa_nations_league:stage:9:1",
+    "uefa_nations_league:stage:10:1"
+   ]
+  },
+  {
+   "until": 2028,
+   "places": [
+    "uefa_nations_league:stage:7:2", "uefa_nations_league:stage:8:2", "uefa_nations_league:stage:9:2", "uefa_nations_league:stage:10:2",
+    "uefa_nations_league:stage:7:3", "uefa_nations_league:stage:8:3", "uefa_nations_league:stage:9:3", "uefa_nations_league:stage:10:3",
+    "uefa_nations_league:stage:7:4", "uefa_nations_league:stage:8:4", "uefa_nations_league:stage:9:4", "uefa_nations_league:stage:10:4",
+    "uefa_nations_league:stage:11:1", "uefa_nations_league:stage:12:1", "uefa_nations_league:stage:11:2", "uefa_nations_league:stage:12:2",
+    "uefa_nations_league:stage:11:3", "uefa_nations_league:stage:12:3"
+   ]
+  },
+  {
+   "from_year": 2029,
+   "places": [
+    "uefa_nations_league_2028:1", "uefa_nations_league_2028:stage:0:1", "uefa_nations_league_2028:stage:1:1", "uefa_nations_league_2028:2",
+    "uefa_nations_league_2028:stage:0:2", "uefa_nations_league_2028:stage:1:2", "uefa_nations_league_2028:3", "uefa_nations_league_2028:stage:0:3",
+    "uefa_nations_league_2028:stage:1:3", "uefa_nations_league_2028:4", "uefa_nations_league_2028:stage:0:4", "uefa_nations_league_2028:stage:1:4",
+    "uefa_nations_league_2028:5", "uefa_nations_league_2028:stage:0:5", "uefa_nations_league_2028:stage:1:5", "uefa_nations_league_2028:6",
+    "uefa_nations_league_2028:stage:0:6", "uefa_nations_league_2028:stage:1:6", "uefa_nations_league_2028:stage:2:1", "uefa_nations_league_2028:stage:3:1",
+    "uefa_nations_league_2028:stage:4:1", "uefa_nations_league_2028:stage:2:2", "uefa_nations_league_2028:stage:3:2", "uefa_nations_league_2028:stage:4:2",
+    "uefa_nations_league_2028:stage:2:3", "uefa_nations_league_2028:stage:3:3", "uefa_nations_league_2028:stage:4:3", "uefa_nations_league_2028:stage:2:4",
+    "uefa_nations_league_2028:stage:3:4", "uefa_nations_league_2028:stage:4:4", "uefa_nations_league_2028:stage:2:5", "uefa_nations_league_2028:stage:3:5",
+    "uefa_nations_league_2028:stage:4:5", "uefa_nations_league_2028:stage:2:6", "uefa_nations_league_2028:stage:3:6", "uefa_nations_league_2028:stage:4:6"
+   ]
+  },
+  {
+   "from_year": 2029,
+   "places": [
+    "uefa_nations_league_2028:stage:5:1", "uefa_nations_league_2028:stage:6:1", "uefa_nations_league_2028:stage:7:1", "uefa_nations_league_2028:stage:5:2",
+    "uefa_nations_league_2028:stage:6:2", "uefa_nations_league_2028:stage:7:2", "uefa_nations_league_2028:stage:5:3", "uefa_nations_league_2028:stage:6:3",
+    "uefa_nations_league_2028:stage:7:3", "uefa_nations_league_2028:stage:5:4", "uefa_nations_league_2028:stage:6:4", "uefa_nations_league_2028:stage:7:4",
+    "uefa_nations_league_2028:stage:5:5", "uefa_nations_league_2028:stage:6:5", "uefa_nations_league_2028:stage:7:5", "uefa_nations_league_2028:stage:5:6",
+    "uefa_nations_league_2028:stage:6:6", "uefa_nations_league_2028:stage:7:6"
+   ]
+  },
+  {"from": {"confederation": "uefa"}, "order": "reputation", "exclude": [{"nations": ["Russia"]}]}
+ ],
+ "deal": [{"shuffle_each": 3}, {"pots": 3}],
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 1],
+   "count": 3,
+   "size": 12,
+   "legs": 1,
+   "games_per_club": 6,
+   "opponents": {"pots": 3},
+   "label_base": 1001,
+   "labels": {
+    "stage": {"pt": "Liga 1", "en": "League 1"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Liga 1, grupo 1", "en": "League 1, group 1"},
+     {"pt": "Liga 1, grupo 2", "en": "League 1, group 2"},
+     {"pt": "Liga 1, grupo 3", "en": "League 1, group 3"}
+    ]
+   },
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "01/10", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []}
+   ],
+   "qualify": 8
+  },
+  {
+   "type": "groups",
+   "stage": [2, 4],
+   "phase": 0,
+   "count": 3,
+   "size": [6, 6, 6],
+   "legs": 1,
+   "sides": [
+    ["entrant:37", "entrant:40", "entrant:43", "entrant:46", "entrant:49", "entrant:52"],
+    ["entrant:38", "entrant:41", "entrant:44", "entrant:47", "entrant:50", "entrant:53"],
+    ["entrant:39", "entrant:42", "entrant:45", "entrant:48", "entrant:51", "entrant:54"]
+   ],
+   "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "away_goals"],
+   "places": {"direct": 0, "playoff_up": 2, "playoff_down": 0, "relegated": 0},
+   "labels": {
+    "stage": {"pt": "Liga 2", "en": "League 2"},
+    "gender": "f",
+    "groups": [
+     {"pt": "Liga 2, grupo 1", "en": "League 2, group 1"},
+     {"pt": "Liga 2, grupo 2", "en": "League 2, group 2"},
+     {"pt": "Liga 2, grupo 3", "en": "League 2, group 3"}
+    ]
+   },
+   "rounds": [
+    {"date": "24/09", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "01/10", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []},
+    {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "value": 0, "tv": []},
+    {"date": "12/11", "year": 0, "weekday": "thu", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 1,
+   "sides": ["table:2", "stage:0:2", "stage:1:2"],
+   "legs": 1,
+   "carry": "sum",
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "wins"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": {"pt": "Segundos da Liga 1", "en": "Second places of League 1"}, "gender": "m"}
+  },
+  {
+   "type": "league",
+   "stage": 6,
+   "phase": 1,
+   "sides": ["stage:2:2", "stage:3:2", "stage:4:2"],
+   "legs": 1,
+   "carry": "sum",
+   "tiebreaks": ["goal_difference", "goals_for", "away_goals", "wins"],
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": {"pt": "Segundos da Liga 2", "en": "Second places of League 2"}, "gender": "m"}
+  }
+ ],
+ "variants": [
+  {
+   "until": 2025,
+   "table": {"clubs": 50},
+   "stages": {
+    "1": {
+     "size": [5, 5, 4],
+     "sides": [
+      ["entrant:37", "entrant:40", "entrant:43", "entrant:46", "entrant:49"],
+      ["entrant:38", "entrant:41", "entrant:44", "entrant:47", "entrant:50"],
+      ["entrant:39", "entrant:42", "entrant:45", "entrant:48"]
+     ]
+    }
+   }
+  }
+ ]
+}

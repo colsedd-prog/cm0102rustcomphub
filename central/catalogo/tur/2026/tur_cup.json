@@ -1,0 +1,179 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tur_cup",
+ "label": "Türkiye Kupası",
+ "about": {
+  "pt": "Um mata-mata de nove fases com 146 clubes, sem a fase de grupos das últimas edições. Os amadores e parte da 3. Lig começam em setembro, em jogos sorteados por região, e os clubes mais fortes entram aos poucos: o campeão da Copa e os que jogam as copas da Europa só na quinta fase. Tudo é em jogo único, com cabeças de chave e mando sorteado, menos as semifinais, em ida e volta. Se empatar, há prorrogação e pênaltis. A final é no fim de maio, em campo neutro.",
+  "en": "A knockout of nine rounds with 146 clubs, without the group phase of the last editions. The amateurs and part of the 3. Lig begin in September, in ties drawn by region, and the stronger clubs come in little by little: the holder and the ones in the cups of Europe only in the fifth round. Everything is in single matches, with seeds and the home side drawn, but for the semi-finals, over two legs. A draw goes to extra time and penalties. The final is at the end of May, on neutral ground.",
+  "model": "cup_mixed",
+  "regulation": "TFF, Türkiye Kupası müsabakaları statüsü 2026/27",
+  "not_as_real": [
+   {
+    "pt": "Em quantas regiões a federação divide o sorteio das duas primeiras fases não foi achado: aqui são quatro, do oeste para o leste.",
+    "en": "How many regions the federation divides the draw of the first two stages into was not found: here there are four, from west to east."
+   },
+   {
+    "pt": "Os amadores são os das províncias sem clube profissional; aqui são vinte clubes de baixo, sorteados entre os sessenta de maior reputação.",
+    "en": "The amateurs are those from provinces without a professional club; here they are twenty lower clubs, drawn from the sixty of highest reputation."
+   },
+   {
+    "pt": "No regulamento as cabeças de chave vão pela divisão, pela da última temporada e pela posição nela; aqui, pela divisão e pela fase em que cada clube entra.",
+    "en": "In the regulations the seeds go by division, by that of the last season and by position in it; here, by division and by the stage at which each club enters."
+   },
+   {"pt": "O banco desta copa não foi conferido: são os nove das ligas.", "en": "The bench for this cup was not checked: it is the nine of the leagues."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "turkish fa cup", "db_aliases": ["Turkish Cup", "Türkiye Kupası", "Türkiye Kupasi"], "nation": "tur", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 38, "importance": 20, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 146, "prize_fund": 600000},
+ "dates": {"setup": "22/06", "start": "15/09", "end": "29/05"},
+ "generator": {
+  "weekdays": ["wed"],
+  "midweek": ["tue", "thu"],
+  "slot": "evening",
+  "breaks": ["fifa_dates", {"from": "22/12", "to": "14/01"}],
+  "min_rest_days": 2
+ },
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "27/08", "year": 0, "weekday": "thu"},
+     "match": {"date": "16/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 3, 0],
+     "match_category": 4,
+     "teams": [40, 20, 40, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 4}
+    },
+    {
+     "draw": {"date": "18/09", "year": 0, "weekday": "fri"},
+     "match": {"date": "07/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [62, 31, 42, 40],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"longitude": 4}
+    },
+    {
+     "draw": {"date": "09/10", "year": 0, "weekday": "fri"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [72, 36, 41, 82],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/11", "year": 0, "weekday": "wed"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [54, 27, 18, 123],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "04/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "23/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [32, 16, 5, 141],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/12", "year": 0, "weekday": "fri"},
+     "match": {"date": "13/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 60,
+     "bits": [0, 1027, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 3000]
+    },
+    {
+     "draw": {"date": "15/01", "year": 1, "weekday": "fri"},
+     "match": {"date": "10/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1027, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "12/02", "year": 1, "weekday": "fri"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 4, 7],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 49],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "07/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "29/05", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 40,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "tur_cup", "winner": true, "round": 5, "class": 13},
+  {"from": {"nation": "tur"}, "continental": {"not": "none"}, "order": "position", "fill_to": 5, "round": 5, "class": 13},
+  {"from": "tur_first", "order": "last_season", "fill_to": 5, "round": 5, "class": 13},
+  {"from": "tur_first", "came_from": "tur_second", "order": "last_season", "fill_to": 12, "round": 4, "class": 10},
+  {"from": "tur_first", "order": "last_season", "fill_to": 12, "round": 4, "class": 12},
+  {"from": "tur_first", "order": "last_season", "fill_to": 18, "round": 3, "class": 11},
+  {"from": "tur_second", "came_from": "tur_second_b", "order": "last_season", "fill_to": 29, "round": 4, "class": 7},
+  {"from": "tur_second", "came_from": {"not": "tur_first"}, "order": "last_season", "fill_to": 29, "round": 4, "class": 9},
+  {"from": "tur_second", "order": "last_season", "fill_to": 38, "round": 3, "class": 8},
+  {"from": "tur_second_b", "came_from": "tur_3_lig", "order": "last_season", "fill_to": 64, "round": 3, "class": 4},
+  {"from": "tur_second_b", "came_from": {"not": "tur_second"}, "order": "last_season", "fill_to": 64, "round": 3, "class": 6},
+  {"from": "tur_second_b", "order": "last_season", "fill_to": 73, "round": 2, "class": 5},
+  {"from": "tur_3_lig", "came_from": "tur_3_lig", "order": "last_season", "fill_to": 101, "round": 2, "class": 3},
+  {"from": "tur_3_lig", "came_from": {"not": ["tur_second_b", "tur_3_lig"]}, "order": "last_season", "fill_to": 106, "round": 2, "class": 1},
+  {"from": "tur_3_lig", "order": "last_season", "fill_to": 106, "round": 2, "class": 3},
+  {"from": "tur_3_lig", "order": "last_season", "fill_to": 126, "round": 1, "class": 2},
+  {
+   "from": {"nation": "tur", "divisions": {"not": ["tur_first", "tur_second", "tur_second_b", "tur_3_lig"]}},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": 20,
+   "fill_to": 146,
+   "round": 1,
+   "class": 0
+  }
+ ],
+ "variants": []
+}

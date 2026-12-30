@@ -1,0 +1,222 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hol_cup",
+ "label": "KNVB Beker",
+ "engine": "data",
+ "about": {
+  "pt": "Até 110 clubes, sem times B, em oito fases, sempre em jogo único com prorrogação e pênaltis. As duas primeiras fases são só de amadores. Na 1ª fase entram os 28 profissionais que não estão em copa europeia, e o amador recebe em casa o profissional. Os seis clubes europeus entram na fase seguinte. O sorteio é livre em todas as fases e decide quem joga em casa. Os amarelos são zerados depois das duas primeiras fases e depois das quartas de final. A final é em abril, no estádio do Feyenoord, em Roterdã.",
+  "en": "Up to 110 clubs, without second teams, in eight rounds, always one match with extra time and penalties. The first two rounds are of amateurs alone. The 28 professional clubs that are not in a European cup enter in the first round proper, where an amateur club is at home to a professional one. The six European clubs enter in the round after it. The draw is open in every round and says who plays at home. Bookings start again after the first two rounds and after the quarter-finals. The final is in April, at the ground of Feyenoord, in Rotterdam.",
+  "model": "cup_single",
+  "regulation": "KNVB, 2026/27",
+  "prize_real": {
+   "pt": "Em euros, por clube, por chegar à fase (2026/27): preliminares 5.500; 1ª fase 13.500; 2ª fase 37.000; quartas 120.000; semifinal 200.000; vice 300.000; campeão 500.000.",
+   "en": "In euros, per club, for reaching the stage (2026/27): preliminary rounds 5,500; 1st stage 13,500; 2nd stage 37,000; quarter-finals 120,000; semi-final 200,000; runner-up 300,000; champion 500,000."
+  },
+  "not_as_real": [
+   {
+    "pt": "Os amadores vêm da terceira e da quarta divisão e das copas de distrito; aqui são sorteados entre os de maior reputação da base, e a base original só tem 172.",
+    "en": "The amateurs come from the third and fourth divisions and the district cups; here they are drawn from the ones with the highest reputation in the database, and the original database only has 172."
+   },
+   {
+    "pt": "Os seis que entram na 2ª fase são os que estão numa copa europeia e, se forem menos, os melhores da temporada passada.",
+    "en": "The six that enter at the 2nd stage are those in a European cup and, if there are fewer, the best of last season."
+   },
+   {
+    "pt": "Cada fase leva dois ou três dias, e a 2ª fase, duas semanas; aqui cada uma é numa terça e numa quarta-feira.",
+    "en": "Each stage takes two or three days, and the 2nd stage two weeks; here each one is on a Tuesday and a Wednesday."
+   },
+   {"pt": "O banco de verdade tem doze jogadores; o jogo guarda no máximo nove.", "en": "The real bench has twelve players; the game keeps at most nine."}
+  ]
+ },
+ "identity": {"db": "Dutch Amstel Cup", "db_aliases": ["Dutch Cup", "Dutch KNVB Cup", "Dutch KNVB Beker"], "nation": "hol", "roles": ["nation.main_cup"]},
+ "class": {"type": "cup", "modes": {"regroup": null}},
+ "constructor": {"discipline": "cup", "importance": 12, "stages": 0},
+ "rules": {"bench": 9, "subs": 5, "club_type": 1},
+ "table": {"clubs": 110, "prize_fund": 800000},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "22/08", "year": 0, "weekday": "sat"},
+     "match": {"date": "02/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 200,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 5, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 6, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 7, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "05/09", "year": 0, "weekday": "sat"},
+     "match": {"date": "23/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 210,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [40, 20, 8, 64],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 5, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 6, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 7, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "26/09", "year": 0, "weekday": "sat"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [8, 259, 0],
+     "match_category": 4,
+     "teams": [52, 26, 32, 72],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 5, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 6, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 7, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ],
+     "wipe_bookings": true
+    },
+    {
+     "draw": {"date": "31/10", "year": 0, "weekday": "sat"},
+     "match": {"date": "02/12", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 259, 0],
+     "match_category": 4,
+     "teams": [32, 16, 6, 104],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 4, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 5, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 6, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 7, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "19/12", "year": 0, "weekday": "sat"},
+     "match": {"date": "13/01", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 259, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 2, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 3, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "16/01", "year": 1, "weekday": "sat"},
+     "match": {"date": "03/02", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0},
+      {"slot": 1, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}
+     ]
+    },
+    {
+     "draw": {"date": "06/02", "year": 1, "weekday": "sat"},
+     "match": {"date": "03/03", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 259, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "match_days": [{"slot": 0, "weekday": "tue", "time": "evening", "code": 3, "venue": 0}],
+     "wipe_bookings": true
+    },
+    {
+     "draw": {"date": "06/03", "year": 1, "weekday": "sat"},
+     "match": {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 3, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "venue": {"stadium": "De Kuip", "aliases": ["Stadion Feijenoord", "Feijenoord Stadion", "Feyenoord Stadium"], "town": "Rotterdam", "capacity": 47500}
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": ["hol_prm", "hol_first"], "continental": {"not": "none"}, "exclude": "b_teams", "order": "last_season", "count": 6, "round": 4, "class": 0},
+  {"from": ["hol_prm", "hol_first"], "last_season": true, "exclude": "b_teams", "order": "last_season", "fill_to": 6, "round": 4, "class": 0},
+  {"from": ["hol_prm", "hol_first"], "exclude": "b_teams", "round": 3, "class": 0},
+  {
+   "from": {"nation": "hol", "outside_divisions": true},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 38,
+   "round": 3,
+   "class": 1
+  },
+  {
+   "from": {"nation": "hol", "outside_divisions": true},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 46,
+   "round": 2,
+   "class": 1
+  },
+  {
+   "from": {"nation": "hol", "outside_divisions": true},
+   "exclude": "b_teams",
+   "order": "reputation",
+   "shuffle_best": true,
+   "fill_to": 110,
+   "round": 1,
+   "class": 1
+  }
+ ],
+ "variants": [],
+ "presets": []
+}

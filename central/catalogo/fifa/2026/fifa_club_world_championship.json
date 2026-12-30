@@ -1,0 +1,229 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "fifa_club_world_championship",
+ "about": {
+  "pt": "O Mundial de 32 clubes, a cada quatro anos, no meio do ano: 2025, 2029 e assim por diante. São 12 clubes da Europa, 6 da América do Sul, 4 da Ásia, 4 da África, 4 da Concacaf, 1 da Oceania e 1 do país-sede. Oito grupos de quatro jogam em turno único, e clubes do mesmo continente só se encontram no grupo quando são europeus. Passam os dois primeiros, e o confronto direto é o primeiro desempate. Das oitavas à final é mata-mata em jogo único, com prorrogação e pênaltis e sem disputa de terceiro lugar.",
+  "en": "The World Cup of 32 clubs, every four years, in the middle of the year: 2025, 2029 and so on. There are 12 clubs of Europe, 6 of South America, 4 of Asia, 4 of Africa, 4 of CONCACAF, 1 of Oceania and 1 of the host country. Eight groups of four play each other once, and clubs of the same continent only meet in a group when they are European. The first two go through, and the matches between the clubs level on points come first. From the round of 16 to the final it is a knockout of single matches, with extra time and penalties and no third place.",
+  "model": "cup_with_groups",
+  "regulation": "2025",
+  "prize_real": {
+   "pt": "Dólares, 2025: 1 bilhão ao todo. Participação de 12,81 a 38,19 milhões por clube da Europa, 15,21 da América do Sul, 9,55 da África, da Ásia e da Concacaf e 3,58 da Oceania; vitória no grupo 2 milhões, empate 1; oitavas 7,5; quartas 13,125; semifinal 21; vice 30; campeão 40",
+   "en": "Dollars, 2025: 1 billion in total. Participation fee of 12.81 to 38.19 million per club from Europe, 15.21 for South America, 9.55 for Africa, Asia and Concacaf and 3.58 for Oceania; group win 2 million, draw 1; round of 16 7.5; quarter-finals 13.125; semi-final 21; runner-up 30; champion 40"
+  },
+  "not_as_real": [
+   {
+    "pt": "As vagas de verdade são dos campeões dos quatro anos anteriores e do ranking desse período; o jogo só sabe o último campeão de cada copa, e as outras vagas vão pela reputação, no máximo dois clubes por país.",
+    "en": "The real places go to the champions of the previous four years and to the ranking of that period; the game only knows the latest champion of each cup, and the other places go by reputation, at most two clubs per country."
+   },
+   {
+    "pt": "O número de clubes, a sede e os dias de 2029 não estavam decididos em dezembro de 2026: o formato e os dias são os de 2025, e a sede, a primeira das três mais citadas. A de 2033 é sorteada cinco anos antes.",
+    "en": "The number of clubs, the host and the days for 2029 had not been decided in December 2026: the format and the days are those of 2025, and the host is the first of the three most often mentioned. The 2033 host is drawn five years before."
+   },
+   {
+    "pt": "Antes de 2025 não há país-sede no arquivo: os jogos são em campo neutro, e a vaga dele é do melhor clube ainda de fora.",
+    "en": "Before 2025 there is no host country in the file: matches are on neutral ground, and the host's place goes to the best club still outside."
+   },
+   {
+    "pt": "O clube da sede é o de maior reputação ainda de fora, e não o campeão da liga.",
+    "en": "The host club is the one with the highest reputation still outside, not the league champion."
+   },
+   {
+    "pt": "A cota de participação é uma só para todos, a da África, da Ásia e da Concacaf.",
+    "en": "There is a single participation fee for everyone: the one for Africa, Asia and Concacaf."
+   },
+   {"pt": "O jogo aceita 9 reservas no banco; o regulamento, 12.", "en": "The game allows 9 substitutes on the bench; the regulations, 12."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "FIFA Club World Championship",
+  "db_aliases": ["FIFA Club World Cup"],
+  "nation": null,
+  "confederation": "fifa",
+  "roles": ["world.club_championship", "club_world_cup"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "constructor": {"year": "game", "discipline": "own", "discipline_body": null, "importance": 15, "stages": 8},
+ "rules": {
+  "club_type": 2,
+  "bench": 9,
+  "subs": 5,
+  "match_category": 23,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 2, "playoff_up": 0, "playoff_down": 0, "relegated": 0}
+ },
+ "table": {"clubs": 32, "prize_fund": 0, "match_prize": {"win": 300000, "draw": 150000, "stage": "groups"}},
+ "hosts": {
+  "editions": [
+   {"year": 2025, "bids": [["United States"]], "status": "fixed", "decision": null},
+   {"year": 2029, "bids": [["Brazil"], ["Spain", "Morocco"], ["Australia"]], "status": "closed", "decision": null},
+   {"year": 2033, "bids": [["Spain", "Morocco"], ["Australia"], ["United States"]], "status": "closed", "decision": null}
+  ]
+ },
+ "dates": {"setup": "03/01", "start": "15/06", "end": "13/07"},
+ "calendar": {"cycle": {"every": 4, "first": 2025}},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 6],
+   "count": 8,
+   "size": 4,
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards", "lots"],
+   "qualify": 2,
+   "match_category": 23,
+   "bits": 40,
+   "label_base": 1056,
+   "prize_on_entry": 1430000,
+   "rounds_by_group": [
+    [
+     {"date": "15/06", "year": 0, "weekday": "sun", "slot": "evening", "value": 8, "tv": []},
+     {"date": "19/06", "year": 0, "weekday": "thu", "slot": "evening", "value": 8, "tv": []},
+     {"date": "23/06", "year": 0, "weekday": "mon", "slot": "evening", "value": 8, "tv": []}
+    ],
+    [
+     {"date": "15/06", "year": 0, "weekday": "sun", "slot": "evening", "value": 8, "tv": []},
+     {"date": "19/06", "year": 0, "weekday": "thu", "slot": "evening", "value": 8, "tv": []},
+     {"date": "23/06", "year": 0, "weekday": "mon", "slot": "evening", "value": 8, "tv": []}
+    ],
+    [
+     {"date": "16/06", "year": 0, "weekday": "mon", "slot": "evening", "value": 8, "tv": []},
+     {"date": "20/06", "year": 0, "weekday": "fri", "slot": "evening", "value": 8, "tv": []},
+     {"date": "24/06", "year": 0, "weekday": "tue", "slot": "evening", "value": 8, "tv": []}
+    ],
+    [
+     {"date": "16/06", "year": 0, "weekday": "mon", "slot": "evening", "value": 8, "tv": []},
+     {"date": "20/06", "year": 0, "weekday": "fri", "slot": "evening", "value": 8, "tv": []},
+     {"date": "24/06", "year": 0, "weekday": "tue", "slot": "evening", "value": 8, "tv": []}
+    ],
+    [
+     {"date": "17/06", "year": 0, "weekday": "tue", "slot": "evening", "value": 8, "tv": []},
+     {"date": "21/06", "year": 0, "weekday": "sat", "slot": "evening", "value": 8, "tv": []},
+     {"date": "25/06", "year": 0, "weekday": "wed", "slot": "evening", "value": 8, "tv": []}
+    ],
+    [
+     {"date": "17/06", "year": 0, "weekday": "tue", "slot": "evening", "value": 8, "tv": []},
+     {"date": "21/06", "year": 0, "weekday": "sat", "slot": "evening", "value": 8, "tv": []},
+     {"date": "25/06", "year": 0, "weekday": "wed", "slot": "evening", "value": 8, "tv": []}
+    ],
+    [
+     {"date": "18/06", "year": 0, "weekday": "wed", "slot": "evening", "value": 8, "tv": []},
+     {"date": "22/06", "year": 0, "weekday": "sun", "slot": "evening", "value": 8, "tv": []},
+     {"date": "26/06", "year": 0, "weekday": "thu", "slot": "evening", "value": 8, "tv": []}
+    ],
+    [
+     {"date": "18/06", "year": 0, "weekday": "wed", "slot": "evening", "value": 8, "tv": []},
+     {"date": "22/06", "year": 0, "weekday": "sun", "slot": "evening", "value": 8, "tv": []},
+     {"date": "26/06", "year": 0, "weekday": "thu", "slot": "evening", "value": 8, "tv": []}
+    ]
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 1,
+   "tree": true,
+   "sides": [
+    "table:1", "stage:0:2", "stage:1:1", "stage:2:2", "stage:3:1", "stage:4:2", "stage:5:1", "stage:6:2", "stage:0:1", "table:2", "stage:2:1", "stage:1:2",
+    "stage:4:1", "stage:3:2", "stage:6:1", "stage:5:2"
+   ],
+   "rounds": [
+    {
+     "draw": {"date": "27/06", "year": 0, "weekday": "fri"},
+     "match": {"date": "29/06", "year": 0, "weekday": "sun", "slot": "evening"},
+     "home": 1,
+     "name": 20,
+     "bits": [0, 771, 0],
+     "match_category": 23,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [1125000, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 8},
+      {"slot": 1, "weekday": "sat", "time": "evening", "code": 3, "venue": 8},
+      {"slot": 2, "weekday": "sun", "time": "afternoon", "code": 3, "venue": 8},
+      {"slot": 3, "weekday": "sun", "time": "evening", "code": 3, "venue": 8},
+      {"slot": 4, "weekday": "mon", "time": "afternoon", "code": 3, "venue": 8},
+      {"slot": 5, "weekday": "mon", "time": "evening", "code": 3, "venue": 8},
+      {"slot": 6, "weekday": "tue", "time": "afternoon", "code": 3, "venue": 8},
+      {"slot": 7, "weekday": "tue", "time": "evening", "code": 3, "venue": 8}
+     ]
+    },
+    {
+     "draw": {"date": "02/07", "year": 0, "weekday": "wed"},
+     "match": {"date": "04/07", "year": 0, "weekday": "fri", "slot": "evening"},
+     "home": 1,
+     "name": 120,
+     "bits": [0, 771, 0],
+     "match_category": 23,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [1970000, 0, 0],
+     "match_days": [
+      {"slot": 0, "weekday": "fri", "time": "afternoon", "code": 3, "venue": 8},
+      {"slot": 1, "weekday": "fri", "time": "evening", "code": 3, "venue": 8},
+      {"slot": 2, "weekday": "sat", "time": "afternoon", "code": 3, "venue": 8},
+      {"slot": 3, "weekday": "sat", "time": "evening", "code": 3, "venue": 8}
+     ]
+    },
+    {
+     "draw": {"date": "06/07", "year": 0, "weekday": "sun"},
+     "match": {"date": "08/07", "year": 0, "weekday": "tue", "slot": "evening"},
+     "home": 1,
+     "name": 130,
+     "bits": [0, 771, 0],
+     "match_category": 23,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [3150000, 0, 0],
+     "wipe_bookings": true,
+     "match_days": [
+      {"slot": 0, "weekday": "tue", "time": "afternoon", "code": 3, "venue": 8},
+      {"slot": 1, "weekday": "wed", "time": "afternoon", "code": 3, "venue": 8}
+     ]
+    },
+    {
+     "draw": {"date": "10/07", "year": 0, "weekday": "thu"},
+     "match": {"date": "13/07", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "name": 150,
+     "bits": [0, 515, 0],
+     "match_category": 23,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 6000000, 4500000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "uefa_champions_league", "winner": true},
+  {"from": {"confederation": "uefa"}, "order": "reputation", "max_per_nation": 2, "fill_to": 4},
+  {"from": "conmebol_libertadores", "winner": true},
+  {"from": {"confederation": "conmebol"}, "order": "reputation", "max_per_nation": 2, "fill_to": 8},
+  {"from": {"confederation": "uefa"}, "order": "reputation", "max_per_nation": 2, "fill_to": 16},
+  {"from": "afc_champions_cup", "winner": true},
+  {"from": {"confederation": "afc"}, "order": "reputation", "max_per_nation": 2, "fill_to": 18},
+  {"from": {"db": "African Champions League", "db_aliases": ["CAF Champions League"]}, "winner": true},
+  {"from": {"confederation": "caf"}, "order": "reputation", "max_per_nation": 2, "fill_to": 20},
+  {"from": "concacaf_champions_cup", "winner": true},
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "max_per_nation": 2, "fill_to": 22},
+  {"from": {"confederation": "conmebol"}, "order": "reputation", "max_per_nation": 2, "fill_to": 24},
+  {"from": {"confederation": "afc"}, "order": "reputation", "max_per_nation": 2, "fill_to": 26},
+  {"from": {"confederation": "caf"}, "order": "reputation", "max_per_nation": 2, "fill_to": 28},
+  {"from": {"confederation": "concacaf"}, "order": "reputation", "max_per_nation": 2, "fill_to": 30},
+  {"from": {"db": "OFC Professional League"}, "winner": true},
+  {"from": "ofc_club_championship", "winner": true, "fill_to": 31},
+  {"from": {"confederation": "ofc"}, "order": "reputation", "fill_to": 31},
+  {"hosts": true, "order": "reputation", "count": 1},
+  {"from": {"confederation": "fifa"}, "order": "reputation", "max_per_nation": 2, "fill_to": 32}
+ ],
+ "deal": [{"shuffle_each": 8}, {"pots": 8, "apart": ["confederation"], "most": {"uefa": 2, "default": 1}}],
+ "variants": [],
+ "presets": [],
+ "new_competition": {"name": "FIFA Club World Cup", "short_name": "Club World Cup", "gender": "f", "abbreviation": "CWC", "reputation": 18}
+}

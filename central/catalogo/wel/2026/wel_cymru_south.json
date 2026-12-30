@@ -1,0 +1,95 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "wel_cymru_south",
+ "label": "Cymru South",
+ "about": {
+  "pt": "A segunda divisão do sul: dezesseis clubes em turno e returno, em 30 rodadas. O campeão sobe para a Cymru Premier. O vice enfrenta, em ida e volta, o vice da outra segunda divisão, e quem passar joga uma partida com o 14º da Cymru Premier pela última vaga. Os três últimos caem.",
+  "en": "The second level in the south: sixteen clubs home and away, over 30 rounds. The champion goes up to the Cymru Premier. The runner-up plays the runner-up of the other second division over two legs, and the winner has one match with the 14th of the Cymru Premier for the last place. The last three go down.",
+  "model": "round_robin_playoffs",
+  "regulation": {"pt": "Cymru North e Cymru South, temporada 2026/27", "en": "Cymru North and Cymru South, 2026/27 season"},
+  "not_as_real": [
+   {"pt": "Os jogos do vice estão no arquivo da Cymru North.", "en": "The runner-up's matches are in the Cymru North file."},
+   {
+    "pt": "A cada temporada os 32 clubes das duas divisões são repartidos pelo mapa: os 16 mais ao norte numa, os outros na outra.",
+    "en": "Each season the 32 clubs of the two divisions are split by the map: the 16 northernmost in one, the others in the other."
+   },
+   {
+    "pt": "Sobe quem ganha a vaga em campo: a licença da federação, que no real também conta, não existe no jogo.",
+    "en": "Whoever wins the place on the pitch goes up: the federation's licence, which also counts in reality, does not exist in the game."
+   },
+   {
+    "pt": "O banco e as substituições de 2026/27 não foram confirmados: sete no banco e cinco substituições.",
+    "en": "The bench and substitutions for 2026/27 were not confirmed: seven on the bench and five substitutions."
+   },
+   {
+    "pt": "O começo, a pausa e o fim da temporada são os reais; os dias das outras rodadas saíram do gerador.",
+    "en": "The start, the break and the end of the season are the real ones; the days of the other rounds came from the generator."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "Cymru South", "db_aliases": ["Welsh Football League Division One", "Welsh Cymru South"], "nation": "wel", "tier": 2, "roles": []},
+ "new_competition": {"name": "Cymru South", "short_name": "Cymru South", "abbreviation": "CS", "reputation": 1},
+ "class": {"type": "league", "modes": {}},
+ "constructor": {"discipline": 40, "importance": 20, "stages": 0, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "head_to_head_away_goals", "wins", "away_wins"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": "wel_first",
+  "league_below": {"db": "A Lower Division"},
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {"clubs": 16, "division": "wel_cymru_south", "prize_share": null, "tv": 0, "prize_mode": 2, "zones": [1, 1, 0, 3]},
+ "dates": {"start": "31/07", "end": "17/04"},
+ "generator": {"weekdays": ["sat", "fri"], "midweek": ["tue"], "slot": "afternoon", "midweek_slot": "evening"},
+ "calendar": {
+  "rounds": [
+   {"date": "31/07", "year": 0, "weekday": "fri", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/12", "year": 0, "weekday": null, "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sat", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "variants": []
+}

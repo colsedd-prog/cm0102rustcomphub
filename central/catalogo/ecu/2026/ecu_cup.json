@@ -1,0 +1,142 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ecu_cup",
+ "engine": "data",
+ "optional": true,
+ "identity": {"db": "Ecuadorian Cup", "db_aliases": ["Copa Ecuador"], "nation": "ecu", "roles": ["nation.main_cup"]},
+ "new_competition": {"name": "Ecuadorian Cup", "short_name": "Copa Ecuador", "abbreviation": "ECU", "reputation": 8},
+ "about": {
+  "pt": "Entram 51 clubes, das três divisões e amadores, em jogo único na casa do clube da divisão mais baixa. Quatro jogam uma fase prévia, que dá um; na primeira fase entram os da Serie B e mais 19 de fora das duas ligas. Os da Serie A entram nos 16-avos, cada um contra um dos que passaram. Só a semifinal é em ida e volta. A final é um jogo só, em campo neutro. Todo empate vai direto aos pênaltis.",
+  "en": "There are 51 clubs, of the three levels and amateurs, in single matches at the ground of the club of the lower division. Four play a preliminary stage, which gives one; the clubs of the Serie B and 19 from outside the two leagues enter in the first round. Those of the Serie A enter in the round of 32, each against one of the clubs that came through. Only the semi-finals have two legs. The final is one match, on a neutral ground. Every draw goes straight to penalties.",
+  "model": "cup_mixed",
+  "regulation": {"pt": "Regulamento da Copa Ecuador 2026 (FEF).", "en": "Regulations of the Copa Ecuador 2026 (FEF)."},
+  "not_as_real": [
+   {
+    "pt": "Os 23 clubes da Segunda Categoría e amadores são os de maior reputação fora das duas ligas.",
+    "en": "The 23 clubs of the Segunda Categoría and amateurs are those with the highest reputation outside the two leagues."
+   },
+   {
+    "pt": "Com menos de 51 clubes do país na base, as primeiras fases encolhem ou somem.",
+    "en": "With fewer than 51 clubs from the country in the database, the early stages shrink or disappear."
+   },
+   {
+    "pt": "A sede da final muda a cada ano: aqui é sempre a de 2026, em Cuenca.",
+    "en": "The venue of the final changes every year: here it is always the 2026 one, in Cuenca."
+   },
+   {
+    "pt": "Não achei os prêmios: o fundo é proporcional ao do exemplo do Chile de 2002.",
+    "en": "I did not find the prize money: the fund is proportional to that of the Chile 2002 example."
+   }
+  ]
+ },
+ "class": {"type": "cup"},
+ "constructor": {"year": "game", "discipline": "own", "importance": 12},
+ "rules": {"bench": "nation", "subs": "nation", "club_type": 1},
+ "table": {"clubs": 51, "prize_fund": 110000},
+ "dates": {"start": "28/03", "end": "10/12"},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "21/03", "year": 0, "weekday": "sat"},
+     "match": {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 200,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "30/03", "year": 0, "weekday": "mon"},
+     "match": {"date": "01/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 210,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "06/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "15/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 10,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [32, 16, 31, 4],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "27/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "20/05", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 20,
+     "bits": [1, 1025, 0],
+     "match_category": 4,
+     "teams": [32, 16, 16, 35],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "25/05", "year": 0, "weekday": "mon"},
+     "match": {"date": "05/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 30,
+     "bits": [1, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "10/08", "year": 0, "weekday": "mon"},
+     "match": {"date": "09/09", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [1, 513, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "14/09", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/10", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 516, 1],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "09/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "10/12", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 40,
+     "venue": {"stadium": "Alejandro Serrano Aguilar", "aliases": ["Estadio Alejandro Serrano Aguilar"], "town": "Cuenca", "capacity": 18549},
+     "name": 150,
+     "bits": [0, 513, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "ecu_serie_a", "round": 4, "class": 1},
+  {"from": "ecu_serie_b", "round": 3},
+  {"from": {"nation": "ecu", "outside_divisions": true}, "order": "reputation", "count": 19, "round": 3},
+  {"from": {"nation": "ecu", "outside_divisions": true}, "order": "reputation", "count": 4}
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "eng_fa_trophy",
+ "label": "FA Trophy",
+ "about": {
+  "pt": "A copa dos clubes do quinto ao oitavo nível, em jogos únicos: o empate vai direto aos pênaltis. As três primeiras rodadas são sorteadas dentro do norte e dentro do sul do país, e o sorteio é livre depois. Aqui ela começa na primeira rodada, com 64 clubes de fora das divisões. A National League North e a South entram na segunda, e a National League na terceira. São oito rodadas, de outubro a abril, e a final é em maio, no estádio nacional.",
+  "en": "The cup of the clubs from the fifth to the eighth level, in single matches: a level one goes straight to penalties. The first three rounds are drawn inside the north and inside the south of the country, and the draw is open after them. Here it begins with the first round, of 64 clubs from outside the divisions. The National League North and South come in in the second, and the National League in the third. There are eight rounds, from October to April, and the final is in May, at the national stadium.",
+  "model": "cup_single",
+  "regulation": {"pt": "FA Trophy, temporada 2026/27", "en": "FA Trophy, 2026/27 season"},
+  "prize_real": {
+   "pt": "Ao vencedor: 1ª rodada £3.000, 2ª £3.750, 3ª £4.500, 4ª £5.250, 5ª £6.000, quartas £7.500, semifinal £15.000; campeão £60.000, vice £30.000",
+   "en": "To the winner: 1st round £3,000, 2nd £3,750, 3rd £4,500, 4th £5,250, 5th £6,000, quarter-finals £7,500, semi-final £15,000; champion £60,000, runner-up £30,000"
+  },
+  "not_as_real": [
+   {
+    "pt": "A copa real tem 336 clubes e mais quatro fases antes destas; os 64 que viriam delas são sorteados entre os 180 mais conhecidos de fora das divisões.",
+    "en": "The real cup has 336 clubs and four more stages before these; the 64 that would come from them are drawn from the 180 best known outside the divisions."
+   },
+   {
+    "pt": "Nas duas primeiras rodadas o norte e o sul são metades iguais: só se confirmou a divisão da terceira, com 14 confrontos no norte e 18 no sul.",
+    "en": "In the first two rounds the north and the south are equal halves: only the split of the third was confirmed, with 14 ties in the north and 18 in the south."
+   },
+   {
+    "pt": "Não foi confirmado se a final tem prorrogação antes dos pênaltis; aqui não tem.",
+    "en": "It was not confirmed whether the final has extra time before penalties; here it does not."
+   },
+   {
+    "pt": "O banco e as substituições desta competição não foram confirmados num regulamento: são os da League Two.",
+    "en": "The bench and substitutions of this competition were not confirmed in any regulations: they are those of League Two."
+   }
+  ]
+ },
+ "optional": true,
+ "engine": "data",
+ "identity": {"db": "English FA Trophy", "db_aliases": ["FA Trophy"], "nation": "eng", "roles": []},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 9, "importance": 20, "stages": 0},
+ "rules": {"bench": 7, "subs": 5, "club_type": 1},
+ "table": {"clubs": 136, "prize_fund": 300000},
+ "dates": {"start": "24/10", "end": "16/05"},
+ "generator": {"weekdays": ["sat"], "midweek": [], "draw_days": 12},
+ "stages": [
+  {
+   "type": "knockout",
+   "stage": -1,
+   "rounds": [
+    {
+     "draw": {"date": "12/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 10,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [64, 32, 64, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "26/10", "year": 0, "weekday": "mon"},
+     "match": {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 20,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [80, 40, 48, 64],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": 2}
+    },
+    {
+     "draw": {"date": "16/11", "year": 0, "weekday": "mon"},
+     "match": {"date": "12/12", "year": 0, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 30,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [64, 32, 24, 112],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0],
+     "regions": {"latitude": [18, 14]}
+    },
+    {
+     "draw": {"date": "14/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "16/01", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 40,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [32, 16, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "18/01", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/02", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 50,
+     "bits": [0, 1, 0],
+     "match_category": 4,
+     "teams": [16, 8, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/02", "year": 1, "weekday": "mon"},
+     "match": {"date": "06/03", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [8, 4, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "08/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "03/04", "year": 1, "weekday": "sat", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    },
+    {
+     "draw": {"date": "05/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 4,
+     "venue": {"stadium": "Wembley", "aliases": ["Wembley Stadium"]},
+     "name": 150,
+     "bits": [0, 1, 0],
+     "match_category": 6,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, -1, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "eng_conf", "round": 3},
+  {"from": ["eng_conf_north", "eng_conf_south"], "round": 2},
+  {"from": {"nation": "eng", "outside_divisions": true}, "exclude": ["b_teams", "second_teams"], "order": "reputation", "shuffle_best": 60, "fill_to": 136}
+ ],
+ "variants": [],
+ "presets": []
+}

@@ -1,0 +1,412 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "hol_cup",
+ "source": "3.9.68",
+ "identity": {
+  "db": "Dutch Amstel Cup",
+  "nation": "hol",
+  "roles": [
+   "nation.main_cup"
+  ],
+  "db_aliases": [
+   "Dutch Cup"
+  ]
+ },
+ "class": {
+  "type": "group_cup",
+  "modes": {
+   "regroup": "longitude"
+  }
+ },
+ "constructor": {
+  "discipline": 15,
+  "discipline_name": "holland",
+  "importance": 12,
+  "stages": 20,
+  "entry_year": "EntryYear::Current(0)"
+ },
+ "rules": {
+  "bench": 7,
+  "subs": 3,
+  "club_type": 1
+ },
+ "table": {
+  "clubs": 86,
+  "prize_fund": 800000
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "name": "groups",
+   "legs": 1,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": [
+    "head_to_head",
+    "goal_difference",
+    "goals_for"
+   ],
+   "qualify": 2,
+   "match_category": 4,
+   "bits": 40,
+   "rounds": [
+    {
+     "date": "04/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "11/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    },
+    {
+     "date": "18/08",
+     "year": 0,
+     "weekday": "wed",
+     "slot": "evening",
+     "tv": []
+    }
+   ],
+   "count": 20,
+   "size": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+   ],
+   "stage": [
+    -1,
+    18
+   ]
+  },
+  {
+   "type": "knockout",
+   "rounds": [
+    {
+     "draw": {
+      "date": "26/08",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "25/09",
+      "year": 0,
+      "weekday": "sat",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 10,
+     "bits": [
+      0,
+      643,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      40,
+      20,
+      40,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "30/09",
+      "year": 0,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "31/10",
+      "year": 0,
+      "weekday": "sun",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 20,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      20,
+      10,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "05/11",
+      "year": 0,
+      "weekday": "fri"
+     },
+     "match": {
+      "date": "29/01",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "afternoon"
+     },
+     "home": 0,
+     "name": 30,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 4,
+     "teams": [
+      16,
+      8,
+      6,
+      40
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "30/01",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "12/02",
+      "year": 1,
+      "weekday": "sat",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 120,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      8,
+      4,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "13/02",
+      "year": 1,
+      "weekday": "sun"
+     },
+     "match": {
+      "date": "12/04",
+      "year": 1,
+      "weekday": "wed",
+      "slot": "evening"
+     },
+     "home": 0,
+     "name": 130,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "draw": {
+      "date": "13/04",
+      "year": 1,
+      "weekday": "thu"
+     },
+     "match": {
+      "date": "21/05",
+      "year": 1,
+      "weekday": "sun",
+      "slot": "afternoon"
+     },
+     "home": 4,
+     "name": 150,
+     "bits": [
+      0,
+      131,
+      0
+     ],
+     "match_category": 6,
+     "teams": [
+      2,
+      1,
+      0,
+      0
+     ],
+     "pairing": [
+      0,
+      1,
+      0
+     ],
+     "prizes": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ],
+   "stage": 19
+  }
+ ],
+ "entrants": [
+  {
+   "from": "hol_first",
+   "exclude": "european"
+  },
+  {
+   "from": "hol_prm",
+   "exclude": "european"
+  },
+  {
+   "from": {
+    "nation": "hol",
+    "outside_divisions": true
+   },
+   "count": 50,
+   "order": "longitude",
+   "pots_of": 8
+  },
+  {
+   "from": {
+    "nation": "hol"
+   },
+   "continental": [
+    "uefa_intertoto_cup"
+   ],
+   "note": "enter in the knockout"
+  },
+  {
+   "from": {
+    "nation": "hol"
+   },
+   "continental": [
+    "uefa_cup"
+   ],
+   "note": "enter in the knockout"
+  },
+  {
+   "from": {
+    "nation": "hol"
+   },
+   "continental": [
+    "uefa_champions_league"
+   ],
+   "note": "enter in the knockout"
+  }
+ ],
+ "exe": {
+  "vtable": "0x96b7b8",
+  "id": "0x9cf718",
+  "key": "KEY_CLUB_COMP_DUTCH_AMSTEL_CUP",
+  "constructor": "0x5f3450",
+  "routines": {
+   "advance_stage": "0x5f4190",
+   "load_extra_data": "0x5f4e90",
+   "save_extra_data": "0x5f5070",
+   "create_schedule": "0x5f36e0",
+   "create_group_stage": "0x5f4220",
+   "create_knockout_stage": "0x5f4480",
+   "constructor": "0x5f3450",
+   "start_new_season": "0x5f3f10",
+   "set_up_rules": "0x5f3e70",
+   "set_predicted_positions": "0x5f5120",
+   "update_staff_records_for_status": "0x5f4d40",
+   "create_group_table": "0x5f3d70",
+   "record_season_honours": "0x5f3f00",
+   "~HolCup": "0x5f3600",
+   "scalar_deleting_destructor": "0x5f35e0",
+   "select_entrants": "0x5f4820",
+   "update_for_date": "0x5f4020",
+   "set_club_progress": "0x5f5390",
+   "build_fate_news_text": "0x5f3c50"
+  }
+ },
+ "variants": [],
+ "presets": [],
+ "status": [
+  "presets: option pack UpdateGoldenGoals (the 0x80 tie rule taken out of the round table)"
+ ]
+}

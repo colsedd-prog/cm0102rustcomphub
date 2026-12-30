@@ -1,0 +1,109 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "ofc_club_championship",
+ "about": {
+  "pt": "São oito clubes de sete países: dois da Nova Zelândia e um da Nova Caledônia, do Taiti, da Papua-Nova Guiné, de Fiji, de Vanuatu e das Ilhas Salomão. Eles formam dois grupos de quatro, em turno e returno, de outubro a março. Só o primeiro de cada grupo passa, e não há semifinal. A final é em ida e volta, em abril e maio, com o gol fora de casa. O campeão representa a Oceania no Mundial de Clubes de dezembro.",
+  "en": "There are eight clubs of seven countries: two of New Zealand and one of New Caledonia, Tahiti, Papua New Guinea, Fiji, Vanuatu and the Solomon Islands. They make two groups of four, home and away, from October to March. Only the first of each group goes through, and there are no semi-finals. The final has two legs, in April and May, with away goals. The winner stands for Oceania in the Club World Cup of December.",
+  "model": "groups_and_finals",
+  "regulation": "2009/10",
+  "not_as_real": [
+   {
+    "pt": "Da fase de grupos só se conhecem o primeiro e o último dia: as rodadas do meio são suposição.",
+    "en": "Of the group stage only the first and last day are known: the middle rounds are an assumption."
+   },
+   {
+    "pt": "Os desempates não foram encontrados: são o confronto direto, o saldo e os gols.",
+    "en": "The tie-breakers were not found: they are head-to-head, goal difference and goals."
+   },
+   {
+    "pt": "Os grupos são sempre os de 2009/10, com a Nova Zelândia, a Nova Caledônia e o Taiti num deles.",
+    "en": "The groups are always those of 2009/10, with New Zealand, New Caledonia and Tahiti in one of them."
+   },
+   {"pt": "O clube de cada país é o de maior reputação.", "en": "The club of each country is the one with the highest reputation."}
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Oceania Club Championship",
+  "db_aliases": ["Oceania Champions Cup", "OFC Champions League"],
+  "nation": null,
+  "confederation": "ofc",
+  "tier": 1,
+  "roles": ["continent.main_cup"]
+ },
+ "class": {"type": "group_cup", "modes": null},
+ "constructor": {"year": "game", "discipline": 35, "importance": 15, "stages": 2},
+ "rules": {
+  "club_type": 2,
+  "bench": 7,
+  "subs": 3,
+  "match_category": 8,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 1, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "start": null
+ },
+ "table": {"clubs": 8, "prize_fund": 0},
+ "mark": true,
+ "dates": {"setup": "15/09", "start": "17/10", "end": "02/05"},
+ "calendar": {},
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [-1, 0],
+   "count": 2,
+   "size": 4,
+   "legs": 2,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+   "qualify": 1,
+   "match_category": 8,
+   "bits": 40,
+   "label_base": 1056,
+   "rounds": [
+    {"date": "17/10", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "31/10", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "14/11", "year": 0, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "30/01", "year": 1, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "27/02", "year": 1, "weekday": "sat", "slot": "evening", "value": 0, "tv": []},
+    {"date": "27/03", "year": 1, "weekday": "sat", "slot": "evening", "value": 0, "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "sides": ["table:1", "stage:0:1"],
+   "rounds": [
+    {
+     "draw": {"date": "29/03", "year": 1, "weekday": "mon"},
+     "match": {"date": "17/04", "year": 1, "weekday": "sat", "slot": "evening"},
+     "home": 0,
+     "name": 150,
+     "bits": [0, 0, 3],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 15],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"nation": "New Zealand"}, "order": "reputation", "count": 2},
+  {"from": {"nation": "New Caledonia"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Tahiti"}, "order": "reputation", "count": 1},
+  {"from": {"nation": ["New Caledonia", "Tahiti", "Papua New Guinea", "Fiji", "Vanuatu", "Solomon Islands"]}, "order": "reputation", "fill_to": 4},
+  {"from": {"nation": "Papua New Guinea"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Fiji"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Vanuatu"}, "order": "reputation", "count": 1},
+  {"from": {"nation": "Solomon Islands"}, "order": "reputation", "count": 1},
+  {"from": {"nation": ["New Caledonia", "Tahiti", "Papua New Guinea", "Fiji", "Vanuatu", "Solomon Islands"]}, "order": "reputation", "fill_to": 8}
+ ],
+ "deal": null,
+ "variants": [],
+ "presets": [],
+ "new_competition": {"name": "OFC Champions League", "short_name": "OFC Champions League", "gender": "f", "abbreviation": "OCL", "reputation": 7}
+}

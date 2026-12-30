@@ -1,0 +1,135 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_super_cup",
+ "label": "UEFA Super Cup",
+ "source": "2021/22",
+ "about": {
+  "pt": "Um jogo só, em campo neutro, numa quarta-feira de meados de agosto. O campeão da última Liga dos Campeões enfrenta o da última Liga Europa. No empate há 30 minutos de prorrogação e depois os pênaltis.",
+  "en": "A single match on neutral ground, on a Wednesday in the middle of August. The winner of the last Champions League meets the winner of the last Europa League. If it ends level there are 30 minutes of extra time, and then penalties.",
+  "model": "super_cup",
+  "regulation": {"pt": "UEFA, regulamento da Supercopa de 2021", "en": "UEFA, regulations of the 2021 Super Cup"},
+  "prize_real": {
+   "pt": "Em euros, 2020: 5 milhões ao campeão e 3,8 milhões ao vice",
+   "en": "In euros, 2020: 5 million to the champion and 3.8 million to the runner-up"
+  },
+  "not_as_real": [
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; no regulamento são 12.",
+    "en": "The bench has 9 substitutes, the most the game accepts; in the regulations it is 12."
+   },
+   {
+    "pt": "A de 2021 é em Belfast, a de 2022 em Helsinque e a de 2023 no Pireu; nas outras temporadas o jogo escolhe um campo neutro, pelo público esperado.",
+    "en": "The 2021 one is in Belfast, the 2022 one in Helsinki and the 2023 one in Piraeus; in other seasons the game picks a neutral ground, by expected attendance."
+   },
+   {
+    "pt": "Sem um campeão da Liga Europa no histórico da base, entra o vice da Liga dos Campeões.",
+    "en": "Without a Europa League winner in the database's history, the Champions League runner-up enters."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "European Super Cup", "nation": null, "confederation": "uefa", "roles": [], "db_aliases": ["UEFA Super Cup"]},
+ "new_competition": {"name": "UEFA Super Cup", "short_name": "UEFA Super Cup", "gender": "f"},
+ "class": {"type": "super_cup", "modes": {"entrants": "champions_of"}},
+ "optional": true,
+ "constructor": {"discipline": 1, "importance": 20, "stages": 0},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "table": {"clubs": 2, "prize_fund": 0},
+ "dates": {"start": "11/08", "end": "11/08"},
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "final",
+   "stage": -1,
+   "rounds": [
+    {
+     "name": 150,
+     "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+     "match": {"date": "11/08", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 32,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 500000, 400000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": "uefa_champions_league", "winner": true},
+  {"from": "uefa_cup", "winner": true},
+  {"from": "uefa_champions_league", "runner_up": true, "fill_to": 2}
+ ],
+ "variants": [
+  {
+   "from": 2021,
+   "until": 2021,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "name": 150,
+       "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+       "match": {"date": "11/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 3, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 500000, 400000],
+       "venue": {"stadium": "Windsor Park (Belfast)", "aliases": ["Windsor Park"], "town": "Belfast", "capacity": 18614}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2022,
+   "until": 2022,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "name": 150,
+       "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+       "match": {"date": "11/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 3, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 500000, 400000],
+       "venue": {"stadium": "Helsingin Olympiastadion", "aliases": ["Olympiastadion"], "town": "Helsinki", "capacity": 36251}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2023,
+   "until": 2023,
+   "stages": {
+    "0": {
+     "rounds": [
+      {
+       "name": 150,
+       "draw": {"date": "04/07", "year": 0, "weekday": "sat"},
+       "match": {"date": "11/08", "year": 0, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 3, 0],
+       "match_category": 8,
+       "teams": [2, 1, 2, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 500000, 400000],
+       "venue": {"stadium": "Georgios Karaiskakis", "aliases": ["Karaiskakis"], "town": "Piraeus", "capacity": 32115}
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

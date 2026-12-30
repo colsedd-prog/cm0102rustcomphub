@@ -1,0 +1,363 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "bra_reg_gaucho",
+ "label": "Campeonato Gaúcho",
+ "about": {
+  "pt": "Dezesseis clubes em duas chaves de oito e dois turnos, cada um com o seu campeão. Na Taça Fernando Carvalho cada clube joga contra os oito da outra chave; na Taça Fábio Koff, dentro da sua, em sete rodadas. Em cada turno, os quatro primeiros de cada chave jogam quartas (1º contra o 4º da outra, 2º contra o 3º), semifinal e final em jogo único, na casa de quem tem a melhor campanha e com pênaltis no empate. Os campeões dos dois turnos decidem o título em dois jogos. Se o mesmo clube ganha os dois, é campeão direto. Os dois últimos da soma dos turnos caem.",
+  "en": "Sixteen clubs in two groups of eight and two halves, each with its own winner. In the Taça Fernando Carvalho each club plays the eight of the other group; in the Taça Fábio Koff, the ones of its own, in seven rounds. In each half the first four of each group play quarter-finals (1st against the 4th of the other, 2nd against the 3rd), semi-finals and a final, single matches at the ground of the club with the better record, with penalties after a draw. The winners of the two halves settle the title in two matches. If the same club wins both, it is the champion at once. The last two of both halves together go down.",
+  "model": "two_tournaments_final",
+  "regulation": "Campeonato Gaúcho 2010 (FGF)",
+  "not_as_real": [
+   {
+    "pt": "Não li o desempate da final entre os campeões dos turnos: aqui são pênaltis.",
+    "en": "I did not read the tie-breaker for the final between the winners of the rounds: here it is penalties."
+   },
+   {
+    "pt": "Não achei os critérios de desempate da tabela: são os de São Paulo no mesmo ano, sem o confronto direto.",
+    "en": "I did not find the table's tie-breakers: they are those of São Paulo in the same year, without head-to-head."
+   },
+   {
+    "pt": "Campeão, vice e o melhor do interior não caíam, mesmo entre os últimos; aqui essa proteção não existe.",
+    "en": "The champion, the runner-up and the best interior club were not relegated, even when among the bottom sides; here that protection does not exist."
+   },
+   {
+    "pt": "O banco e as trocas não foram lidos no regulamento: aqui são 7 reservas e 3 trocas, o comum em 2010.",
+    "en": "The bench and substitutions were not read in the regulations: here there are 7 substitutes and 3 substitutions, the norm in 2010."
+   },
+   {
+    "pt": "O dinheiro é o da base do jogo, de 2001: não achei o prêmio de 2010.",
+    "en": "The money is that of the game's database, from 2001: I did not find the 2010 prize money."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Brazilian Gaúcho State Championship",
+  "db_aliases": ["Campeonato Gaúcho", "Campeonato Gaúcho Série A", "Gauchão"],
+  "nation": "bra",
+  "roles": ["nation.state_league"]
+ },
+ "class": {"type": "league", "modes": {"turnover": null, "entry": null, "format": null}},
+ "optional": true,
+ "constructor": {"year": "start_plus4_weeks", "discipline": 7, "importance": 15, "stages": 12, "ground_capacity": null, "ground_seated": null},
+ "rules": {
+  "legs": 1,
+  "points_win": 3,
+  "points_draw": 1,
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 8,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0,
+  "tiebreaks": ["wins", "goal_difference", "goals_for", "fewest_reds", "fewest_yellows"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+  "league_above": null,
+  "league_below": null
+ },
+ "table": {
+  "division": "bra_reg_gaucho",
+  "clubs": 16,
+  "opponents": {"groups": 2, "sort": "reputation"},
+  "label": "Taça Fernando Carvalho",
+  "prize_share": null,
+  "tv": 0,
+  "club_field": "reserve_division",
+  "prize_mode": 2,
+  "show": {"groups": "one"}
+ },
+ "dates": {"start": "16/01", "end": "02/05"},
+ "generator": {
+  "weekdays": ["sun"],
+  "midweek": ["wed"],
+  "rounds": 8,
+  "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+ },
+ "calendar": {
+  "rounds": [
+   {
+    "date": "17/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "20/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "24/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "27/01", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {
+    "date": "31/01",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {
+    "date": "07/02",
+    "year": 0,
+    "weekday": "sun",
+    "slot": "afternoon",
+    "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+   },
+   {"date": "10/02", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "14/02", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "groups",
+   "stage": [0, 1],
+   "phase": 0,
+   "count": 2,
+   "display_only": 1,
+   "decides": "final",
+   "label_base": 1055,
+   "places": {"direct": 4, "playoff_up": 0, "playoff_down": 0, "relegated": 0},
+   "bits": 8
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "label": 0,
+   "labels": {"stage": "Taça Fernando Carvalho", "gender": "f"},
+   "sides": ["group:1:1", "group:2:4", "group:2:2", "group:1:3", "group:2:1", "group:1:4", "group:1:2", "group:2:3"],
+   "rounds": [
+    {
+     "draw": {"date": "15/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/02", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 3,
+   "phase": 2,
+   "label": 0,
+   "labels": {"stage": "Taça Fernando Carvalho", "gender": "f"},
+   "sides": ["stage:2:1", "stage:2:2", "stage:2:3", "stage:2:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "18/02", "year": 0, "weekday": "thu"},
+     "match": {"date": "21/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 4,
+   "phase": 3,
+   "label": 0,
+   "labels": {"stage": "Taça Fernando Carvalho", "gender": "f"},
+   "sides": ["stage:3:1", "stage:3:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "22/02", "year": 0, "weekday": "mon"},
+     "match": {"date": "28/02", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 5,
+   "phase": 4,
+   "label": 1055,
+   "sides": ["group:1:1", "group:1:2", "group:1:3", "group:1:4", "group:1:5", "group:1:6", "group:1:7", "group:1:8"],
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": "Taça Fábio Koff", "gender": "f"},
+   "rounds": [
+    {"date": "07/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "10/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {
+     "date": "14/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {"date": "21/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {
+     "date": "28/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {"date": "04/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 6,
+   "phase": 4,
+   "label": 1056,
+   "sides": ["group:2:1", "group:2:2", "group:2:3", "group:2:4", "group:2:5", "group:2:6", "group:2:7", "group:2:8"],
+   "legs": 1,
+   "places": {"direct": 0, "playoff_up": 4, "playoff_down": 0, "relegated": 0},
+   "labels": {"stage": "Taça Fábio Koff", "gender": "f"},
+   "rounds": [
+    {"date": "07/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "10/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {
+     "date": "14/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {"date": "21/03", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+    {"date": "24/03", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+    {
+     "date": "28/03",
+     "year": 0,
+     "weekday": "sun",
+     "slot": "afternoon",
+     "tv": [{"weekday": "sat", "slot": "afternoon", "matches": 1}, {"weekday": "sat", "slot": "afternoon", "matches": 1}]
+    },
+    {"date": "04/04", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 7,
+   "phase": 5,
+   "label": 0,
+   "labels": {"stage": "Taça Fábio Koff", "gender": "f"},
+   "sides": ["stage:5:1", "stage:6:4", "stage:6:2", "stage:5:3", "stage:6:1", "stage:5:4", "stage:5:2", "stage:6:3"],
+   "rounds": [
+    {
+     "draw": {"date": "05/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "07/04", "year": 0, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "name": 120,
+     "bits": [0, 1, 0],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 8,
+   "phase": 6,
+   "label": 0,
+   "labels": {"stage": "Taça Fábio Koff", "gender": "f"},
+   "sides": ["stage:7:1", "stage:7:2", "stage:7:3", "stage:7:4"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "08/04", "year": 0, "weekday": "thu"},
+     "match": {"date": "11/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 130,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 9,
+   "phase": 7,
+   "label": 0,
+   "labels": {"stage": "Taça Fábio Koff", "gender": "f"},
+   "sides": ["stage:8:1", "stage:8:2"],
+   "seeds": "campaign",
+   "rounds": [
+    {
+     "draw": {"date": "12/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "18/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [16, 1, 0],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "league",
+   "stage": 10,
+   "phase": 8,
+   "label": 0,
+   "decides": "places",
+   "sides": [
+    "table:1", "table:2", "table:3", "table:4", "table:5", "table:6", "table:7", "table:8", "table:9", "table:10", "table:11", "table:12", "table:13",
+    "table:14", "table:15", "table:16"
+   ],
+   "carry": "sum",
+   "places": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 2}
+  },
+  {
+   "type": "knockout",
+   "stage": 11,
+   "phase": 9,
+   "label": 0,
+   "decides": "title",
+   "skip_if_same_winner": true,
+   "sides": ["stage:4:1", "stage:9:1"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "draw": {"date": "19/04", "year": 0, "weekday": "mon"},
+     "match": {"date": "25/04", "year": 0, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 150,
+     "bits": [8, 0, 5],
+     "match_category": 8,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 250000, 100000]
+    }
+   ]
+  }
+ ],
+ "turnover": {"by": "reserve_division", "ladder": ["bra_reg_gaucho", {"db": "Brazilian Gaúcho Lower Division"}]},
+ "records": null,
+ "modes_params": {"progress_codes": null},
+ "variants": [],
+ "presets": []
+}

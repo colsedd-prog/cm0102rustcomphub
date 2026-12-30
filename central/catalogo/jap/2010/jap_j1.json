@@ -1,0 +1,159 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "jap_j1",
+ "about": {
+  "pt": "Dezoito clubes em turno e returno, 34 rodadas, de março a dezembro, numa tabela só. O líder é o campeão. Os três últimos caem e três sobem da J2. Os três primeiros e o campeão da Copa do Imperador vão à Liga dos Campeões da Ásia. Em 2010 a liga parou por dois meses, de maio a julho, para a Copa do Mundo. O formato durou até 2014.",
+  "en": "Eighteen clubs meet home and away, 34 rounds from March to December, in a single table. The leader is the champion. The last three go down and three come up from the J2. The first three and the winner of the Emperor's Cup go to the AFC Champions League. In 2010 the league stopped for two months, from May to July, for the World Cup. The format lasted until 2014.",
+  "model": "round_robin",
+  "regulation": "2010",
+  "not_as_real": [
+   {
+    "pt": "A parada vale em todo ano de Copa do Mundo; nos outros o calendário é corrido.",
+    "en": "The break applies in every World Cup year; in the other years the calendar runs straight through."
+   },
+   {
+    "pt": "Os prêmios do arquivo são os do jogo original; os de verdade não foram encontrados.",
+    "en": "The prize money in the file is that of the original game; the real amounts were not found."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "Japanese J-League 1",
+  "db_aliases": ["Japanese League 1", "Japanese J1 League", "J1 League"],
+  "nation": "jap",
+  "tier": 1,
+  "roles": ["nation.top_league"]
+ },
+ "class": {"type": "league", "modes": {"format": null}},
+ "constructor": {"year": "game", "discipline": 19, "importance": 15, "stages": 0},
+ "rules": {
+  "points_extra_time": null,
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["goal_difference", "goals_for", "head_to_head", "fewest_cards", "lots"],
+  "promotion": {"direct": 0, "playoff_up": 0, "playoff_down": 0, "relegated": 3},
+  "league_above": null,
+  "league_below": "jap_j2",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 2,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "division": "jap_j1",
+  "clubs": 18,
+  "prize_share": 100000,
+  "tv": 3000000,
+  "prize_mode": 1,
+  "lines": [
+   {"places": 1, "name": {"pt": "Campeão", "en": "Champions"}, "mark": "C", "color": "gold"},
+   {
+    "places": {"cup": "afc_champions_cup"},
+    "name": {"pt": "Liga dos Campeões da Ásia", "en": "AFC Champions League"},
+    "mark": {"pt": "LC", "en": "CL"},
+    "color": "blue"
+   },
+   {"places": {"cup": "afc_cup_winners_cup"}, "name": {"pt": "Copa da AFC", "en": "AFC Cup"}, "mark": "AC", "color": "orange"},
+   {"places": {"cup": "afc_challenge_league"}, "name": {"pt": "Copa dos Presidentes", "en": "President's Cup"}, "mark": "P", "color": "green"},
+   {"places": "relegated", "name": {"pt": "Rebaixados", "en": "Relegated"}, "mark": "R", "color": "red", "from": "bottom"}
+  ]
+ },
+ "dates": {"start": "06/03", "end": "04/12"},
+ "generator": {"weekdays": ["sat", "sun"], "midweek": ["wed"], "breaks": []},
+ "calendar": {
+  "rounds": [
+   {"date": "07/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "16/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "13/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "20/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "27/06", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "04/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "11/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "18/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "25/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "01/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "08/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "15/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "22/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [],
+ "entrants": [],
+ "turnover": {"ladder": ["jap_j1", "jap_j2"]},
+ "modes_params": null,
+ "variants": [
+  {
+   "when": "world_cup_year",
+   "generator": {"breaks": [{"from": "17/05", "to": "16/07"}]},
+   "calendar": {
+    "rounds": [
+     {"date": "06/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "13/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "20/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "27/03", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "03/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "07/04", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "10/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "17/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "24/04", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "01/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "08/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "15/05", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "17/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "21/07", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "24/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "31/07", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "07/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "14/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "21/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "28/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "11/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "15/09", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "18/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "25/09", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "02/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "16/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "23/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "30/10", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "06/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "10/11", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+     {"date": "13/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "20/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "27/11", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+     {"date": "04/12", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []}
+    ]
+   }
+  }
+ ],
+ "presets": []
+}

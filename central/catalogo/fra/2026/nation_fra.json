@@ -1,0 +1,134 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "fra",
+ "label": "França",
+ "about": {
+  "pt": "As regras do futebol francês em 2026/27. A temporada vai de agosto ao começo de junho, quando acabam os play-offs. Os clubes contratam de 15 de junho a 1º de setembro e em janeiro; entre as duas janelas, cada um pode comprar mais um jogador, o \"joker\", e quem está sem contrato assina quando quiser. Cinco cartões amarelos dão um jogo de suspensão, somando a liga e as copas.",
+  "en": "The rules of French football in 2026/27. The season runs from August to the beginning of June, when the play-offs end. Clubs sign players from the 15th of June to the 1st of September and in January; between the two windows each may buy one more player, the \"joker\", and a player without a contract signs at any time. Five yellow cards bring a ban of one match, league and cups added up.",
+  "regulation": {
+   "pt": "Regulamento administrativo da LFP e Carta do Futebol Profissional, edição 2024/25; a regra dos cartões é a de 2025/26",
+   "en": "LFP administrative regulation and Charter of Professional Football, 2024/25 edition; the cards rule is that of 2025/26"
+  },
+  "not_as_real": [
+   {
+    "pt": "O \"joker\" só pode vir de um clube francês; no jogo, de qualquer um.",
+    "en": "The \"joker\" can only come from a French club; in the game, from any club."
+   }
+  ]
+ },
+ "source": "2026/27",
+ "identity": {"db": "France", "continent": "europe"},
+ "roles": {"top_league": "fra_first", "main_cup": "fra_cup", "league_cup": null, "super_cup": "fra_super"},
+ "competitions": [{"id": "fra_first"}, {"id": "fra_second"}, {"id": "fra_third"}, {"id": "fra_cup"}, {"id": "fra_super"}],
+ "season": {
+  "start": "07/08",
+  "start_weekday": "fri",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "06/06",
+  "end_weekday": "sun",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "07/08",
+   "start_next_year": false,
+   "start_weekday": "fri",
+   "end": "06/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "windows": [
+   {"open": "15/06", "close": "01/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "02/09", "close": "31/12", "open_moves_to": null, "close_moves_to": null},
+   {"open": "01/01", "close": "01/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "windows": [1, 3]},
+  "loan_end": "window_only",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": {"window": 2, "max_purchases": 1, "max_free": 99}
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": {"fra_first": 4, "fra_second": 2, "default": null},
+  "foreigners_named": null,
+  "non_eu_named": {"fra_first": 4, "fra_cup": 4, "fra_super": 4, "default": 2},
+  "not_counted": {
+   "non_eu": [
+    "cotonou",
+    "efta",
+    "Albania",
+    "Algeria",
+    "Armenia",
+    "Azerbaijan",
+    "Belarus",
+    "Bosnia-Herzegovina",
+    "Cuba",
+    {"db": "FYR of Macedonia", "aliases": ["North Macedonia", "Macedonia"]},
+    "Georgia",
+    "Kazakhstan",
+    "Kyrgyzstan",
+    "Moldova",
+    "Montenegro",
+    "Morocco",
+    "Russia",
+    "San Marino",
+    {"db": "Yugoslavia", "aliases": ["Serbia", "Serbia and Montenegro"]},
+    "Tunisia",
+    "Turkey",
+    "Ukraine",
+    "Uzbekistan"
+   ]
+  },
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "naturalisation": {"years": 5, "eu_too": false, "country_of": "club"}
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "france",
+   "rule_set": 12,
+   "slot": "league",
+   "rules": {"league": 12, "cup": 255, "continental": 1},
+   "scale": 5,
+   "mode": "per_yellows",
+   "params": {
+    "counted": "one_per_match",
+    "counted_with_red": false,
+    "when": "crossed",
+    "bans": [],
+    "then": {"from": 5, "every": 5, "matches": 1},
+    "amount": "since_last",
+    "starts": {"next": "thu"},
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}, "starts": 0},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "calendar_roles": {
+  "christmas_allowed": false,
+  "no_sunday": false,
+  "weekend_slots": [6],
+  "registration_deadline_days": 14,
+  "reserve_fixtures": false,
+  "friendlies_at_neutral_venue": true
+ },
+ "variants": []
+}

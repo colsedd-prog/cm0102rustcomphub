@@ -1,0 +1,145 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "nation",
+ "id": "hol",
+ "label": "Holanda",
+ "about": {
+  "pt": "A Holanda de 2026/27: duas divisões profissionais, a copa e a supercopa. A temporada vai do começo de agosto ao começo de junho. Contrata-se de 22 de junho a 2 de setembro e em janeiro, e só então há empréstimos. Não há limite de estrangeiros. Quatro clubes grandes têm o time B na segunda divisão: ele não sobe, cai quando o principal cai para lá e não joga a copa. Na liga, o quinto amarelo, o décimo e cada um depois dele suspendem por um jogo; a copa conta os seus à parte, e lá suspendem o segundo, o quarto e os seguintes.",
+  "en": "The Netherlands in 2026/27: two professional divisions, the cup and the super cup. The season goes from the beginning of August to the beginning of June. Players are signed, or lent, from 22 June to 2 September and in January. There is no limit of foreigners. Four of the big clubs have their second team in the second division: it does not go up, goes down when its first team comes down there, and does not play the cup. In the league the fifth booking, the tenth and each one after it ban for a match; the cup counts its own apart, and there the second, the fourth and the next ones ban.",
+  "regulation": "KNVB, 2026/27",
+  "not_as_real": [
+   {
+    "pt": "O jogador de fora da União Europeia precisa de um salário mínimo alto; o jogo não tem essa regra.",
+    "en": "A player from outside the European Union needs a high minimum salary; the game does not have this rule."
+   },
+   {
+    "pt": "O tamanho da suspensão pelo vermelho direto é o do jogo original; na Holanda a comissão de disciplina decide cada caso.",
+    "en": "The length of the suspension for a straight red is that of the original game; in the Netherlands the disciplinary committee decides each case."
+   },
+   {
+    "pt": "Os times B são os de 2026/27; numa base que não os tem, outros clubes completam a segunda divisão.",
+    "en": "The B teams are those of 2026/27; in a database without them, other clubs complete the second division."
+   }
+  ]
+ },
+ "identity": {"db": "Holland", "db_aliases": ["Netherlands"], "continent": "europe"},
+ "roles": {"top_league": "hol_prm", "main_cup": "hol_cup", "league_cup": null, "super_cup": "hol_super"},
+ "competitions": [{"id": "hol_prm"}, {"id": "hol_first"}, {"id": "hol_cup"}, {"id": "hol_super"}],
+ "menu": [
+  {"comp": "hol_prm", "label": "Eredivisie"},
+  {"comp": "hol_first", "label": "Eerste Divisie"},
+  "-",
+  {"comp": "hol_cup", "label": "KNVB Beker"},
+  {"comp": "hol_super", "label": "Johan Cruijff Schaal"}
+ ],
+ "season": {
+  "start": "01/08",
+  "start_weekday": "sat",
+  "start_year": {"base": "game", "offset": 0},
+  "end": "12/06",
+  "end_weekday": "sat",
+  "end_year": {"base": "game", "offset": 1},
+  "end_day": "20/06",
+  "season_year": {"base": "game", "offset": 0},
+  "calendar_year": false,
+  "year_step": 1,
+  "start_moved_4_weeks": false,
+  "unselected": {
+   "start": "16/08",
+   "start_next_year": false,
+   "start_weekday": "sat",
+   "end": "07/06",
+   "end_next_year": false,
+   "end_weekday": null,
+   "end_day": "20/06"
+  }
+ },
+ "transfers": {
+  "rules_id": 12,
+  "windows": [
+   {"open": "22/06", "close": "02/09", "open_moves_to": null, "close_moves_to": null},
+   {"open": "04/01", "close": "02/02", "open_moves_to": null, "close_moves_to": null}
+  ],
+  "loans": {"mode": "window_only", "refusal": 9},
+  "loan_end": "any_time",
+  "loan_period": "season_end_month",
+  "free_transfer": true,
+  "work_permit": null,
+  "signing_limits": null
+ },
+ "squad": {
+  "foreigners_squad": null,
+  "non_eu_squad": null,
+  "foreigners_named": null,
+  "non_eu_named": null,
+  "age_rule": null,
+  "cup_tied": {"mode": "none"},
+  "late_signing": null,
+  "contract_type_5_plays": false,
+  "b_team_joint_squad": null,
+  "reserve_squads": true,
+  "second_national_sides": true,
+  "not_counted": null,
+  "not_foreign": null,
+  "naturalisation": {"years": 5},
+  "subs_named": 9,
+  "subs_used": 5,
+  "subs_source": "hol_prm"
+ },
+ "b_teams": {
+  "pairs": [["Ajax", {"name": "Jong Ajax", "aliases": ["Ajax 2"]}], ["AZ", "Jong AZ"], ["PSV", "Jong PSV"], ["FC Utrecht", "Jong FC Utrecht"]],
+  "never_above": "first_team",
+  "falls_with_first_team": true,
+  "in_cups": false
+ },
+ "discipline": [
+  {
+   "id": "national",
+   "name": "holland",
+   "rule_set": 15,
+   "scale": 17,
+   "slot": "league",
+   "rules": {"league": 15, "cup": 255, "continental": 1},
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 5, "matches": 1}, {"at": 10, "matches": 1}],
+    "then": {"from": 11, "every": 1, "matches": 1},
+    "amount": "at_ban",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  },
+  {
+   "id": "cup",
+   "scale": 17,
+   "slot": "cup",
+   "mode": "per_yellows",
+   "params": {
+    "counted": "single",
+    "counted_with_red": true,
+    "when": "crossed",
+    "bans": [{"at": 2, "matches": 1}],
+    "then": {"from": 4, "every": 1, "matches": 1},
+    "amount": "at_ban",
+    "starts": 0,
+    "red": {"matches": 1, "offence_ban": {"starts": {"next": "thu"}}, "straight_in_both": true},
+    "reason_of_both": "red",
+    "new_season": "clear",
+    "warning": null
+   }
+  }
+ ],
+ "banned_dates": [{"date": "25/12"}],
+ "national_team_dates": [{"from": "21/09", "to": "06/10"}, {"from": "09/11", "to": "17/11"}, {"from": "22/03", "to": "30/03"}],
+ "calendar_roles": {"christmas_allowed": false, "no_sunday": false, "weekend_slots": [6], "registration_deadline_days": 14, "reserve_fixtures": true},
+ "key_row": 19,
+ "variants": [],
+ "presets": []
+}

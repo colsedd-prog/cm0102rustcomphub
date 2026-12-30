@@ -1,0 +1,595 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "uefa_conference_league",
+ "label": "UEFA Europa Conference League",
+ "source": "2021/22",
+ "about": {
+  "pt": "A terceira copa da Europa na primeira temporada dela, ainda com o nome de Europa Conference League. São 136 clubes próprios e 45 que caem das outras duas copas. Quatro fases prévias, com um caminho dos campeões e um principal, levam 22 clubes à fase de grupos, que recebe mais dez do play-off da Liga Europa. São oito grupos de quatro. O primeiro vai às oitavas, o segundo joga antes uma repescagem contra um terceiro colocado dos grupos da Liga Europa, e os outros saem. O campeão ganha uma vaga nos grupos da Liga Europa seguinte.",
+  "en": "The third cup of Europe in its first season, still under the name of Europa Conference League. It has 136 clubs of its own and 45 that come down from the other two cups. Four qualifying rounds, with a champions path and a main one, take 22 clubs to the group stage, which gets ten more from the play-off of the Europa League. There are eight groups of four. The first goes to the round of 16, the second first plays a knockout play-off against a club placed third in the groups of the Europa League, and the others go out. The winner gets a place in the groups of the next Europa League.",
+  "model": "continental_groups",
+  "regulation": {
+   "pt": "UEFA, regulamento da Liga Conferência Europa 2021/22 (ciclo de 2021 a 2024)",
+   "en": "UEFA, regulations of the 2021/22 Europa Conference League (2021 to 2024 cycle)"
+  },
+  "not_as_real": [
+   {
+    "pt": "O jogo não tem o coeficiente de clubes da UEFA: os potes dos grupos e as cabeças de chave das prévias vão pelo ranking dos países e pela vaga de cada clube.",
+    "en": "The game has no UEFA club coefficient: the group pots and the seeds of the qualifying rounds go by the country ranking and each club's place."
+   },
+   {
+    "pt": "Num país que a carreira não joga não há copa nacional: a vaga do campeão da copa vai ao clube seguinte de maior reputação.",
+    "en": "In a country that the career does not play there is no national cup: the cup winner's place goes to the next club with the highest reputation."
+   },
+   {
+    "pt": "Nos quatro primeiros países, o que tem copa da liga dá a vaga ao campeão dela, como a Inglaterra; os outros, ao clube seguinte do campeonato.",
+    "en": "In the top four countries, those with a league cup give the place to its winner, like England; the others give it to the next club in the league."
+   },
+   {
+    "pt": "O 5º colocado do 5º país entra na terceira fase prévia, e não no play-off. Quando o campeão da Liga Conferência está na Liga dos Campeões, o 16º país tem um clube a mais.",
+    "en": "The 5th-placed club of the 5th country enters the third qualifying round, not the play-off. When the Conference League champion is in the Champions League, the 16th country gets one more club."
+   },
+   {
+    "pt": "O sorteio de cada fase prévia é feito quando a anterior acaba, e não semanas antes.",
+    "en": "The draw for each qualifying stage is made when the previous one ends, not weeks earlier."
+   },
+   {
+    "pt": "O último desempate do regulamento, o coeficiente do clube, não existe no jogo.",
+    "en": "The regulation's last tie-break, the club's coefficient, does not exist in the game."
+   },
+   {
+    "pt": "A suspensão por amarelos é a do jogo para as copas da UEFA, a cada três; no regulamento ela vem aos três, cinco e sete.",
+    "en": "The suspension for yellow cards is the game's for UEFA cups, every three; in the regulations it comes at three, five and seven."
+   },
+   {
+    "pt": "O banco tem 9 reservas, o máximo que o jogo aceita; no regulamento são 12. A sexta substituição na prorrogação também não existe.",
+    "en": "The bench has 9 substitutes, the most the game accepts; in the regulations it is 12. The sixth substitution in extra time does not exist either."
+   },
+   {
+    "pt": "As finais de 2022 a 2024 são nos estádios de verdade, em Tirana, Praga e Atenas; nas outras temporadas é em campo neutro, num país da Europa.",
+    "en": "The finals from 2022 to 2024 are held in the real stadiums, in Tirana, Prague and Athens; in other seasons the final is on neutral ground, in a European country."
+   },
+   {
+    "pt": "Os prêmios são os do pacote de 2026, na proporção dos da Liga dos Campeões.",
+    "en": "Prize money is that of the 2026 package, in proportion to the Champions League's."
+   },
+   {
+    "pt": "A parte do dinheiro que vai pelo valor de mercado e pelo histórico do clube não existe aqui.",
+    "en": "The part of the money that goes by the club's market value and history does not exist here."
+   },
+   {
+    "pt": "Numa base com menos de 55 países europeus, os quartos colocados dos países de baixo completam a primeira fase.",
+    "en": "In a database with fewer than 55 European countries, the fourth-placed clubs of the lower-ranked countries complete the first stage."
+   }
+  ]
+ },
+ "engine": "data",
+ "identity": {
+  "db": "UEFA Conference League",
+  "nation": null,
+  "confederation": "uefa",
+  "roles": ["european_place", "european_registration"],
+  "db_aliases": ["UEFA Europa Conference League"]
+ },
+ "new_competition": {"name": "UEFA Europa Conference League", "short_name": "Conference League", "gender": "f", "abbreviation": "UCO", "reputation": 12},
+ "class": {"type": "cup", "modes": {}},
+ "constructor": {"discipline": 1, "importance": 10, "stages": 17},
+ "rules": {"club_type": 2, "bench": 9, "subs": 5},
+ "mark": true,
+ "coefficient": true,
+ "table": {"clubs": 136, "prize_fund": 0, "match_prize": {"win": 40000, "draw": 13000, "each_side_on_draw": true, "stage": "groups"}},
+ "dates": {"start": "08/07", "end": "25/05"},
+ "stages": [
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": -1,
+   "phase": 0,
+   "labels": {"stage": {"pt": "Caminho principal", "en": "Main path"}, "gender": "m"},
+   "rounds": [
+    {
+     "name": 250,
+     "draw": {"date": "23/06", "year": 0, "weekday": "wed"},
+     "match": {"date": "08/07", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 7,
+     "teams": [66, 33, 66, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 15000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 0,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Caminho dos campeões", "en": "Champions path"}, "gender": "m"},
+   "importance": 10,
+   "first_round": "draw",
+   "sides": [
+    "uefa_champions_league:stage:1:31", "uefa_champions_league:stage:1:30", "uefa_champions_league:stage:1:29", "uefa_champions_league:stage:1:28",
+    "uefa_champions_league:stage:1:27", "uefa_champions_league:stage:1:26", "uefa_champions_league:stage:1:25", "uefa_champions_league:stage:1:24",
+    "uefa_champions_league:stage:1:23", "uefa_champions_league:stage:1:22", "uefa_champions_league:stage:1:21", "uefa_champions_league:stage:1:20",
+    "uefa_champions_league:stage:1:19", "uefa_champions_league:stage:1:18", "uefa_champions_league:stage:1:17", "uefa_champions_league:3",
+    "uefa_champions_league:4", "uefa_champions_league:stage:0:2"
+   ],
+   "seeds": [2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+   "rounds": [
+    {
+     "name": 260,
+     "draw": {"date": "16/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/07", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 7,
+     "teams": [18, 9, 18, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 35000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 1,
+   "phase": 1,
+   "labels": {"stage": {"pt": "Caminho principal", "en": "Main path"}, "gender": "m"},
+   "importance": 10,
+   "first_round": "draw",
+   "sides": [
+    "entrant:123", "entrant:122", "entrant:121", "entrant:120", "entrant:119", "entrant:118", "entrant:117", "entrant:116", "entrant:115", "entrant:114",
+    "entrant:113", "entrant:112", "entrant:111", "entrant:110", "entrant:109", "entrant:108", "entrant:107", "entrant:106", "entrant:105", "entrant:104",
+    "entrant:103", "entrant:102", "entrant:101", "entrant:100", "entrant:99", "entrant:98", "entrant:97", "entrant:96", "entrant:95", "entrant:94",
+    "entrant:93", "entrant:92", "entrant:91", "entrant:90", "entrant:89", "entrant:88", "entrant:87", "entrant:86", "entrant:85", "entrant:84", "entrant:83",
+    "entrant:82", "entrant:81", "entrant:80", "entrant:79", "entrant:78", "entrant:77", "entrant:76", "entrant:75", "entrant:74", "entrant:73", "entrant:72",
+    "entrant:71", "entrant:70", "entrant:69", "entrant:68", "entrant:67", "table:33", "table:32", "table:31", "table:30", "table:29", "table:28", "table:27",
+    "table:26", "table:25", "table:24", "table:23", "table:22", "table:21", "table:20", "table:19", "table:18", "table:17", "table:16", "table:15", "table:14",
+    "table:13", "table:12", "table:11", "table:10", "table:9", "table:8", "table:7", "table:6", "table:5", "table:4", "table:3", "table:2", "table:1"
+   ],
+   "seeds": [
+    2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1,
+    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+   ],
+   "rounds": [
+    {
+     "name": 260,
+     "draw": {"date": "16/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "22/07", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 7,
+     "teams": [90, 45, 90, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 35000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 2,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Caminho dos campeões", "en": "Champions path"}, "gender": "m"},
+   "importance": 10,
+   "first_round": "draw",
+   "sides": [
+    "uefa_champions_league:stage:1:32", "stage:0:1", "stage:0:2", "stage:0:3", "stage:0:4", "stage:0:5", "stage:0:6", "stage:0:7", "stage:0:8", "stage:0:9"
+   ],
+   "seeds": [2, 2, 2, 2, 2, 1, 1, 1, 1, 1],
+   "rounds": [
+    {
+     "name": 270,
+     "draw": {"date": "30/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/08", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 7,
+     "teams": [10, 5, 10, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 55000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 3,
+   "phase": 2,
+   "labels": {"stage": {"pt": "Caminho principal", "en": "Main path"}, "gender": "m"},
+   "importance": 10,
+   "first_round": "draw",
+   "sides": [
+    "entrant:132", "entrant:131", "entrant:130", "entrant:129", "entrant:128", "entrant:127", "entrant:126", "entrant:125", "entrant:124", "stage:1:1",
+    "stage:1:2", "stage:1:3", "stage:1:4", "stage:1:5", "stage:1:6", "stage:1:7", "stage:1:8", "stage:1:9", "stage:1:10", "stage:1:11", "stage:1:12",
+    "stage:1:13", "stage:1:14", "stage:1:15", "stage:1:16", "stage:1:17", "stage:1:18", "stage:1:19", "stage:1:20", "stage:1:21", "stage:1:22", "stage:1:23",
+    "stage:1:24", "stage:1:25", "stage:1:26", "stage:1:27", "stage:1:28", "stage:1:29", "stage:1:30", "stage:1:31", "stage:1:32", "stage:1:33", "stage:1:34",
+    "stage:1:35", "stage:1:36", "stage:1:37", "stage:1:38", "stage:1:39", "stage:1:40", "stage:1:41", "stage:1:42", "stage:1:43", "stage:1:44", "stage:1:45"
+   ],
+   "seeds": [
+    2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+    1, 1
+   ],
+   "rounds": [
+    {
+     "name": 270,
+     "draw": {"date": "30/07", "year": 0, "weekday": "fri"},
+     "match": {"date": "05/08", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 7,
+     "teams": [54, 27, 54, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 55000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 4,
+   "phase": 3,
+   "labels": {"stage": {"pt": "Caminho dos campeões", "en": "Champions path"}, "gender": "m"},
+   "importance": 11,
+   "first_round": "draw",
+   "sides": ["uefa_cup:12", "uefa_cup:13", "uefa_cup:14", "uefa_cup:15", "uefa_cup:16", "stage:2:1", "stage:2:2", "stage:2:3", "stage:2:4", "stage:2:5"],
+   "seeds": [2, 2, 2, 2, 2, 1, 1, 1, 1, 1],
+   "rounds": [
+    {
+     "name": 160,
+     "draw": {"date": "13/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "19/08", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 7,
+     "teams": [10, 5, 10, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 75000]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "qualifying",
+   "stage": 5,
+   "phase": 3,
+   "labels": {"stage": {"pt": "Caminho principal", "en": "Main path"}, "gender": "m"},
+   "importance": 11,
+   "first_round": "draw",
+   "sides": [
+    "entrant:136", "entrant:135", "entrant:134", "entrant:133", "uefa_cup:9", "uefa_cup:10", "uefa_cup:11", "stage:3:1", "stage:3:2", "stage:3:3", "stage:3:4",
+    "stage:3:5", "stage:3:6", "stage:3:7", "stage:3:8", "stage:3:9", "stage:3:10", "stage:3:11", "stage:3:12", "stage:3:13", "stage:3:14", "stage:3:15",
+    "stage:3:16", "stage:3:17", "stage:3:18", "stage:3:19", "stage:3:20", "stage:3:21", "stage:3:22", "stage:3:23", "stage:3:24", "stage:3:25", "stage:3:26",
+    "stage:3:27"
+   ],
+   "seeds": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+   "rounds": [
+    {
+     "name": 160,
+     "draw": {"date": "13/08", "year": 0, "weekday": "fri"},
+     "match": {"date": "19/08", "year": 0, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [4, 1024, 7],
+     "match_category": 7,
+     "teams": [34, 17, 34, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [8750, 0, 75000]
+    }
+   ]
+  },
+  {
+   "type": "groups",
+   "name": "groups",
+   "stage": [6, 13],
+   "phase": 4,
+   "count": 8,
+   "size": 4,
+   "legs": 2,
+   "label_base": 1049,
+   "label": 1052,
+   "points_win": 3,
+   "points_draw": 1,
+   "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "away_goals", "wins", "away_wins", "fewest_cards"],
+   "places": {"direct": 1, "playoff_up": 1, "playoff_down": 0, "relegated": 0},
+   "match_category": 7,
+   "bits": 40,
+   "importance": 12,
+   "wipe_bookings": true,
+   "prize_on_entry": 315000,
+   "sides": {
+    "drawn": [
+     [
+      "uefa_cup:stage:0:11", "uefa_cup:stage:0:12", "uefa_cup:stage:0:13", "uefa_cup:stage:0:14", "uefa_cup:stage:0:15", "uefa_cup:stage:0:16",
+      "uefa_cup:stage:0:17", "uefa_cup:stage:0:18"
+     ],
+     ["uefa_cup:stage:0:19", "uefa_cup:stage:0:20", "stage:5:1", "stage:5:2", "stage:5:3", "stage:5:4", "stage:5:5", "stage:5:6"],
+     ["stage:5:7", "stage:5:8", "stage:5:9", "stage:5:10", "stage:5:11", "stage:5:12", "stage:5:13", "stage:5:14"],
+     ["stage:5:15", "stage:5:16", "stage:5:17", "stage:4:1", "stage:4:2", "stage:4:3", "stage:4:4", "stage:4:5"]
+    ],
+    "apart": ["nation"]
+   },
+   "rounds": [
+    {"date": "16/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "30/09", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "21/10", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "04/11", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "25/11", "year": 0, "weekday": "thu", "slot": "evening", "tv": []},
+    {"date": "09/12", "year": 0, "weekday": "thu", "slot": "evening", "tv": []}
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "stage": 14,
+   "phase": 5,
+   "labels": {"stage": {"pt": "Repescagem", "en": "Knockout play-offs"}, "gender": "f"},
+   "importance": 15,
+   "tree": true,
+   "pots": [
+    [
+     "uefa_cup:stage:1:3", "uefa_cup:stage:2:3", "uefa_cup:stage:3:3", "uefa_cup:stage:4:3", "uefa_cup:stage:5:3", "uefa_cup:stage:6:3", "uefa_cup:stage:7:3",
+     "uefa_cup:stage:8:3"
+    ],
+    ["stage:6:2", "stage:7:2", "stage:8:2", "stage:9:2", "stage:10:2", "stage:11:2", "stage:12:2", "stage:13:2"]
+   ],
+   "apart": ["nation"],
+   "rounds": [
+    {
+     "name": 290,
+     "draw": {"date": "13/12", "year": 0, "weekday": "mon"},
+     "match": {"date": "17/02", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 8,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [10000, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 15,
+   "phase": 6,
+   "importance": 16,
+   "tree": true,
+   "pots": [
+    ["stage:14:1", "stage:14:2", "stage:14:3", "stage:14:4", "stage:14:5", "stage:14:6", "stage:14:7", "stage:14:8"],
+    ["stage:6:1", "stage:7:1", "stage:8:1", "stage:9:1", "stage:10:1", "stage:11:1", "stage:12:1", "stage:13:1"]
+   ],
+   "apart": ["nation"],
+   "rounds": [
+    {
+     "name": 40,
+     "draw": {"date": "25/02", "year": 1, "weekday": "fri"},
+     "match": {"date": "10/03", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 8,
+     "teams": [16, 8, 16, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [40000, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "knockout",
+   "stage": 16,
+   "phase": 7,
+   "decides": "title",
+   "importance": 20,
+   "first_round": "draw",
+   "sides": ["stage:15:1", "stage:15:2", "stage:15:3", "stage:15:4", "stage:15:5", "stage:15:6", "stage:15:7", "stage:15:8"],
+   "rounds": [
+    {
+     "name": 120,
+     "draw": {"date": "18/03", "year": 1, "weekday": "fri"},
+     "match": {"date": "07/04", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 0, 7],
+     "match_category": 8,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [65000, 0, 0]
+    },
+    {
+     "name": 130,
+     "draw": {"date": "18/04", "year": 1, "weekday": "mon"},
+     "match": {"date": "28/04", "year": 1, "weekday": "thu", "slot": "evening"},
+     "home": 0,
+     "bits": [0, 512, 7],
+     "match_category": 8,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [125000, 0, 0],
+     "wipe_bookings": true
+    },
+    {
+     "name": 150,
+     "draw": {"date": "06/05", "year": 1, "weekday": "fri"},
+     "match": {"date": "25/05", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 32,
+     "bits": [0, 3, 0],
+     "match_category": 8,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 700000, 400000]
+    }
+   ]
+  }
+ ],
+ "entrants": [
+  {"from": {"rank": [1, 4], "of": "uefa", "role": "nation.league_cup"}, "winner": true, "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [5, 5], "of": "uefa"}, "positions": [5], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [6, 6], "of": "uefa"}, "positions": [4], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [16, 18], "of": "uefa", "role": "nation.main_cup"}, "winner": true, "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [7, 12], "of": "uefa"}, "positions": [3], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [19, 35], "of": "uefa", "role": "nation.main_cup"}, "winner": true, "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [6, 6], "of": "uefa"}, "positions": [5], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [7, 15], "of": "uefa"}, "positions": [4], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [16, 29], "of": "uefa"}, "positions": [2], "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [13, 28], "of": "uefa"}, "positions": [3], "repeat": "next_in_table", "in_front": true},
+  {
+   "from": {"rank": [30, 45], "of": "uefa"},
+   "positions": [2],
+   "repeat": "next_in_table",
+   "class": 1,
+   "exclude": {"nations": ["Liechtenstein"]},
+   "in_front": true
+  },
+  {
+   "from": {"rank": [29, 45], "of": "uefa"},
+   "positions": [3],
+   "repeat": "next_in_table",
+   "class": 1,
+   "exclude": {"nations": ["Liechtenstein"]},
+   "in_front": true
+  },
+  {"from": {"rank": [36, 55], "of": "uefa", "role": "nation.main_cup"}, "winner": true, "repeat": "next_in_table", "in_front": true},
+  {"from": {"rank": [46, 55], "of": "uefa"}, "positions": [2], "repeat": "next_in_table", "exclude": {"nations": ["Liechtenstein"]}, "in_front": true},
+  {"from": {"rank": [46, 50], "of": "uefa"}, "positions": [3], "repeat": "next_in_table", "exclude": {"nations": ["Liechtenstein"]}, "in_front": true},
+  {"from": {"rank": [29, 55], "of": "uefa"}, "positions": [4], "repeat": "next_in_table", "exclude": {"nations": ["Liechtenstein"]}, "in_front": true}
+ ],
+ "variants": [
+  {
+   "from": 2021,
+   "until": 2021,
+   "stages": {
+    "10": {
+     "rounds": [
+      {
+       "name": 120,
+       "draw": {"date": "18/03", "year": 1, "weekday": "fri"},
+       "match": {"date": "07/04", "year": 1, "weekday": "thu", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 0, 7],
+       "match_category": 8,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [65000, 0, 0]
+      },
+      {
+       "name": 130,
+       "draw": {"date": "18/04", "year": 1, "weekday": "mon"},
+       "match": {"date": "28/04", "year": 1, "weekday": "thu", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [125000, 0, 0],
+       "wipe_bookings": true
+      },
+      {
+       "name": 150,
+       "draw": {"date": "06/05", "year": 1, "weekday": "fri"},
+       "match": {"date": "25/05", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 3, 0],
+       "match_category": 8,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 700000, 400000],
+       "venue": {"stadium": "Arena Kombëtare", "aliases": ["Arena Kombetare", "Air Albania Stadium"], "town": "Tirana", "capacity": 21690}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2022,
+   "until": 2022,
+   "stages": {
+    "10": {
+     "rounds": [
+      {
+       "name": 120,
+       "draw": {"date": "18/03", "year": 1, "weekday": "fri"},
+       "match": {"date": "07/04", "year": 1, "weekday": "thu", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 0, 7],
+       "match_category": 8,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [65000, 0, 0]
+      },
+      {
+       "name": 130,
+       "draw": {"date": "18/04", "year": 1, "weekday": "mon"},
+       "match": {"date": "28/04", "year": 1, "weekday": "thu", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [125000, 0, 0],
+       "wipe_bookings": true
+      },
+      {
+       "name": 150,
+       "draw": {"date": "06/05", "year": 1, "weekday": "fri"},
+       "match": {"date": "25/05", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 3, 0],
+       "match_category": 8,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 700000, 400000],
+       "venue": {"stadium": "Fortuna Arena", "aliases": ["Eden Arena", "Sinobo Stadium", "Eden"], "town": "Prague", "capacity": 19370}
+      }
+     ]
+    }
+   }
+  },
+  {
+   "from": 2023,
+   "until": 2023,
+   "stages": {
+    "10": {
+     "rounds": [
+      {
+       "name": 120,
+       "draw": {"date": "18/03", "year": 1, "weekday": "fri"},
+       "match": {"date": "07/04", "year": 1, "weekday": "thu", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 0, 7],
+       "match_category": 8,
+       "teams": [8, 4, 8, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [65000, 0, 0]
+      },
+      {
+       "name": 130,
+       "draw": {"date": "18/04", "year": 1, "weekday": "mon"},
+       "match": {"date": "28/04", "year": 1, "weekday": "thu", "slot": "evening"},
+       "home": 0,
+       "bits": [0, 512, 7],
+       "match_category": 8,
+       "teams": [4, 2, 0, 0],
+       "pairing": [0, 2, 7],
+       "prizes": [125000, 0, 0],
+       "wipe_bookings": true
+      },
+      {
+       "name": 150,
+       "draw": {"date": "06/05", "year": 1, "weekday": "fri"},
+       "match": {"date": "25/05", "year": 1, "weekday": "wed", "slot": "evening"},
+       "home": 32,
+       "bits": [0, 3, 0],
+       "match_category": 8,
+       "teams": [2, 1, 0, 0],
+       "pairing": [0, 1, 0],
+       "prizes": [0, 700000, 400000],
+       "venue": {"stadium": "OPAP Arena", "aliases": ["Agia Sophia Stadium", "Agia Sofia Stadium"], "town": "Athens", "capacity": 32500}
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "presets": []
+}

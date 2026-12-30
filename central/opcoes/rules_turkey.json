@@ -1,0 +1,63 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "pack",
+ "id": "rules_turkey",
+ "label": "Turquia: banco de 9 e mais estrangeiros",
+ "source": "Opção `rules_turkey` da caixa. Na Turquia, 9 reservas nas três ligas e na copa, 14 estrangeiros no elenco e nenhuma regra de idade. Por jogo, 11 estrangeiros na Primeira Divisão e na copa, 5 na Segunda e nenhum na Segunda B. Falta aqui: os 10 estrangeiros fora da Primeira Divisão na conferência da proposta, e a proibição de estrangeiros só na Segunda B.",
+ "inactive": [],
+ "files": [
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "competition",
+   "id": "tur_first",
+   "rules": {
+    "bench": 9
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "competition",
+   "id": "tur_second",
+   "rules": {
+    "bench": 9
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "competition",
+   "id": "tur_second_b",
+   "rules": {
+    "bench": 9
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "competition",
+   "id": "tur_cup",
+   "rules": {
+    "bench": 9
+   }
+  },
+  {
+   "format": "cm0102-central",
+   "version": 2,
+   "kind": "nation",
+   "id": "tur",
+   "squad": {
+    "foreigners_squad": 14,
+    "foreigners_named": {
+     "tur_first": 11,
+     "tur_cup": 11,
+     "tur_second_b": 0,
+     "default": 5
+    },
+    "age_rule": null
+   }
+  }
+ ]
+}

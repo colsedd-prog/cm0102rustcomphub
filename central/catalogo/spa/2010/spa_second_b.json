@@ -1,0 +1,282 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "spa_second_b",
+ "label": "Segunda División B",
+ "source": "2010/11",
+ "engine": "data",
+ "about": {
+  "pt": "Oitenta clubes em quatro grupos de vinte, divididos pelo mapa, jogam em casa e fora dentro do grupo: 38 rodadas. Os quatro campeões se enfrentam em dois jogos: os dois vencedores sobem e depois decidem o título. Quem perde tem outra chance, no mata-mata dos segundos, terceiros e quartos colocados, que dá mais duas vagas. O gol fora de casa vale no empate. Os quatro últimos de cada grupo caem para a Tercera, e os quatro que acabam em 16º jogam entre si: os dois perdedores também caem.",
+  "en": "Eighty clubs in four groups of twenty, split by the map, play home and away inside the group: 38 rounds. The four champions meet in ties of two legs: the two winners go up and then decide the title. The losers have another chance, in the knockout of the clubs from second to fourth, which gives two more places. Away goals count when a tie is level. The last four of each group go down to the Tercera, and the four that finish 16th play each other: the two losers go down as well.",
+  "model": "parallel_divisions",
+  "regulation": "RFEF, Segunda División B 2010/11",
+  "not_as_real": [
+   {
+    "pt": "As rodadas foram distribuídas dentro das datas reais do começo e do fim; o dia de cada uma não é o do calendário oficial.",
+    "en": "The rounds were spread within the real start and end dates; the day of each one is not the one in the official calendar."
+   },
+   {
+    "pt": "Os mata-matas vão de 22/05 a 12/06; os reais foram de 21/05 a 26/06, com uma semana entre os jogos, porque a temporada do jogo vira em 20/06.",
+    "en": "The knockouts run from 22/05 to 12/06; the real ones ran from 21/05 to 26/06, with a week between matches, because the game's season rolls over on 20/06."
+   },
+   {"pt": "Os critérios de desempate são os das duas primeiras divisões.", "en": "The tie-breakers are those of the top two divisions."}
+  ]
+ },
+ "identity": {"db": "Spanish Second Division B", "db_aliases": ["Segunda División B", "Spanish Segunda División B"], "nation": "spa", "tier": 3, "roles": []},
+ "class": {"type": "league"},
+ "constructor": {"discipline": 26, "importance": 20, "stages": 9, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for", "fewest_cards"],
+  "promotion": {"direct": 0, "playoff_up": 4, "playoff_down": 1, "relegated": 4},
+  "league_above": "spa_second",
+  "league_below": "spa_lower",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 7,
+  "subs": 3,
+  "fixed_numbers": 0,
+  "bits": 66,
+  "word_ab": 0,
+  "word_db": 0
+ },
+ "table": {
+  "clubs": 20,
+  "clubs_per": "group",
+  "division": "spa_second_b",
+  "section": {"db": "Spanish Second Division B1"},
+  "label": 1000,
+  "prize_share": null,
+  "tv": 0
+ },
+ "dates": {"start": "28/08", "end": "15/05"},
+ "generator": {"weekdays": ["sun", "sat"], "midweek": ["wed"], "breaks": [{"from": "21/12", "to": "01/01"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "28/08", "year": 0, "weekday": "sat", "slot": "afternoon", "tv": []},
+   {"date": "05/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "19/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "26/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "05/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "12/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/12", "year": 0, "weekday": "wed", "slot": "evening", "tv": []},
+   {"date": "19/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "02/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "16/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "23/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "30/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "03/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {"type": "league", "stage": 0, "phase": 0, "label": 1001, "sides": {"division": "spa_second_b", "section": {"db": "Spanish Second Division B2"}}},
+  {"type": "league", "stage": 1, "phase": 0, "label": 1002, "sides": {"division": "spa_second_b", "section": {"db": "Spanish Second Division B3"}}},
+  {"type": "league", "stage": 2, "phase": 0, "label": 1003, "sides": {"division": "spa_second_b", "section": {"db": "Spanish Second Division B4"}}},
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 3,
+   "phase": 1,
+   "label": 280,
+   "decides": "promotion",
+   "sides": ["table:playoff_up:1", "stage:0:playoff_up:1", "stage:1:playoff_up:1", "stage:2:playoff_up:1"],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "name": 240,
+     "draw": {"date": "17/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 4,
+   "phase": 1,
+   "label": 290,
+   "labels": {"stage": {"pt": "Play-off 2, 2ºs x 4ºs", "en": "Play-off 2, 2nd v 4th"}},
+   "decides": "final",
+   "pots": [
+    ["table:playoff_up:4", "stage:0:playoff_up:4", "stage:1:playoff_up:4", "stage:2:playoff_up:4"],
+    ["table:playoff_up:2", "stage:0:playoff_up:2", "stage:1:playoff_up:2", "stage:2:playoff_up:2"]
+   ],
+   "apart": ["group"],
+   "seeds": "places",
+   "rounds": [
+    {
+     "name": 10,
+     "draw": {"date": "17/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [8, 512, 3],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 5,
+   "phase": 1,
+   "label": 290,
+   "labels": {"stage": {"pt": "Play-off 2, 3ºs colocados", "en": "Play-off 2, third-placed clubs"}},
+   "decides": "final",
+   "pots": [["table:playoff_up:3", "stage:0:playoff_up:3", "stage:1:playoff_up:3", "stage:2:playoff_up:3"]],
+   "rounds": [
+    {
+     "name": 10,
+     "draw": {"date": "17/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 512, 3],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "relegation_playoff",
+   "stage": 6,
+   "phase": 1,
+   "label": 1106,
+   "decides": "relegation",
+   "sides": ["table:16", "stage:0:16", "stage:1:16", "stage:2:16"],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "name": 190,
+     "draw": {"date": "17/05", "year": 1, "weekday": "tue"},
+     "match": {"date": "22/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "playoff",
+   "role": "promotion_playoff",
+   "stage": 7,
+   "phase": 2,
+   "label": 1112,
+   "decides": "promotion",
+   "sides": ["stage:4:1", "stage:4:2", "stage:4:3", "stage:4:4", "stage:5:1", "stage:5:2", "stage:3:3", "stage:3:4"],
+   "seeds": "places",
+   "first_round": "draw",
+   "rounds": [
+    {
+     "name": 20,
+     "draw": {"date": "30/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "01/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [8, 0, 3],
+     "match_category": 5,
+     "teams": [8, 4, 8, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "name": 170,
+     "draw": {"date": "06/06", "year": 1, "weekday": "mon"},
+     "match": {"date": "08/06", "year": 1, "weekday": "wed", "slot": "evening"},
+     "home": 0,
+     "bits": [8, 0, 3],
+     "match_category": 5,
+     "teams": [4, 2, 0, 0],
+     "pairing": [0, 2, 4],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "name": "final",
+   "role": "championship_final",
+   "stage": 8,
+   "phase": 2,
+   "label": 150,
+   "decides": "title",
+   "sides": ["stage:3:1", "stage:3:2"],
+   "first_round": "draw",
+   "rounds": [
+    {
+     "name": 150,
+     "draw": {"date": "30/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "05/06", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "bits": [0, 0, 3],
+     "match_category": 5,
+     "teams": [2, 1, 2, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "turnover": {
+  "at_start": [
+   {
+    "from": [
+     {"db": "Spanish Second Division B1"},
+     {"db": "Spanish Second Division B2"},
+     {"db": "Spanish Second Division B3"},
+     {"db": "Spanish Second Division B4"}
+    ],
+    "to": "spa_second_b",
+    "section": "from"
+   }
+  ]
+ },
+ "variants": [],
+ "presets": []
+}

@@ -1,0 +1,180 @@
+{
+ "format": "cm0102-central",
+ "version": 2,
+ "kind": "competition",
+ "id": "tur_second_b",
+ "label": "2. Lig",
+ "about": {
+  "pt": "A terceira divisão são dois grupos de dezoito clubes, o Beyaz (branco) e o Kırmızı (vermelho), em turno e returno, 34 rodadas, de setembro a maio. O campeão de cada grupo sobe para a 1. Lig. Dentro de cada grupo, o 2º pega o 5º e o 3º pega o 4º em ida e volta, e a final, em campo neutro, dá mais uma vaga: sobem quatro ao todo. Os três últimos de cada grupo caem para a 3. Lig.",
+  "en": "The third division is two groups of eighteen clubs, Beyaz (white) and Kırmızı (red), home and away, 34 rounds, from September to May. The champion of each group goes up to the 1. Lig. Inside each group, the 2nd meets the 5th and the 3rd the 4th over two legs, and the final, on neutral ground, gives one more place: four go up in all. The last three of each group go down to the 3. Lig.",
+  "model": "parallel_divisions",
+  "regulation": "TFF, 2. Lig müsabakaları statüsü 2026/27",
+  "not_as_real": [
+   {
+    "pt": "Como a federação reparte os clubes nos dois grupos não foi achado: aqui eles são sorteados a cada temporada.",
+    "en": "How the federation splits the clubs into the two groups was not found: here they are drawn every season."
+   },
+   {
+    "pt": "O dia de cada rodada não é o do calendário oficial: elas foram distribuídas entre a primeira e a última data reais, com a pausa de inverno.",
+    "en": "The day of each round is not that of the official calendar: the rounds were spread between the real first and last dates, with the winter break."
+   },
+   {
+    "pt": "As datas da pausa de inverno e as do play-off não foram achadas: aqui a pausa vai de 21 de dezembro a 7 de janeiro, e o play-off de 16 a 30 de maio.",
+    "en": "The dates of the winter break and of the play-off were not found: here the break runs from 21 December to 7 January, and the play-off from 16 to 30 May."
+   },
+   {"pt": "O regulamento deixa dez no banco; o jogo aceita nove.", "en": "The regulations allow ten on the bench; the game accepts nine."}
+  ]
+ },
+ "engine": "data",
+ "identity": {"db": "turkish 2. division category b", "db_aliases": ["TFF 2. Lig", "Turkish 2. Lig", "2. Lig"], "nation": "tur", "tier": 3, "roles": []},
+ "class": {"type": "league", "modes": {"regroup": null, "stages": null}},
+ "constructor": {"discipline": 37, "importance": 20, "stages": 3, "year": "game"},
+ "rules": {
+  "legs": 2,
+  "points_win": 3,
+  "points_draw": 1,
+  "tiebreaks": ["head_to_head", "goal_difference", "goals_for"],
+  "promotion": {"direct": 1, "playoff_up": 4, "playoff_down": 0, "relegated": 3},
+  "league_above": "tur_second",
+  "league_below": "tur_3_lig",
+  "match_category": 2,
+  "club_type": 1,
+  "bench": 9,
+  "subs": 5,
+  "fixed_numbers": 0,
+  "bits": 3,
+  "word_ab": 0,
+  "word_db": 0,
+  "tiebreak_matches": 0
+ },
+ "table": {
+  "clubs": 18,
+  "division": "tur_second_b",
+  "prize_share": null,
+  "tv": 0,
+  "prize_mode": 2,
+  "clubs_per": "group",
+  "label": "Beyaz Grup",
+  "order": "drawn",
+  "section": null
+ },
+ "dates": {"start": "05/09", "end": "10/05"},
+ "generator": {"weekdays": ["sun"], "midweek": ["wed"], "slot": "afternoon", "breaks": [{"from": "21/12", "to": "07/01"}], "min_rest_days": 2},
+ "calendar": {
+  "rounds": [
+   {"date": "06/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "27/09", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/10", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "01/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "08/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "15/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "22/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "29/11", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "06/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "13/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "20/12", "year": 0, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "10/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "17/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "24/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "31/01", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/02", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "07/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "14/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "21/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "28/03", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "04/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "11/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "18/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "25/04", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "02/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []},
+   {"date": "09/05", "year": 1, "weekday": "sun", "slot": "afternoon", "tv": []}
+  ]
+ },
+ "stages": [
+  {
+   "type": "league",
+   "stage": 0,
+   "phase": 0,
+   "size": 18,
+   "label": 1056,
+   "labels": {"stage": "Kirmizi Grup"},
+   "legs": 2,
+   "places": {"direct": 1, "playoff_up": 4, "playoff_down": 0, "relegated": 3}
+  },
+  {
+   "type": "knockout",
+   "stage": 1,
+   "phase": 1,
+   "sides": ["table:playoff_up:4", "table:playoff_up:1", "table:playoff_up:3", "table:playoff_up:2"],
+   "label": 1112,
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "10/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 180,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "24/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 170,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  },
+  {
+   "type": "knockout",
+   "stage": 2,
+   "phase": 1,
+   "sides": ["stage:0:playoff_up:4", "stage:0:playoff_up:1", "stage:0:playoff_up:3", "stage:0:playoff_up:2"],
+   "label": 1112,
+   "decides": "promotion",
+   "rounds": [
+    {
+     "draw": {"date": "10/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "16/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 0,
+     "name": 180,
+     "bits": [0, 4, 7],
+     "match_category": 5,
+     "teams": [4, 2, 4, 0],
+     "pairing": [0, 2, 7],
+     "prizes": [0, 0, 0]
+    },
+    {
+     "draw": {"date": "24/05", "year": 1, "weekday": "mon"},
+     "match": {"date": "30/05", "year": 1, "weekday": "sun", "slot": "afternoon"},
+     "home": 40,
+     "name": 170,
+     "bits": [0, 3, 0],
+     "match_category": 5,
+     "teams": [2, 1, 0, 0],
+     "pairing": [0, 1, 0],
+     "prizes": [0, 0, 0]
+    }
+   ]
+  }
+ ],
+ "entrants": [],
+ "modes_params": null,
+ "variants": []
+}
